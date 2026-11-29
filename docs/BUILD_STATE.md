@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Photo covers for seven plain Explore cards
+
+Added locally served, licensed destination photographs for Malolo Lailai, Innsbruck, Imerovigli, Lake Bled, Reykjavík, Cannes and Aalborg Zoo. The current-image priority and source status remain separate from these photo covers.
+
 ## 2026-11-29 Bangkok — Distinct photo covers for four camera cards
 
 Served four licensed destination photos locally for Auckland Viaduct Harbour, Grand Targhee, Dunedin and Rosenheim. The Grand Targhee provider thumbnail returned a black error image with HTTP 200, so its card uses the credited resort photograph. Other existing current covers retain priority.
