@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Distinct photo covers for four camera cards
+
+Served four licensed destination photos locally for Auckland Viaduct Harbour, Grand Targhee, Dunedin and Rosenheim. The Grand Targhee provider thumbnail returned a black error image with HTTP 200, so its card uses the credited resort photograph. Other existing current covers retain priority.
+
 ## 2026-11-29 Bangkok — Archival photos fill empty camera cards
 
 Restored attributed destination photos as fallbacks for empty card covers. Eligible current camera images retain priority. Failed camera images can fall back to an approved archival photo for the same place, labeled Not live. Generic scenic illustrations remain disabled.

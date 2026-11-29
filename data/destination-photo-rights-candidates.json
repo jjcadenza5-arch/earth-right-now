@@ -71,7 +71,8 @@
       "inspectedPreviewBytes": 211815,
       "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Viaduct_Harbour.jpg&oldid=1225423461",
       "homepageActivationAllowed": true,
-      "homepageAttributionChanges": "Display crop using object-fit: cover; archival editorial photo, not live. Original source and CC BY-SA 4.0 linked beside card."
+      "homepageAttributionChanges": "Display crop using object-fit: cover; archival editorial photo, not live. Original source and CC BY-SA 4.0 linked beside card.",
+      "localCover": true
     },
     {
       "placeId": "kyoto-kifune-shrine",
@@ -1419,7 +1420,7 @@
       "alt": "Snowy slopes and the Colter lift at Grand Targhee Resort",
       "source": "Wikimedia Commons",
       "status": "APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY",
-      "note": "Archival photograph of the named destination. It shows a separate viewpoint from the live player.",
+      "note": "Archival photograph of the named destination. It shows a separate viewpoint from the live player. The live thumbnail returned a black error image with HTTP 200 at the 29 Nov review. Use the credited archival resort photo as the default card cover.",
       "imageWidth": 960,
       "imageHeight": 640,
       "publicActivationAllowed": true,
@@ -1430,7 +1431,9 @@
       "attributionChanges": "Unmodified by ERN and shown at original aspect ratio on destination pages.",
       "homepageAttributionChanges": "Display crop using object-fit under CC BY-SA 4.0. Creator, date and license credited below the card.",
       "inspectedPreviewSha256": "9a412ce687e29e92eb79291ff3dbaa5e21f0a5b69c8a303b73346c12758bfb85",
-      "inspectedPreviewBytes": 208001
+      "inspectedPreviewBytes": 208001,
+      "localCover": true,
+      "preferForCard": true
     },
     {
       "placeId": "finland-yllas",
@@ -1456,6 +1459,56 @@
       "homepageAttributionChanges": "Display crop using object-fit under CC0 1.0. Creator, date and license credited below the card.",
       "inspectedPreviewSha256": "f72d2d5f5993b9c455829f5d0a3e61a2888347cc9a1b56e1d06cb58969479ad0",
       "inspectedPreviewBytes": 55127
+    },
+    {
+      "placeId": "nz-dunedin-city",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Dunedin_Railway_Station_Exterior.jpg",
+      "creator": "Antilived",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dateTaken": "2010-01-15",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dunedin_Railway_Station_Exterior.jpg/960px-Dunedin_Railway_Station_Exterior.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Dunedin_Railway_Station_Exterior.jpg&oldid=1215013476",
+      "alt": "Dunedin Railway Station and its garden",
+      "source": "Wikimedia Commons",
+      "status": "APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY",
+      "note": "Archival photo of the destination from a different viewpoint than the camera. Not current camera evidence.",
+      "imageWidth": 960,
+      "imageHeight": 418,
+      "publicActivationAllowed": true,
+      "homepageActivationAllowed": true,
+      "homepageFocusY": 54,
+      "licenseRecheckedAt": "2026-11-29T04:15:48.915Z",
+      "placementReviewedAt": "2026-11-29T04:15:48.915Z",
+      "homepageAttributionChanges": "Display crop. The licensed thumbnail is stored unchanged and attributed on the card.",
+      "localCover": true,
+      "inspectedPreviewSha256": "2483583e91bd8cc84fabf709474c9635f7077ff16632e232d76cd3d55989e8d6",
+      "inspectedPreviewBytes": 138605
+    },
+    {
+      "placeId": "germany-rosenheim",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Rosenheim_-_Max-Josefs-Platz.jpg",
+      "creator": "Tiia Monto",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "dateTaken": "2026-08-04",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rosenheim_-_Max-Josefs-Platz.jpg/960px-Rosenheim_-_Max-Josefs-Platz.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Rosenheim_-_Max-Josefs-Platz.jpg&oldid=1265619942",
+      "alt": "Max-Josefs-Platz and its historic buildings in Rosenheim",
+      "source": "Wikimedia Commons",
+      "status": "APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY",
+      "note": "Archival photo of the destination from a different viewpoint than the camera. Not current camera evidence.",
+      "imageWidth": 960,
+      "imageHeight": 720,
+      "publicActivationAllowed": true,
+      "homepageActivationAllowed": true,
+      "homepageFocusY": 49,
+      "licenseRecheckedAt": "2026-11-29T04:15:48.915Z",
+      "placementReviewedAt": "2026-11-29T04:15:48.915Z",
+      "homepageAttributionChanges": "Display crop. The licensed thumbnail is stored unchanged and attributed on the card.",
+      "localCover": true,
+      "inspectedPreviewSha256": "e76a48b7075a7719fc243748bc33e8270f39899eaf0620fb97e415f916dff9c5",
+      "inspectedPreviewBytes": 267993
     }
   ],
   "homepageActivationAllowed": true

@@ -7,7 +7,10 @@ export function approvedPhotos(register){
   if(register?.publicActivationAllowed!==true||register.homepageActivationAllowed!==true)return new Map();
   return new Map((register.candidates||[]).filter(p=>p.publicActivationAllowed===true&&p.homepageActivationAllowed===true&&p.status==="APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY"&&p.placeId&&p.creator&&approvedPhotoLicense(p)&&/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(p.filePage)&&/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(p.imageUrl)).map(p=>[p.placeId,p]));
 }
-export function eligibleVisual(card){
+export function eligibleVisual(card,photo){
+  if(photo?.preferForCard===true&&photo.localCover===true){
+    return card.querySelector('.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"],.result-visual[data-visual-kind="current"],.wander-visual[data-visual-kind="current"],.card-visual[data-visual-kind="current"]');
+  }
   return card.querySelector('.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]');
 }
 function credit(photo){
@@ -26,19 +29,22 @@ async function start(){
   const scan=()=>{
     queued=false;
     document.querySelectorAll(".result-card[data-place],.wander-card[data-place],.window-card[data-place]").forEach(card=>{
-      const photo=photos.get(card.dataset.place),visual=eligibleVisual(card);
+      const photo=photos.get(card.dataset.place),visual=eligibleVisual(card,photo);
       if(!photo||!visual||attempted.has(visual))return;
       attempted.add(visual);
       const img=new Image();img.alt=photo.alt||`Editorial photograph of ${photo.placeId.replaceAll("-"," ")}`;img.decoding="async";
       if(Number.isFinite(photo.homepageFocusY)&&photo.homepageFocusY>=0&&photo.homepageFocusY<=100)img.style.objectPosition=`50% ${photo.homepageFocusY}%`;
       img.onload=()=>{
-        if(!card.isConnected||eligibleVisual(card)!==visual)return;
+        if(!card.isConnected||eligibleVisual(card,photo)!==visual)return;
         const wrapper=document.createElement("div");wrapper.className="editorial-card";
         card.before(wrapper);wrapper.append(card,credit(photo));
         visual.querySelectorAll("img").forEach(old=>old.remove());visual.append(img);visual.dataset.visualKind="editorial";
       };
       // An unavailable photo leaves the existing cover untouched.
-      img.onerror=()=>{};img.src=photo.imageUrl;
+      img.onerror=()=>{};
+      img.src=photo.localCover===true&&/^[a-z0-9-]+$/.test(photo.placeId)
+        ?new URL("../assets/card-photos/"+photo.placeId+".jpg",import.meta.url).href
+        :photo.imageUrl;
     });
   };
   const observer=new MutationObserver(()=>{if(!queued){queued=true;requestAnimationFrame(scan)}});
