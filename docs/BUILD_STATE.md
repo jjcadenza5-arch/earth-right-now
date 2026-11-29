@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Four New Zealand views and Taiaroa Head wildlife offer
+
+Added attributed external stills at Mount Nicholas Station, Dunedin, Haast and Waipukurau after actual frame inspection. Held Rangiora because its clock was ahead of retrieval and retained the existing Wānaka coverage. Added a tracked Otago Peninsula wildlife tour on the Taiaroa Head page. Coverage reaches 991 camera-backed places and 283 eligible affiliate placements.
+
 ## 2026-11-29 Bangkok — Six New Zealand views and Omaka exhibition ticket
 
 Added six attributed external AOPA NZ stills after inspecting the actual frames. Revalidated Omaka and added the selected Knights of the Sky exhibition admission with museum-entry guidance. Older Timaru and Fairlie frames were held. Coverage reaches 987 camera-backed places and 282 eligible affiliate placements.

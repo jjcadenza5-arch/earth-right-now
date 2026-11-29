@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T02:03:53.560Z",
+  "reviewedAt": "2026-11-29T02:54:28.836Z",
   "purpose": "Original visitor guidance based on existing reviewed camera scope. Never verification evidence, opening-hour advice or permission to promote a source.",
   "places": {
     "mpala-watering-hole": [
@@ -354,6 +354,10 @@
     "nz-omaka": [
       "The north-facing camera shows fields and hills around Omaka. Bright skies may wash out distant details.",
       "The listed ticket covers the Knights of the Sky exhibition at Omaka Aviation Heritage Centre. Confirm the museum entrance, opening hours and exhibition inclusions before booking."
+    ],
+    "nz-taiaroa-head": [
+      "The Taiaroa Head camera looks out toward Warrington across the harbour entrance. The view includes the headland and lighthouse in clear conditions.",
+      "The listed wildlife tour visits the Royal Albatross Centre and The OPERA. Confirm your pickup point with the operator. Wildlife sightings vary."
     ]
   }
 }
