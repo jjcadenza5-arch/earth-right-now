@@ -51,6 +51,7 @@ const c=cats(s);if(/beach|water|sea|harbour|coast|surf/.test(c))return"radial-gr
  try{
   const url=new URL(cleanUrl(s.embedUrl));
   if(!["www.youtube.com","youtube.com","www.youtube-nocookie.com"].includes(url.hostname))return "";
+  if(url.searchParams.has("channel"))return "";
   const id=url.pathname.match(/^\/embed\/([a-zA-Z0-9_-]{11})\/?$/)?.[1];
   return id?"https://i.ytimg.com/vi/"+id+"/hqdefault_live.jpg":"";
  }catch{return ""}

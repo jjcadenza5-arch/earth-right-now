@@ -10,6 +10,11 @@ const build=readFileSync(new URL("../scripts/build-release-snapshot.mjs",import.
 assert.match(app,/function wanderCard\(s\)[\s\S]*setCardVisual\(v,s\)/);
 assert.match(app,/if\(!currentTruthClaim\(s\)\)return ""/);
 assert.match(app,/hqdefault_live\.jpg/);
+const posterCode=app.slice(app.indexOf("function watchPosterUrl"),app.indexOf("function createMediaFrame"));
+const watchPosterUrl=runInNewContext(posterCode+";watchPosterUrl",{URL,currentInside:()=>true,currentTruthClaim:()=>true,cleanUrl:url=>url});
+assert.equal(watchPosterUrl({truth:"LIVE_VIDEO",embedUrl:"https://www.youtube.com/embed/live_stream?channel=UCfNoVlW5-BHsoCKTGs_F0WQ"}),"");
+assert.equal(watchPosterUrl({truth:"LIVE_VIDEO",embedUrl:"https://www.youtube-nocookie.com/embed/a5jEZeNTAsE"}),"https://i.ytimg.com/vi/a5jEZeNTAsE/hqdefault_live.jpg");
+
 assert.doesNotMatch(app,/function scenicPoster|s\.thumbnailUrl/);
 assert.match(app,/visual\.dataset\.visualKind="unavailable"/);
 assert.match(css,/\.wander-card\{position:relative;display:block;min-height:210px/,
