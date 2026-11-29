@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T03:01:59.743Z",
+  "reviewedAt": "2026-11-29T03:10:13.380Z",
   "purpose": "Original visitor guidance based on existing reviewed camera scope. Never verification evidence, opening-hour advice or permission to promote a source.",
   "places": {
     "mpala-watering-hole": [
@@ -362,6 +362,10 @@
     "nz-dunedin-city": [
       "The Dunedin camera shows the city skyline and distant harbour. Check the image time to see when the view was captured.",
       "For the listed Olveston Historic Home tour, confirm your entry time and the visitor entrance at the house."
+    ],
+    "nz-napier": [
+      "The elevated camera gives a wide view of Napier’s rooftops and the coast. Check the frame time for the current view.",
+      "For the listed Art Deco walk, confirm your start time and check-in at the Art Deco Centre on Clive Square East."
     ]
   }
 }

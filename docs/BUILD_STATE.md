@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — 1,000 camera-backed places and Napier Art Deco walk
+
+Added reviewed stills at Oban, Te Anau Airport, Mount Dobson, Feilding, Waipara and Castle Hill Village. The catalog now contains exactly 1,000 distinct camera-backed places, excluding the reference-only entry. Added a verified tracked Art Deco Trust morning walk to Napier. Affiliate inventory reaches 285 eligible placements across 270 places.
+
 ## 2026-11-29 Bangkok — Napier, Hastings, Hāwera and Olveston tour
 
 Added three attributed New Zealand refreshed stills after visual and timestamp checks. Raglan returned a 2023 frame, and Rangiora still showed a clock ahead of retrieval. Added a verified tracked Olveston Historic Home guided-tour placement to Dunedin. Coverage reaches 994 camera-backed places and 284 eligible affiliate placements.
