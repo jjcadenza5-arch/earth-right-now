@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Current camera imagery on cards and Hastings tour
+
+Watch Earth, search, saved places and Explore camera cards show eligible current source media, with a plain visual area when no eligible image loads. Retired public archival overlays and destination hero photos; the attribution register remains as a historical record. Current YouTube camera posters use the live thumbnail endpoint, and opted-in stills use their current image source. Coverage remains 1,000 camera-backed places. Added one tracked Hawke’s Bay tour with Hastings pickup, bringing eligible affiliate placements to 286.
+
 ## 2026-11-29 Bangkok — Real photo covers for three snowy Watch Earth destinations
 
 Added dated, credited Wikimedia Commons photos for Verbier, Grand Targhee and Ylläs through the existing editorial card system. The covers use the archival photo label. Live players and playback evidence retain their original sources. Levi already had an approved cover.

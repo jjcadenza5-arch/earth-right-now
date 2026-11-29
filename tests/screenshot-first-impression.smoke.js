@@ -19,9 +19,9 @@ assert.match(lazy,/\.atlas-beyond\{/,"Unmapped-place discovery styling must acco
 assert.match(lazy,/\.atlas-legend\{/,"Coordinate-honesty styling must accompany Atlas");
 assert.ok(snapshot.includes('new URL("../src/atlas-marker-groups.js"'),"Lazy Atlas asset must be packaged with each immutable deployment");
 const preview=app.slice(app.indexOf("function watchPosterUrl("),app.indexOf("function createMediaFrame(",app.indexOf("function watchPosterUrl(")));
-assert.match(preview,/s\?\.truth!=="LIVE_VIDEO"\|\|s\?\.playback!=="EMBED"\|\|s\?\.permission!=="EMBED_ALLOWED"/);
+assert.match(preview,/!currentInside\(s\)\|\|s\.truth!=="LIVE_VIDEO"/);
 assert.match(preview,/https:\/\/i\.ytimg\.com\/vi\//);
+assert.match(preview,/hqdefault_live\.jpg/);
 assert.match(app,/watch-card-play/);
-assert.match(css,/VIDEO POSTER · NOT LIVE/);
 assert.match(app,/function openViewer\(s,/,"Camera playback must remain click-driven in the shared viewer");
 console.log("ERN screenshot-driven Watch poster truth + grouped map accessibility passed");

@@ -7,10 +7,11 @@ const css=readFileSync(new URL("../src/styles-lite.css",import.meta.url),"utf8")
   readFileSync(new URL("../src/premium-cards.css",import.meta.url),"utf8");
 const build=readFileSync(new URL("../scripts/build-release-snapshot.mjs",import.meta.url),"utf8");
 
-assert.match(app,/function wanderCard\(s\)[\s\S]*watchPosterUrl\(s\)[\s\S]*installVisualFallback\(el,v,s\)/,
-  "wander cards should prefer safe source/poster media and retain image-failure fallback");
-assert.match(app,/dataset\.scene=a\.dataset\.scene/,
-  "fallback containers should inherit the scenic family");
+assert.match(app,/function wanderCard\(s\)[\s\S]*setCardVisual\(v,s\)/);
+assert.match(app,/if\(!currentTruthClaim\(s\)\)return ""/);
+assert.match(app,/hqdefault_live\.jpg/);
+assert.doesNotMatch(app,/function scenicPoster|s\.thumbnailUrl/);
+assert.match(app,/visual\.dataset\.visualKind="unavailable"/);
 assert.match(css,/\.wander-card\{position:relative;display:block;min-height:210px/,
   "More places cards should keep premium image-led composition");
 assert.match(css,/\.my-earth \.result-card>\.result-visual,.search-section \.result-card>\.result-visual\{width:100%;height:150px/,
@@ -56,10 +57,7 @@ assert.match(build,/premium-cards\.css/,"static release must include premium car
 assert.match(css,/ern-fuji-mockup-hero\.jpg/,"approved Mount Fuji hero image must remain active");
 assert.doesNotMatch(css,/commons\.wikimedia\.org\/wiki\/Special:Redirect\/file\/FujiSunriseKawaguchiko2025WP/,
   "hero must not depend on a remote Wikimedia redirect");
-assert.match(app,/data\.scene="snow"|dataset\.scene="snow"/,
-  "fallback system should retain the snow family");
-
-console.log("ERN premium image-led cards, safe posters and scenic fallbacks passed");
+console.log("Current camera card media and photo history checks passed");
 
 for(const license of ["CC BY-SA 4.0","CC BY-SA 2.0","CC BY 2.0","CC BY-SA 2.5","CC BY 4.0","CC BY-SA 3.0","CC BY 3.0","CC0 1.0"]){
  const photo=register.candidates.find(p=>p.license===license);assert.ok(photo&&approvedPhotoLicense(photo));
@@ -72,7 +70,7 @@ assert.equal(approvedPhotoLicense({license:"toString",licenseUrl:"anything"}),fa
 assert.match(build,/editorial-card-photos\\.js|editorial-card-photos\.js/,"release must retain deferred cover module");
 const versioning=build.match(/html=html[\s\S]*?;\n/)[0];
 const releaseHtml=runInNewContext(`${versioning}html`,{html:readFileSync(new URL("../index.html",import.meta.url),"utf8"),ERN_BUILD_CACHE_BUST:"regression123"});
-assert.match(releaseHtml,/import\("\.\/src\/editorial-card-photos\.js\?v=[^"\s]+"\)/,"each release must invalidate cached photographic module imports");
+assert.doesNotMatch(releaseHtml,/import\("\.\/src\/editorial-card-photos\.js/);
 
 assert.equal(approvedPhotoLicense({license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}),false);
 assert.equal(approvedPhotoLicense({license:"CC BY-SA 2.5",licenseUrl:"https://creativecommons.org/licenses/by-sa/2.0/"}),false);

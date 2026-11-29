@@ -111,10 +111,7 @@ try{
   const refreshedHtml=readFileSync(join(fixture,'places',refreshedImage.placeId,'index.html'),'utf8');
   assert.ok(refreshedHtml.includes('href="https://operator.example.test/cameras/" rel="noopener noreferrer">Provider source'),'direct refreshed image endpoints retain official context links');
 
-  assert.ok(html.includes('EDITORIAL PHOTO · NOT LIVE'),'approved matched photo must keep a truthful editorial label');
-  assert.ok(html.includes('Moskenes'),'photographer attribution must be visible');
-  assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'),'license link must be visible');
-  assert.ok(html.includes('Santa_Claus_Village_11.jpg'),'exact source file must be linked');
+  assert.doesNotMatch(html,/EDITORIAL PHOTO|Santa_Claus_Village_11\.jpg/,'archival photography must stay off destination pages');
   assert.ok(html.includes('Supplemental visitor help'),'approved supplemental help must reach the generated destination');
   assert.ok(html.includes('Local listing reviewed <time datetime='),'local business listings must disclose their editorial review date');
   assert.ok(html.includes('href="#local-places"')&&html.includes('id="local-places"'),'destination navigation must reach eligible local listings');
@@ -151,7 +148,7 @@ try{
   assert.ok(lakeCollection.includes('share_clicked'),'English collections must include the successful-share event');
   assert.ok(fs.readFileSync(join(fixture,'th/discover/lakes-waterfalls-fjords/index.html'),'utf8').includes('share_clicked'),'localized collections must use the same successful-share event');
 
-  for(const text of ['Paolo Sgarbanti','2021-06-30','Oeschinensee_lake.jpg','width="960" height="525"','EDITORIAL PHOTO · NOT LIVE'])assert.ok(lakeHtml.includes(text),'matched lake photo must expose '+text);
+  for(const text of ['Paolo Sgarbanti','2021-06-30','Oeschinensee_lake.jpg','width="960" height="525"','EDITORIAL PHOTO · NOT LIVE'])assert.ok(!lakeHtml.includes(text),'archival lake photo must stay off the destination page: '+text);
   assert.ok(!lakeHtml.includes('Santa_Claus_Village_11.jpg'),'lake page must not inherit another destination photo');
   const heldHtml=readFileSync(join(fixture,'places','fixture-security-hold','index.html'),'utf8');
   assert.ok(heldHtml.includes('Provider link paused pending security review'));
