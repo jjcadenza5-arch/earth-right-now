@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Napier, Hastings, Hāwera and Olveston tour
+
+Added three attributed New Zealand refreshed stills after visual and timestamp checks. Raglan returned a 2023 frame, and Rangiora still showed a clock ahead of retrieval. Added a verified tracked Olveston Historic Home guided-tour placement to Dunedin. Coverage reaches 994 camera-backed places and 284 eligible affiliate placements.
+
 ## 2026-11-29 Bangkok — Four New Zealand views and Taiaroa Head wildlife offer
 
 Added attributed external stills at Mount Nicholas Station, Dunedin, Haast and Waipukurau after actual frame inspection. Held Rangiora because its clock was ahead of retrieval and retained the existing Wānaka coverage. Added a tracked Otago Peninsula wildlife tour on the Taiaroa Head page. Coverage reaches 991 camera-backed places and 283 eligible affiliate placements.
