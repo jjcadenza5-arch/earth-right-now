@@ -1,4 +1,4 @@
-// Approved exact-place photographs cover discovery cards; viewers keep their source media.
+// Approved exact-place photos fill empty card covers.
 export function approvedPhotoLicense(photo){
   const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/"};
   return Object.hasOwn(licenses,photo?.license)&&licenses[photo.license]===photo.licenseUrl;
@@ -8,7 +8,7 @@ export function approvedPhotos(register){
   return new Map((register.candidates||[]).filter(p=>p.publicActivationAllowed===true&&p.homepageActivationAllowed===true&&p.status==="APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY"&&p.placeId&&p.creator&&approvedPhotoLicense(p)&&/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(p.filePage)&&/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(p.imageUrl)).map(p=>[p.placeId,p]));
 }
 export function eligibleVisual(card){
-  return card.querySelector('.result-visual[data-visual-kind]:not([data-visual-kind="editorial"]),.wander-visual[data-visual-kind]:not([data-visual-kind="editorial"]),.card-visual[data-visual-kind]:not([data-visual-kind="editorial"])');
+  return card.querySelector('.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]');
 }
 function credit(photo){
   const p=document.createElement("p");p.className="photo-credit";p.append(photo.dateTaken?`Photo dated ${photo.dateTaken} · `:"Archival photo · ","Not live · Photo: ");
@@ -32,7 +32,7 @@ async function start(){
       const img=new Image();img.alt=photo.alt||`Editorial photograph of ${photo.placeId.replaceAll("-"," ")}`;img.decoding="async";
       if(Number.isFinite(photo.homepageFocusY)&&photo.homepageFocusY>=0&&photo.homepageFocusY<=100)img.style.objectPosition=`50% ${photo.homepageFocusY}%`;
       img.onload=()=>{
-        if(!card.isConnected||!eligibleVisual(card))return;
+        if(!card.isConnected||eligibleVisual(card)!==visual)return;
         const wrapper=document.createElement("div");wrapper.className="editorial-card";
         card.before(wrapper);wrapper.append(card,credit(photo));
         visual.querySelectorAll("img").forEach(old=>old.remove());visual.append(img);visual.dataset.visualKind="editorial";

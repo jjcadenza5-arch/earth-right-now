@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Archival photos fill empty camera cards
+
+Restored attributed destination photos as fallbacks for empty card covers. Eligible current camera images retain priority. Failed camera images can fall back to an approved archival photo for the same place, labeled Not live. Generic scenic illustrations remain disabled.
+
 ## 2026-11-29 Bangkok — Current camera imagery on cards and Hastings tour
 
 Watch Earth, search, saved places and Explore camera cards show eligible current source media, with a plain visual area when no eligible image loads. Retired public archival overlays and destination hero photos; the attribution register remains as a historical record. Current YouTube camera posters use the live thumbnail endpoint, and opted-in stills use their current image source. Coverage remains 1,000 camera-backed places. Added one tracked Hawke’s Bay tour with Hastings pickup, bringing eligible affiliate placements to 286.

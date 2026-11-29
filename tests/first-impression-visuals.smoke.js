@@ -52,7 +52,12 @@ assert.equal(approvedPhotos({...register,homepageActivationAllowed:false}).size,
 assert.equal(approvedPhotos({...register,candidates:[{...register.candidates[0],imageUrl:"https://example.com/photo.jpg"}]}).size,0);
 assert.equal(approvedPhotos(register).has("unrelated-place"),false);
 let selector;eligibleVisual({querySelector:s=>{selector=s;return null}});
-assert.equal(selector,'.result-visual[data-visual-kind]:not([data-visual-kind="editorial"]),.wander-visual[data-visual-kind]:not([data-visual-kind="editorial"]),.card-visual[data-visual-kind]:not([data-visual-kind="editorial"])',"approved photos can cover static discovery posters without selecting viewer media");
+assert.equal(selector,'.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]',"archival covers may fill only empty card visuals");
+for(const kind of ["current","editorial","unavailable"]){
+ const card={querySelector:query=>query.includes('[data-visual-kind="'+kind+'"]')?kind:null};
+ assert.equal(eligibleVisual(card),kind==="unavailable"?kind:null);
+}
+
 assert.match(build,/premium-cards\.css/,"static release must include premium card stylesheet");
 assert.match(css,/ern-fuji-mockup-hero\.jpg/,"approved Mount Fuji hero image must remain active");
 assert.doesNotMatch(css,/commons\.wikimedia\.org\/wiki\/Special:Redirect\/file\/FujiSunriseKawaguchiko2025WP/,
@@ -70,7 +75,7 @@ assert.equal(approvedPhotoLicense({license:"toString",licenseUrl:"anything"}),fa
 assert.match(build,/editorial-card-photos\\.js|editorial-card-photos\.js/,"release must retain deferred cover module");
 const versioning=build.match(/html=html[\s\S]*?;\n/)[0];
 const releaseHtml=runInNewContext(`${versioning}html`,{html:readFileSync(new URL("../index.html",import.meta.url),"utf8"),ERN_BUILD_CACHE_BUST:"regression123"});
-assert.doesNotMatch(releaseHtml,/import\("\.\/src\/editorial-card-photos\.js/);
+assert.match(releaseHtml,/import\("\.\/src\/editorial-card-photos\.js\?v=[^"\s]+"\)/);
 
 assert.equal(approvedPhotoLicense({license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}),false);
 assert.equal(approvedPhotoLicense({license:"CC BY-SA 2.5",licenseUrl:"https://creativecommons.org/licenses/by-sa/2.0/"}),false);
