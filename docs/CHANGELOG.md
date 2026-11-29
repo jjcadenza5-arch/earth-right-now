@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Real photo covers for three snowy Watch Earth destinations
+
+Added dated, credited Wikimedia Commons photos for Verbier, Grand Targhee and Ylläs through the existing editorial card system. The covers use the archival photo label. Live players and playback evidence retain their original sources. Levi already had an approved cover.
+
 ## 2026-11-29 Bangkok — 1,000 camera-backed places and Napier Art Deco walk
 
 Added reviewed stills at Oban, Te Anau Airport, Mount Dobson, Feilding, Waipara and Castle Hill Village. The catalog now contains exactly 1,000 distinct camera-backed places, excluding the reference-only entry. Added a verified tracked Art Deco Trust morning walk to Napier. Affiliate inventory reaches 285 eligible placements across 270 places.
