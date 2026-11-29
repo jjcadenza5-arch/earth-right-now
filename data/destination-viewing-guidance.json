@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-28T15:24:25.804Z",
+  "reviewedAt": "2026-11-29T02:03:53.560Z",
   "purpose": "Original visitor guidance based on existing reviewed camera scope. Never verification evidence, opening-hour advice or permission to promote a source.",
   "places": {
     "mpala-watering-hole": [
@@ -350,6 +350,10 @@
     "nz-greymouth": [
       "The aeroclub camera looks south over the airfield toward the coastal horizon. Check the frame time and the visibility of the coast.",
       "For the listed regional tour, confirm your meeting point or pickup with the operator. The Greymouth visitor information centre is separate from the camera site."
+    ],
+    "nz-omaka": [
+      "The north-facing camera shows fields and hills around Omaka. Bright skies may wash out distant details.",
+      "The listed ticket covers the Knights of the Sky exhibition at Omaka Aviation Heritage Centre. Confirm the museum entrance, opening hours and exhibition inclusions before booking."
     ]
   }
 }

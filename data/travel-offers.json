@@ -5403,5 +5403,26 @@
     "placementReviewedAt": "2026-11-28T15:24:25.804Z",
     "manualOpenVerified": false,
     "evidence": "28 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected West Coast Full Day Tour 120581P6. Primary itinerary lists the Greymouth visitor information centre and selected pickup options. Dates, bookings and commission attribution untested."
+  },
+  {
+    "id": "viator-omaka-knights-of-the-sky-selected",
+    "placeId": "nz-omaka",
+    "title": "Omaka Aviation Heritage Centre — Knights of the Sky",
+    "destinationScope": "Admission to the selected First World War aviation exhibition. Confirm the entrance and opening hours with Omaka Aviation Heritage Centre.",
+    "url": "https://www.viator.com/Blenheim/d22286-ttd/p-16787P1?pid=P00322254&mcid=42383&medium=link",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "culture",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-11-29T02:03:53.560Z",
+    "expiresAt": "2026-12-26T13:17:00Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "placementReviewedAt": "2026-11-29T02:03:53.560Z",
+    "manualOpenVerified": false,
+    "evidence": "29 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected Knights of the Sky product 16787P1. Primary itinerary lists museum admission. Museum and reseller use different address wording; visitor guidance asks buyers to verify the museum entrance. Dates, bookings and commission attribution untested."
   }
 ]

@@ -1,3 +1,7 @@
+## 2026-11-29 Bangkok — Six New Zealand views and Omaka exhibition ticket
+
+Added six attributed external AOPA NZ stills after inspecting the actual frames. Revalidated Omaka and added the selected Knights of the Sky exhibition admission with museum-entry guidance. Older Timaru and Fairlie frames were held. Coverage reaches 987 camera-backed places and 282 eligible affiliate placements.
+
 ## 2026-11-28 Bangkok — Four snowy Alpine views and one Greymouth placement
 
 Added Wendelstein, Pendling, Rosenheim and Tölzer Hütte as attributed external refreshed stills after exact camera and image review. Renewed the existing Jachenau still check. Added the tracked Greymouth West Coast day-tour product and meeting-point guidance. Coverage reaches 981 camera-backed places and 281 eligible affiliate placements.
