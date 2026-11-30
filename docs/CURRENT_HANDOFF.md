@@ -1,3 +1,7 @@
+## 2026-11-30 Bangkok — Five more place-specific Explore covers
+
+Added locally served photographs for Jachenau, Rauris, Tegelberg, Pörtschach and Waipara Valley, each with an individual source, license and dated credit. These photos fill empty covers through the existing archival fallback.
+
 ## 2026-11-29 Bangkok — Photo covers for seven plain Explore cards
 
 Added locally served, licensed destination photographs for Malolo Lailai, Innsbruck, Imerovigli, Lake Bled, Reykjavík, Cannes and Aalborg Zoo. The current-image priority and source status remain separate from these photo covers.
