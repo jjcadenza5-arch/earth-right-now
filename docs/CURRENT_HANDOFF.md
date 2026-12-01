@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — Five more New Zealand Explore photos
+
+Added credited archival photos for Geraldine, Omaka, Pohangina Valley, Tangiwai and Gisborne’s inner harbour. Geraldine shows the historic town hall and Omaka shows the aviation heritage centre. Pohangina shows the wider valley. The approved photo register now has 100 card covers.
+
 ## 2026-12-01 Bangkok — Six additional New Zealand Explore photos
 
 Added distinct local photographs for Mosgiel, Haast, Ōpōtiki, Danseys Pass, Wainui Beach and the Awatere Valley. Each archival cover has a reviewed location, photographer credit, capture date and license. The approved photo register now has 95 card covers.
