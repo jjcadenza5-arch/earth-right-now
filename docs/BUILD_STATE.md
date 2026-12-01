@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — Six more New Zealand Explore photo covers
+
+Added distinct local photographs for Greymouth, Taiaroa Head, Alexandra, Balclutha, Tolaga Bay and Ōhiwa Harbour. Each cover uses an individually reviewed Wikimedia Commons file with a dated credit and license. These archival photographs fill empty cards through the existing fallback.
+
 ## 2026-12-01 Bangkok — Seven New Zealand Explore photo covers
 
 Added locally served photographs for Napier, Hastings, Hāwera, Oban, Feilding, Castle Hill Village and Mount Dobson. Each archival cover has its own location description, dated credit and license. Covers for Hastings, Hāwera and Feilding show their towns. Castle Hill Village shows the Torlesse Range. These photos supplement current imagery through the existing fallback.
