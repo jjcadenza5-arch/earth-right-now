@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — Six additional New Zealand Explore photos
+
+Added distinct local photographs for Mosgiel, Haast, Ōpōtiki, Danseys Pass, Wainui Beach and the Awatere Valley. Each archival cover has a reviewed location, photographer credit, capture date and license. The approved photo register now has 95 card covers.
+
 ## 2026-12-01 Bangkok — Six more New Zealand Explore photo covers
 
 Added distinct local photographs for Greymouth, Taiaroa Head, Alexandra, Balclutha, Tolaga Bay and Ōhiwa Harbour. Each cover uses an individually reviewed Wikimedia Commons file with a dated credit and license. These archival photographs fill empty cards through the existing fallback.
