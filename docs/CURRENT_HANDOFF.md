@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — Seven New Zealand Explore photo covers
+
+Added locally served photographs for Napier, Hastings, Hāwera, Oban, Feilding, Castle Hill Village and Mount Dobson. Each archival cover has its own location description, dated credit and license. Covers for Hastings, Hāwera and Feilding show their towns. Castle Hill Village shows the Torlesse Range. These photos supplement current imagery through the existing fallback.
+
 ## 2026-11-30 Bangkok — Five more place-specific Explore covers
 
 Added locally served photographs for Jachenau, Rauris, Tegelberg, Pörtschach and Waipara Valley, each with an individual source, license and dated credit. These photos fill empty covers through the existing archival fallback.
