@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — 23 distinct Explore photo covers
+
+Added 23 individually reviewed, credited photographs across Europe, Asia, North America, South America and Oceania. Each locally served asset has its own place mapping, source file, license and descriptive alt text. Archived imagery fills unavailable card visuals through the existing fallback. The card photo register now provides 123 approved covers.
+
 ## 2026-12-01 Bangkok — Five more New Zealand Explore photos
 
 Added credited archival photos for Geraldine, Omaka, Pohangina Valley, Tangiwai and Gisborne’s inner harbour. Geraldine shows the historic town hall and Omaka shows the aviation heritage centre. Pohangina shows the wider valley. The approved photo register now has 100 card covers.
