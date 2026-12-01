@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — 47 more licensed Explore photo covers
+
+Added individually reviewed archival photos for 47 camera-backed places. The approved register now provides 206 covers, including volcanic landscapes, ski areas, national parks and city waterfronts. The existing archival fallback and credit apply.
+
 ## 2026-12-01 Bangkok — 36 more distinct Explore photographs
 
 Added individually reviewed and credited archival covers for 36 places across Asia, Europe, Oceania and the Americas. The approved register now provides 159 covers. Existing card fallback and live source selection apply.
