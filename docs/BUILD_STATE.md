@@ -1,3 +1,7 @@
+## 2026-12-01 Bangkok — 36 more distinct Explore photographs
+
+Added individually reviewed and credited archival covers for 36 places across Asia, Europe, Oceania and the Americas. The approved register now provides 159 covers. Existing card fallback and live source selection apply.
+
 ## 2026-12-01 Bangkok — 23 distinct Explore photo covers
 
 Added 23 individually reviewed, credited photographs across Europe, Asia, North America, South America and Oceania. Each locally served asset has its own place mapping, source file, license and descriptive alt text. Archived imagery fills unavailable card visuals through the existing fallback. The card photo register now provides 123 approved covers.
