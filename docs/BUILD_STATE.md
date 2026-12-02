@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — 35 more distinct Explore photographs
+
+Added 35 reviewed archival covers with location-specific alt text, credits and license links. The approved photo register now offers 330 covers through the existing card fallback.
+
 ## 2026-12-02 Bangkok — 33 more Explore photo covers
 
 Added 33 individually reviewed photographs with location-specific alt text, credits and license links. Explore uses the approved archival photos for unavailable card visuals. The register now offers 295 approved covers.
