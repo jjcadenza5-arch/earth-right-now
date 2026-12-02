@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Expand Explore photo covers
+
+Added 49 distinct credited archival photos for existing places in Explore. The approved register now holds 583 covers. These photos appear when a current camera visual is unavailable.
+
 ## 2026-12-02 Bangkok — More Explore card photos
 
 Added 43 distinct credited archival photos for existing places in Explore. The approved register now holds 534 covers. These photos appear when a current camera visual is unavailable.
