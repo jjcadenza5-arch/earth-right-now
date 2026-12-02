@@ -1,6 +1,6 @@
-## 2026-12-02 Bangkok — 34 more Explore photo covers
+## 2026-12-02 Bangkok — 33 more Explore photo covers
 
-Added 34 individually reviewed photographs with location-specific alt text, credits and license links. Explore uses the approved archival photos for unavailable card visuals. The register now offers 296 approved covers.
+Added 33 individually reviewed photographs with location-specific alt text, credits and license links. Explore uses the approved archival photos for unavailable card visuals. The register now offers 295 approved covers.
 
 ## 2026-12-02 Bangkok — 56 additional Explore photo covers
 
