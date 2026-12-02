@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Aletsch snow webcams, place photos and travel offer
+
+Added 5 distinct credited archival covers, bringing the register to 379. Added Bettmeralp village and Bettmerhorn snow webcams to Explore with dated current-image evidence. Published a disclosed Viator offer for the Zurich to Aletsch Arena day trip through Bettmerhorn, bringing source-eligible inventory to 295 placements across 280 places.
+
 ## 2026-12-02 Bangkok — Sillerenbühl and Titlis snow panoramas, photos and travel offers
 
 Added 6 distinct credited archival covers, including both new camera destinations, bringing the approved photo register to 374. Added external snow panoramas at Sillerenbühl and Titlis. Published a disclosed Viator placement for the Titlis cable car, bringing source-eligible inventory to 294 placements across 279 places.
