@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Homepage webcam discovery
+
+The homepage search and social previews describe live webcams and refreshed camera views. Five themed homepage cards link directly to their dedicated discovery collections.
+
 ## 2026-12-02 Bangkok — 35 more distinct Explore photographs
 
 Added 35 reviewed archival covers with location-specific alt text, credits and license links. The approved photo register now offers 330 covers through the existing card fallback.
