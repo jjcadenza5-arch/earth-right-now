@@ -5655,5 +5655,26 @@
     "placementReviewedAt": "2026-12-02T05:02:39.213Z",
     "manualOpenVerified": false,
     "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 46277P2. Date availability, bookings and commission attribution untested."
+  },
+  {
+    "id": "viator-engelberg-titlis-cable-car",
+    "placeId": "swiss-titlis-summit",
+    "title": "Mount Titlis cable car ticket from Engelberg",
+    "destinationScope": "A return lift ticket departing from the Engelberg TITLIS valley station. Check operating lifts, visit dates and Ice Flyer inclusion for your chosen option.",
+    "url": "https://www.viator.com/Lucerne/d576-ttd/p-40012P1?pid=P00322254&mcid=42383&medium=link",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "transport",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-02T05:11:40.557Z",
+    "expiresAt": "2026-12-26T13:17:00Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "placementReviewedAt": "2026-12-02T05:11:40.557Z",
+    "manualOpenVerified": false,
+    "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 40012P1. Date availability, bookings and commission attribution untested."
   }
 ]
