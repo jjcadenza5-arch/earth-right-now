@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — New Zealand Explore photo covers
+
+Added 16 distinct credited archival photos to existing New Zealand places in Explore, bringing the approved register to 399. Cards use these covers when a current visual is unavailable.
+
 ## 2026-12-02 Bangkok — Moosfluh snow webcam and Lake Wānaka trip
 
 Added the official Moosfluh webcam to Explore after checking a snowy current frame. Its credited Aletsch Glacier photograph brings the approved photo register to 383. Added a disclosed Viator offer for the Lake Wānaka water taxi to Mou Waho, bringing affiliate inventory to 296 eligible placements across 281 destinations.
