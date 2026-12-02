@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Riederalp snow view and place improvements
+
+Added three distinct credited archival photos for Riederalp, Lake Wānaka and Taranaki Maunga, bringing the register to 382. Added the official Riederfurka snow view to Explore, and updated the existing Kaikōura affiliate placement to a boat tour departing from Kaikōura. The eligible business inventory remains at 295 placements across 280 places.
+
 ## 2026-12-02 Bangkok — Aletsch snow webcams, place photos and travel offer
 
 Added 5 distinct credited archival covers, bringing the register to 379. Added Bettmeralp village and Bettmerhorn snow webcams to Explore with dated current-image evidence. Published a disclosed Viator offer for the Zurich to Aletsch Arena day trip through Bettmerhorn, bringing source-eligible inventory to 295 placements across 280 places.

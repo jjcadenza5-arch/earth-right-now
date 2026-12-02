@@ -8738,5 +8738,38 @@
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
     "freshnessEvidence": "2 December 2026 review: The resort page links the Bettmerhorn Roundshot player and its matching 06:40 CET panorama. The JPEG showed visibly snow-covered terrain. HTTP Last-Modified was 05:40:40 UTC. Refresh cadence not measured."
+  },
+  {
+    "id": "swiss-riederalp-riederfurka-current",
+    "placeId": "swiss-riederalp-village",
+    "title": "Riederalp — Riederfurka",
+    "region": "Valais",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "provider": "Aletsch Arena",
+    "attribution": "Aletsch Arena",
+    "categories": [
+      "Mountains & Snow",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
+    "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
+    "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
+    "checkedAt": "2026-12-02T06:13:29Z",
+    "lastSuccessfulCheck": "2026-12-02T06:13:29Z",
+    "quality": 83,
+    "freshness": 88,
+    "moment": 76,
+    "story": "Look over snowy slopes and chalets from the Riederfurka side of Riederalp.",
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
+    "freshnessEvidence": "The official Riederfurka page links cam18.jpg. The downloaded JPEG showed snow on 2 December at 06:13 UTC, with an overlaid 07:01:15 CET time and HTTP Last-Modified 06:09:06 UTC."
   }
 ]
