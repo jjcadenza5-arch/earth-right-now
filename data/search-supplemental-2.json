@@ -8507,5 +8507,38 @@
     "rightsSourceUrl": "https://www.kiroro.co.jp/livecamera/",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
     "freshnessEvidence": "The official webcam page labels getlivecameraimage1.php as Asari Peak. Snow was visible in the retrieved JPEG on December 2. Frames at 04:39:03 and 04:39:32 UTC had different digests. Capture clock unverified."
+  },
+  {
+    "id": "japan-nozawa-yamabiko-current",
+    "placeId": "japan-nozawa-onsen",
+    "title": "Nozawa Onsen — Yamabiko D Course",
+    "region": "Nagano",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "provider": "Nozawa Onsen Snow Resort",
+    "attribution": "Nozawa Onsen Snow Resort",
+    "categories": [
+      "Mountains & Snow",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+    "officialUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+    "rightsSourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+    "checkedAt": "2026-12-02T04:49:32Z",
+    "lastSuccessfulCheck": "2026-12-02T04:49:32Z",
+    "quality": 85,
+    "freshness": 90,
+    "moment": 78,
+    "story": "Find the Yamabiko D course on the resort camera page for a view from the upper slopes.",
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "rightsBasis": "Official English resort webcam page. ERN supplies an attributed external link to the provider.",
+    "freshnessEvidence": "Both official resort pages label yamabiko.jpg as the Yamabiko D course. The JPEG downloaded at 04:49:32 UTC on 2 December 2026 visibly showed snow and had Last-Modified 04:48:30 UTC. This confirms the selected still; no capture-clock or cadence claim."
   }
 ]

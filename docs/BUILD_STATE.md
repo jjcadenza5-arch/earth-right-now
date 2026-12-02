@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Explore photo covers, Japanese snow views and travel offers
+
+Added 10 distinct credited archival covers, bringing the approved photo register to 358. Added the Yamabiko D Course camera listing in Explore at the existing Nozawa Onsen destination, rechecked the Paradise course and renewed Rusutsu West Mountain. Published two disclosed Viator placements for the Schynige Platte cogwheel railway and the Sapporo–Rusutsu transfer, bringing source-eligible inventory to 291 placements across 276 places.
+
 ## 2026-12-02 Bangkok — Explore photos, snow camera expansion and travel offers
 
 Added 6 distinct licensed archival covers, bringing the approved photo register to 348. Added two external snow webcam views in Explore: a new destination at Grandeco and a second Kiroro angle at Asari Peak. Published three disclosed Viator placements for the Santa Fe history walk, Sapporo–Kiroro transfer and Lake Louise Ski Resort snowshoe tour. The source-eligible affiliate inventory now has 289 placements across 274 places.
