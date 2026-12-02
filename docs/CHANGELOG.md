@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — More Explore card photos
+
+Added 31 distinct credited archival photos for existing places in Explore. The approved register now holds 459 covers. These photos appear when a current camera visual is unavailable.
+
 ## 2026-12-02 Bangkok — Explore photo covers across four countries
 
 Added 29 distinct credited archival photos to existing places in Australia, Austria, Italy and Japan in Explore, bringing the approved register to 428. Cards use these covers when a current visual is unavailable.
