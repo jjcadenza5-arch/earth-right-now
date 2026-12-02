@@ -9435,6 +9435,31 @@
       "homepageAttributionChanges": "Resized JPEG and display crop.",
       "inspectedPreviewSha256": "32868fc4e86579412b95c3b7db4fcc01add1775f2b122cced1b2bcbee8c6d50b",
       "inspectedPreviewBytes": 150972
+    },
+    {
+      "placeId": "swiss-moosfluh-aletsch",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Aletschgletsch_bei_Moosfluh.JPG",
+      "creator": "Agatino Platania",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Aletschgletsch_bei_Moosfluh.JPG/500px-Aletschgletsch_bei_Moosfluh.JPG",
+      "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?title=File%3AAletschgletsch_bei_Moosfluh.JPG&oldid=1149896032",
+      "alt": "The Aletsch Glacier seen from Moosfluh",
+      "source": "Wikimedia Commons",
+      "status": "APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY",
+      "note": "Archival destination photograph. Not current camera evidence.",
+      "imageWidth": 500,
+      "imageHeight": 667,
+      "publicActivationAllowed": true,
+      "homepageActivationAllowed": true,
+      "homepageFocusY": 70,
+      "localCover": true,
+      "licenseRecheckedAt": "2026-12-02T11:53:02.443Z",
+      "placementReviewedAt": "2026-12-02T11:53:02.443Z",
+      "homepageAttributionChanges": "Display crop.",
+      "inspectedPreviewSha256": "5640586afdafdd1eba207fe65f7231c0c9ab5b07a3fc16c1cef129205b0e5ca5",
+      "inspectedPreviewBytes": 117710,
+      "dateTaken": "2012-08-28"
     }
   ],
   "homepageActivationAllowed": true

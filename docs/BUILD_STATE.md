@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Moosfluh snow webcam and Lake Wānaka trip
+
+Added the official Moosfluh webcam to Explore after checking a snowy current frame. Its credited Aletsch Glacier photograph brings the approved photo register to 383. Added a disclosed Viator offer for the Lake Wānaka water taxi to Mou Waho, bringing affiliate inventory to 296 eligible placements across 281 destinations.
+
 ## 2026-12-02 Bangkok — Riederalp snow view and place improvements
 
 Added three distinct credited archival photos for Riederalp, Lake Wānaka and Taranaki Maunga, bringing the register to 382. Added the official Riederfurka snow view to Explore, and updated the existing Kaikōura affiliate placement to a boat tour departing from Kaikōura. The eligible business inventory remains at 295 placements across 280 places.

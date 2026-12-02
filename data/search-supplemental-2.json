@@ -8771,5 +8771,38 @@
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
     "freshnessEvidence": "The official Riederfurka page links cam18.jpg. The downloaded JPEG showed snow on 2 December at 06:13 UTC, with an overlaid 07:01:15 CET time and HTTP Last-Modified 06:09:06 UTC."
+  },
+  {
+    "id": "swiss-moosfluh-aletsch-current",
+    "placeId": "swiss-moosfluh-aletsch",
+    "title": "Riederalp — Moosfluh and Aletsch Glacier",
+    "region": "Valais",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "provider": "Aletsch Arena",
+    "attribution": "Aletsch Arena",
+    "categories": [
+      "Mountains & Snow",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
+    "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
+    "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
+    "checkedAt": "2026-12-02T11:52:08Z",
+    "lastSuccessfulCheck": "2026-12-02T11:52:08Z",
+    "quality": 85,
+    "freshness": 90,
+    "moment": 80,
+    "story": "A mountain panorama from Moosfluh above Riederalp, overlooking the Aletsch Glacier area.",
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
+    "freshnessEvidence": "On 2 December 2026 at 11:52 UTC, the provider-linked cam13.jpg visibly showed snowy mountain terrain and returned HTTP Last-Modified 11:49:06 UTC. Refresh cadence unmeasured."
   }
 ]
