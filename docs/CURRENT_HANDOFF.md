@@ -1,3 +1,9 @@
+## 2026-12-02 Bangkok — 12 Explore photos and three snow camera views
+
+Added 12 reviewed archival covers with location-specific alt text, credits and license links. The approved photo register now offers 342 covers through the existing card fallback.
+
+Added two camera-backed destinations, Ski Santa Fe and Sun Peaks, and an alternate Mountain Center view at the existing Kiroro destination. Fresh resort stills showed snow at all three during the check. These provider links appear in Explore. The camera-backed place inventory grows from 1,000 to 1,002.
+
 ## 2026-12-02 Bangkok — 35 more distinct Explore photographs
 
 Added 35 reviewed archival covers with location-specific alt text, credits and license links. The approved photo register now offers 330 covers through the existing card fallback.
