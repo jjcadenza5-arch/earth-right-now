@@ -69,7 +69,7 @@ assert.doesNotMatch(css,/commons\.wikimedia\.org\/wiki\/Special:Redirect\/file\/
   "hero must not depend on a remote Wikimedia redirect");
 console.log("Current camera card media and photo history checks passed");
 
-for(const license of ["CC BY-SA 4.0","CC BY-SA 2.0","CC BY 2.0","CC BY-SA 2.5","CC BY 4.0","CC BY-SA 3.0","CC BY 3.0","CC0 1.0"]){
+for(const license of ["CC BY-SA 4.0","CC BY-SA 2.0","CC BY 2.0","CC BY-SA 2.5","CC BY 4.0","CC BY-SA 3.0","CC BY 3.0","CC0 1.0","Public domain"]){
  const photo=register.candidates.find(p=>p.license===license);assert.ok(photo&&approvedPhotoLicense(photo));
  assert.equal(approvedPhotoLicense({...photo,licenseUrl:"https://creativecommons.org/licenses/by-nc/4.0/"}),false);
  assert.equal(approvedPhotos({...register,candidates:[{...photo,status:"PENDING"}]}).size,0);
