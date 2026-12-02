@@ -1,3 +1,7 @@
+## 2026-12-02 Bangkok — Swiss Explore photos, snow panoramas and travel offers
+
+Added 10 distinct credited archival covers, including both new camera destinations, bringing the approved photo register to 368. Added external panoramas at Engstligenalp and Tschentenalp near Adelboden with snow visible in identified current frames. Published two disclosed Viator placements, a Montreux–Rochers-de-Naye return railway ticket and a Lake Thun and Brienz boat day pass. The source-eligible inventory now has 293 placements across 278 places.
+
 ## 2026-12-02 Bangkok — Explore photo covers, Japanese snow views and travel offers
 
 Added 10 distinct credited archival covers, bringing the approved photo register to 358. Added the Yamabiko D Course camera listing in Explore at the existing Nozawa Onsen destination, rechecked the Paradise course and renewed Rusutsu West Mountain. Published two disclosed Viator placements for the Schynige Platte cogwheel railway and the Sapporo–Rusutsu transfer, bringing source-eligible inventory to 291 placements across 276 places.
