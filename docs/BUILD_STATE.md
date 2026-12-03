@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — Archival photo covers for Explore
+
+Added 10 distinct credited photographs to previously uncovered places, bringing the register to 986 covers. The batch includes a Taiwan Tourism Administration photograph of Fanchuanbi and open aerial photography from LINZ and USGS. Aerial covers are identified in the card credit, and the register links to the original imagery and rights. Coverage is 14 short of the 1,000-cover goal.
+
 ## 2026-12-03 Bangkok — Explore photo covers
 
 Added 5 distinct credited archival photographs to existing Explore places, bringing the approved register to 976 covers. Coverage is 24 short of the 1,000-cover goal. Photo descriptions credit the actual locations shown, including destination context from a different viewpoint where applicable.

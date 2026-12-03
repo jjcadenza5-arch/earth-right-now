@@ -1,13 +1,29 @@
 // Approved exact-place photos fill empty card covers.
 export function approvedPhotoLicense(photo){
-  const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/","Public domain":"https://creativecommons.org/publicdomain/mark/1.0/"};
+  const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/","Public domain":"https://creativecommons.org/publicdomain/mark/1.0/","Taiwan Open Government Data License 1.0":"https://data.gov.tw/license"};
   return Object.hasOwn(licenses,photo?.license)&&licenses[photo.license]===photo.licenseUrl;
 }
 function approvedPhotoSource(photo){
   if(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(photo.filePage)){
     return /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(photo.imageUrl);
   }
-  if(photo.source!=="Flickr"||photo.localCover!==true||!['CC BY 2.0','CC BY-SA 2.0'].includes(photo.license))return false;
+  if(photo.localCover!==true)return false;
+  if(photo.source==="LINZ"){
+    return photo.license==="CC BY 4.0"&&photo.photoKind==="aerial"
+      &&/^https:\/\/nz-imagery\.s3\.ap-southeast-2\.amazonaws\.com\/[a-z0-9-]+\/[a-z0-9_.-]+\/rgb\/2193\/[A-Z]{2}\d{2}_5000_\d{4}\.json$/.test(photo.filePage)
+      &&photo.imageUrl===photo.filePage.replace(/\.json$/,".tiff");
+  }
+  if(photo.source==="USGS"){
+    return photo.license==="Public domain"&&photo.photoKind==="aerial"
+      &&/^https:\/\/basemap\.nationalmap\.gov\/arcgis\/rest\/services\/USGSImageryOnly\/MapServer\/export\?bbox=[-\d.%2C]+&bboxSR=4326&imageSR=3857&size=820%2C533&format=jpg&f=image$/.test(photo.filePage)
+      &&photo.imageUrl===photo.filePage;
+  }
+  if(photo.source==="Taiwan Tourism Administration"){
+    return photo.license==="Taiwan Open Government Data License 1.0"
+      &&/^https:\/\/media\.taiwan\.net\.tw\/zh-tw\/portal\/media\/collection\/\d+_ph_\d{8}$/.test(photo.filePage)
+      &&/^https:\/\/media\.taiwan\.net\.tw\/zh-tw\/Portal\/Media\/EncryptedCoverImage\?f=[A-Za-z0-9%]+$/.test(photo.imageUrl);
+  }
+  if(photo.source!=="Flickr"||!['CC BY 2.0','CC BY-SA 2.0'].includes(photo.license))return false;
   const page=typeof photo.filePage==="string"
     ? photo.filePage.match(/^https:\/\/www\.flickr\.com\/photos\/[a-zA-Z0-9_@-]+\/(\d+)$/)
     : null;
@@ -27,7 +43,7 @@ export function eligibleVisual(card,photo){
   return card.querySelector('.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]');
 }
 function credit(photo){
-  const p=document.createElement("p");p.className="photo-credit";p.append(photo.dateTaken?`Photo dated ${photo.dateTaken} · `:"Archival photo · ","Not live · Photo: ");
+  const p=document.createElement("p");p.className="photo-credit";p.append(photo.photoKind==="aerial"?"Archival aerial photo · ":photo.dateTaken?`Photo dated ${photo.dateTaken} · `:"Archival photo · ","Not live · Photo: ");
   for(const [label,url] of [[photo.creator,photo.filePage],[photo.license,photo.licenseUrl]]){
     const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";p.append(a," · ");
   }

@@ -57,6 +57,17 @@ assert.equal(northChesterman?.filePage,"https://commons.wikimedia.org/wiki/File:
 assert.equal(approvedPhotos({...register,homepageActivationAllowed:false}).size,0);
 assert.equal(approvedPhotos({...register,candidates:[{...register.candidates[0],imageUrl:"https://example.com/photo.jpg"}]}).size,0);
 assert.equal(approvedPhotos(register).has("unrelated-place"),false);
+for(const [id,source] of [
+ ["nz-moutoa-floodgates","LINZ"],
+ ["us-acadia-mcfarland-hill","USGS"],
+ ["taiwan-green-island-fanchuanbi","Taiwan Tourism Administration"]
+]){
+ const photo=approvedPhotos(register).get(id);
+ assert.equal(photo?.source,source);
+ for(const override of [{localCover:false},{imageUrl:"https://example.com/photo.jpg"},{filePage:"https://example.com/photo"}]){
+  assert.equal(approvedPhotos({...register,candidates:[{...photo,...override}]}).size,0);
+ }
+}
 const flickr=approvedPhotos(register).get("meads-bay-anguilla");
 assert.equal(flickr?.source,"Flickr","licensed and reviewed Flickr photos render from local copies");
 for(const change of [
