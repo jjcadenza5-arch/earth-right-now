@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — More Explore photo covers
+
+Added 37 distinct credited photographs to previously uncovered Explore places, bringing the approved register to 926 covers. The archival covers are shown when current camera imagery is unavailable. The North Chesterman Beach cover depicts the rocky point at its north end.
+
 ## 2026-12-03 Bangkok — Explore photo covers and reliable image delivery
 
 Added 57 distinct credited archival photographs for Explore destinations, bringing the approved register to 889 covers. Served 40 further approved covers directly from ERN using the same previously reviewed photographs and credits. Both sets fill cards when current camera imagery is unavailable.

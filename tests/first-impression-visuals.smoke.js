@@ -52,7 +52,8 @@ for(const id of ["gudauri-ski-area","thailand-koh-samui-crystal-bay"])assert.ok(
 assert.ok(approvedPhotos(register).has("canada-tofino-mackenzie-beach"));
 assert.ok(approvedPhotos(register).has("japan-sakurajima"));
 for(const id of ["guernsey-harbour","us-shenandoah-big-meadows","longyearbyen-adventfjorden","norway-nordkapp"])assert.ok(approvedPhotos(register).has(id));
-assert.equal(approvedPhotos(register).has("canada-tofino-north-chesterman"),false,"whole-beach photo must not imply verified North section");
+const northChesterman=approvedPhotos(register).get("canada-tofino-north-chesterman");
+assert.equal(northChesterman?.filePage,"https://commons.wikimedia.org/wiki/File:Wickaninnish_Inn_(7032433943).jpg","North Chesterman needs a cover verified at the north end of the beach");
 assert.equal(approvedPhotos({...register,homepageActivationAllowed:false}).size,0);
 assert.equal(approvedPhotos({...register,candidates:[{...register.candidates[0],imageUrl:"https://example.com/photo.jpg"}]}).size,0);
 assert.equal(approvedPhotos(register).has("unrelated-place"),false);
