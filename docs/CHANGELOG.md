@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — Explore photo covers and reliable image delivery
+
+Added 57 distinct credited archival photographs for Explore destinations, bringing the approved register to 889 covers. Served 40 further approved covers directly from ERN using the same previously reviewed photographs and credits. Both sets fill cards when current camera imagery is unavailable.
+
 ## 2026-12-03 Bangkok — More Explore destination photo covers
 
 Added 71 distinct, credited archival photographs for existing Explore places, bringing the approved register to 832 covers. The photos fill plain cards when current camera imagery is unavailable.
