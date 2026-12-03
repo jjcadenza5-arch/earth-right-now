@@ -1,5 +1,9 @@
 ## 2026-12-03 Bangkok — Explore photo covers
 
+Added 5 distinct credited archival photographs to existing Explore places, bringing the approved register to 976 covers. Coverage is 24 short of the 1,000-cover goal. Photo descriptions credit the actual locations shown, including destination context from a different viewpoint where applicable.
+
+## 2026-12-03 Bangkok — Explore photo covers
+
 Added 13 distinct credited archival photographs to existing Explore places, bringing the approved register to 971 covers. Coverage is 29 short of the 1,000-cover goal. Photo descriptions credit the actual locations shown, including destination context from a different viewpoint where applicable.
 
 ## 2026-12-03 Bangkok — Explore photo covers
