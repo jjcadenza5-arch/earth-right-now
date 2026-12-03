@@ -3,9 +3,22 @@ export function approvedPhotoLicense(photo){
   const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/","Public domain":"https://creativecommons.org/publicdomain/mark/1.0/"};
   return Object.hasOwn(licenses,photo?.license)&&licenses[photo.license]===photo.licenseUrl;
 }
+function approvedPhotoSource(photo){
+  if(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(photo.filePage)){
+    return /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(photo.imageUrl);
+  }
+  if(photo.source!=="Flickr"||photo.localCover!==true||!['CC BY 2.0','CC BY-SA 2.0'].includes(photo.license))return false;
+  const page=typeof photo.filePage==="string"
+    ? photo.filePage.match(/^https:\/\/www\.flickr\.com\/photos\/[a-zA-Z0-9_@-]+\/(\d+)$/)
+    : null;
+  const image=typeof photo.imageUrl==="string"
+    ? photo.imageUrl.match(/^https:\/\/live\.staticflickr\.com\/\d+\/(\d+)_[a-f0-9]+(?:_[a-z0-9]+)?\.jpg$/)
+    : null;
+  return Boolean(page&&image&&page[1]===image[1]);
+}
 export function approvedPhotos(register){
   if(register?.publicActivationAllowed!==true||register.homepageActivationAllowed!==true)return new Map();
-  return new Map((register.candidates||[]).filter(p=>p.publicActivationAllowed===true&&p.homepageActivationAllowed===true&&p.status==="APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY"&&p.placeId&&p.creator&&approvedPhotoLicense(p)&&/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(p.filePage)&&/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(p.imageUrl)).map(p=>[p.placeId,p]));
+  return new Map((register.candidates||[]).filter(p=>p.publicActivationAllowed===true&&p.homepageActivationAllowed===true&&p.status==="APPROVED_EDITORIAL_DESTINATION_PAGE_ONLY"&&p.placeId&&p.creator&&approvedPhotoLicense(p)&&approvedPhotoSource(p)).map(p=>[p.placeId,p]));
 }
 export function eligibleVisual(card,photo){
   if(photo?.preferForCard===true&&photo.localCover===true){

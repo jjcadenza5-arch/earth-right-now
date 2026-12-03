@@ -57,6 +57,17 @@ assert.equal(northChesterman?.filePage,"https://commons.wikimedia.org/wiki/File:
 assert.equal(approvedPhotos({...register,homepageActivationAllowed:false}).size,0);
 assert.equal(approvedPhotos({...register,candidates:[{...register.candidates[0],imageUrl:"https://example.com/photo.jpg"}]}).size,0);
 assert.equal(approvedPhotos(register).has("unrelated-place"),false);
+const flickr=approvedPhotos(register).get("meads-bay-anguilla");
+assert.equal(flickr?.source,"Flickr","licensed and reviewed Flickr photos render from local copies");
+for(const change of [
+ {localCover:false},
+ {imageUrl:"https://live.staticflickr.com/8690/12345678_29690cacb9_b.jpg"},
+ {filePage:"https://www.flickr.com.example.com/photos/45457437@N00/16132280984"},
+ {license:"CC BY-ND 2.0",licenseUrl:"https://creativecommons.org/licenses/by-nd/2.0/"}
+]){
+ assert.equal(approvedPhotos({...register,candidates:[{...flickr,...change}]}).size,0);
+}
+
 let selector;eligibleVisual({querySelector:s=>{selector=s;return null}});
 assert.equal(selector,'.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]',"archival covers may fill only empty card visuals");
 for(const kind of ["current","editorial","unavailable"]){
