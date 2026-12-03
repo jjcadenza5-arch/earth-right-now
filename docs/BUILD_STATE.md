@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — More Explore destination photo covers
+
+Added 56 distinct, credited archival photographs for existing Explore places, bringing the approved register to 761 covers. The photos fill plain cards when current camera imagery is unavailable.
+
 ## 2026-12-03 Bangkok — Explore destination photo covers
 
 Added 28 distinct archival photos for existing Explore destinations, bringing the approved register to 705 covers. These photos fill cards when a current camera visual is unavailable. Public-domain and Creative Commons photos link to the source and rights information.
