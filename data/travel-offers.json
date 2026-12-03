@@ -5719,5 +5719,28 @@
     "placementReviewedAt": "2026-12-02T11:53:02.443Z",
     "manualOpenVerified": false,
     "evidence": "2 Dec exact tracked link returned HTTP 200 for Viator product 66546P1. Date availability, bookings and commission attribution untested."
+  },
+  {
+    "id": "viator-nozawa-onsen-winter-day-trip",
+    "placeId": "japan-nozawa-onsen",
+    "title": "Winter day trip from Nozawa Onsen to the snow monkeys and Zenkō-ji",
+    "destinationScope": "Starts and ends in Nozawa Onsen. The itinerary includes Jigokudani Monkey Park and Zenkō-ji Temple. Check your travel date, meeting point and winter walking conditions.",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "activities",
+    "url": "https://www.viator.com/en-CA/tours/Nagano/From-Iiyama-Nozawa-Snow-Monkey-Winter-Tour/d23523-9582P55?pid=P00322254&mcid=42383&medium=link",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-03T14:35:58.118Z",
+    "expiresAt": "2026-12-26T13:17:00Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "placementReviewedAt": "2026-12-03T14:35:58.118Z",
+    "manualOpenVerified": false,
+    "linkScope": "experience",
+    "resolvedBehavior": "SELECTED_PRODUCT",
+    "evidence": "3 Dec tracked HTTP 200 selected product 9582P55 and retained ERN tracking. Date availability, bookings and commission attribution untested."
   }
 ]

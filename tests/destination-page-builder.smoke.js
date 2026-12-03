@@ -85,6 +85,8 @@ try{
   const good=JSON.parse(readFileSync(new URL('../data/local-directory-supplemental.json',import.meta.url),'utf8')).find(x=>x.id==='local-santa-claus-office');
   const row=(id,changes={})=>({...good,id,name:id,...changes});
   const inputs={'sources.json':[current,stale,lake,externalImage,externalVideo,verifiedVideo,playbackHold,meadow,coast],'source-security-holds.json':[held],'search-supplemental-2.json':[refreshedImage],'search-supplemental.json':[],'place-search-aliases.json':{places:{}},'travel-offers.json':[],'affiliate-partners.json':[],'destination-photo-rights-candidates.json':JSON.parse(readFileSync(new URL('../data/destination-photo-rights-candidates.json',import.meta.url),'utf8')),'local-directory.json':[], 'local-directory-supplemental.json':[row('Supplemental visitor help'),...Array.from({length:5},(_,i)=>row('Venue '+i)),row('Official arrival help',{type:'visitor information',externalWindowRequired:true}),row('Expired arrival help',{type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'}),row('Expired local help',{verifiedAt:'2025-01-01T00:00:00Z'}),row('Paid local help',{paidPlacement:true}),row('Affiliate local help',{affiliate:true}),row('Unapproved local help',{status:'PENDING'}),row('Wrong destination help',{placeId:'elsewhere'}),row('Held source local help',{placeId:'fixture-playback-hold'}),row('Held expired local help',{placeId:'fixture-playback-hold',verifiedAt:'2025-01-01T00:00:00Z'}),row('Held paid local help',{placeId:'fixture-playback-hold',paidPlacement:true}),row('Held affiliate local help',{placeId:'fixture-playback-hold',affiliate:true}),row('Stale source local help',{placeId:'fixture-stale'}),row('Stale source arrival help',{placeId:'fixture-stale',type:'visitor information'}),row('Expired stale arrival help',{placeId:'fixture-stale',type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'})]};
+  const reviewedOffer={id:"fixture-tour",placeId:externalVideo.placeId,intent:"activities",title:"Walk the waterfront",provider:"Fixture Tours",url:"https://tours.example.test/waterfront",destinationScope:"Meet at the harbour & check the <route>.",verified:true,verifiedAt:"2026-10-09T05:00:00Z"};
+  inputs["travel-offers.json"]=[reviewedOffer,{...reviewedOffer,id:"fixture-expired",expiresAt:"2026-10-10T04:00:00Z"},{...reviewedOffer,id:"fixture-stale-placement",placeId:stale.placeId},{...reviewedOffer,id:"fixture-unsafe",url:"javascript:alert(1)"}];
   inputs['destination-viewing-guidance.json']={places:{'fixture-stale':['Reference guidance <script>must remain text</script>']}};
   for(const [name,value]of Object.entries(inputs))writeFileSync(join(fixture,'data',name),JSON.stringify(value));
   const builderPath=fileURLToPath(new URL('../scripts/build-destination-pages.mjs',import.meta.url));
@@ -102,6 +104,11 @@ try{
   assert.ok(!imageHtml.includes('>Open live source</a>'));
   assert.ok(imageHtml.includes('provider-hosted refreshed image'),'structured playback facts must preserve image truth');
   const externalHtml=readFileSync(join(fixture,'places',externalVideo.placeId,'index.html'),'utf8');
+  assert.match(externalHtml,/href="#planning-links">Plan your visit/);
+  assert.match(externalHtml,/Meet at the harbour &amp; check the &lt;route&gt;\./);
+  assert.match(externalHtml,/data-offer-id="fixture-tour" rel="noopener noreferrer" aria-label="View Walk the waterfront on Fixture Tours"/);
+  assert.doesNotMatch(externalHtml,/fixture-expired|fixture-unsafe/);
+  assert.doesNotMatch(readFileSync(join(fixture,"places",stale.placeId,"index.html"),"utf8"),/fixture-stale-placement|href="#planning-links"/);
   assert.ok(externalHtml.includes('Playback: live stream available at source'));
   assert.ok(externalHtml.includes(' Live Now | Earth Right Now</title>'),'verified live video keeps its live title');
   assert.ok(externalHtml.includes('href="https://operator.example.test/cameras/" rel="noopener noreferrer">Open live source'));

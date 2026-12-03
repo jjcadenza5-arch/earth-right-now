@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — Destination trip planning and Nozawa affiliate offer
+
+Destination pages now show a Plan your visit shortcut and provider cards with trip scope, a booking-link disclosure and a named action. Added the tracked Viator winter day trip starting and ending in Nozawa Onsen. The inventory contains 297 source-eligible placements across 282 places. The static build rendered planning links on eight currently verified destination pages at validation time. Paid traffic remains on hold. Date-specific availability, bookings and commissions were not measured.
+
 ## 2026-12-03 Bangkok — Satellite photo covers for Explore
 
 Added four distinct, dated true-colour Sentinel-2 photo covers for existing Explore places, bringing the approved register to 1,000 covers. The cards identify their imagery as archival satellite photography and show Copernicus attribution.
