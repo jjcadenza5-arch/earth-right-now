@@ -16,3 +16,30 @@ assert(runtime.includes("events.travelOption(offer)"));
 const planning=fs.readFileSync("src/travel-planning-client.js","utf8");
 assert(planning.includes("data.offerId")||planning.includes("dataset.offerId"));
 console.log("Stage P commercial attribution remains bounded, verified-offer-only and default-off");
+
+const verifiedAt=new Date().toISOString();
+const expiresAt=new Date(Date.now()+864e5).toISOString();
+const offer={id:"tour",placeId:"place",title:"Tour",intent:"activities",provider:"Tours",url:"https://tours.example.org/tour",verified:true,verifiedAt,expiresAt,affiliate:true,partnerId:"partner"};
+const partner={id:"partner",name:"Tours",intent:"activities",baseUrl:"https://tours.example.org/",enabled:true,affiliate:true,verifiedAt,expiresAt};
+const records={
+  "/data/travel-offers.json":[offer,{...offer,id:"expired",expiresAt:verifiedAt}],
+  "/data/affiliate-partners.json":[partner],
+  "/data/sources.json":[{placeId:"place",health:"BROKEN",truth:"EXTERNAL_LIVE"}],
+  "/data/search-supplemental.json":[{id:"working-camera",placeId:"place",health:"HEALTHY",truth:"LIVE_VIDEO"}],
+};
+const sent=[];
+const handlers=new Map();
+globalThis.document={
+  querySelector:()=>({}),
+  addEventListener:(name,listener)=>handlers.set(name,listener),
+};
+globalThis.fetch=async url=>({ok:true,json:async()=>records[url]||[]});
+globalThis.ERN_TELEMETRY=payload=>sent.push(payload);
+await import("../src/commercial-attribution-runtime.js");
+const click=(type,button,id)=>handlers.get(type)({type,button,target:{closest:()=>({dataset:{offerId:id}})}});
+await click("click",0,"tour");
+await click("auxclick",1,"tour");
+await click("auxclick",2,"tour");
+await click("click",0,"expired");
+assert.equal(sent.length,2,"ordinary and middle clicks count only for a current offer with an eligible source");
+assert.ok(sent.every(event=>event.data.offerId==="tour"));

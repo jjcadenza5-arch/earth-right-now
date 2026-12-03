@@ -49,11 +49,11 @@
     "trafficUnlockWatch": true,
     "directProgramAlternative": {
       "name": "Booking.com Affiliate Partner Programme",
-      "networkOrAccount": "CJ / official regional affiliate networks",
+      "networkOrAccount": "CJ or Awin via the official regional signup",
       "programUrl": "https://www.booking.com/affiliate-program/v2/index.en-gb.html",
       "status": "DIRECT_APPLICATION_AVAILABLE",
-      "evidence": "Official Booking.com affiliate page currently invites publishers to join via its official affiliate networks and earn on qualified bookings.",
-      "reviewedAt": "2026-10-07T01:25:00Z"
+      "evidence": "Official Booking.com affiliate registration routes publishers to CJ or Awin depending on region. The recorded ERN rejection still applies to its earlier route.",
+      "reviewedAt": "2026-12-03T14:45:00Z"
     }
   },
   {
@@ -105,8 +105,8 @@
       "networkOrAccount": "Agoda Partner Center",
       "programUrl": "https://partners.agoda.com/",
       "status": "DIRECT_APPLICATION_AVAILABLE",
-      "evidence": "Agoda's current affiliate center accepts applications and provides direct tracking/dashboard tools; separate creator Ambassador route also exists.",
-      "reviewedAt": "2026-10-07T01:25:00Z"
+      "evidence": "The official Agoda Partner Center provides a website affiliate application. No numeric traffic minimum was listed in the public signup guidance reviewed. Agoda reviews applications.",
+      "reviewedAt": "2026-12-03T14:45:00Z"
     }
   },
   {
@@ -309,8 +309,8 @@
       "networkOrAccount": "Trip.com direct",
       "programUrl": "https://www.trip.com/partners/index",
       "status": "DIRECT_APPLICATION_AVAILABLE",
-      "evidence": "Trip.com currently operates a direct affiliate program covering hotels, flights, trains, tours and tickets with link-generation tools.",
-      "reviewedAt": "2026-10-07T01:25:00Z"
+      "evidence": "The official FAQ offers free affiliate signup. Hotels, flights and trains are included in the program. No numeric traffic minimum was listed in the public signup guidance reviewed.",
+      "reviewedAt": "2026-12-03T14:45:00Z"
     }
   },
   {
@@ -367,8 +367,8 @@
       "networkOrAccount": "Expedia Group direct",
       "programUrl": "https://creator.expediagroup.com/",
       "status": "DIRECT_APPLICATION_AVAILABLE",
-      "evidence": "Expedia Group currently offers the Travel Creator Program with affiliate links across Expedia, Hotels.com and Vrbo plus broader travel inventory.",
-      "reviewedAt": "2026-10-07T01:25:00Z"
+      "evidence": "Expedia Group invites publishers and creators to apply. The affiliate portfolio includes Expedia, Hotels.com and Vrbo. Expedia Group may reject applications.",
+      "reviewedAt": "2026-12-03T14:45:00Z"
     }
   },
   {

@@ -194,7 +194,7 @@ for(const [id,items] of map){
     return '<li class="ern-plan-card"><h3>'+esc(title)+'</h3>'
       +(scope&&scope!==title?'<p>'+esc(scope)+'</p>':'')
       +'<p class="ern-note">'+esc(provider)+' · '+disclosure+'</p>'
-      +'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(offer.id)+'" '+rel
+      +'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(offer.id)+'" target="_blank" '+rel
       +' aria-label="'+esc('View '+title+' on '+provider)+'">View on '+esc(provider)+' →</a></li>';
   }).join("");
   const planningHtml=planningCards?'<section id="planning-links" aria-labelledby="planning-heading"><h2 id="planning-heading">Plan after looking</h2>'

@@ -14,10 +14,18 @@ async function attributable(offer){
   const [partnerList,sourceList]=await Promise.all([partners(),sources()]);
   const partner=partnerList.find(x=>String(x?.id||"")===String(offer?.partnerId||""));
   if(!currentPartner(partner))return false;
-  const source=sourceList.find(x=>String(x?.placeId||x?.id||"")===String(offer?.placeId||""));
-  return sourceEligible(source);
+  return sourceList.some(source=>String(source?.placeId||source?.id||"")===String(offer?.placeId||"")&&sourceEligible(source));
 }
-document.addEventListener("click",async event=>{
+// Load eligibility evidence while the visitor reads the destination page.
+if(typeof globalThis.ERN_TELEMETRY==="function"&&document.querySelector("a[data-offer-id]")){
+  void offers();
+  void partners();
+  void sources();
+}
+
+async function trackOfferClick(event){
+  if(typeof globalThis.ERN_TELEMETRY!=="function")return;
+  if(event.type==="auxclick"&&event.button!==1)return;
   const link=event.target?.closest?.("a[data-offer-id]");
   if(!link)return;
   const id=String(link.dataset.offerId||"");
@@ -25,4 +33,6 @@ document.addEventListener("click",async event=>{
   const offer=(await offers()).find(x=>String(x?.id||"")===id);
   if(!offer||!(await attributable(offer)))return;
   events.travelOption(offer);
-},{capture:true});
+}
+document.addEventListener("click",trackOfferClick,{capture:true});
+document.addEventListener("auxclick",trackOfferClick,{capture:true});

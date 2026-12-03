@@ -32,13 +32,16 @@ Truthful description:
 - direct travel-planning links after a visitor has shown interest in a place;
 - no paid-search bidding on partner trademarks unless a partner explicitly permits it.
 
-## Booking.com application
+## Hotel programs reviewed December 3, 2026
 
-Current official path: Booking.com affiliate registration → regional CJ enrollment.
+| Program | ERN fit | Application |
+| --- | --- | --- |
+| Trip.com | Hotels and rail for Asian destination pages | [Direct affiliate signup](https://www.trip.com/partners/index) |
+| Expedia Group | Hotels and vacation rentals for international destinations | [Travel Creator Program for publishers](https://partner.expediagroup.com/en-us/solutions/build-your-travel-experience/travel-creator-program) |
+| Agoda | Hotels for Asian destination pages | [Agoda Partner Center](https://partners.agoda.com/) |
+| Booking.com | Hotels for international destinations | [Official regional application routes](https://www.booking.com/affiliate-program/v2/index.html) |
 
-Suggested category: travel / destination discovery / content publisher.
-
-Use the ERN description above. Do not claim an existing Booking.com relationship until CJ/Booking.com confirms acceptance.
+Start with Trip.com. The public signup routes are independent of ERN's Travelpayouts account status. Use the current owner analytics report if asked about traffic. The last recorded Booking.com APAC/CJ application was declined. Confirm a material change in account eligibility before reapplying through that route.
 
 ## Viator application
 
@@ -50,7 +53,7 @@ Suggested positioning: place discovery leading naturally to tours, activities an
 
 Do not use Viator branding in ERN domains/subdomains, do not bid on Viator trademarks, and keep affiliate/advertising references clearly disclosed where required by current terms.
 
-## After either acceptance
+## After acceptance
 
 Capture privately:
 - program/account name;

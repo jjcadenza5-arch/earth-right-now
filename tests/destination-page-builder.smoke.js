@@ -106,7 +106,7 @@ try{
   const externalHtml=readFileSync(join(fixture,'places',externalVideo.placeId,'index.html'),'utf8');
   assert.match(externalHtml,/href="#planning-links">Plan your visit/);
   assert.match(externalHtml,/Meet at the harbour &amp; check the &lt;route&gt;\./);
-  assert.match(externalHtml,/data-offer-id="fixture-tour" rel="noopener noreferrer" aria-label="View Walk the waterfront on Fixture Tours"/);
+  assert.match(externalHtml,/data-offer-id="fixture-tour" target="_blank" rel="noopener noreferrer" aria-label="View Walk the waterfront on Fixture Tours"/);
   assert.doesNotMatch(externalHtml,/fixture-expired|fixture-unsafe/);
   assert.doesNotMatch(readFileSync(join(fixture,"places",stale.placeId,"index.html"),"utf8"),/fixture-stale-placement|href="#planning-links"/);
   assert.ok(externalHtml.includes('Playback: live stream available at source'));

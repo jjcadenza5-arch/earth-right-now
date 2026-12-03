@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — Booking attribution and hotel affiliate application routes
+
+Destination booking links open in a new tab so ERN can finish verifying and recording the click on the original page. The attribution module preloads evidence when needed and accepts any eligible source at the destination. The affiliate application packet now includes current official public routes for Trip.com, Expedia Group, Agoda and Booking.com. Existing account evidence and partner activation are unchanged.
+
 ## 2026-12-03 Bangkok — Destination trip planning and Nozawa affiliate offer
 
 Destination pages now show a Plan your visit shortcut and provider cards with trip scope, a booking-link disclosure and a named action. Added the tracked Viator winter day trip starting and ending in Nozawa Onsen. The inventory contains 297 source-eligible placements across 282 places. The static build rendered planning links on eight currently verified destination pages at validation time. Paid traffic remains on hold. Date-specific availability, bookings and commissions were not measured.
