@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — White Dolphin House cover
+
+Added a credited archival photograph of the White Dolphin House on the Changhua coast from the official tourism catalog. The register now contains 996 distinct place covers, four short of the 1,000-cover goal.
+
 ## 2026-12-03 Bangkok — Satellite photo covers for Explore
 
 Added five distinct, dated true-colour Sentinel-2 photo covers for existing Explore places, bringing the approved register to 995 covers. The cards identify this imagery as archival satellite photography and show Copernicus attribution. Coverage is 5 short of the 1,000-cover goal.

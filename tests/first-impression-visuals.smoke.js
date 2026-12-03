@@ -62,6 +62,7 @@ for(const [id,source] of [
  ["au-lake-augusta","Copernicus Sentinel-2"],
  ["aitutaki-tamanu-beach","Copernicus Sentinel-2"],
  ["us-acadia-mcfarland-hill","USGS"],
+ ["changhua-white-dolphin-house","Changhua County Government"],
  ["taiwan-green-island-fanchuanbi","Taiwan Tourism Administration"]
 ]){
  const photo=approvedPhotos(register).get(id);

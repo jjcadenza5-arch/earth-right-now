@@ -28,6 +28,11 @@ function approvedPhotoSource(photo){
     return photo.license==="Copernicus Sentinel Data Licence"&&photo.photoKind==="satellite"
       &&Boolean(item&&image&&item[1]===image[1]);
   }
+  if(photo.source==="Changhua County Government"){
+    return photo.license==="Taiwan Open Government Data License 1.0"
+      &&/^https:\/\/tourism\.chcg\.gov\.tw\/AttractionsContent\.aspx\?chk=[0-9A-F-]+&id=\d+&l=TW$/.test(photo.filePage)
+      &&/^https:\/\/tourism\.chcg\.gov\.tw\/upload\/\d+\/\d+\.jpg$/.test(photo.imageUrl);
+  }
   if(photo.source==="Taiwan Tourism Administration"){
     return photo.license==="Taiwan Open Government Data License 1.0"
       &&/^https:\/\/media\.taiwan\.net\.tw\/zh-tw\/portal\/media\/collection\/\d+_ph_\d{8}$/.test(photo.filePage)
