@@ -1,3 +1,7 @@
+## 2026-12-03 Bangkok — Satellite photo covers for Explore
+
+Added four distinct, dated true-colour Sentinel-2 photo covers for existing Explore places, bringing the approved register to 990 covers. The cards identify this imagery as archival satellite photography and show Copernicus attribution. Coverage is 10 short of the 1,000-cover goal.
+
 ## 2026-12-03 Bangkok — Archival photo covers for Explore
 
 Added 10 distinct credited photographs to previously uncovered places, bringing the register to 986 covers. The batch includes a Taiwan Tourism Administration photograph of Fanchuanbi and open aerial photography from LINZ and USGS. Aerial covers are identified in the card credit, and the register links to the original imagery and rights. Coverage is 14 short of the 1,000-cover goal.

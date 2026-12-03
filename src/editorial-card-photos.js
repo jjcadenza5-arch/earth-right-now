@@ -1,6 +1,6 @@
 // Approved exact-place photos fill empty card covers.
 export function approvedPhotoLicense(photo){
-  const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/","Public domain":"https://creativecommons.org/publicdomain/mark/1.0/","Taiwan Open Government Data License 1.0":"https://data.gov.tw/license"};
+  const licenses={"CC BY-SA 2.5":"https://creativecommons.org/licenses/by-sa/2.5/","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0 1.0":"https://creativecommons.org/publicdomain/zero/1.0/","Public domain":"https://creativecommons.org/publicdomain/mark/1.0/","Taiwan Open Government Data License 1.0":"https://data.gov.tw/license","Copernicus Sentinel Data Licence":"https://ewds.climate.copernicus.eu/licences/ec-sentinel"};
   return Object.hasOwn(licenses,photo?.license)&&licenses[photo.license]===photo.licenseUrl;
 }
 function approvedPhotoSource(photo){
@@ -17,6 +17,16 @@ function approvedPhotoSource(photo){
     return photo.license==="Public domain"&&photo.photoKind==="aerial"
       &&/^https:\/\/basemap\.nationalmap\.gov\/arcgis\/rest\/services\/USGSImageryOnly\/MapServer\/export\?bbox=[-\d.%2C]+&bboxSR=4326&imageSR=3857&size=820%2C533&format=jpg&f=image$/.test(photo.filePage)
       &&photo.imageUrl===photo.filePage;
+  }
+  if(photo.source==="Copernicus Sentinel-2"){
+    const item=typeof photo.filePage==="string"
+      ? photo.filePage.match(/^https:\/\/earth-search\.aws\.element84\.com\/v1\/collections\/sentinel-2-l2a\/items\/(S2[A-C]_\d{2}[A-Z]{3}_\d{8}_\d+_L2A)$/)
+      : null;
+    const image=typeof photo.imageUrl==="string"
+      ? photo.imageUrl.match(/^https:\/\/sentinel-cogs\.s3\.us-west-2\.amazonaws\.com\/sentinel-s2-l2a-cogs\/\d{2}\/[A-Z]\/[A-Z]{2}\/\d{4}\/\d{1,2}\/(S2[A-C]_\d{2}[A-Z]{3}_\d{8}_\d+_L2A)\/TCI\.tif$/)
+      : null;
+    return photo.license==="Copernicus Sentinel Data Licence"&&photo.photoKind==="satellite"
+      &&Boolean(item&&image&&item[1]===image[1]);
   }
   if(photo.source==="Taiwan Tourism Administration"){
     return photo.license==="Taiwan Open Government Data License 1.0"
@@ -43,7 +53,8 @@ export function eligibleVisual(card,photo){
   return card.querySelector('.result-visual[data-visual-kind="unavailable"],.wander-visual[data-visual-kind="unavailable"],.card-visual[data-visual-kind="unavailable"]');
 }
 function credit(photo){
-  const p=document.createElement("p");p.className="photo-credit";p.append(photo.photoKind==="aerial"?"Archival aerial photo · ":photo.dateTaken?`Photo dated ${photo.dateTaken} · `:"Archival photo · ","Not live · Photo: ");
+  const p=document.createElement("p");p.className="photo-credit";const kind=photo.photoKind==="aerial"?"Archival aerial photo":photo.photoKind==="satellite"?"Archival satellite photo":"Archival photo";
+  p.append(kind,photo.dateTaken?` · ${photo.dateTaken}`:""," · Not live · Photo: ");
   for(const [label,url] of [[photo.creator,photo.filePage],[photo.license,photo.licenseUrl]]){
     const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";p.append(a," · ");
   }
