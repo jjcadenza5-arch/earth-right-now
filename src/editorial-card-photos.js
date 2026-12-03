@@ -20,10 +20,10 @@ function approvedPhotoSource(photo){
   }
   if(photo.source==="Copernicus Sentinel-2"){
     const item=typeof photo.filePage==="string"
-      ? photo.filePage.match(/^https:\/\/earth-search\.aws\.element84\.com\/v1\/collections\/sentinel-2-l2a\/items\/(S2[A-C]_\d{2}[A-Z]{3}_\d{8}_\d+_L2A)$/)
+      ? photo.filePage.match(/^https:\/\/earth-search\.aws\.element84\.com\/v1\/collections\/sentinel-2-l2a\/items\/(S2[A-C]_\d{1,2}[A-Z]{3}_\d{8}_\d+_L2A)$/)
       : null;
     const image=typeof photo.imageUrl==="string"
-      ? photo.imageUrl.match(/^https:\/\/sentinel-cogs\.s3\.us-west-2\.amazonaws\.com\/sentinel-s2-l2a-cogs\/\d{2}\/[A-Z]\/[A-Z]{2}\/\d{4}\/\d{1,2}\/(S2[A-C]_\d{2}[A-Z]{3}_\d{8}_\d+_L2A)\/TCI\.tif$/)
+      ? photo.imageUrl.match(/^https:\/\/sentinel-cogs\.s3\.us-west-2\.amazonaws\.com\/sentinel-s2-l2a-cogs\/\d{1,2}\/[A-Z]\/[A-Z]{2}\/\d{4}\/\d{1,2}\/(S2[A-C]_\d{1,2}[A-Z]{3}_\d{8}_\d+_L2A)\/TCI\.tif$/)
       : null;
     return photo.license==="Copernicus Sentinel Data Licence"&&photo.photoKind==="satellite"
       &&Boolean(item&&image&&item[1]===image[1]);

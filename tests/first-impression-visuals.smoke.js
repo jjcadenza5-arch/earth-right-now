@@ -60,6 +60,7 @@ assert.equal(approvedPhotos(register).has("unrelated-place"),false);
 for(const [id,source] of [
  ["nz-moutoa-floodgates","LINZ"],
  ["au-lake-augusta","Copernicus Sentinel-2"],
+ ["aitutaki-tamanu-beach","Copernicus Sentinel-2"],
  ["us-acadia-mcfarland-hill","USGS"],
  ["taiwan-green-island-fanchuanbi","Taiwan Tourism Administration"]
 ]){
