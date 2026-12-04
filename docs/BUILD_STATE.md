@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — First Trip.com hotel placement
+
+The owner confirmed direct Trip.com approval and provided the exact generated affiliate URL. The tracked URL returned HTTP 200 for Nozawa Grand Hotel. ERN lists this hotel alongside the existing Viator tour on the Nozawa Onsen destination page. The inventory contains 298 eligible placements across 282 destinations and five affiliate programs. Booking availability and commission attribution have not been measured.
+
 ## 2026-12-04 Bangkok — Trip planning from the homepage
 
 The homepage discovery shelf now links directly to the filtered Places directory for trip planning. Eligible destination pages link back to the same filter after their verified offers, so visitors can compare destinations. The new links use the existing filter and offer gates.

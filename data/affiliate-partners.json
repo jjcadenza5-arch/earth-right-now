@@ -42,5 +42,16 @@
     "enabled": true,
     "verifiedAt": "2026-09-28T13:41:00Z",
     "expiresAt": "2026-12-27T13:41:00Z"
+  },
+  {
+    "id": "trip-com",
+    "name": "Trip.com Affiliate Program",
+    "intent": "stay",
+    "baseUrl": "https://www.trip.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-04T09:45:54Z",
+    "expiresAt": "2027-01-03T09:45:54Z"
   }
 ]

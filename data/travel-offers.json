@@ -5742,5 +5742,26 @@
     "linkScope": "experience",
     "resolvedBehavior": "SELECTED_PRODUCT",
     "evidence": "3 Dec tracked HTTP 200 selected product 9582P55 and retained ERN tracking. Date availability, bookings and commission attribution untested."
+  },
+  {
+    "id": "trip-com-nozawa-grand-hotel",
+    "placeId": "japan-nozawa-onsen",
+    "title": "Nozawa Grand Hotel",
+    "destinationScope": "A hotel in Nozawa Onsen village. Check room availability and booking conditions for your travel dates.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://www.trip.com/hotels/nozawaonsen-hotel-detail-2254562/nozawa-grand-hotel/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21815943",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-04T09:45:54Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-04T09:45:54Z",
+    "manualOpenVerified": false,
+    "evidence": "Owner supplied the direct affiliate approval and generated URL. Tracked URL returned HTTP 200 for Nozawa Grand Hotel. Booking availability and commission attribution are untested."
   }
 ]
