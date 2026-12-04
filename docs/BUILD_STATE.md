@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Four more Trip.com hotel placements
+
+Verified and added the owner-generated hotel links for Ski Santa Fe, Riederalp, Tschentenalp and Bettmerhorn. ERN now has 13 Trip.com placements. West Yellowstone is awaiting its generated affiliate URL. Room availability and commissions were not measured.
+
 ## 2026-12-04 Bangkok — Hotel names in Places search
 
 The homepage links directly to the accommodation filter. Eligible Places results name the hotel in the shortcut to its destination card. Visitors can find those results by hotel name as well as by destination.
