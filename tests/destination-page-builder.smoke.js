@@ -86,7 +86,7 @@ try{
   const row=(id,changes={})=>({...good,id,name:id,...changes});
   const inputs={'sources.json':[current,stale,lake,externalImage,externalVideo,verifiedVideo,playbackHold,meadow,coast],'source-security-holds.json':[held],'search-supplemental-2.json':[refreshedImage],'search-supplemental.json':[],'place-search-aliases.json':{places:{}},'travel-offers.json':[],'affiliate-partners.json':[],'destination-photo-rights-candidates.json':JSON.parse(readFileSync(new URL('../data/destination-photo-rights-candidates.json',import.meta.url),'utf8')),'local-directory.json':[], 'local-directory-supplemental.json':[row('Supplemental visitor help'),...Array.from({length:5},(_,i)=>row('Venue '+i)),row('Official arrival help',{type:'visitor information',externalWindowRequired:true}),row('Expired arrival help',{type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'}),row('Expired local help',{verifiedAt:'2025-01-01T00:00:00Z'}),row('Paid local help',{paidPlacement:true}),row('Affiliate local help',{affiliate:true}),row('Unapproved local help',{status:'PENDING'}),row('Wrong destination help',{placeId:'elsewhere'}),row('Held source local help',{placeId:'fixture-playback-hold'}),row('Held expired local help',{placeId:'fixture-playback-hold',verifiedAt:'2025-01-01T00:00:00Z'}),row('Held paid local help',{placeId:'fixture-playback-hold',paidPlacement:true}),row('Held affiliate local help',{placeId:'fixture-playback-hold',affiliate:true}),row('Stale source local help',{placeId:'fixture-stale'}),row('Stale source arrival help',{placeId:'fixture-stale',type:'visitor information'}),row('Expired stale arrival help',{placeId:'fixture-stale',type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'})]};
   const reviewedOffer={id:"fixture-tour",placeId:externalVideo.placeId,intent:"activities",title:"Walk the waterfront",provider:"Fixture Tours",url:"https://tours.example.test/waterfront",destinationScope:"Meet at the harbour & check the <route>.",verified:true,verifiedAt:"2026-10-09T05:00:00Z"};
-  inputs["travel-offers.json"]=[reviewedOffer,{...reviewedOffer,id:"fixture-coast-tour",placeId:coast.placeId,intent:"stay"},{...reviewedOffer,id:"fixture-expired",expiresAt:"2026-10-10T04:00:00Z"},{...reviewedOffer,id:"fixture-stale-placement",placeId:stale.placeId},{...reviewedOffer,id:"fixture-unsafe",url:"javascript:alert(1)"}];
+  inputs["travel-offers.json"]=[reviewedOffer,{...reviewedOffer,id:"fixture-coast-tour",placeId:coast.placeId,intent:"stay",title:"Fixture Inn & Spa"},{...reviewedOffer,id:"fixture-expired",expiresAt:"2026-10-10T04:00:00Z"},{...reviewedOffer,id:"fixture-stale-placement",placeId:stale.placeId},{...reviewedOffer,id:"fixture-unsafe",url:"javascript:alert(1)"}];
   inputs['destination-viewing-guidance.json']={places:{'fixture-stale':['Reference guidance <script>must remain text</script>']}};
   for(const [name,value]of Object.entries(inputs))writeFileSync(join(fixture,'data',name),JSON.stringify(value));
   const builderPath=fileURLToPath(new URL('../scripts/build-destination-pages.mjs',import.meta.url));
@@ -143,9 +143,10 @@ try{
   for(const name of ['Expired arrival help','Expired local help','Paid local help','Affiliate local help','Unapproved local help','Wrong destination help','Venue 3','Venue 4'])assert.ok(!directoryHtml.toLowerCase().includes(name.toLowerCase()),name+' must not be promoted or searchable in directory');
   const waterHtml=readFileSync(join(fixture,'discover','beaches-water','index.html'),'utf8');
   assert.ok(!waterHtml.includes('places/fixture-meadow/'),'a clipped seasonal preview must not classify an inland meadow as water');
-  assert.ok(directoryHtml.includes('places/fixture-late-coast/#where-to-stay">Where to stay</a>'));
+  assert.ok(directoryHtml.includes('places/fixture-late-coast/#where-to-stay">Where to stay: Fixture Inn &amp; Spa</a>'));
   assert.ok(readFileSync(join(fixture,'places','fixture-late-coast','index.html'),'utf8').includes('id="where-to-stay"'));
   assert.ok(!directoryHtml.includes('places/'+externalVideo.placeId+'/#where-to-stay'));
+  assert.match(directoryHtml,/data-search="[^"]*fixture inn &amp; spa[^"]*"/);
   assert.ok(waterHtml.includes('places/fixture-late-coast/#planning-links">Plan your visit</a>'));
   const thaiWater=readFileSync(join(fixture,'th','discover','beaches-water','index.html'),'utf8');
   assert.ok(thaiWater.includes('places/fixture-late-coast/#planning-links" hreflang="en">วางแผนการเดินทาง (ภาษาอังกฤษ)</a>'));
@@ -239,7 +240,7 @@ function resourceDirectory(search=''){
     {dataset:{search:'Sorobon Bonaire Dunkerbeck Pro Center Reef Bar',viewState:'current',videoCount:'1',imageCount:'0',guideCount:'2',localCount:'3'}},
     {dataset:{search:'Bonaire Donkey Sanctuary',viewState:'scheduled',guideCount:'2',localCount:'0'}},
     {dataset:{search:'Reference island',viewState:'reference',guideCount:'0',localCount:'0'}},
-    {dataset:{search:'Current square',hasPlanning:'true',hasStay:'true',viewState:'current',videoCount:'0',imageCount:'1',guideCount:'0',localCount:'0'}}
+    {dataset:{search:'Current square Fixture Inn & Spa',hasPlanning:'true',hasStay:'true',viewState:'current',videoCount:'0',imageCount:'1',guideCount:'0',localCount:'0'}}
   ];
   const elements={placeFilter:input,placeAvailability:availability,placeResources:resources,placeFilterStatus:status,placeFilterEmpty:empty,placeSearchMore:more};
   runInNewContext('('+placeDirectoryRuntime.toString()+')()',{URLSearchParams,location:{search},document:{getElementById:id=>elements[id],querySelectorAll:()=>rows}});
@@ -257,7 +258,7 @@ resourceSearch.input.value='';resourceSearch.resources.value='any';resourceSearc
 assert.deepEqual(resourceSearch.rows.map(r=>r.hidden),[false,false,true,false],'any resource filter excludes sources without reviewed resources');
 const planningSearch=resourceDirectory('?resources=planning&availability=current');
 assert.deepEqual(planningSearch.rows.map(r=>r.hidden),[true,true,true,false]);
-const staysSearch=resourceDirectory('?resources=stays&availability=current');
+const staysSearch=resourceDirectory('?q=Spa%20Inn&resources=stays&availability=current');
 assert.deepEqual(staysSearch.rows.map(r=>r.hidden),[true,true,true,false]);
 const unknownResource=resourceDirectory('?resources=unsupported&availability=unsupported');
 assert.equal(unknownResource.resources.value,'all');assert.equal(unknownResource.availability.value,'all');

@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Hotel names in Places search
+
+The homepage links directly to the accommodation filter. Eligible Places results name the hotel in the shortcut to its destination card. Visitors can find those results by hotel name as well as by destination.
+
 ## 2026-12-04 Bangkok — Find places to stay from the Places directory
 
 Visitors can filter the Places directory to destinations with a verified accommodation link and jump directly to the hotel card. The filter uses the offers actually rendered on each destination page, so it follows existing verification, partner status and source eligibility.
