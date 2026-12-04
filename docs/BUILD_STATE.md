@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Ten additional Trip.com hotels
+
+Verified ten owner-generated links for additional accommodation options on existing destination pages. Trip.com placements increased to 27 across 15 destinations. The Bellevue duplicate was excluded. Room availability and commission attribution were not measured.
+
 ## 2026-12-04 Bangkok — Four new Trip.com hotel links
 
 Verified and added Gray Wolf Inn & Suites for Biscuit Basin, Hotel de Londres for Moosfluh, Kiriya Ryokan for Nozawa Onsen and The Vale Rusutsu for Rusutsu. The last two are second hotel options on their destination pages. ERN has 17 Trip.com hotel placements. Room availability and commissions were not measured.
