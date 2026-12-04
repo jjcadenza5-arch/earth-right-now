@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Find destinations with trip planning links
+
+The Places directory now includes a trip planning filter and a direct shortcut to each eligible destination’s planning section. Both use the existing destination build gates for camera freshness, offer verification and affiliate partner status. Trip.com is under review per the owner and is not enabled.
+
 ## 2026-12-03 Bangkok — Booking attribution and hotel affiliate application routes
 
 Destination booking links open in a new tab so ERN can finish verifying and recording the click on the original page. The attribution module preloads evidence when needed and accepts any eligible source at the destination. The affiliate application packet now includes current official public routes for Trip.com, Expedia Group, Agoda and Booking.com. Existing account evidence and partner activation are unchanged.

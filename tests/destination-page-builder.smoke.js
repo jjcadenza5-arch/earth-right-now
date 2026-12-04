@@ -135,6 +135,9 @@ try{
   assert.ok(directoryHtml.includes('data-guide-count="1" data-local-count="4"'),'directory resource counts match actual capped destination sections');
   assert.ok(directoryHtml.includes('places/'+current.placeId+'/#before-you-go'),'directory guide link reaches destination section');
   assert.ok(directoryHtml.includes('places/'+current.placeId+'/#local-places'),'directory local link reaches destination section');
+  assert.ok(directoryHtml.includes('places/'+externalVideo.placeId+'/#planning-links'));
+  assert.ok(!directoryHtml.includes('places/'+stale.placeId+'/#planning-links'));
+  assert.ok(directoryHtml.includes('value="planning"'));
   assert.ok(directoryHtml.includes('official arrival help'),'reviewed guide names become searchable');
   assert.ok(directoryHtml.includes('supplemental visitor help'),'displayed local names become searchable');
   for(const name of ['Expired arrival help','Expired local help','Paid local help','Affiliate local help','Unapproved local help','Wrong destination help','Venue 3','Venue 4'])assert.ok(!directoryHtml.toLowerCase().includes(name.toLowerCase()),name+' must not be promoted or searchable in directory');
@@ -230,7 +233,7 @@ function resourceDirectory(search=''){
     {dataset:{search:'Sorobon Bonaire Dunkerbeck Pro Center Reef Bar',viewState:'current',videoCount:'1',imageCount:'0',guideCount:'2',localCount:'3'}},
     {dataset:{search:'Bonaire Donkey Sanctuary',viewState:'scheduled',guideCount:'2',localCount:'0'}},
     {dataset:{search:'Reference island',viewState:'reference',guideCount:'0',localCount:'0'}},
-    {dataset:{search:'Current square',viewState:'current',videoCount:'0',imageCount:'1',guideCount:'0',localCount:'0'}}
+    {dataset:{search:'Current square',hasPlanning:'true',viewState:'current',videoCount:'0',imageCount:'1',guideCount:'0',localCount:'0'}}
   ];
   const elements={placeFilter:input,placeAvailability:availability,placeResources:resources,placeFilterStatus:status,placeFilterEmpty:empty,placeSearchMore:more};
   runInNewContext('('+placeDirectoryRuntime.toString()+')()',{URLSearchParams,location:{search},document:{getElementById:id=>elements[id],querySelectorAll:()=>rows}});
@@ -245,7 +248,9 @@ assert.deepEqual(resourceSearch.rows.map(r=>r.hidden),[false,true,true,true],'cu
 resourceSearch.resources.value='local';resourceSearch.input.value='Donkey';resourceSearch.callbacks['query:input']();
 assert.equal(resourceSearch.empty.hidden,false,'guide-only destination does not claim local venues');
 resourceSearch.input.value='';resourceSearch.resources.value='any';resourceSearch.availability.value='all';resourceSearch.callbacks['resources:change']();
-assert.deepEqual(resourceSearch.rows.map(r=>r.hidden),[false,false,true,true],'either resource filter excludes sources without reviewed resources');
+assert.deepEqual(resourceSearch.rows.map(r=>r.hidden),[false,false,true,false],'any resource filter excludes sources without reviewed resources');
+const planningSearch=resourceDirectory('?resources=planning&availability=current');
+assert.deepEqual(planningSearch.rows.map(r=>r.hidden),[true,true,true,false]);
 const unknownResource=resourceDirectory('?resources=unsupported&availability=unsupported');
 assert.equal(unknownResource.resources.value,'all');assert.equal(unknownResource.availability.value,'all');
 assert.ok(unknownResource.rows.every(r=>!r.hidden),'unsupported query filters keep safe default directory state');
