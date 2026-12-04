@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Club Med Kiroro Grand affiliate placement
+
+Verified the owner-generated Trip.com hotel link and added it to the Akaigawa destination alongside the existing Kiroro transfer. This completes the hotel shortlist and brings the Trip.com placements to nine. Booking and commission attribution have not been measured.
+
 ## 2026-12-04 Bangkok — Seven Trip.com hotel placements
 
 Verified seven distinct owner-generated Trip.com hotel links for Rusutsu, Grandeco, Engelberg, Bettmeralp, Adelboden, Sun Peaks and Whakapapa. Destination pages show them through existing camera and offer eligibility, with the original tracking parameters and affiliate disclosure. Room availability and attribution have not been measured.
