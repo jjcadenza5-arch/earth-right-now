@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Five additional Trip.com stays
+
+Verified five owner-generated accommodation links for Akaigawa, Riederalp, Bettmeralp, Engstligenalp and Moosfluh. Trip.com placements increased to 35 across 16 destinations. Room availability and commission attribution were not measured.
+
 ## 2026-12-04 Bangkok — Three additional Trip.com hotel offers
 
 Verified three owner-generated hotel links for Sillerenbühl, Sun Peaks and Grandeco. ERN now has 30 Trip.com placements across 16 destinations. Room availability and commission attribution were not measured.
