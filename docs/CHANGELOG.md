@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Trip planning from the homepage
+
+The homepage discovery shelf now links directly to the filtered Places directory for trip planning. Eligible destination pages link back to the same filter after their verified offers, so visitors can compare destinations. The new links use the existing filter and offer gates.
+
 ## 2026-12-04 Bangkok — Travel planning from country and collection pages
 
 Country guides and all Discover language editions link eligible destination listings directly to their travel-planning sections. The shortcut uses the same camera and offer eligibility as the Places directory. Localized shortcuts identify the English destination page. Offers do not change which destinations appear or how they rank.

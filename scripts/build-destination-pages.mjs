@@ -199,7 +199,7 @@ for(const [id,items] of map){
   }).join("");
   const planningHtml=planningCards?'<section id="planning-links" aria-labelledby="planning-heading"><h2 id="planning-heading">Plan after looking</h2>'
     +'<p class="ern-note">Check dates, prices and availability with the provider. ERN may earn a commission on eligible bookings made through affiliate links. Affiliate availability never affects ERN source ranking.</p>'
-    +'<ul class="ern-plan-list">'+planningCards+'</ul></section>':"";
+    +'<ul class="ern-plan-list">'+planningCards+'</ul><p><a href="'+base+'places/?resources=planning">Explore more places with trip planning links →</a></p></section>':"";
   const visitorInfo=locals.filter(x=>x.type==="visitor information");
   const venues=locals.filter(x=>x.type!=="visitor information");
   const visitorHtml=visitorInfo.length?'<section id="before-you-go"><h2>Before you go</h2><p class="ern-note">Reviewed visitor information for this destination. Check the linked operator for current routes, access and service notices. These entries are not paid placements; a camera view does not confirm access or opening hours.</p><ul>'+visitorInfo.map(x=>'<li><a '+(x.externalWindowRequired===true?'target="_blank" ':'')+'href="'+esc(safe(x.url))+'" rel="noopener noreferrer">'+esc(x.name)+'</a> — '+esc(x.summary)+' <span class="ern-note">Visitor information reviewed <time datetime="'+esc(date(x.verifiedAt))+'">'+esc(date(x.verifiedAt).slice(0,10))+'</time>.</span></li>').join("")+'</ul></section>':"";
