@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Four new Trip.com hotel links
+
+Verified and added Gray Wolf Inn & Suites for Biscuit Basin, Hotel de Londres for Moosfluh, Kiriya Ryokan for Nozawa Onsen and The Vale Rusutsu for Rusutsu. The last two are second hotel options on their destination pages. ERN has 17 Trip.com hotel placements. Room availability and commissions were not measured.
+
 ## 2026-12-04 Bangkok — Four more Trip.com hotel placements
 
 Verified and added the owner-generated hotel links for Ski Santa Fe, Riederalp, Tschentenalp and Bettmerhorn. ERN now has 13 Trip.com placements. West Yellowstone is awaiting its generated affiliate URL. Room availability and commissions were not measured.
