@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Find places to stay from the Places directory
+
+Visitors can filter the Places directory to destinations with a verified accommodation link and jump directly to the hotel card. The filter uses the offers actually rendered on each destination page, so it follows existing verification, partner status and source eligibility.
+
 ## 2026-12-04 Bangkok — Club Med Kiroro Grand affiliate placement
 
 Verified the owner-generated Trip.com hotel link and added it to the Akaigawa destination alongside the existing Kiroro transfer. This completes the hotel shortlist and brings the Trip.com placements to nine. Booking and commission attribution have not been measured.
