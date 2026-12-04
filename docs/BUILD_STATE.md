@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Seven Trip.com hotel placements
+
+Verified seven distinct owner-generated Trip.com hotel links for Rusutsu, Grandeco, Engelberg, Bettmeralp, Adelboden, Sun Peaks and Whakapapa. Destination pages show them through existing camera and offer eligibility, with the original tracking parameters and affiliate disclosure. Room availability and attribution have not been measured.
+
 ## 2026-12-04 Bangkok — First Trip.com hotel placement
 
 The owner confirmed direct Trip.com approval and provided the exact generated affiliate URL. The tracked URL returned HTTP 200 for Nozawa Grand Hotel. ERN lists this hotel alongside the existing Viator tour on the Nozawa Onsen destination page. The inventory contains 298 eligible placements across 282 destinations and five affiliate programs. Booking availability and commission attribution have not been measured.
