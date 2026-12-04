@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Travel planning from country and collection pages
+
+Country guides and all Discover language editions link eligible destination listings directly to their travel-planning sections. The shortcut uses the same camera and offer eligibility as the Places directory. Localized shortcuts identify the English destination page. Offers do not change which destinations appear or how they rank.
+
 ## 2026-12-04 Bangkok — Find destinations with trip planning links
 
 The Places directory now includes a trip planning filter and a direct shortcut to each eligible destination’s planning section. Both use the existing destination build gates for camera freshness, offer verification and affiliate partner status. Trip.com is under review per the owner and is not enabled.

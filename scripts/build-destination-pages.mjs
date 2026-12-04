@@ -232,13 +232,22 @@ for(const [id,items] of map){
 
 placeRows.sort((a,b)=>Number(b.indexable)-Number(a.indexable)||a.country.localeCompare(b.country)||a.title.localeCompare(b.title));
 const structuredRows=placeRows.filter(p=>p.indexable);
+const planningLabels={
+  en:"Plan your visit",th:"วางแผนการเดินทาง (ภาษาอังกฤษ)",de:"Besuch planen (Englisch)",
+  fr:"Préparer votre visite (en anglais)",ja:"旅の計画（英語）",
+  zh:"规划行程（英文）",es:"Planifica tu visita (en inglés)",
+};
+const tripPlanningLink=(place,locale="en")=>place.hasPlanning
+  ?'<a href="'+base+'places/'+encodeURIComponent(place.id)+'/#planning-links"'
+    +(locale==="en"?"":' hreflang="en"')+'>'+planningLabels[locale]+'</a>'
+  :"";
 const directoryItems=placeRows.map(p=>{
   const placeUrl=base+'places/'+encodeURIComponent(p.id)+'/';
   const guideCount=p.visitorNames.length,localCount=p.localNames.length;
   const resources=[
     guideCount?'<a href="'+placeUrl+'#before-you-go">Before you go ('+guideCount+')</a>':"",
     localCount?'<a href="'+placeUrl+'#local-places">Local places ('+localCount+')</a>':"",
-    p.hasPlanning?'<a href="'+placeUrl+'#planning-links">Plan your visit</a>':"",
+    tripPlanningLink(p),
   ].filter(Boolean).join(" · ");
   const names=[...p.visitorNames,...p.localNames];
   return '<li data-view-state="'+(p.current?'current':p.scheduled?'scheduled':'reference')+'" data-video-count="'+p.videoCount+'" data-image-count="'+p.imageCount+'" data-has-planning="'+p.hasPlanning+'" data-guide-count="'+guideCount+'" data-local-count="'+localCount+'" data-search="'+esc([p.title,p.destinationName,p.city,p.state,p.region,p.country,...(p.aliases||[]),p.story,...names].filter(Boolean).join(" ").toLowerCase())+'"><a href="'+placeUrl+'"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?'Current verified view available · ':p.scheduled?'Verified source, outside published live hours · ':'Awaiting ERN recheck or recovery · ')+esc(p.story)+'</small>'+(resources?'<p class="place-resources">'+resources+'</p><small>Reviewed resources: '+esc(names.join(' · '))+'</small>':'')+'</li>';
@@ -270,7 +279,7 @@ for(const [country,rowsRaw] of [...countryGroups.entries()].sort((a,b)=>a[0].loc
   for(const p of rows)for(const c of p.categories||[])categoryCounts.set(c,(categoryCounts.get(c)||0)+1);
   const topCategories=[...categoryCounts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,6).map(([name])=>name);
   const description=("See "+country+" now through "+rows.length+" truthful Earth Right Now destination pages with live/current source status, provider attribution and related places. See before you go.").slice(0,220);
-  const itemHtml=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc(p.region||p.country)+'</span><small>'+(p.current?'Current verified view available':p.scheduled?'Verified source, outside published live hours':'ERN source')+'</small></li>').join("");
+  const itemHtml=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc(p.region||p.country)+'</span><small>'+(p.current?'Current verified view available':p.scheduled?'Verified source, outside published live hours':'ERN source')+'</small>'+tripPlanningLink(p)+'</li>').join("");
   const data={"@context":"https://schema.org","@graph":[
     {"@type":"CollectionPage","@id":url,"url":url,"name":"Live and current places in "+country+" — Earth Right Now","description":description,"isPartOf":{"@id":base+"#website"},"mainEntity":{"@id":url+"#list"}},
     {"@type":"ItemList","@id":url+"#list","name":"Earth Right Now places in "+country,"numberOfItems":rows.length,"itemListElement":rows.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.title,"url":base+"places/"+encodeURIComponent(p.id)+"/"}))},
@@ -297,7 +306,7 @@ const discoverRows=[];
 for(const def of discoverDefinitions){
   const rows=editorialCollectionRows(structuredRows,def).sort((a,b)=>Number(b.current)-Number(a.current)||a.country.localeCompare(b.country)||a.title.localeCompare(b.title));
   const url=base+"discover/"+def.id+"/";
-  const items=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?'Current verified view available':p.scheduled?'Verified source, outside published live hours':'ERN source')+'</small></li>').join("");
+  const items=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?'Current verified view available':p.scheduled?'Verified source, outside published live hours':'ERN source')+'</small>'+tripPlanningLink(p)+'</li>').join("");
   const data={"@context":"https://schema.org","@graph":[
     {"@type":"CollectionPage","@id":url,"url":url,"name":def.title+" — Earth Right Now","description":def.description,"isPartOf":{"@id":base+"#website"},"mainEntity":{"@id":url+"#list"}},
     {"@type":"ItemList","@id":url+"#list","name":def.title,"numberOfItems":rows.length,"itemListElement":rows.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.title,"url":base+"places/"+encodeURIComponent(p.id)+"/"}))},
@@ -324,7 +333,7 @@ for(const locale of DISCOVERY_LOCALES.filter(x=>x!=="en")){
     const rows=editorialCollectionRows(structuredRows,def).sort((a,b)=>Number(b.current)-Number(a.current)||a.country.localeCompare(b.country)||a.title.localeCompare(b.title));
     const localized=localizedCollection(def.id,locale)||{title:def.title,description:def.description};
     const url=localizedDiscoverUrl(locale,def.id);
-    const items=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?esc(copy.current):p.scheduled?esc(copy.scheduled):'ERN source')+'</small></li>').join("");
+    const items=rows.map(p=>'<li><a href="'+base+'places/'+encodeURIComponent(p.id)+'/"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?esc(copy.current):p.scheduled?esc(copy.scheduled):'ERN source')+'</small>'+tripPlanningLink(p,locale)+'</li>').join("");
     const data={"@context":"https://schema.org","@graph":[
       {"@type":"CollectionPage","@id":url,"url":url,"inLanguage":locale,"name":localized.title+" — Earth Right Now","description":localized.description,"isPartOf":{"@id":base+"#website"},"mainEntity":{"@id":url+"#list"}},
       {"@type":"ItemList","@id":url+"#list","name":localized.title,"numberOfItems":rows.length,"itemListElement":rows.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.title,"url":base+"places/"+encodeURIComponent(p.id)+"/"}))}
