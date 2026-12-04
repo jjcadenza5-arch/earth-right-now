@@ -1,3 +1,7 @@
+## 2026-12-04 Bangkok — Three additional Trip.com hotel offers
+
+Verified three owner-generated hotel links for Sillerenbühl, Sun Peaks and Grandeco. ERN now has 30 Trip.com placements across 16 destinations. Room availability and commission attribution were not measured.
+
 ## 2026-12-04 Bangkok — Ten additional Trip.com hotels
 
 Verified ten owner-generated links for additional accommodation options on existing destination pages. Trip.com placements increased to 27 across 15 destinations. The Bellevue duplicate was excluded. Room availability and commission attribution were not measured.
