@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Five more Trip.com stays
+
+Verified five owner-generated hotel links for Sillerenbühl, Ylläs, Dunedin and Rosenheim. Trip.com placements rose to 64 across 26 destinations. Booking and commission attribution were not measured.
+
 ## 2026-12-05 Bangkok — Ten additional Trip.com hotel choices
 
 Verified ten owner-generated Trip.com links across Levi, Ylläs, Verbier, Takayama, Fushimi Inari, Kifune, Kiyomizu-zaka and Tajogaite. The Trip.com inventory rose to 59 placements across 26 destinations. The listing links and tracking parameters are preserved exactly. Room availability and commission attribution were not measured.
