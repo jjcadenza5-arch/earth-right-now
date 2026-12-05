@@ -151,21 +151,21 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 336,
-    "uniquePlaceCount": 290,
+    "offerCount": 338,
+    "uniquePlaceCount": 291,
     "byProgram": {
       "viator": 266,
       "klook": 22,
       "tiqets": 5,
       "welcome-pickups": 4,
-      "trip-com": 39
+      "trip-com": 41
     },
     "uniqueTrackedUrlsByProgram": {
       "viator": 160,
       "klook": 9,
       "tiqets": 4,
       "welcome-pickups": 3,
-      "trip-com": 39
+      "trip-com": 41
     },
     "definition": "Verified current affiliate offers exposed through ERN's public travel-offer layer, backed by an enabled current affiliate partner, and attached to a currently HEALTHY LIVE_VIDEO / LIVE_IMAGE / EXTERNAL_LIVE ERN place across core or supplemental discovery.",
     "note": "Source-eligible counts reconciled after fresh Sultanahmet recorded-footage and Progreso unavailable-player review. Both DEGRADED sources are excluded; all link, partner and historical camera verification dates remain unchanged. This is eligibility accounting, not measured traffic or revenue.",

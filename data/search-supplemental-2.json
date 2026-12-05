@@ -7670,8 +7670,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/rosenheim/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/rosenheim/",
-    "checkedAt": "2026-11-28T15:24:25.804Z",
-    "lastSuccessfulCheck": "2026-11-28T15:24:25.804Z",
+    "checkedAt": "2026-12-05T02:17:43Z",
+    "lastSuccessfulCheck": "2026-12-05T02:17:43Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -7682,7 +7682,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/rosenheim/infos/",
     "rightsBasis": "Camera-specific information reviewed. Attributed external link to the provider page only.",
-    "freshnessEvidence": "Actual 720×405 provider still decoded and visually inspected on 28 Nov 2026. Printed 16:20, CET inferred. HTTP Last-Modified 15:19:28 UTC. A south-facing view across snow-covered roofs, streets and church towers. Camera clock and update cadence unmeasured."
+    "freshnessEvidence": "Provider JPEG 720×405 decoded and visually reviewed. Illuminated city rooftops with on-frame 5 Dec 2026 03:00 CET. HTTP Last-Modified 02:00:06 UTC."
   },
   {
     "id": "austria-toelzer-huette-current",
@@ -7967,8 +7967,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/dh1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-11-29T02:54:28.836Z",
-    "lastSuccessfulCheck": "2026-11-29T02:54:28.836Z",
+    "checkedAt": "2026-12-05T02:17:43Z",
+    "lastSuccessfulCheck": "2026-12-05T02:17:43Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7979,7 +7979,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Actual provider JPEG decoded and visually reviewed 29 Nov 2026. HTTP Last-Modified 02:50:04 UTC, with an on-frame 29 Nov clock. Clock accuracy and update cadence unmeasured."
+    "freshnessEvidence": "Provider JPEG 1920×1080 decoded and visually reviewed. City and harbour view shows 5 Dec 2026 14:12:26 on frame (device clock unverified). HTTP Last-Modified 02:15:05 UTC."
   },
   {
     "id": "nz-haast-aopa-current",

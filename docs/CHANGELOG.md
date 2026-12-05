@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Trip.com stays for Dunedin and Rosenheim
+
+Rechecked provider stills against image timestamps and added two verified owner-generated Trip.com links. Trip.com inventory grew to 41 offers across 18 destinations. Five other verified hotel URLs are recorded in the build state pending source checks. Booking and commission attribution were not measured.
+
 ## 2026-12-05 Bangkok — Four additional Trip.com stays
 
 Verified four owner-generated hotel links for Sillerenbühl, Tschentenalp, Engstligenalp and Moosfluh. ERN has 39 Trip.com placements across 16 destinations. Room availability and commission attribution were not measured.

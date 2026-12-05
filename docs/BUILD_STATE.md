@@ -1,3 +1,15 @@
+## 2026-12-05 Bangkok — Trip.com stays for Dunedin and Rosenheim
+
+Rechecked provider stills against image timestamps and added two verified owner-generated Trip.com links. Trip.com inventory grew to 41 offers across 18 destinations. Five other verified hotel URLs are recorded in the build state pending source checks. Booking and commission attribution were not measured.
+
+Pending camera review for the following tracked Trip.com URLs. The supplied URLs resolved to the expected properties. A fresh destination-source check is required before publishing.
+
+- The Sebel Auckland Viaduct Harbour · https://www.trip.com/hotels/auckland-hotel-detail-2565038/hotel/?locale=en-US&Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
+- Bernerhof Swiss Quality Hotel · https://www.trip.com/hotels/blausee-hotel-detail-3121376/bernerhof-swiss-quality-hotel/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
+- Santa Claus Holiday Village · https://www.trip.com/hotels/rovaniemi-hotel-detail-2157251/hotel/?locale=en-US&Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
+- Teton Teepee Lodge · https://www.trip.com/hotels/alta-3-hotel-detail-9036335/teton-teepee-lodge/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
+- Inhouse Hotel Yehliu · https://www.trip.com/hotels/wanli-district-hotel-detail-1012342/inhouse-hotel-yehliu/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
+
 ## 2026-12-05 Bangkok — Four additional Trip.com stays
 
 Verified four owner-generated hotel links for Sillerenbühl, Tschentenalp, Engstligenalp and Moosfluh. ERN has 39 Trip.com placements across 16 destinations. Room availability and commission attribution were not measured.
