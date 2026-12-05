@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Seven Trip.com stays across four countries
+
+Verified seven owner-generated hotel links for Levi, Ylläs, Verbier, Takayama, Kifune, Kiyomizu-zaka and Tajogaite. Trip.com inventory increased to 48 placements across 25 destinations. The Fushimi Inari candidate was held because its supplied Trip.com listing 125831034 did not resolve to a named property. The Daidogarden listing has ID 125831036 and still needs a generated affiliate link.
+
 ## 2026-12-05 Bangkok — Watch Earth playback renewed
 
 Applied all nine matching owner playback confirmations from review batch 4084494f993d062a with fresh provider reachability checks. Catalog playback markers and human observations use the original reported times. This renewal clears the curation gate for the pending Dunedin and Rosenheim affiliate placements.
