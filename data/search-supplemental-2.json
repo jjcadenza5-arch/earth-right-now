@@ -3332,15 +3332,15 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-10-30T05:01:44Z",
-    "lastSuccessfulCheck": "2026-10-30T05:01:44Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "story": "Look northeast across Okahu Bay toward the harbour and distant coastal hills in a refreshed still. A rooftop occupies the foreground; this is a broad outlook, not a beach close-up or boating-safety assessment.",
     "aliases": [
       "Auckland  Okahu Bay & Harbour webcam"
     ],
     "rightsSourceUrl": "https://www.okahu.com/OkahuCams.html",
     "rightsBasis": "Public provider-hosted camera page links exact image; first-party Okahu regional camera listing identifies the location. Attributed ordinary external page link and original wording only. No incoming-link restriction found on reviewed pages; no image, thumbnail, iframe, logo or provider prose reused. No media ownership, reuse licence, camera-site public access or aviation endorsement inferred.",
-    "freshnessEvidence": "Exact provider-linked https://www.okahu.com/weather/okahu.jpg downloaded and visually inspected. 2048x1152 still visibly shows water, wooded shoreline and distant hills beneath a wide sky, with a large rooftop foreground and some haze. Printed30Oct2026/17:52:01, zone absent; Auckland NZDT UTC+13 inferred04:52:01Z. Independent Last-Modified04:52:02Z; retrieved04:58:25.149Z HTTP200. Clock accuracy unverified. Current-image/landscape evidence only, no moving playback or navigation, aviation, marine safety or forecast proof; no individuals identified or personal activity assessed."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:52:01 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "nz-jacks-bay-ridge-current",
@@ -7802,8 +7802,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/portotago-taiaroa3.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-11-29T02:03:53.560Z",
-    "lastSuccessfulCheck": "2026-11-29T02:03:53.560Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7814,7 +7814,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Actual provider JPEG decoded and visually reviewed 29 Nov 2026. Printed 14:54 with no time zone. HTTP Last-Modified 01:55:05 UTC. Camera clock and cadence unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:35:05 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "nz-geraldine-downs-aopa-current",
@@ -8362,8 +8362,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.skisantafe.com/conditions/webcams",
     "officialUrl": "https://www.skisantafe.com/conditions/webcams",
-    "checkedAt": "2026-12-02T04:13:43Z",
-    "lastSuccessfulCheck": "2026-12-02T04:13:43Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 75,
     "freshness": 90,
     "moment": 78,
@@ -8374,7 +8374,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.skisantafe.com/conditions/webcams",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "The resort labels the Base Cam and states images refresh every minute. Its linked Brownrice snapshot https://player.brownrice.com/snapshot/santafe returned JPEG frames with snow visible near the lodge at 04:12:46 and 04:13:43 UTC on 2 December 2026. Frame digests differed; capture clock not exposed."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. Two downloaded base-camera frames had distinct SHA-256 digests and showed snow by the lodge. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "ca-sun-peaks-day-lodge-current",
@@ -8395,8 +8395,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
     "officialUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
-    "checkedAt": "2026-12-02T04:15:01Z",
-    "lastSuccessfulCheck": "2026-12-02T04:15:01Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 77,
     "freshness": 90,
     "moment": 78,
@@ -8407,7 +8407,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "The official page labeled the Village Day Lodge Slopeside still and linked the JPEG with timestamp=1796184616. That exact version showed snow and had Last-Modified 04:10:16 UTC when retrieved at 04:15:01 UTC on 2 December 2026. Capture clock and cadence unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:55:20 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "japan-kiroro-mountain-center-current",
@@ -8461,8 +8461,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://grandecoresort.co.jp/snow/en/",
     "officialUrl": "https://grandecoresort.co.jp/snow/en/",
-    "checkedAt": "2026-12-02T04:38:33Z",
-    "lastSuccessfulCheck": "2026-12-02T04:38:33Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 85,
     "freshness": 88,
     "moment": 78,
@@ -8473,7 +8473,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://grandecoresort.co.jp/snow/en/",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "The English resort page links camera.en-hotel.com/img/cam4.jpg as its Mountaintop live camera. Two December 2 checks around 04:34 and 04:38 UTC returned visibly snowy JPEGs with different digests. The second frame was served with Last-Modified 04:36:25 UTC. The overlaid clock is inconsistent with retrieval time as JST and is not used for capture time."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:56:26 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "japan-kiroro-asari-peak-current",
@@ -8528,8 +8528,8 @@
     "sourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "officialUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "rightsSourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
-    "checkedAt": "2026-12-02T04:49:32Z",
-    "lastSuccessfulCheck": "2026-12-02T04:49:32Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -8539,7 +8539,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official English resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Both official resort pages label yamabiko.jpg as the Yamabiko D course. The JPEG downloaded at 04:49:32 UTC on 2 December 2026 visibly showed snow and had Last-Modified 04:48:30 UTC. This confirms the selected still; no capture-clock or cadence claim."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:56:29 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "swiss-engstligenalp-current",
@@ -8660,8 +8660,8 @@
     "sourceUrl": "https://titlis.roundshot.com/titlis/",
     "officialUrl": "https://www.titlis.ch/en/webcams",
     "rightsSourceUrl": "https://www.titlis.ch/en/webcams",
-    "checkedAt": "2026-12-02T05:10:17Z",
-    "lastSuccessfulCheck": "2026-12-02T05:10:17Z",
+    "checkedAt": "2026-12-05T13:57:24Z",
+    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8671,7 +8671,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "The official provider page links this named Roundshot panorama. ERN links to the provider player only.",
-    "freshnessEvidence": "The official provider page identifies and links the selected camera. The provider panorama returned a JPEG dated 2 December 2026 at 06:00 CET, with snow visible. HTTP Last-Modified 05:04:23 UTC. Checked 05:10:17 UTC. Refresh cadence unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:51:58 GMT. External page only. Capture clock and refresh interval unverified."
   },
   {
     "id": "swiss-bettmeralp-village-current",

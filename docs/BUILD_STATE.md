@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Seven camera destinations with trip planning
+
+Reviewed current provider images for Sun Peaks, Ski Santa Fe, Grandeco, Nozawa Onsen, Titlis, Okahu Bay and Taiaroa Head. Added two Dunedin city planning options for visitors to the Otago Peninsula.
+
 ## 2026-12-05 Bangkok — Swiss mountain camera and hotel coverage
 
 Visually verified fresh provider images for six Adelboden and Aletsch Arena destinations and added one reviewed hotel placement per page. Village and valley stays identify the onward journey to mountain viewpoints.
