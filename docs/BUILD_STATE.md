@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Multi-destination affiliate placements
+
+Manually matched 26 existing tracked links to 21 camera destinations. Verified fresh STV images for Odori Park and Okurayama. The release build displays 12 additional placements on 8 current destination pages. Other placements follow existing camera visibility rules. Original partner URLs and verification dates are preserved.
+
 ## 2026-12-05 Bangkok — Additional destination planning options
 
 Auckland and New York each had a fourth verified offer beyond the three visible cards. Destination pages now let visitors expand additional eligible options while keeping the first three in their existing order. The same source, partner, expiry, disclosure and attribution checks apply to every option.
