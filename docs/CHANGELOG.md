@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Regional stays, transfers and tours
+
+34 additional affiliate placements across 26 destinations. The build shows 15 new placements across 9 pages. Reviewed current provider images for Kiroro and New Chitose Airport. Original tracking URLs and verification dates are preserved.
+
 ## 2026-12-05 Bangkok — Multi-destination affiliate placements
 
 Manually matched 26 existing tracked links to 21 camera destinations. Verified fresh STV images for Odori Park and Okurayama. The release build displays 12 additional placements on 8 current destination pages. Other placements follow existing camera visibility rules. Original partner URLs and verification dates are preserved.
