@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Auckland webcam landing page
+
+The Auckland Viaduct Harbour page now leads with the exact webcam name, an attributed archival harbour photo, and a direct link to the existing ERN player. The camera-first layout follows current embedded-playback verification. Place details and the existing travel links remain available below the lead.
+
 ## 2026-12-05 Bangkok — Sixteen playback checks and three Trip.com stays
 
 Applied owner review batch 77b42941bd0ce089 with verified provider reachability and paired source and observation updates. Added the previously verified Trip.com hotel links for Auckland, Grand Targhee and Yehliu. Auckland’s three public planning cards now show an activity, a transfer and a hotel. The Klook activity remains in the inventory. Trip.com inventory is 67 placements across 29 destinations.
