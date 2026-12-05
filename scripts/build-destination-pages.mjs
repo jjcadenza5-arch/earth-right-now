@@ -82,8 +82,8 @@ const countryHubEligible=country=>Boolean(country&&countryPlaceCounts.get(countr
 for(const [id,items] of map){
   const currentItems=items.filter(s=>pageCurrentSource(s,buildNow));
   const imageOnly=currentItems.length>0&&currentItems.every(s=>s.truth==="LIVE_IMAGE");
-  const pageViewSuffix=currentItems.length?(imageOnly?" Current Image":" Live Now"):" Place Information";
   const scheduledClosedItems=items.filter(scheduledClosedSource);
+  const pageViewSuffix=currentItems.length?(imageOnly?" Current Image":" Live Now"):scheduledClosedItems.length?" Scheduled Live Webcam":" Place Information";
   const waitingItems=items.filter(s=>!currentItems.includes(s)&&!scheduledClosedItems.includes(s));
   const indexable=currentItems.length>0||scheduledClosedItems.length>0;
   const preferred=[...(currentItems.length?currentItems:items)].sort((a,b)=>(b.quality||0)-(a.quality||0))[0];
