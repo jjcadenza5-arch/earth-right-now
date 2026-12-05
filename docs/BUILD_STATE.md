@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Five verified hotel links
+
+Mapped hotels to Abbey Road, Sapporo Station, Elephant Mountain, Tamsui Fisherman’s Wharf and Davos. The Sapporo station image was visually verified with a current timestamp, enabling its hotel placement. London and the two Taiwan pages await current camera checks. Davos is marked degraded. Each owner-provided URL returned the intended property title.
+
 ## 2026-12-05 Bangkok — Brooklyn waterfront and Nanyuki regional stays
 
 Added two owner-generated Trip.com links for the New York skyline and Mpala watering-hole pages. Both tracked links returned HTTP 200 with the named hotel in the page title. The Kenya listing describes regional lodging and distinguishes Mpala access.
