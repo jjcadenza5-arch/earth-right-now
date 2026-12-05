@@ -194,9 +194,8 @@ for(const [id,items] of map){
 
   const offers=currentItems.length?offerForPlace(id):[];
   const locals=localForPlace(id);
-  const visibleOffers=offers.slice(0,3);
-  const stayOffer=visibleOffers.find(offer=>offer.intent==="stay");
-  const planningCards=visibleOffers.map(offer=>{
+  const stayOffer=offers.find(offer=>offer.intent==="stay");
+  const planningCards=offers.map(offer=>{
     const provider=offer.provider||"Travel provider";
     const title=offer.title||"Plan with "+provider;
     const scope=typeof offer.destinationScope==="string"?offer.destinationScope.trim():"";
@@ -207,10 +206,13 @@ for(const [id,items] of map){
       +'<p class="ern-note">'+esc(provider)+' · '+disclosure+'</p>'
       +'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(offer.id)+'" target="_blank" '+rel
       +' aria-label="'+esc('View '+title+' on '+provider)+'">View on '+esc(provider)+' →</a></li>';
-  }).join("");
-  const planningHtml=planningCards?'<section id="planning-links" aria-labelledby="planning-heading"><h2 id="planning-heading">Plan after looking</h2>'
+  });
+  const extraPlanning=planningCards.length>3
+    ?'<details><summary>More trip planning options ('+(planningCards.length-3)+')</summary><ul class="ern-plan-list">'+planningCards.slice(3).join("")+'</ul></details>'
+    :"";
+  const planningHtml=planningCards.length?'<section id="planning-links" aria-labelledby="planning-heading"><h2 id="planning-heading">Plan after looking</h2>'
     +'<p class="ern-note">Check dates, prices and availability with the provider. ERN may earn a commission on eligible bookings made through affiliate links. Affiliate availability never affects ERN source ranking.</p>'
-    +'<ul class="ern-plan-list">'+planningCards+'</ul><p><a href="'+base+'places/?resources=planning">Explore more places with trip planning links →</a></p></section>':"";
+    +'<ul class="ern-plan-list">'+planningCards.slice(0,3).join("")+'</ul>'+extraPlanning+'<p><a href="'+base+'places/?resources=planning">Explore more places with trip planning links →</a></p></section>':"";
   const visitorInfo=locals.filter(x=>x.type==="visitor information");
   const venues=locals.filter(x=>x.type!=="visitor information");
   const visitorHtml=visitorInfo.length?'<section id="before-you-go"><h2>Before you go</h2><p class="ern-note">Reviewed visitor information for this destination. Check the linked operator for current routes, access and service notices. These entries are not paid placements; a camera view does not confirm access or opening hours.</p><ul>'+visitorInfo.map(x=>'<li><a '+(x.externalWindowRequired===true?'target="_blank" ':'')+'href="'+esc(safe(x.url))+'" rel="noopener noreferrer">'+esc(x.name)+'</a> — '+esc(x.summary)+' <span class="ern-note">Visitor information reviewed <time datetime="'+esc(date(x.verifiedAt))+'">'+esc(date(x.verifiedAt).slice(0,10))+'</time>.</span></li>').join("")+'</ul></section>':"";
