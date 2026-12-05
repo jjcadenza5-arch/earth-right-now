@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Camera-first destination pages
+
+All destination pages put the appropriate viewing or availability action before technical source details and trip planning. Pages use previously approved local archival images with credit when available. Live and refreshed-image pages use the exact destination view name, and the existing source gates govern playback and offer visibility.
+
 ## 2026-12-05 Bangkok — Auckland webcam landing page
 
 The Auckland Viaduct Harbour page now leads with the exact webcam name, an attributed archival harbour photo, and a direct link to the existing ERN player. The camera-first layout follows current embedded-playback verification. Place details and the existing travel links remain available below the lead.

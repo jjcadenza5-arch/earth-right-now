@@ -16,7 +16,6 @@ assert.match(builder,/x\.address/,"reviewed local-place addresses should appear 
 assert.match(builder,/const indexable=currentItems\.length>0\|\|scheduledClosedItems\.length>0/,"stale-only destination pages must be noindex");
 assert.match(builder,/indexable\?"index,follow":"noindex,follow"/,"destination robots state must follow current/scheduled evidence");
 assert.match(builder,/if\(indexable\)urls\.push/,"noindex destination pages must stay out of the sitemap");
-assert.match(builder,/const primaryCta=currentItems\.length/,"destination primary CTA must depend on current truth");
 assert.match(builder,/Explore current ERN windows/,"non-current destination pages need current-alternative CTA");
 assert.match(builder,/const structuredRows=placeRows\.filter\(p=>p\.indexable\)/,"structured place directory must exclude reference-only rows");
 assert.match(builder,/Number\(b\.indexable\)-Number\(a\.indexable\)/,"place directory should list current/scheduled destinations before reference-only rows");
@@ -97,6 +96,7 @@ try{
   const imageHtml=readFileSync(join(fixture,'places',externalImage.placeId,'index.html'),'utf8');
   assert.ok(imageHtml.includes('Playback: refreshed current image at source'));
   assert.ok(imageHtml.includes(' Current Image | Earth Right Now</title>'));
+  assert.match(imageHtml, /#view=fixture-current-image[^>]*>See current image/);
   assert.ok(imageHtml.includes(' — current image</h1>'));
   assert.ok(!imageHtml.slice(0,imageHtml.indexOf('</head>')).includes(' Live Now'),'image-only title and share previews must not promise live video');
   assert.ok(imageHtml.includes('href="https://camera.example.test/panorama/" rel="noopener noreferrer">Open current image source'));
@@ -110,6 +110,7 @@ try{
   assert.doesNotMatch(externalHtml,/fixture-expired|fixture-unsafe/);
   assert.doesNotMatch(readFileSync(join(fixture,"places",stale.placeId,"index.html"),"utf8"),/fixture-stale-placement|href="#planning-links"/);
   assert.ok(externalHtml.includes('Playback: live stream available at source'));
+  assert.match(externalHtml, /#view=fixture-external-video[^>]*>Watch live/);
   assert.ok(externalHtml.includes(' Live Now | Earth Right Now</title>'),'verified live video keeps its live title');
   assert.ok(externalHtml.includes('href="https://operator.example.test/cameras/" rel="noopener noreferrer">Open live source'));
   const verifiedHtml=readFileSync(join(fixture,'places',verifiedVideo.placeId,'index.html'),'utf8');
@@ -193,6 +194,8 @@ try{
   for(const label of ['Held expired local help','Held paid local help','Held affiliate local help'])assert.ok(!playbackHoldHtml.includes(label),'held source must preserve independent local-entry gates: '+label);
   assert.ok(!playbackHoldHtml.includes('Open live source'),'private playback cannot become a public live handoff');
   assert.ok(staleHtml.includes('and its ERN source status.'),'reference-only share must describe source status rather than current availability');
+  assert.match(staleHtml, />Explore current ERN windows/);
+  assert.doesNotMatch(staleHtml, />Watch live/);
   assert.ok(!staleHtml.includes('See this current Earth Right Now place'),'reference share must not call the source current');
   const photoInput=inputs['destination-photo-rights-candidates.json'];
   for(const change of [{publicActivationAllowed:false},{status:'PENDING'},{license:'UNVERIFIED'}]){
