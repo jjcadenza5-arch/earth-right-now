@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional affiliate placement batch
+
+Added 21 affiliate placements across 19 camera destinations. The release build shows 15 of these across 13 pages. Each placement uses an existing tracked URL with a description of the destination, departure point or onward transport.
+
 ## 2026-12-06 Bangkok — Twelve hotel, transfer and tour placements
 
 Added destination-specific links to eight camera pages in Hokkaido, Kyoto and Aletsch Arena. Existing tracked URLs were reused with clear accommodation locations, departure points or onward travel notes.
