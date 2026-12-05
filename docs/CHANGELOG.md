@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Twelve hotel, transfer and tour placements
+
+Added destination-specific links to eight camera pages in Hokkaido, Kyoto and Aletsch Arena. Existing tracked URLs were reused with clear accommodation locations, departure points or onward travel notes.
+
 ## 2026-12-06 Bangkok — Restore planning on five Japan camera pages
 
 Verified new JMA frames for Hakkoda, Tsurumi and Garan, Noboribetsu, Mount Tokachi and Ito. Kept the existing Nikko verification because cloud obscured its view.
