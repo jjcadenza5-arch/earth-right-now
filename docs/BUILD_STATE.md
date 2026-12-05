@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Sixteen playback checks and three Trip.com stays
+
+Applied owner review batch 77b42941bd0ce089 with verified provider reachability and paired source and observation updates. Added the previously verified Trip.com hotel links for Auckland, Grand Targhee and Yehliu. Auckland’s three public planning cards now show an activity, a transfer and a hotel. The Klook activity remains in the inventory. Trip.com inventory is 67 placements across 29 destinations.
+
 ## 2026-12-05 Bangkok — Five more Trip.com stays
 
 Verified five owner-generated hotel links for Sillerenbühl, Ylläs, Dunedin and Rosenheim. Trip.com placements rose to 64 across 26 destinations. Booking and commission attribution were not measured.
@@ -24,11 +28,8 @@ Rechecked provider stills against image timestamps and added two verified owner-
 
 Pending camera review for the following tracked Trip.com URLs. The supplied URLs resolved to the expected properties. A fresh destination-source check is required before publishing.
 
-- The Sebel Auckland Viaduct Harbour · https://www.trip.com/hotels/auckland-hotel-detail-2565038/hotel/?locale=en-US&Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
 - Bernerhof Swiss Quality Hotel · https://www.trip.com/hotels/blausee-hotel-detail-3121376/bernerhof-swiss-quality-hotel/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
 - Santa Claus Holiday Village · https://www.trip.com/hotels/rovaniemi-hotel-detail-2157251/hotel/?locale=en-US&Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
-- Teton Teepee Lodge · https://www.trip.com/hotels/alta-3-hotel-detail-9036335/teton-teepee-lodge/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
-- Inhouse Hotel Yehliu · https://www.trip.com/hotels/wanli-district-hotel-detail-1012342/inhouse-hotel-yehliu/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658
 
 ## 2026-12-05 Bangkok — Four additional Trip.com stays
 

@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Sixteen playback checks and three Trip.com stays
+
+Applied owner review batch 77b42941bd0ce089 with verified provider reachability and paired source and observation updates. Added the previously verified Trip.com hotel links for Auckland, Grand Targhee and Yehliu. Auckland’s three public planning cards now show an activity, a transfer and a hotel. The Klook activity remains in the inventory. Trip.com inventory is 67 placements across 29 destinations.
+
 ## 2026-12-05 Bangkok — Five more Trip.com stays
 
 Verified five owner-generated hotel links for Sillerenbühl, Ylläs, Dunedin and Rosenheim. Trip.com placements rose to 64 across 26 destinations. Booking and commission attribution were not measured.
