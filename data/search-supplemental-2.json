@@ -3785,8 +3785,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-11-03T14:27:42Z",
-    "lastSuccessfulCheck": "2026-11-03T14:27:42Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "country": "Austria",
     "timeZone": "Europe/Vienna",
     "id": "austria-ramsau-lindenhof-current",
@@ -3807,7 +3807,7 @@
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/infos/",
     "rightsBasis": "Camera-owner information names Hotel Lindenhof and Ramsbergerhof and explicitly permits links to the exact camera page. Attributed external page only; no imagery/thumbnail/crop/embedding reuse.",
     "story": "See the Lindenhof and Ramsbergerhof foreground, village buildings, trees and lawns in a refreshed still from Ramsau am Dachstein. Fog currently hides the mountain background, so do not expect a clear Dachstein panorama. Check the image clock and official visitor notices; the view does not confirm access, snow activities or transport.",
-    "freshnessEvidence": "Actual browser decoded1200x675 still /webcam/hotel-lindenhof/2026/11/03/1520_lm.jpg. Visible hotels/houses, autumn trees, lawns and a little white roof covering; dense grey fog obscures distant mountain view. Label03.11.26 15:20 and2026/Nov/03controls. Europe/Vienna CET implies14:20Z minute precision, accuracy unverified. No mountain visibility or moving-video claim."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:10 GMT. Daylight view of the destination. External provider only."
   },
   {
     "country": "New Zealand",
@@ -4741,8 +4741,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
-    "checkedAt": "2026-11-05T13:53:14Z",
-    "lastSuccessfulCheck": "2026-11-05T13:53:14Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4753,7 +4753,7 @@
     "story": "Look south from Stöhrhaus over wooded ridges, the Berchtesgaden valley and snowy Alpine peaks in a refreshed still. The hut operator lists the 2026 staffed season ending 18 October. Check current hut and mountain-route notices; this panorama does not confirm an open hut, transport connection or safe walking conditions.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "5 November 2026 actual downloaded 720x405 current image visually inspected. Printed 05.11.26 14:40; Europe/Berlin CET inferred 13:40Z at minute precision, camera-clock accuracy unverified. HTTP200 retrieved 2026-11-05T13:49:33.822215+00:00; Last-Modified Thu, 05 Nov 2026 13:40:16 GMT. Wooded/snow-dusted foreground ridge, populated valley and layered snowy Alpine peaks visible; distant haze and sunlit right edge. Hut interior, staffing and trail conditions are not shown. Refreshed still only, not continuous moving video; cadence not measured. Weather overlays are not independently verified forecasts."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:22 GMT. Daylight view of the destination. External provider only."
   },
   {
     "id": "germany-zugspitze-summit-current",
@@ -4776,8 +4776,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/",
-    "checkedAt": "2026-11-05T13:53:14Z",
-    "lastSuccessfulCheck": "2026-11-05T13:53:14Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4788,7 +4788,7 @@
     "story": "Look north from the Zugspitze summit toward the Eibsee and surrounding Alpine ridges in a refreshed still. The operator lists complete summit closures on 9–13, 16–20 and 23–26 November 2026. Check exact rail and cable-car timetables before travel; a clear image does not establish open transport, ski operations or safe mountain conditions.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "5 November 2026 actual downloaded 720x405 current image visually inspected. Printed 05.11.26 14:40; Europe/Berlin CET inferred 13:40Z at minute precision, camera-clock accuracy unverified. HTTP200 retrieved 2026-11-05T13:49:33.970464+00:00; Last-Modified Thu, 05 Nov 2026 13:40:03 GMT. Broad Alpine ridges, forested lower slopes, Eibsee and snow-covered near-summit rock visible under clear sky; far-right lowland haze/cloud. No moving video, transport operation or ski-opening proof. Refreshed still only, not continuous moving video; cadence not measured. Weather overlays are not independently verified forecasts."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:07 GMT. Daylight view of the destination. External provider only."
   },
   {
     "id": "australia-ballina-entrance-live",
@@ -6538,8 +6538,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/kampenwand/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/kampenwand/",
-    "checkedAt": "2026-11-18T13:33:04.728140+00:00",
-    "lastSuccessfulCheck": "2026-11-18T13:33:04.728140+00:00",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -6550,7 +6550,7 @@
     "story": "Look north from Kampenwand across wooded foothills to Lake Chiemsee and its islands. Foreground paths and rock faces frame the wider Chiemgau landscape, while changing light affects the distant lake view.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/kampenwand/infos/",
     "rightsBasis": "Camera-specific information explicitly permits links to the exact webcam page. ERN uses an attributed external page handoff. Conditional image-use terms remain with the provider. ERN stores no camera image, thumbnail, crop, logo or video.",
-    "freshnessEvidence": "18Nov2026 exact default current1200x675 JPEG decoded and individually visually inspected, displayed18.11.26 14:30. Review 2026-11-18T13:33:04.728140+00:00; HTTP Last-Modified Wed, 18 Nov 2026 13:30:07 GMT. Exact published image target https://www.foto-webcam.eu/webcam/kampenwand/current/1200.jpg. Scene: Clear lake and islands beyond forested foothills, foreground paths, conifers, cross and pale rock face; bright sky. Catalog timezone Europe/Berlin, CET inferred at minute precision; camera-clock accuracy unverified. Refreshed still; update cadence unmeasured. Overlay temperature/wind values are provider measurements, not independently verified conditions or forecasts. Appearance does not confirm hut/lift/trail opening or mountain safety. Existing source and moving-playback proof dates unchanged.",
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:59:56 GMT. Daylight view of the destination. External provider only.",
     "aliases": [
       "Kampenwand",
       "Andachtskreuz",
@@ -7113,8 +7113,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
-    "checkedAt": "2026-11-21T08:19:18.412218+00:00",
-    "lastSuccessfulCheck": "2026-11-21T08:19:18.412218+00:00",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "quality": 85,
     "freshness": 90,
     "moment": 75,
@@ -7125,7 +7125,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/infos/",
     "rightsBasis": "Camera-specific information explicitly permits links to this exact webcam page. ERN uses only an attributed external handoff and original descriptive text. Conditional image-use permissions remain with the provider; no image, logo, thumbnail, crop, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "21Nov2026 exact provider camera page and camera-specific info retrieved; explicit permission for links to https://www.foto-webcam.eu/webcam/helmut-list-halle/ confirmed. Actual default current720x405 JPEG individually decoded and visually inspected. Review 2026-11-21T08:19:18.412218+00:00; printed21.11.26 09:10. Scene: Urban roofs, apartment blocks, rail infrastructure and Schlossberg are clearly visible under blue and lightly clouded sky; some low sun glare softens the right-hand city. Image https://www.foto-webcam.eu/webcam/helmut-list-halle/current/720.jpg; 124461 bytes; HTTP Last-Modified Sat, 21 Nov 2026 08:10:01 GMT. Catalog timezone Europe/Vienna, CET inferred at minute precision; camera-clock accuracy and update cadence unmeasured. Refreshed still, not continuous video. Provider weather-overlay values are unverified and may be delayed or biased by the sensor. No trail, river activity, rail operation, opening, access or safety inference. No provider media copied into repository/site."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:00 GMT. Daylight view of the destination. External provider only."
   },
   {
     "id": "germany-murnau-southern-fields-current",
@@ -7318,8 +7318,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/tegelberg/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/tegelberg/",
-    "checkedAt": "2026-11-25T15:48:12Z",
-    "lastSuccessfulCheck": "2026-11-25T15:48:12Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "quality": 76,
     "freshness": 90,
     "moment": 75,
@@ -7330,7 +7330,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/tegelberg/infos/",
     "rightsBasis": "The camera-specific information expressly permits links to the exact camera page. ERN links with attribution.",
-    "freshnessEvidence": "25 Nov 2026 provider JPEG decoded and visually inspected. Printed 25.11.26 16:40. Snowy slope and dark mountain ridges above valley cloud. Exact image https://www.foto-webcam.eu/webcam/tegelberg/current/720.jpg, 720x405, 113186 bytes, HTTP Last-Modified 25 Nov 15:40:11 GMT. Local time zone inferred and cadence unmeasured. Refreshed still."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:14 GMT. Daylight view of the destination. External provider only."
   },
   {
     "id": "austria-poertschach-woerthersee-current",
@@ -7505,8 +7505,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/greymouthaeroclub.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-11-28T02:54:03.899Z",
-    "lastSuccessfulCheck": "2026-11-28T02:54:03.899Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7517,7 +7517,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Actual 1280×720 JPEG decoded and visually reviewed 28 Nov 2026. Printed 15:39:59 without time zone. HTTP Last-Modified 02:40:02 UTC. Clock accuracy and cadence unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:03 GMT. Night view with limited visibility. External provider only."
   },
   {
     "id": "nz-awatere-valley-aopa-current",
@@ -7571,8 +7571,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/omaka1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-11-29T02:03:53.560Z",
-    "lastSuccessfulCheck": "2026-11-29T02:03:53.560Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7583,7 +7583,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "29 Nov 2026 actual 1920×1080 JPEG visually inspected. Printed 14:59:48 with no time zone. HTTP Last-Modified 02:00:03 UTC. Fields, hills and trees visible; distant contrast reduced by bright exposure. Clock and cadence unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:05:02 GMT. Night view with limited visibility. External provider only."
   },
   {
     "id": "germany-wendelstein-current",
@@ -8066,8 +8066,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/ianaxford.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-11-29T03:01:59.743Z",
-    "lastSuccessfulCheck": "2026-11-29T03:01:59.743Z",
+    "checkedAt": "2026-12-05T14:06:28Z",
+    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8078,7 +8078,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Actual provider frame visually reviewed 29 Nov 2026. HTTP Last-Modified 03:00:02 UTC. The image was viewable; refresh cadence and clock accuracy unmeasured."
+    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:02 GMT. Night view with limited visibility. External provider only."
   },
   {
     "id": "nz-hastings-current",

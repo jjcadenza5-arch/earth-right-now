@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Regional planning in Austria, Germany and New Zealand
+
+Checked nine fresh provider images and added three manually matched placements for Kampenwand, Napier and Hastings. Hastings and Tegernsee were checked but their images were older and their source dates were preserved.
+
 ## 2026-12-05 Bangkok — Seven camera destinations with trip planning
 
 Reviewed current provider images for Sun Peaks, Ski Santa Fe, Grandeco, Nozawa Onsen, Titlis, Okahu Bay and Taiaroa Head. Added two Dunedin city planning options for visitors to the Otago Peninsula.
