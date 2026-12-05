@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Brooklyn waterfront and Nanyuki regional stays
+
+Added two owner-generated Trip.com links for the New York skyline and Mpala watering-hole pages. Both tracked links returned HTTP 200 with the named hotel in the page title. The Kenya listing describes regional lodging and distinguishes Mpala access.
+
 ## 2026-12-05 Bangkok — Trip.com stays for Hanamikoji, Nishiki Market and Jinzun
 
 Added three owner-generated Trip.com hotel links after verifying each tracked URL opens the intended property. Trip.com inventory now has 70 placements across 32 destinations.
