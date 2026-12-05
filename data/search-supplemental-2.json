@@ -3926,8 +3926,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-11-04T01:42:43Z",
-    "lastSuccessfulCheck": "2026-11-04T01:42:43Z",
+    "checkedAt": "2026-12-05T23:28:08Z",
+    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3947,7 +3947,7 @@
     "sourceUrl": "https://snowgrass.nz/franz/index.html",
     "officialUrl": "https://snowgrass.nz/franz/index.html",
     "story": "Check refreshed stills of the Franz Josef Glacier valley at the camera provider. The reviewed frame shows steep valley walls and streams, while cloud hides the upper valley and glacier detail. The page header is a destination photograph, not the dated current frame. Camera uploads may pause in this remote setting; inspect the clock and official access notices before planning a visit. The camera does not confirm a route is open or that a helicopter excursion will operate.",
-    "freshnessEvidence": "4Nov2026 browser decoded1920px cust/franz/images/cam1.jpg, burned-in Franz Josef Glacier2026-11-04 14:31:04. Actual scene: steep valley walls, thin waterfalls/streams and low cloud obscuring upper valley; no clear ice/summit visibility asserted. Timezone not printed; NZDT inferred implies01:31:04Z, clock accuracy unverified. Promotional header excluded from proof. Provider warns remote camera can need weeks to repair; no guaranteed cadence or moving-video claim."
+    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:18:50 GMT. External provider only."
   },
   {
     "country": "Australia",
@@ -6912,8 +6912,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.ew.net.nz/webcams/wainui/",
     "officialUrl": "https://www.ew.net.nz/webcams/wainui/",
-    "checkedAt": "2026-11-21T01:42:20.011355+00:00",
-    "lastSuccessfulCheck": "2026-11-21T01:42:20.011355+00:00",
+    "checkedAt": "2026-12-05T23:28:08Z",
+    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
     "quality": 91,
     "freshness": 90,
     "moment": 80,
@@ -6924,7 +6924,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.ew.net.nz/terms.html",
     "rightsBasis": "First-party Evolution Wireless camera page identifies and publishes this view. Terms reviewed: customer telecom agreement, no camera reuse licence inferred. ERN uses only an ordinary attributed external link to the exact public camera page and original descriptive text. No photograph, logo, thumbnail, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "21Nov2026 exact first-party page and published liveImg JPEG retrieved, decoded2688x1512 and individually visually inspected. Review 2026-11-21T01:42:20.011355+00:00; image https://www.ew.net.nz/webcams/snapshot_wainui.jpg; 576706 bytes; HTTP Last-Modified Sat, 21 Nov 2026 01:42:00 GMT. Scene: A long sandy beach curves around turquoise and blue sea, with houses, headlands and green hills clearly visible. Near-camera houses are deliberately blurred. No visible capture clock/EXIF date. Second actual JPEG review 2026-11-21T01:45:08.118390+00:00, Last-Modified Sat, 21 Nov 2026 01:44:50 GMT, 708923 bytes. Payload changed and actual surf/cloud/boat-wake differences visually inspected; HTTP modification time is not a measured capture clock. Refreshed still only, update cadence unmeasured; no continuous-video, safe-water, tide prediction, road/access or weather forecast claim. Ordinary attributed external camera-page link; no provider media bundled, embedded, hotlinked or reused."
+    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:27:10 GMT. External provider only."
   },
   {
     "id": "nz-gisborne-river-marina-evolution-current",
@@ -6952,8 +6952,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.ew.net.nz/webcams/gisborne_city_se/",
     "officialUrl": "https://www.ew.net.nz/webcams/gisborne_city_se/",
-    "checkedAt": "2026-11-21T01:42:20.241586+00:00",
-    "lastSuccessfulCheck": "2026-11-21T01:42:20.241586+00:00",
+    "checkedAt": "2026-12-05T23:28:08Z",
+    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
     "quality": 90,
     "freshness": 90,
     "moment": 80,
@@ -6964,7 +6964,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.ew.net.nz/terms.html",
     "rightsBasis": "First-party Evolution Wireless camera page identifies and publishes this view. Terms reviewed: customer telecom agreement, no camera reuse licence inferred. ERN uses only an ordinary attributed external link to the exact public camera page and original descriptive text. No photograph, logo, thumbnail, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "21Nov2026 exact first-party page and published liveImg JPEG retrieved, decoded2688x1512 and individually visually inspected. Review 2026-11-21T01:42:20.241586+00:00; image https://www.ew.net.nz/webcams/snapshot_gisborne_city_se.jpg; 1292319 bytes; HTTP Last-Modified Sat, 21 Nov 2026 01:41:57 GMT. Scene: A broad river, road bridge, marina, waterfront park and town buildings are clear in bright daylight. Visible overlay2026-11-21 14:41:56. Pacific/Auckland NZDT inferred; camera-clock accuracy unmeasured. Refreshed still only, update cadence unmeasured; no continuous-video, safe-water, tide prediction, road/access or weather forecast claim. Ordinary attributed external camera-page link; no provider media bundled, embedded, hotlinked or reused."
+    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:27:07 GMT. External provider only."
   },
   {
     "id": "nz-tolaga-bay-uawa-evolution-current",
@@ -8099,8 +8099,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/hastings_2.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-11-29T03:01:59.743Z",
-    "lastSuccessfulCheck": "2026-11-29T03:01:59.743Z",
+    "checkedAt": "2026-12-05T23:28:08Z",
+    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8111,7 +8111,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Actual provider frame visually reviewed 29 Nov 2026. HTTP Last-Modified 03:01:01 UTC. The image was viewable; refresh cadence and clock accuracy unmeasured."
+    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:23:01 GMT. External provider only."
   },
   {
     "id": "nz-hawera-current",
@@ -8627,8 +8627,8 @@
     "sourceUrl": "https://adelbodenlenk.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-02T05:09:55Z",
-    "lastSuccessfulCheck": "2026-12-02T05:09:55Z",
+    "checkedAt": "2026-12-05T23:28:08Z",
+    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8638,7 +8638,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "The official provider page links this named Roundshot panorama. ERN links to the provider player only.",
-    "freshnessEvidence": "The official provider page identifies and links the selected camera. The provider panorama returned a JPEG dated 2 December 2026 at 06:00 CET, with snow visible. HTTP Last-Modified 05:00:46 UTC. Checked 05:09:55 UTC. Refresh cadence unmeasured."
+    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:20:41 GMT. External provider only."
   },
   {
     "id": "swiss-titlis-summit-current",

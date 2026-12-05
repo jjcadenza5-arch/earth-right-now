@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — New Zealand, Swiss and Japan planning links
+
+Added 16 affiliate placements across 13 camera destinations. The release build shows 15 across 12 pages. Rechecked five current provider images in New Zealand and Switzerland to restore eligible planning links.
+
 ## 2026-12-06 Bangkok — Regional affiliate placement batch
 
 Added 21 affiliate placements across 19 camera destinations. The release build shows 15 of these across 13 pages. Each placement uses an existing tracked URL with a description of the destination, departure point or onward transport.
