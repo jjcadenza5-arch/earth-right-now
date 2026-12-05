@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Trip.com stays for Hanamikoji, Nishiki Market and Jinzun
+
+Added three owner-generated Trip.com hotel links after verifying each tracked URL opens the intended property. Trip.com inventory now has 70 placements across 32 destinations.
+
 ## 2026-12-05 Bangkok — Camera-first destination pages
 
 All destination pages put the appropriate viewing or availability action before technical source details and trip planning. Pages use previously approved local archival images with credit when available. Live and refreshed-image pages use the exact destination view name, and the existing source gates govern playback and offer visibility.
