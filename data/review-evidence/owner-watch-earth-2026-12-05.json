@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "kind": "ERN_OPERATOR_REVIEW_EVIDENCE",
+  "generatedAt": "2026-12-05T02:38:32.517Z",
+  "reviewOrigin": "https://earthrightnow.app/review/inside-ern.html",
+  "reviewBatch": "4084494f993d062a",
+  "catalogMutationAllowed": false,
+  "networkStatus": "UNKNOWN_NOT_RECORDED",
+  "items": [
+    {
+      "id": "kyoto-fushimi-inari-live",
+      "type": "restore",
+      "title": "Kyoto — Fushimi Inari",
+      "provider": "Kyoto City Tourism Association",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:37:47.617Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MMeBDRfRHyA"
+    },
+    {
+      "id": "kyoto-kifune-shrine-live",
+      "type": "restore",
+      "title": "Kyoto — Kifune Shrine",
+      "provider": "Kyoto City Tourism Association",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:37:57.417Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eJAqPCdS1cY"
+    },
+    {
+      "id": "kyoto-kiyomizuzaka-live",
+      "type": "restore",
+      "title": "Kyoto — Kiyomizu-zaka",
+      "provider": "Kyoto City Tourism Association",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:38:02.150Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cUnYPpK7ENk"
+    },
+    {
+      "id": "levi-village-live",
+      "type": "restore",
+      "title": "Levi — Village View",
+      "provider": "Levi Ski Resort",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:37:35.587Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://www.levi.fi/en/ski/cameras/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/X7tdyNFpp1g"
+    },
+    {
+      "id": "nyc-brooklyn-skyline-live",
+      "type": "restore",
+      "title": "New York — Manhattan Skyline from Brooklyn",
+      "provider": "Brooklyn Waterfront Cams",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:38:12.900Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://brooklynwaterfront.cam/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/obqnslJKrxc"
+    },
+    {
+      "id": "takayama-miyagawa-stream",
+      "type": "restore",
+      "title": "Takayama — Miyagawa & Kaji Bridge",
+      "provider": "Hida-Takayama Live Camera",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:38:16.666Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://takayama-live.com/streaming",
+      "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UC5MNHWRJRJ1buoVIg2sHmCw"
+    },
+    {
+      "id": "verbier",
+      "type": "restore",
+      "title": "Verbier",
+      "provider": "Verbier – Val de Bagnes Tourism",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:37:53.600Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://www.verbier.ch/en/practice/live/webcams/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9ljoXhTxjag"
+    },
+    {
+      "id": "volcan-tajogaite",
+      "type": "restore",
+      "title": "Volcán Tajogaite",
+      "provider": "Webcam La Palma",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:38:25.850Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://webcam-lapalma.de/webcam-vulkan-la-palma/",
+      "embedUrl": "https://webcam-lapalma.de/embed/vulkan/"
+    },
+    {
+      "id": "yllas-south-gondola-live",
+      "type": "restore",
+      "title": "Ylläs — South Gondola",
+      "provider": "Ylläs Ski Resort",
+      "outcome": "HUMAN_PLAYBACK_CONFIRMED",
+      "observedAt": "2026-12-05T02:37:42.218Z",
+      "evidenceKind": "HUMAN_REVIEW",
+      "networkStatus": "UNKNOWN_NOT_RECORDED",
+      "sourceUrl": "https://ski.yllas.fi/en/about-us/webcams/",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PeLTbbI2i6U"
+    }
+  ]
+}

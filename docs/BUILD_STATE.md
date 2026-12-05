@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Watch Earth playback renewed
+
+Applied all nine matching owner playback confirmations from review batch 4084494f993d062a with fresh provider reachability checks. Catalog playback markers and human observations use the original reported times. This renewal clears the curation gate for the pending Dunedin and Rosenheim affiliate placements.
+
 ## 2026-12-05 Bangkok — Trip.com stays for Dunedin and Rosenheim
 
 Rechecked provider stills against image timestamps and added two verified owner-generated Trip.com links. Trip.com inventory grew to 41 offers across 18 destinations. Five other verified hotel URLs are recorded in the build state pending source checks. Booking and commission attribution were not measured.
