@@ -25,7 +25,7 @@ try{
  writeFileSync(join(fixture,'sitemap.xml'),'<urlset><url><loc>https://earthrightnow.app/places/fixture/</loc></url></urlset>');
  writeFileSync(join(fixture,'updates.xml'),'<feed xmlns="http://www.w3.org/2005/Atom"><link rel="self" href="https://earthrightnow.app/updates.xml"/></feed>');
  const audit=body=>{
-  writeFileSync(join(fixture,'places','fixture','index.html'),'<html><head><title>Fixture Live Now | Earth Right Now</title><meta name="robots" content="index,follow"><link rel="canonical" href="https://earthrightnow.app/places/fixture/"><script type="application/ld+json">{"@type":"Place","provider":"Official Fixture Operator"}</script></head><body>'+body+'</body></html>');
+  writeFileSync(join(fixture,'places','fixture','index.html'),'<html><head><title>Fixture Live Webcam | Earth Right Now</title><meta name="robots" content="index,follow"><link rel="canonical" href="https://earthrightnow.app/places/fixture/"><script type="application/ld+json">{"@type":"Place","provider":"Official Fixture Operator"}</script></head><body>'+body+'</body></html>');
   const r=spawnSync(process.execPath,['scripts/seo-indexing-audit.mjs',fixture],{encoding:'utf8'});
   assert.ok(r.stdout,r.stderr);return JSON.parse(r.stdout);
  };
