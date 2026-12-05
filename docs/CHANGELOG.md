@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Daidogarden Hotel Kyoto on Fushimi Inari
+
+Verified the corrected owner-generated Trip.com URL for property 125831036 and added it to the Fushimi Inari page. Trip.com inventory is now 49 stays across 26 destinations.
+
 ## 2026-12-05 Bangkok — Seven Trip.com stays across four countries
 
 Verified seven owner-generated hotel links for Levi, Ylläs, Verbier, Takayama, Kifune, Kiyomizu-zaka and Tajogaite. Trip.com inventory increased to 48 placements across 25 destinations. The Fushimi Inari candidate was held because its supplied Trip.com listing 125831034 did not resolve to a named property. The Daidogarden listing has ID 125831036 and still needs a generated affiliate link.

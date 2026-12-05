@@ -6750,5 +6750,26 @@
     "placementReviewedAt": "2026-12-05T03:20:33Z",
     "manualOpenVerified": false,
     "evidence": "Exact owner-generated tracked link resolved to the named Trip.com hotel listing. Date availability and attribution are untested."
+  },
+  {
+    "id": "trip-com-hotel-125831036",
+    "placeId": "kyoto-fushimi-inari",
+    "title": "Daidogarden Hotel Kyoto",
+    "destinationScope": "In Kyoto’s Fushimi area. Check room availability and booking conditions for your dates.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://www.trip.com/hotels/kyoto-hotel-detail-125831036/daidogardenhotelkyoto/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21831658",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-05T03:50:48Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-05T03:50:48Z",
+    "manualOpenVerified": false,
+    "evidence": "Exact owner-generated tracked link resolved to the named Trip.com hotel listing. Date availability and attribution are untested."
   }
 ]
