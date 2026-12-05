@@ -1,3 +1,7 @@
+## 2026-12-05 Bangkok — Swiss mountain camera and hotel coverage
+
+Visually verified fresh provider images for six Adelboden and Aletsch Arena destinations and added one reviewed hotel placement per page. Village and valley stays identify the onward journey to mountain viewpoints.
+
 ## 2026-12-05 Bangkok — Regional stays, transfers and tours
 
 34 additional affiliate placements across 26 destinations. The build shows 15 new placements across 9 pages. Reviewed current provider images for Kiroro and New Chitose Airport. Original tracking URLs and verification dates are preserved.

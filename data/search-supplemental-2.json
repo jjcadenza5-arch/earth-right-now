@@ -8561,8 +8561,8 @@
     "sourceUrl": "https://engstligenalp.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-02T05:01:14Z",
-    "lastSuccessfulCheck": "2026-12-02T05:01:14Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 84,
     "freshness": 84,
     "moment": 75,
@@ -8572,7 +8572,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Adelboden-Lenk officially links this named panorama. ERN links to the Roundshot player only.",
-    "freshnessEvidence": "The official tourism page names Engstligenalp and links the exact player. Its dated 05:40 CET JPEG from 2 December 2026 visibly showed snow. At 05:01 UTC the same snapshot was still served, with HTTP Last-Modified 04:41:18 UTC. Refresh cadence unmeasured."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:42:00 GMT. External provider page only."
   },
   {
     "id": "swiss-tschentenalp-current",
@@ -8594,8 +8594,8 @@
     "sourceUrl": "https://tschentenalp.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-02T05:01:14Z",
-    "lastSuccessfulCheck": "2026-12-02T05:01:14Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 84,
     "freshness": 84,
     "moment": 75,
@@ -8605,7 +8605,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Adelboden-Lenk officially links this named panorama. ERN links to the Roundshot player only.",
-    "freshnessEvidence": "The official tourism page names Tschentenalp and links the exact player. Its dated 05:40 CET JPEG from 2 December 2026 visibly showed snow. At 05:01 UTC the same snapshot was still served, with HTTP Last-Modified 04:43:49 UTC. Refresh cadence unmeasured."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:41:16 GMT. External provider page only."
   },
   {
     "id": "swiss-sillerenbuehl-current",
@@ -8693,8 +8693,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
-    "checkedAt": "2026-12-02T05:46:44Z",
-    "lastSuccessfulCheck": "2026-12-02T05:46:44Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8704,7 +8704,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
-    "freshnessEvidence": "2 December 2026 review: The resort page links cam10.jpg. It showed snow around the village buildings and showed an overlaid time of 06:36:39 CET. HTTP Last-Modified was 05:39:05 UTC. Refresh cadence not measured."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:49:06 GMT. External provider page only."
   },
   {
     "id": "swiss-bettmerhorn-current",
@@ -8726,8 +8726,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
-    "checkedAt": "2026-12-02T05:46:44Z",
-    "lastSuccessfulCheck": "2026-12-02T05:46:44Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8737,7 +8737,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
-    "freshnessEvidence": "2 December 2026 review: The resort page links the Bettmerhorn Roundshot player and its matching 06:40 CET panorama. The JPEG showed visibly snow-covered terrain. HTTP Last-Modified was 05:40:40 UTC. Refresh cadence not measured."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:41:23 GMT. External provider page only."
   },
   {
     "id": "swiss-riederalp-riederfurka-current",
@@ -8759,8 +8759,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
-    "checkedAt": "2026-12-02T06:13:29Z",
-    "lastSuccessfulCheck": "2026-12-02T06:13:29Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 83,
     "freshness": 88,
     "moment": 76,
@@ -8770,7 +8770,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
-    "freshnessEvidence": "The official Riederfurka page links cam18.jpg. The downloaded JPEG showed snow on 2 December at 06:13 UTC, with an overlaid 07:01:15 CET time and HTTP Last-Modified 06:09:06 UTC."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:49:09 GMT. External provider page only."
   },
   {
     "id": "swiss-moosfluh-aletsch-current",
@@ -8792,8 +8792,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
-    "checkedAt": "2026-12-02T11:52:08Z",
-    "lastSuccessfulCheck": "2026-12-02T11:52:08Z",
+    "checkedAt": "2026-12-05T13:51:49Z",
+    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -8803,6 +8803,6 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
-    "freshnessEvidence": "On 2 December 2026 at 11:52 UTC, the provider-linked cam13.jpg visibly showed snowy mountain terrain and returned HTTP Last-Modified 11:49:06 UTC. Refresh cadence unmeasured."
+    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:49:07 GMT. External provider page only."
   }
 ]
