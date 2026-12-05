@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Restore planning on five Japan camera pages
+
+Verified new JMA frames for Hakkoda, Tsurumi and Garan, Noboribetsu, Mount Tokachi and Ito. Kept the existing Nikko verification because cloud obscured its view.
+
 ## 2026-12-05 Bangkok — Regional planning in Austria, Germany and New Zealand
 
 Checked nine fresh provider images and added three manually matched placements for Kampenwand, Napier and Hastings. Hastings and Tegernsee were checked but their images were older and their source dates were preserved.

@@ -5784,8 +5784,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "attribution": "Japan Meteorological Agency (JMA) — Hakkoda Mountains — Okawara View",
-    "checkedAt": "2026-11-14T04:11:38.544380+00:00",
-    "lastSuccessfulCheck": "2026-11-14T04:11:38.544380+00:00",
+    "checkedAt": "2026-12-05T23:08:49Z",
+    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
     "quality": 75,
     "freshness": 90,
     "moment": 70,
@@ -5796,7 +5796,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Official first-party page and exact default latest-image target retrieved via HTTP; actual320x240 JPEG decoded and visually inspected. Review 2026-11-14T04:11:38.544380+00:00; image overlay2026/11/14 12:07:58. Scene: Wide mountain skyline with small snow traces, foreground bare woodland and clear sky with thin cloud. Image URL https://www.data.jma.go.jp/vois/data/obs/camera/203_82004E84/20261114120801.jpg; 10563bytes; HTTP Last-Modified Sat, 14 Nov 2026 03:08:29 GMT. Asia/Tokyo catalog timezone not printed beside clock and not independently measured. Frame approximately64minutes behind retrieval; update cadence unmeasured. Refreshed still only, not continuous live video or selected archive. No volcanic state, alert level, weather forecast, snow safety, access or route status inferred. No media copied into site/repository; existing source records and proofdates unchanged."
+    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:21 GMT. Cloud limits visibility at some viewpoints. External provider page only."
   },
   {
     "id": "japan-mount-kurikoma-jma-current",
@@ -6148,8 +6148,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=51301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=51301",
     "attribution": "Japan Meteorological Agency (JMA) — Tsurumi–Garan — Tsukahara View",
-    "checkedAt": "2026-11-14T07:21:12.455956+00:00",
-    "lastSuccessfulCheck": "2026-11-14T07:21:12.455956+00:00",
+    "checkedAt": "2026-12-05T23:08:49Z",
+    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
     "quality": 70,
     "freshness": 90,
     "moment": 70,
@@ -6160,7 +6160,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Official first-party page and exact default latest-image target retrieved via HTTP; actual640x360 JPEG decoded and visually inspected. Review 2026-11-14T07:21:12.455956+00:00; overlay2026/11/14 15:17:59. Scene: Visible mountain ridges and pale exposed ground between dark slopes under a grey sky; subdued contrast. Exact image URL https://www.data.jma.go.jp/vois/data/obs/camera/513_8200D28C/20261114151801.jpg; 14864bytes; HTTP Last-Modified Sat, 14 Nov 2026 06:18:50 GMT. Asia/Tokyo catalog timezone not printed beside clock and not independently measured. Frame approximately63–68minutes behind retrieval; cadence unmeasured. Refreshed still only, not continuous live video or selected archive. No volcanic state, alert level, air quality, weather forecast, snow safety, visitor access or route status inferred. No media copied into repository/site; existing source proofdates unchanged."
+    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:00:40 GMT. Cloud limits visibility at some viewpoints. External provider page only."
   },
   {
     "id": "japan-niijima-jma-current",
@@ -6627,8 +6627,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "attribution": "Japan Meteorological Agency (JMA) — Noboribetsu — Jigokudani Valley",
-    "checkedAt": "2026-11-19T04:36:14.654787+00:00",
-    "lastSuccessfulCheck": "2026-11-19T04:36:14.654787+00:00",
+    "checkedAt": "2026-12-05T23:08:49Z",
+    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
     "quality": 78,
     "freshness": 90,
     "moment": 70,
@@ -6639,7 +6639,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "19Nov2026 exact official page and published default JPEG retrieved, decoded and individually visually inspected. Review 2026-11-19T04:36:14.654787+00:00; overlay 2026/11/19 12:32:00. Scene: A clearly visible pale, deeply cut valley with branching gullies, wooded rim and a foreground walkway under blue sky. Exact published image https://www.data.jma.go.jp/vois/data/obs/camera/111_82002CEC/20261119123200.jpg; 43307 bytes, 640x480; HTTP Last-Modified Thu, 19 Nov 2026 03:32:29 GMT. Catalog timezone Asia/Tokyo is not printed alongside clock and clock accuracy unmeasured. Image approximately an hour behind retrieval; update cadence unmeasured. Refreshed still, not continuous video. No eruption state, alert level, air quality, snow safety, trail opening or access inferred. Attributed page link only; no media copied."
+    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:28 GMT. Cloud limits visibility at some viewpoints. External provider page only."
   },
   {
     "id": "japan-hokkaido-komagatake-jma-current",
@@ -6749,8 +6749,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=10801",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=10801",
     "attribution": "Japan Meteorological Agency (JMA) — Tokachidake — Shirogane Mountain View",
-    "checkedAt": "2026-11-20T02:36:35.678500+00:00",
-    "lastSuccessfulCheck": "2026-11-20T02:36:35.678500+00:00",
+    "checkedAt": "2026-12-05T23:08:49Z",
+    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
     "quality": 74,
     "freshness": 90,
     "moment": 70,
@@ -6761,7 +6761,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "20Nov2026 exact official page and published default JPEG retrieved, decoded and individually visually inspected. Review 2026-11-20T02:36:35.678500+00:00; overlay 2026/11/20 10:31:43. Scene: Snow-traced mountain ridges are distinguishable in sunlight beneath thick bright cloud; upper summit detail is partly obscured. Exact published image https://www.data.jma.go.jp/vois/data/obs/camera/108_820029CC/20261120103201.jpg; 23066 bytes, 640x360; HTTP Last-Modified Fri, 20 Nov 2026 01:32:18 GMT. Catalog timezone Asia/Tokyo is not printed alongside clock and clock accuracy unmeasured. Image approximately an hour behind retrieval; update cadence unmeasured. Refreshed still, not continuous video. No eruption state, alert level, air quality, snow safety or access inferred. Attributed page link only; no media copied."
+    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:00:24 GMT. Cloud limits visibility at some viewpoints. External provider page only."
   },
   {
     "id": "japan-hachijojima-jma-current",
@@ -7236,8 +7236,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=31601",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=31601",
     "attribution": "Japan Meteorological Agency (JMA) — Itō — Harbour and Coast from Ohara",
-    "checkedAt": "2026-11-25T03:02:09.689866+00:00",
-    "lastSuccessfulCheck": "2026-11-25T03:02:09.689866+00:00",
+    "checkedAt": "2026-12-05T23:08:49Z",
+    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
     "quality": 77,
     "freshness": 90,
     "moment": 70,
@@ -7248,7 +7248,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "25Nov2026 exact official page and its published default JPEG retrieved, decoded and individually visually inspected at 2026-11-25T03:02:09.689866+00:00. Printed 2026/11/25 10:57:55. Scene: A clearly visible harbour basin, breakwater, waterfront and wooded hillside frame open blue-grey sea beneath scattered cloud; nearby equipment occupies the right edge. Exact default image https://www.data.jma.go.jp/vois/data/obs/camera/316_820082DC/20261125105800.jpg; 25513 bytes, 640x360; HTTP Last-Modified Wed, 25 Nov 2026 01:58:17 GMT. Catalog timezone Asia/Tokyo is inferred, not printed alongside clock; camera-clock accuracy and cadence unmeasured. Default frame approximately an hour behind retrieval; file_array includes newer frames but this evidence describes the actual default image only. Refreshed still, not continuous video. JMA specific-page linking policy reviewed; no camera imagery copied, hotlinked or embedded. No eruption, alert level, air quality, safe access or ferry-operation inference."
+    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:22 GMT. Cloud limits visibility at some viewpoints. External provider page only."
   },
   {
     "id": "japan-miyakejima-jma-current",
