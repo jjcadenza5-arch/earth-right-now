@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Tours, airport transfer and coastal stay
+
+Added 27 affiliate placements across 25 camera destinations. The release build shows 26 placements across 24 pages. The Portside Hotel booking link is shared with the Wainui Beach page.
+
 ## 2026-12-06 Bangkok — Local stays for Franz Josef, Hastings and Ramsau
 
 Added three Trip.com hotel links supplied by the owner and verified that each opens its named property.
