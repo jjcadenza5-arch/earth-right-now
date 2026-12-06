@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Activity and attraction affiliate expansion
+
+Added 24 placements across 22 camera destinations using 20 newly verified Viator listings.
+
 ## 2026-12-06 Bangkok — Local stays for Greymouth, Hakkoda and Itō
 
 Added three Trip.com links supplied by the owner and verified that each opens its named property.
