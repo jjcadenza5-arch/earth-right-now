@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional affiliate coverage
+
+Added 11 placements across 9 camera destinations. The build shows 6 new placements and restores 7 saved links after four fresh source checks.
+
 ## 2026-12-06 Bangkok — Graz, Zugspitze and Tegelberg hotels
 
 Added three Trip.com hotel links supplied by the owner. Each tracked URL returned the intended hotel listing. Each camera destination now has a local stay option alongside its activity link.

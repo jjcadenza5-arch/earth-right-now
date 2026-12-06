@@ -1381,8 +1381,8 @@
     "permission": "LINK_ONLY",
     "health": "HEALTHY",
     "playback": "EXTERNAL",
-    "checkedAt": "2026-11-28T02:33:09.082Z",
-    "lastSuccessfulCheck": "2026-11-28T02:33:09.082Z",
+    "checkedAt": "2026-12-06T00:07:20Z",
+    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -1416,7 +1416,7 @@
     "story": "Look across Lake Tekapo and the surrounding ranges from the Mt John camera. This is a refreshed still image, not continuous video. Check local access, weather and operator arrangements before planning a lake or mountain visit. Multiple camera directions from this network count as one Lake Tekapo panorama destination.",
     "rightsBasis": "First-party camera page and parent webcam page reviewed; copyright Tekapo Tourism Ltd, all rights reserved. Parent identifies camera technology and Air Safaris sponsorship; about-us page identifies the independent publisher. Attributed LINK_ONLY handoff with original ERN description only, no media, logo, provider prose, iframe or thumbnail reuse. No link restriction observed; no embedding/reuse permission inferred.",
     "rightsSourceUrl": "https://tekapotourism.nz/about_us.html",
-    "freshnessEvidence": "Reviewed the decoded 1920×1080 North image on 28 Nov 2026. Printed local clock 15:29:31, NZDT inferred. HTTP Last-Modified 02:29:32 UTC. Clear lake, shoreline, winding road and distant snowy peaks under scattered clouds. Clock accuracy and cadence unmeasured. This check covers the refreshed North still."
+    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:06:35 GMT. External provider only."
   },
   {
     "country": "New Zealand",
@@ -4207,8 +4207,8 @@
     "externalWindowRequired": true,
     "freshness": 90,
     "moment": 78,
-    "checkedAt": "2026-11-04T11:04:32Z",
-    "lastSuccessfulCheck": "2026-11-04T11:04:32Z",
+    "checkedAt": "2026-12-06T00:07:20Z",
+    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
@@ -4227,7 +4227,7 @@
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
     "story": "Look across Bern’s old-town roofs toward the cathedral tower, with the Aare on the right, in an external refreshed still. The reviewed view includes streets, autumn trees and a Swiss flag in the foreground; cloud limits the distant hills. Use it for a first look before a town walk, then check the provider timestamp and individual attraction opening times. The camera does not establish cathedral or tower admission, and archive or timelapse controls show earlier images.",
-    "freshnessEvidence": "4Nov2026 actual browser decoded816x459 dated image /2026/11/04/1150_la.jpg fully inspected. Burned-in Webcam Casino Bern,04.11.26 11:50 Bern(CH). Old-town roofs/cathedral tower, river, street traffic, autumn trees and foreground flag visible. Europe/Zurich CET inferred10:50Z, clock accuracy unverified; roughly 15 minutes old at review. Enlarger advertises4272x2848, not independently decoded at that size. Still only, not moving-video evidence."
+    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:00:32 GMT. External provider only."
   },
   {
     "country": "Switzerland",
@@ -4279,8 +4279,8 @@
     "moment": 78,
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
-    "checkedAt": "2026-11-04T11:56:33Z",
-    "lastSuccessfulCheck": "2026-11-04T11:56:33Z",
+    "checkedAt": "2026-12-06T00:07:20Z",
+    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
     "rightsBasis": "Publisher imprint explicitly permits ordinary links to its website and subpages; direct image linking or embedding requires written consent, with camera-specific exceptions not relied upon. ERN uses only attributed external camera-page links and original prose. No image, logo, thumbnail, hotlink, iframe, archive or timelapse reused; no image/video licence inferred.",
     "id": "switzerland-glacier3000-current",
@@ -4297,7 +4297,7 @@
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "story": "Glacier 3000 reports maintenance closure through 6 November 2026 and reopening planned for 7 November; check the resort’s current status before travelling. The external refreshed still shows snow-covered slopes and rocky ridges, with clouds obscuring some distant peaks. It does not show the Peak Walk bridge or establish lift, trail or ski access. Check the image date and separate resort notices; archive and timelapse images are not continuous live video.",
-    "freshnessEvidence": "4Nov2026 actual browser decoded816x459 image /2026/11/04/1250_la.jpg fully inspected. Burned-in Webcam Glacier3000/04.11.26 12:50/Reusch(CH). Snow-covered slopes, rocky ridge and distant cloud visible, some peaks obscured. Europe/Zurich CET inferred11:50Z, clock accuracy unverified, within minutes of review. Observed resolution816x459 only; no moving-video proof. Separate resort first-party closure notice reviewed4Nov:19Oct-6Nov maintenance,7Nov planned reopening, not an operation guarantee."
+    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:00:23 GMT. External provider only."
   },
   {
     "country": "Switzerland",
@@ -4358,8 +4358,8 @@
     "freshness": 90,
     "moment": 78,
     "quality": 85,
-    "checkedAt": "2026-11-04T12:41:19Z",
-    "lastSuccessfulCheck": "2026-11-04T12:41:19Z",
+    "checkedAt": "2026-12-06T00:07:20Z",
+    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
     "provider": "MeteoGarda.it / Osservatorio Bianchi",
     "attribution": "MeteoGarda.it",
     "sourceUrl": "https://www.meteogarda.it/webcam.php",
@@ -4367,7 +4367,7 @@
     "rightsSourceUrl": "https://www.meteogarda.it/info.php",
     "rightsBasis": "First-party MeteoGarda camera index states cameras are directly managed by the publisher; operator information and all-rights-reserved footer reviewed. Ordinary attributed external camera-index handoff only, selecting the Sirmione image. No camera imagery/logo/thumbnail/prose reuse, hotlink, iframe, archive or video reuse, and no media licence inferred.",
     "story": "See Lake Garda, a crenellated tower, foreground rooftops and distant hills from Sirmione in a refreshed still. Open MeteoGarda’s Sirmione image and check its capture clock; other cameras on the same index may be old. Cloud can limit the opposite shore. This view gives context for a town walk or lake trip, but does not show castle interiors, establish entry or confirm boat operation. Check departures, access and operator notices separately.",
-    "freshnessEvidence": "4Nov2026 actual browser decoded1280x960 operator-linked https://www.meteogarda.it/sirmione/sirmione.jpg fully inspected. Burned-in2026-11-04 CET13:40:01; lake water, crenellated tower, foreground roofs/terrace and distant hills visible under cloud. Explicit CET corresponds12:40:01Z, clock accuracy unverified; reviewed within minutes. Ten-minute cadence is publisher-described on Sirmione station page, not measured; weather-panel data there is separately dated and not used as current evidence. External refreshed still only, no moving-video proof or coordinates invented."
+    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:03:27 GMT. External provider only."
   },
   {
     "country": "Italy",
