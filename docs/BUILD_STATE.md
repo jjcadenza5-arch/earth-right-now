@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Local stays for Noboribetsu and Hakkoda
+
+Added two owner-generated Trip.com hotel links and verified the property listings. Each local stay appears before the wider city lodging on its destination page.
+
 ## 2026-12-06 Bangkok — Regional outings and transport links
 
 Added 20 placements across 17 camera destinations. The release build shows 11 across 9 pages. Verified Viator products and reused existing Trip.com links where the same train, rental or stay is relevant to the destination.
