@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Graz, Zugspitze and Tegelberg hotels
+
+Added three Trip.com hotel links supplied by the owner. Each tracked URL returned the intended hotel listing. Each camera destination now has a local stay option alongside its activity link.
+
 ## 2026-12-06 Bangkok — New Zealand, Swiss and Japan planning links
 
 Added 16 affiliate placements across 13 camera destinations. The release build shows 15 across 12 pages. Rechecked five current provider images in New Zealand and Switzerland to restore eligible planning links.
