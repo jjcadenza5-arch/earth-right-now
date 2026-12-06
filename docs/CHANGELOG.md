@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Local stays for Franz Josef, Hastings and Ramsau
+
+Added three Trip.com hotel links supplied by the owner and verified that each opens its named property.
+
 ## 2026-12-06 Bangkok — Activity and attraction affiliate expansion
 
 Added 24 placements across 22 camera destinations using 20 newly verified Viator listings.
