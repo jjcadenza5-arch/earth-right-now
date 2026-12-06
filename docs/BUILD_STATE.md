@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Local stays for Greymouth, Hakkoda and Itō
+
+Added three Trip.com links supplied by the owner and verified that each opens its named property.
+
 ## 2026-12-06 Bangkok — Expanded activities across camera pages
 
 Added 22 placements across 21 destinations using 16 newly verified Viator listings.
