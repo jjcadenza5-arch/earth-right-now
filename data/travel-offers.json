@@ -13132,5 +13132,26 @@
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
     "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Christmas Horse-Drawn Sleigh/Carriage Ride from Salzburg."
+  },
+  {
+    "id": "trip-com-car-rental-new-chitose-airport",
+    "placeId": "japan-shinchitose2-stv-view",
+    "title": "Car rentals at New Chitose Airport",
+    "destinationScope": "Compare rentals with pickup near New Chitose Airport. Check the pickup location, shuttle arrangements and rental terms.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "transport",
+    "url": "https://www.trip.com/carhire/to-japan-78/sapporo-641/new-chitose-airport-cts/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D21864831",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-06T05:34:04Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-06T05:34:04Z",
+    "manualOpenVerified": false,
+    "evidence": "Owner-generated tracked URL returned HTTP 200 with the intended New Chitose Airport car-rental listing and kept the supplied parameters."
   }
 ]

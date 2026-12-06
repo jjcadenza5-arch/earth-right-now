@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — New Chitose Airport car rentals
+
+Added the owner-generated Trip.com rental link to the airport camera page as a transport option. Verified the destination and retained the exact tracking URL.
+
 ## 2026-12-06 Bangkok — Regional tours, admissions and transfers
 
 Added 19 affiliate placements across 19 camera destinations. The release build shows 14 across 14 pages. Verified provider listings and their existing ERN affiliate tracking parameters.
