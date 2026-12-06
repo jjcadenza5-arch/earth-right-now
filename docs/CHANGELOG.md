@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Fifteen new Viator activity and transfer links
+
+Added fifteen individually checked tracked listings to fourteen camera destinations. Offer descriptions name the relevant departure point or operator details to confirm.
+
 ## 2026-12-06 Bangkok — Four local hotel options
 
 Added owner-generated Trip.com links for Lake Tekapo, Bern, Glacier 3000 and Sirmione. Each tracked URL opened the intended hotel listing.
