@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional outings and transport links
+
+Added 20 placements across 17 camera destinations. The release build shows 11 across 9 pages. Verified Viator products and reused existing Trip.com links where the same train, rental or stay is relevant to the destination.
+
 ## 2026-12-06 Bangkok — Dunedin Airport car rentals
 
 Added the owner-generated Trip.com rental link to the Dunedin camera page and verified the destination.
