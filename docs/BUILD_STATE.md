@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional tours and admission tickets
+
+Added 16 affiliate placements across 16 camera destinations. The release build shows 14 across 14 pages. Checked the selected Viator listings and their tracking parameters.
+
 ## 2026-12-06 Bangkok — Local stays for Untersberg and Mount Tokachi
 
 Added two owner-generated Trip.com hotel links. Both opened the intended property listings.
