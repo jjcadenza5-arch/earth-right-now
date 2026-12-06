@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Gisborne Airport car rentals
+
+Added the verified Trip.com car-rental link to Gisborne River and Marina and Wainui Beach. Both placements use the owner-provided tracked URL.
+
 ## 2026-12-06 Bangkok — Local stays for Noboribetsu and Hakkoda
 
 Added two owner-generated Trip.com hotel links and verified the property listings. Each local stay appears before the wider city lodging on its destination page.
