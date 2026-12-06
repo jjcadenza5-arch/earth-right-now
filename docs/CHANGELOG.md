@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional tours, activity tickets and ferry
+
+Added 18 affiliate placements across 18 camera destinations. The build shows 13 on eligible pages. Verified Viator listing titles and existing ERN tracking parameters.
+
 ## 2026-12-06 Bangkok — Direct current-image camera links
 
 The main button on destination pages with external current images now opens the verified provider source. Removed the archival terminal photo from the New Chitose runway page.
