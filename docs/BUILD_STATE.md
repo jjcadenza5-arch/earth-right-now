@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Regional tours, admissions and transfers
+
+Added 19 affiliate placements across 19 camera destinations. The release build shows 14 across 14 pages. Verified provider listings and their existing ERN affiliate tracking parameters.
+
 ## 2026-12-06 Bangkok — Trip.com rail links for New Chitose and Kyoto
 
 Added two owner-generated Trip.com rail links with the existing transport intent. Verified the route names on both provider pages.
