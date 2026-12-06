@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Expanded activities across camera pages
+
+Added 22 placements across 21 destinations using 16 newly verified Viator listings.
+
 ## 2026-12-06 Bangkok — Local hotels for Omaka, Gisborne, Napier and Beppu
 
 Added four owner-generated Trip.com links and verified that each opens its named property. The matching camera pages offer these stays alongside existing activities.
