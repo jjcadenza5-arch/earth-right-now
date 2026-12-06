@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Dunedin Airport car rentals
+
+Added the owner-generated Trip.com rental link to the Dunedin camera page and verified the destination.
+
 ## 2026-12-06 Bangkok — Regional tours, activity tickets and ferry
 
 Added 18 affiliate placements across 18 camera destinations. The build shows 13 on eligible pages. Verified Viator listing titles and existing ERN tracking parameters.
