@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Local stays for Untersberg and Mount Tokachi
+
+Added two owner-generated Trip.com hotel links. Both opened the intended property listings.
+
 ## 2026-12-06 Bangkok — Tours, airport transfer and coastal stay
 
 Added 27 affiliate placements across 25 camera destinations. The release build shows 26 placements across 24 pages. The Portside Hotel booking link is shared with the Wainui Beach page.
