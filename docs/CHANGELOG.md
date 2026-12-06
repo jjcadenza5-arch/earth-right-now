@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Four local hotel options
+
+Added owner-generated Trip.com links for Lake Tekapo, Bern, Glacier 3000 and Sirmione. Each tracked URL opened the intended hotel listing.
+
 ## 2026-12-06 Bangkok — Regional affiliate coverage
 
 Added 11 placements across 9 camera destinations. The build shows 6 new placements and restores 7 saved links after four fresh source checks.
