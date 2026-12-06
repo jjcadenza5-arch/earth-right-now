@@ -1,3 +1,7 @@
+## 2026-12-06 Bangkok — Direct current-image camera links
+
+The main button on destination pages with external current images now opens the verified provider source. Removed the archival terminal photo from the New Chitose runway page.
+
 ## 2026-12-06 Bangkok — New Chitose Airport car rentals
 
 Added the owner-generated Trip.com rental link to the airport camera page as a transport option. Verified the destination and retained the exact tracking URL.

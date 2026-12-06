@@ -96,7 +96,7 @@ try{
   const imageHtml=readFileSync(join(fixture,'places',externalImage.placeId,'index.html'),'utf8');
   assert.ok(imageHtml.includes('Playback: refreshed current image at source'));
   assert.ok(imageHtml.includes(' Current Image | Earth Right Now</title>'));
-  assert.match(imageHtml, /#view=fixture-current-image[^>]*>See current image/);
+  assert.match(imageHtml, /class="ern-cta" href="https:\/\/camera\.example\.test\/panorama\/" rel="noopener noreferrer">See current image/);
   assert.ok(imageHtml.includes(' — current image</h1>'));
   assert.ok(!imageHtml.slice(0,imageHtml.indexOf('</head>')).includes(' Live Now'),'image-only title and share previews must not promise live video');
   assert.ok(imageHtml.includes('href="https://camera.example.test/panorama/" rel="noopener noreferrer">Open current image source'));

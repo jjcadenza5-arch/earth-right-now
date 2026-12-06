@@ -226,13 +226,19 @@ for(const [id,items] of map){
   const countryHtml=countryHubEligible(preferred.country)?'<p class="ern-note">Country guide: <a href="'+base+'countries/'+countrySlug(preferred.country)+'/">See current ERN places in '+esc(preferred.country)+'</a></p>':"";
   const breadcrumb='<nav class="ern-breadcrumb" aria-label="Breadcrumb"><a href="'+base+'">Earth Right Now</a><span>›</span><a href="'+base+'places/">Places</a><span>›</span><span aria-current="page">'+esc(title)+'</span></nav>';
 
-  const photo=destinationPhotos.get(id);
+  const photo=id==="japan-shinchitose2-stv-view"?null:destinationPhotos.get(id);
   const coverPath="assets/card-photos/"+slug(id)+".jpg";
   const coverUrl=photo?.localCover===true&&fs.existsSync(coverPath)?base+coverPath:"";
   const photoLabel=photo?.photoKind==="satellite"?"Archival satellite image":photo?.photoKind==="aerial"?"Archival aerial photo":"Archival photo";
   const leadAction=leadSource?.truth==="LIVE_IMAGE"?"See current image":leadSource?"Watch live":scheduledClosedItems.length?"Check live hours":"Explore current ERN windows";
-  const leadUrl=leadSource?base+'?q='+encodeURIComponent(title)+'#view='+encodeURIComponent(leadSource.id):scheduledClosedItems.length?"#earth-views":base+'?q='+encodeURIComponent(title);
-  const cameraLead='<div class="ern-camera-lead'+(coverUrl?' has-photo':'')+'"><div><p>'+esc(desc)+'</p><a class="ern-cta" href="'+esc(leadUrl)+'">'+leadAction+' →</a></div>'
+  const externalImageUrl=leadSource?.truth==="LIVE_IMAGE"&&leadSource.playback==="EXTERNAL"&&leadSource.sourceLinkHold!==true
+    ?safe(leadSource.sourceUrl||leadSource.officialUrl)
+    :null;
+  const leadUrl=externalImageUrl||(leadSource?base+'?q='+encodeURIComponent(title)+'#view='+encodeURIComponent(leadSource.id):scheduledClosedItems.length?"#earth-views":base+'?q='+encodeURIComponent(title));
+  const leadLinkAttributes=externalImageUrl
+    ?(leadSource.externalWindowRequired===true?' target="_blank"':'')+' rel="noopener noreferrer"'
+    :"";
+  const cameraLead='<div class="ern-camera-lead'+(coverUrl?' has-photo':'')+'"><div><p>'+esc(desc)+'</p><a class="ern-cta" href="'+esc(leadUrl)+'"'+leadLinkAttributes+'>'+leadAction+' →</a></div>'
     +(coverUrl?'<figure><img src="'+esc(coverUrl)+'" alt="'+esc(photo.alt||title)+'" width="'+esc(photo.imageWidth)+'" height="'+esc(photo.imageHeight)+'" fetchpriority="high"><figcaption class="ern-note">'+photoLabel+' · '+(photo.dateTaken?esc(photo.dateTaken)+' · ':'')+'<a href="'+esc(photo.filePage)+'">'+esc(photo.creator)+' / '+esc(photo.source)+'</a> · <a href="'+esc(photo.licenseUrl)+'">'+esc(photo.license)+'</a></figcaption></figure>':"")
     +'</div>';
   const factsHtml='<p>'+esc(facts)+'</p>'+categoryHtml+countryHtml+coordinateNote;
