@@ -1,3 +1,7 @@
+## 2026-12-12 Bangkok — Camera checks and Viator placements
+
+Added 14 verified Viator placements using 12 product URLs. Rechecked 14 provider-hosted camera stills. The release renders 11 new placements across 10 destination pages and 148 total offers across 16 current-view pages, including the existing Gisborne River and Marina Trip.com car-rental link. Three new placements await fresher or clearer camera evidence.
+
 ## 2026-12-06 Bangkok — Gisborne Airport car rentals
 
 Added the verified Trip.com car-rental link to Gisborne River and Marina and Wainui Beach. Both placements use the owner-provided tracked URL.

@@ -3332,15 +3332,15 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "story": "Look northeast across Okahu Bay toward the harbour and distant coastal hills in a refreshed still. A rooftop occupies the foreground; this is a broad outlook, not a beach close-up or boating-safety assessment.",
     "aliases": [
       "Auckland  Okahu Bay & Harbour webcam"
     ],
     "rightsSourceUrl": "https://www.okahu.com/OkahuCams.html",
     "rightsBasis": "Public provider-hosted camera page links exact image; first-party Okahu regional camera listing identifies the location. Attributed ordinary external page link and original wording only. No incoming-link restriction found on reviewed pages; no image, thumbnail, iframe, logo or provider prose reused. No media ownership, reuse licence, camera-site public access or aviation endorsement inferred.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:52:01 GMT. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:47:01Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "nz-jacks-bay-ridge-current",
@@ -4207,8 +4207,8 @@
     "externalWindowRequired": true,
     "freshness": 90,
     "moment": 78,
-    "checkedAt": "2026-12-06T00:07:20Z",
-    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
@@ -4227,7 +4227,7 @@
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
     "story": "Look across Bern’s old-town roofs toward the cathedral tower, with the Aare on the right, in an external refreshed still. The reviewed view includes streets, autumn trees and a Swiss flag in the foreground; cloud limits the distant hills. Use it for a first look before a town walk, then check the provider timestamp and individual attraction opening times. The camera does not establish cathedral or tower admission, and archive or timelapse controls show earlier images.",
-    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:00:32 GMT. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:40:22Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "country": "Switzerland",
@@ -4279,8 +4279,8 @@
     "moment": 78,
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
-    "checkedAt": "2026-12-06T00:07:20Z",
-    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
     "rightsBasis": "Publisher imprint explicitly permits ordinary links to its website and subpages; direct image linking or embedding requires written consent, with camera-specific exceptions not relied upon. ERN uses only attributed external camera-page links and original prose. No image, logo, thumbnail, hotlink, iframe, archive or timelapse reused; no image/video licence inferred.",
     "id": "switzerland-glacier3000-current",
@@ -4297,7 +4297,7 @@
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "story": "Glacier 3000 reports maintenance closure through 6 November 2026 and reopening planned for 7 November; check the resort’s current status before travelling. The external refreshed still shows snow-covered slopes and rocky ridges, with clouds obscuring some distant peaks. It does not show the Peak Walk bridge or establish lift, trail or ski access. Check the image date and separate resort notices; archive and timelapse images are not continuous live video.",
-    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:00:23 GMT. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:40:14Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "country": "Switzerland",
@@ -4358,8 +4358,8 @@
     "freshness": 90,
     "moment": 78,
     "quality": 85,
-    "checkedAt": "2026-12-06T00:07:20Z",
-    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "provider": "MeteoGarda.it / Osservatorio Bianchi",
     "attribution": "MeteoGarda.it",
     "sourceUrl": "https://www.meteogarda.it/webcam.php",
@@ -4367,7 +4367,7 @@
     "rightsSourceUrl": "https://www.meteogarda.it/info.php",
     "rightsBasis": "First-party MeteoGarda camera index states cameras are directly managed by the publisher; operator information and all-rights-reserved footer reviewed. Ordinary attributed external camera-index handoff only, selecting the Sirmione image. No camera imagery/logo/thumbnail/prose reuse, hotlink, iframe, archive or video reuse, and no media licence inferred.",
     "story": "See Lake Garda, a crenellated tower, foreground rooftops and distant hills from Sirmione in a refreshed still. Open MeteoGarda’s Sirmione image and check its capture clock; other cameras on the same index may be old. Cloud can limit the opposite shore. This view gives context for a town walk or lake trip, but does not show castle interiors, establish entry or confirm boat operation. Check departures, access and operator notices separately.",
-    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:03:27 GMT. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:48:20Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "country": "Italy",
@@ -6952,8 +6952,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.ew.net.nz/webcams/gisborne_city_se/",
     "officialUrl": "https://www.ew.net.nz/webcams/gisborne_city_se/",
-    "checkedAt": "2026-12-05T23:28:08Z",
-    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "quality": 90,
     "freshness": 90,
     "moment": 80,
@@ -6964,7 +6964,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.ew.net.nz/terms.html",
     "rightsBasis": "First-party Evolution Wireless camera page identifies and publishes this view. Terms reviewed: customer telecom agreement, no camera reuse licence inferred. ERN uses only an ordinary attributed external link to the exact public camera page and original descriptive text. No photograph, logo, thumbnail, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:27:07 GMT. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:49:16Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "nz-tolaga-bay-uawa-evolution-current",
@@ -7571,8 +7571,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/omaka1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7583,7 +7583,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:05:02 GMT. Night view with limited visibility. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:02Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "germany-wendelstein-current",
@@ -7802,8 +7802,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/portotago-taiaroa3.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7814,7 +7814,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:35:05 GMT. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:30:06Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "nz-geraldine-downs-aopa-current",
@@ -7967,8 +7967,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/dh1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-05T02:17:43Z",
-    "lastSuccessfulCheck": "2026-12-05T02:17:43Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7979,7 +7979,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Provider JPEG 1920×1080 decoded and visually reviewed. City and harbour view shows 5 Dec 2026 14:12:26 on frame (device clock unverified). HTTP Last-Modified 02:15:05 UTC."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:04Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "nz-haast-aopa-current",
@@ -8066,8 +8066,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/ianaxford.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-12T09:49:19Z",
+    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8078,7 +8078,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:02 GMT. Night view with limited visibility. External provider only."
+    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:02Z on 12 Dec. Provider-hosted refreshed still."
   },
   {
     "id": "nz-hastings-current",
