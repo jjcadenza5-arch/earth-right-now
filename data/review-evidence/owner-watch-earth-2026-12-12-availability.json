@@ -1,0 +1,132 @@
+{
+  "results": [
+    {
+      "id": "auckland-viaduct-harbour",
+      "sourceUrl": "https://www.viaduct.co.nz/",
+      "finalUrl": "https://www.viaduct.co.nz/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.528615+00:00"
+    },
+    {
+      "id": "grand-targhee-summit",
+      "sourceUrl": "https://www.grandtarghee.com/mountain/reports-hours/webcams",
+      "finalUrl": "https://www.grandtarghee.com/mountain/reports-hours/webcams",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:37.444059+00:00"
+    },
+    {
+      "id": "kyoto-fushimi-inari-live",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "finalUrl": "https://global.kyoto.travel/en/comfort/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.278316+00:00"
+    },
+    {
+      "id": "kyoto-hanamikoji-live",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "finalUrl": "https://global.kyoto.travel/en/comfort/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.278316+00:00"
+    },
+    {
+      "id": "kyoto-kifune-shrine-live",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "finalUrl": "https://global.kyoto.travel/en/comfort/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.278316+00:00"
+    },
+    {
+      "id": "kyoto-kiyomizuzaka-live",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "finalUrl": "https://global.kyoto.travel/en/comfort/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.278316+00:00"
+    },
+    {
+      "id": "kyoto-nishiki-market-live",
+      "sourceUrl": "https://global.kyoto.travel/en/comfort/",
+      "finalUrl": "https://global.kyoto.travel/en/comfort/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.278316+00:00"
+    },
+    {
+      "id": "levi-village-live",
+      "sourceUrl": "https://www.levi.fi/en/ski/cameras/",
+      "finalUrl": "https://www.levi.fi/en/ski/cameras/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.066285+00:00"
+    },
+    {
+      "id": "mpala-watering-hole",
+      "sourceUrl": "https://mpala.org/mpala-live/",
+      "finalUrl": "https://mpala.org/mpala-live/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:37.413953+00:00"
+    },
+    {
+      "id": "nyc-brooklyn-skyline-live",
+      "sourceUrl": "https://brooklynwaterfront.cam/",
+      "finalUrl": "https://brooklynwaterfront.cam/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:37.330694+00:00"
+    },
+    {
+      "id": "taitung-jinzun",
+      "sourceUrl": "https://www.eastcoast-nsa.gov.tw/en/service/live-camera/22/",
+      "finalUrl": "https://www.eastcoast-nsa.gov.tw/en/service/live-camera/22/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.742453+00:00"
+    },
+    {
+      "id": "taiwan-yehliu-live",
+      "sourceUrl": "https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04007411",
+      "finalUrl": "https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=2&SNo=04007411",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.542350+00:00"
+    },
+    {
+      "id": "takayama-miyagawa-stream",
+      "sourceUrl": "https://takayama-live.com/streaming",
+      "finalUrl": "https://takayama-live.com/streaming",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:37.382566+00:00"
+    },
+    {
+      "id": "verbier",
+      "sourceUrl": "https://www.verbier.ch/en/practice/live/webcams/",
+      "finalUrl": "https://www.verbier.ch/en/practice/live/webcams/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.453111+00:00"
+    },
+    {
+      "id": "volcan-tajogaite",
+      "sourceUrl": "https://webcam-lapalma.de/webcam-vulkan-la-palma/",
+      "finalUrl": "https://webcam-lapalma.de/webcam-vulkan-la-palma/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:37.922183+00:00"
+    },
+    {
+      "id": "yllas-south-gondola-live",
+      "sourceUrl": "https://ski.yllas.fi/en/about-us/webcams/",
+      "finalUrl": "https://ski.yllas.fi/en/about-us/webcams/",
+      "httpStatus": 200,
+      "outcome": "PAGE_REACHABLE",
+      "observedAt": "2026-12-12T10:07:38.082172+00:00"
+    }
+  ]
+}

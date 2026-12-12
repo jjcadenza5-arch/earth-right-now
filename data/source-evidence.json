@@ -140,7 +140,7 @@
       "coordinateSourceUrl": "https://www.visitflorida.com/"
     },
     "lajes-pico-harbour": {
-      "freshnessEvidence": "The current Espaço Talassa website exposes its own Lajes do Pico Webcam page; the provider remains an active licensed whale-watching operator in Lajes do Pico.",
+      "freshnessEvidence": "2026-12-12 provider page showed the IPCamLive LIVE indicator. Video was unpaused at readyState 4 and 2560 pixels wide, and playback advanced from 20.2 to 23.2 seconds between observations. ERN retains the link to the provider page.",
       "rightsBasis": "Espaço Talassa's own website currently publishes a Webcam page with a live viewing surface for Lajes do Pico. ERN uses the provider's official webcam page as a LINK_ONLY external handoff and does not infer embed/restream rights.",
       "coordinateSourceUrl": "https://couchtourist.com/cams/portugal/azores/espaco-talassa-harbour-view-lajes-do-pico/"
     },

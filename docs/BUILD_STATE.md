@@ -1,3 +1,7 @@
+## 2026-12-12 Bangkok — Featured camera playback renewal
+
+Renewed 15 live embeds from the owner’s deployed review and independent provider-page checks. Grand Targhee’s summit player failed and is held from current playback. Verified moving live video on the Pico harbour provider page, which remains an external link.
+
 ## 2026-12-12 Bangkok — Camera checks and Viator placements
 
 Added 14 verified Viator placements using 12 product URLs. Rechecked 14 provider-hosted camera stills. The release renders 11 new placements across 10 destination pages and 148 total offers across 16 current-view pages, including the existing Gisborne River and Marina Trip.com car-rental link. Three new placements await fresher or clearer camera evidence.
