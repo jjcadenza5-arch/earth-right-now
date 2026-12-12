@@ -1,3 +1,7 @@
+## 2026-12-12 Bangkok — Pico and camera destination affiliate expansion
+
+Added 23 Viator affiliate placements from 21 products across 15 current camera destinations. Lajes do Pico Harbour received its first planning links. Verified each tracked destination and used the existing provider disclosure and camera freshness check.
+
 ## 2026-12-12 Bangkok — Featured camera playback renewal
 
 Renewed 15 live embeds from the owner’s deployed review and independent provider-page checks. Grand Targhee’s summit player failed and is held from current playback. Verified moving live video on the Pico harbour provider page, which remains an external link.
