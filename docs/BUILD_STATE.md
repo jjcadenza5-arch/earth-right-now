@@ -1,3 +1,7 @@
+## 2026-12-12 Bangkok — Fonte Natura Resort stay on Pico
+
+Added Lajes do Pico Harbour’s first stay link. The owner-provided tracked Trip.com URL returned the correct property and preserved its tracking parameters.
+
 ## 2026-12-12 Bangkok — Local admission, outings and rail links
 
 Added 20 affiliate placements across 12 current camera pages from 12 verified Viator products and two already verified Trip.com rail links. Described local connections for rail listings.

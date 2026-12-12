@@ -14352,6 +14352,27 @@
     "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 12337P4. Provider title: Auckland Rangitoto Island Guided Daytime Kayaking Tour. Date availability and commission attribution are untested."
   },
   {
+    "id": "trip-com-hotel-7524975",
+    "placeId": "lajes-pico-harbour",
+    "title": "Fonte Natura Resort",
+    "destinationScope": "On the coast in Lajes do Pico. Check the route to the harbour and local transport options.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://us.trip.com/hotels/pico-hotel-detail-7524975/fonte-natura-resort/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D22104847",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-12T16:06:34Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-12T16:06:34Z",
+    "manualOpenVerified": false,
+    "evidence": "The owner-generated URL returned HTTP 200 with the Fonte Natura Resort page title and retained all supplied tracking parameters. Date availability and attribution are untested."
+  },
+  {
     "id": "viator-pico-whale-watch",
     "placeId": "lajes-pico-harbour",
     "title": "Whale and dolphin watching from Lajes do Pico",
