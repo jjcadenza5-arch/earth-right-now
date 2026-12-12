@@ -1,3 +1,7 @@
+## 2026-12-12 Bangkok — Local admission, outings and rail links
+
+Added 20 affiliate placements across 12 current camera pages from 12 verified Viator products and two already verified Trip.com rail links. Described local connections for rail listings.
+
 ## 2026-12-12 Bangkok — Expanded local and seasonal planning options
 
 Added 24 verified affiliate placements from 20 Viator products on 16 current camera destinations. Confirmed exact tracked links and described meeting points or regional departures where relevant.
