@@ -5624,6 +5624,27 @@
     "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 8283P291. Date availability, bookings and commission attribution untested."
   },
   {
+    "id": "trip-com-hotel-2547575",
+    "placeId": "ch-faulensee-lake",
+    "title": "Strandhotel Seeblick",
+    "destinationScope": "A lakeside stay in Faulensee. Check local transport and hotel arrival arrangements.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://www.trip.com/hotels/faulensee-hotel-detail-2547575/strandhotel-seeblick/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D22127247",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-13T08:56:00Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-13T08:56:00Z",
+    "manualOpenVerified": false,
+    "evidence": "The owner-generated URL returned HTTP 200 with the Strandhotel Seeblick page title and all supplied tracking parameters. Date availability and attribution are untested."
+  },
+  {
     "id": "viator-faulensee-thun-brienz-boat-day-pass",
     "placeId": "ch-faulensee-lake",
     "title": "Lake Thun and Lake Brienz boat day pass",

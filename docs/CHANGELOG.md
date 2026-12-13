@@ -1,3 +1,7 @@
+## 2026-12-13 Bangkok — Strandhotel Seeblick stay in Faulensee
+
+Added Faulensee’s first stay offer. The owner-provided Trip.com URL opened the correct property with all supplied tracking parameters intact.
+
 ## 2026-12-13 Bangkok — Regional outing links and Aletsch camera renewals
 
 Added 7 verified Viator placements across 7 current camera destinations. Fresh provider images at Bettmerhorn and Moosfluh restored 19 saved offers.
