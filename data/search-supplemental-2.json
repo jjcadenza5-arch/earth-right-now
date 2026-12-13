@@ -1381,8 +1381,8 @@
     "permission": "LINK_ONLY",
     "health": "HEALTHY",
     "playback": "EXTERNAL",
-    "checkedAt": "2026-12-06T00:07:20Z",
-    "lastSuccessfulCheck": "2026-12-06T00:07:20Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -1416,7 +1416,7 @@
     "story": "Look across Lake Tekapo and the surrounding ranges from the Mt John camera. This is a refreshed still image, not continuous video. Check local access, weather and operator arrangements before planning a lake or mountain visit. Multiple camera directions from this network count as one Lake Tekapo panorama destination.",
     "rightsBasis": "First-party camera page and parent webcam page reviewed; copyright Tekapo Tourism Ltd, all rights reserved. Parent identifies camera technology and Air Safaris sponsorship; about-us page identifies the independent publisher. Attributed LINK_ONLY handoff with original ERN description only, no media, logo, provider prose, iframe or thumbnail reuse. No link restriction observed; no embedding/reuse permission inferred.",
     "rightsSourceUrl": "https://tekapotourism.nz/about_us.html",
-    "freshnessEvidence": "Visually reviewed the current provider JPEG on 6 December 2026. HTTP Last-Modified Sun, 06 Dec 2026 00:06:35 GMT. External provider only."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Lake tekapo and the surrounding hills visible. HTTP Last-Modified 13 December 2026 00:44:13 UTC. Provider-hosted still."
   },
   {
     "country": "New Zealand",
@@ -3369,15 +3369,15 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-10-30T05:01:44Z",
-    "lastSuccessfulCheck": "2026-10-30T05:01:44Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "story": "Look from Jacks Ridge across wooded slopes toward the Bay of Islands in a refreshed still. The foreground is shaded and the view is distant; check public access and any activity departure point separately.",
     "aliases": [
       "Jacks Bay  Bay of Islands Ridge Outlook webcam"
     ],
     "rightsSourceUrl": "https://www.okahu.com/JacksCams.html",
     "rightsBasis": "Public provider-hosted camera page links exact image; first-party Okahu regional camera listing identifies the location. Attributed ordinary external page link and original wording only. No incoming-link restriction found on reviewed pages; no image, thumbnail, iframe, logo or provider prose reused. No media ownership, reuse licence, camera-site public access or aviation endorsement inferred.",
-    "freshnessEvidence": "Exact provider-linked https://www.okahu.com/weather/ridge.jpg downloaded and visually inspected. 1280x720 still visibly shows wooded slopes, bay water and distant islands/headlands; foreground shaded. Printed Jacks Ridge NNW,30Oct2026/17:53:02, zone absent; NZDT UTC+13 inferred04:53:02Z. Independent Last-Modified04:59:45Z, retrieved04:59:45.950Z HTTP200. Upload is later than printed image time; headers do not independently prove capture and clock accuracy is unverified. Current-image/landscape evidence only, no moving playback or navigation, aviation, marine safety or forecast proof; no individuals identified or personal activity assessed."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Jacks bay and surrounding ridge visible. HTTP Last-Modified 13 December 2026 00:53:48 UTC. Provider-hosted still."
   },
   {
     "country": "New Zealand",
@@ -3891,8 +3891,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-11-04T01:42:43Z",
-    "lastSuccessfulCheck": "2026-11-04T01:42:43Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3912,7 +3912,7 @@
     "sourceUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "officialUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "story": "Open the current camera images for Fox Glacier ice, the valley floor and changing cloud. The reviewed Victoria Flats still shows textured ice and nearby vegetation, with distant terrain lost in mist. The provider also has a historical glacier-change slideshow; that is archival context, not today's image. Check the capture clock and official visitor notices before choosing a walk or guided trip; the image does not establish ice access or flight operation.",
-    "freshnessEvidence": "4Nov2026 browser inspected actual decoded1920px images. Victoria Flats webcam_vf2.jpg burned-in Fox Glacier Guiding2026-11-04 14:36:25: foreground shrubs and textured glacier ice visible under mist. Terminal frames also dated4Nov around14:30 show valley floor/braided river with partial cloud/lens obstruction. Timezone not printed; Pacific/Auckland NZDT inferred implies01:36:25Z for selected frame, clock accuracy unverified. Historical2014-2019 slideshow explicitly excluded from current proof. No moving-stream claim."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Glacier ice and rock slopes in the provider’s victoria flats image visible. HTTP Last-Modified 13 December 2026 00:41:28 UTC. Provider-hosted still."
   },
   {
     "country": "New Zealand",
@@ -3926,8 +3926,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-05T23:28:08Z",
-    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3947,7 +3947,7 @@
     "sourceUrl": "https://snowgrass.nz/franz/index.html",
     "officialUrl": "https://snowgrass.nz/franz/index.html",
     "story": "Check refreshed stills of the Franz Josef Glacier valley at the camera provider. The reviewed frame shows steep valley walls and streams, while cloud hides the upper valley and glacier detail. The page header is a destination photograph, not the dated current frame. Camera uploads may pause in this remote setting; inspect the clock and official access notices before planning a visit. The camera does not confirm a route is open or that a helicopter excursion will operate.",
-    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:18:50 GMT. External provider only."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Glacier ice and valley walls visible. HTTP Last-Modified 13 December 2026 00:45:29 UTC. Provider-hosted still."
   },
   {
     "country": "Australia",
@@ -6912,8 +6912,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.ew.net.nz/webcams/wainui/",
     "officialUrl": "https://www.ew.net.nz/webcams/wainui/",
-    "checkedAt": "2026-12-05T23:28:08Z",
-    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "quality": 91,
     "freshness": 90,
     "moment": 80,
@@ -6924,7 +6924,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.ew.net.nz/terms.html",
     "rightsBasis": "First-party Evolution Wireless camera page identifies and publishes this view. Terms reviewed: customer telecom agreement, no camera reuse licence inferred. ERN uses only an ordinary attributed external link to the exact public camera page and original descriptive text. No photograph, logo, thumbnail, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:27:10 GMT. External provider only."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Wainui beach and the coastal headland visible. HTTP Last-Modified 13 December 2026 00:52:17 UTC. Provider-hosted still."
   },
   {
     "id": "nz-gisborne-river-marina-evolution-current",
@@ -7505,8 +7505,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/greymouthaeroclub.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-13T00:54:44Z",
+    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7517,7 +7517,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:03 GMT. Night view with limited visibility. External provider only."
+    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Airfield buildings and the runway approach visible. HTTP Last-Modified 13 December 2026 00:40:03 UTC. Provider-hosted still."
   },
   {
     "id": "nz-awatere-valley-aopa-current",
