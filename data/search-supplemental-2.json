@@ -8693,8 +8693,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
-    "checkedAt": "2026-12-05T13:51:49Z",
-    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
+    "checkedAt": "2026-12-13T14:01:50Z",
+    "lastSuccessfulCheck": "2026-12-13T14:01:50Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8704,7 +8704,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
-    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:49:06 GMT. External provider page only."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed snow-covered village roofs and hills. HTTP Last-Modified Sun, 13 Dec 2026 13:59:05 GMT. Provider-hosted still published at https://webcam.aletscharena.ch/live/cam10.jpg."
   },
   {
     "id": "swiss-bettmerhorn-current",
@@ -8759,8 +8759,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
-    "checkedAt": "2026-12-05T13:51:49Z",
-    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
+    "checkedAt": "2026-12-13T14:01:50Z",
+    "lastSuccessfulCheck": "2026-12-13T14:01:50Z",
     "quality": 83,
     "freshness": 88,
     "moment": 76,
@@ -8770,7 +8770,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
-    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:49:09 GMT. External provider page only."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed snow-covered mountain slopes and the lift corridor. HTTP Last-Modified Sun, 13 Dec 2026 13:59:07 GMT. Provider-hosted still published at https://webcam.aletscharena.ch/live/cam18.jpg."
   },
   {
     "id": "swiss-moosfluh-aletsch-current",

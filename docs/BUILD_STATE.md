@@ -1,3 +1,7 @@
+## 2026-12-13 Bangkok — Regional outings and Aletsch village camera renewals
+
+Added 12 verified Viator placements from 11 products across 11 current camera destinations. Renewed Bettmeralp Village and Riederfurka from provider images, restoring 20 saved offers.
+
 ## 2026-12-13 Bangkok — Strandhotel Seeblick stay in Faulensee
 
 Added Faulensee’s first stay offer. The owner-provided Trip.com URL opened the correct property with all supplied tracking parameters intact.
