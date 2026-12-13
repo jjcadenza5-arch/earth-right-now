@@ -3045,8 +3045,8 @@
     "playback": "EXTERNAL",
     "officialUrl": "https://prowebcam.ch/webcam/faulensee/",
     "attribution": "prowebcam.ch — Faulensee southeast-facing webcam",
-    "checkedAt": "2026-10-28T12:41:26Z",
-    "lastSuccessfulCheck": "2026-10-28T12:41:26Z",
+    "checkedAt": "2026-12-13T08:17:58Z",
+    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
     "quality": 77,
     "freshness": 90,
     "moment": 75,
@@ -3068,7 +3068,7 @@
     ],
     "sourceUrl": "https://prowebcam.ch/webcam/faulensee/",
     "story": "Look southeast over Faulensee rooftops and Lake Thun in a refreshed still. Low cloud can hide the distant mountain backdrop; check local dining, accommodation and shore access separately before visiting.",
-    "freshnessEvidence": "Exact provider-page816x459 current/816.jpg visually inspected: lake, near-side roofs/vegetation and right-hand shoreline legible; distant mountains strongly obscured by cloud, foreground privacy blur present. No individuals identified or personal activities assessed. Printed28.10.26 13:30 lacks timezone/offset; Europe/Zurich CETUTC+1 inferred12:30Z after25Oct DST end, minute precision only. Retrieved12:39:56Z HTTP200; Last-Modified12:30:35Z independently corroborates upload, not capture. Camera clock precision unverified; printed temperature/humidity/pressure not independently verified or used as weather evidence. No mountain visibility, bathing/boating safety, business opening or video playback inferred. Review completed 2026-10-28T12:41:26Z."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed Lake Thun, shoreline and snow-dusted mountains. HTTP Last-Modified Sun, 13 Dec 2026 08:11:04 GMT. Provider-hosted still."
   },
   {
     "provider": "Grimmialpbergbahnen Diemtigtal AG / prowebcam.ch",
@@ -3785,8 +3785,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-13T08:17:58Z",
+    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
     "country": "Austria",
     "timeZone": "Europe/Vienna",
     "id": "austria-ramsau-lindenhof-current",
@@ -3807,7 +3807,7 @@
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/infos/",
     "rightsBasis": "Camera-owner information names Hotel Lindenhof and Ramsbergerhof and explicitly permits links to the exact camera page. Attributed external page only; no imagery/thumbnail/crop/embedding reuse.",
     "story": "See the Lindenhof and Ramsbergerhof foreground, village buildings, trees and lawns in a refreshed still from Ramsau am Dachstein. Fog currently hides the mountain background, so do not expect a clear Dachstein panorama. Check the image clock and official visitor notices; the view does not confirm access, snow activities or transport.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:10 GMT. Daylight view of the destination. External provider only."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed the snow-covered village and mountains. HTTP Last-Modified Sun, 13 Dec 2026 08:10:13 GMT. Provider-hosted still."
   },
   {
     "country": "New Zealand",
@@ -4741,8 +4741,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-13T08:17:58Z",
+    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4753,7 +4753,7 @@
     "story": "Look south from Stöhrhaus over wooded ridges, the Berchtesgaden valley and snowy Alpine peaks in a refreshed still. The hut operator lists the 2026 staffed season ending 18 October. Check current hut and mountain-route notices; this panorama does not confirm an open hut, transport connection or safe walking conditions.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:22 GMT. Daylight view of the destination. External provider only."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed the mountain ridges above Berchtesgaden. HTTP Last-Modified Sun, 13 Dec 2026 08:10:17 GMT. Provider-hosted still."
   },
   {
     "id": "germany-zugspitze-summit-current",
@@ -7113,8 +7113,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-13T08:17:58Z",
+    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
     "quality": 85,
     "freshness": 90,
     "moment": 75,
@@ -7125,7 +7125,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/infos/",
     "rightsBasis": "Camera-specific information explicitly permits links to this exact webcam page. ERN uses only an attributed external handoff and original descriptive text. Conditional image-use permissions remain with the provider; no image, logo, thumbnail, crop, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:00 GMT. Daylight view of the destination. External provider only."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed the Graz skyline and hills beyond. HTTP Last-Modified Sun, 13 Dec 2026 08:10:02 GMT. Provider-hosted still."
   },
   {
     "id": "germany-murnau-southern-fields-current",
@@ -7670,8 +7670,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/rosenheim/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/rosenheim/",
-    "checkedAt": "2026-12-05T02:17:43Z",
-    "lastSuccessfulCheck": "2026-12-05T02:17:43Z",
+    "checkedAt": "2026-12-13T08:17:58Z",
+    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -7682,7 +7682,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/rosenheim/infos/",
     "rightsBasis": "Camera-specific information reviewed. Attributed external link to the provider page only.",
-    "freshnessEvidence": "Provider JPEG 720×405 decoded and visually reviewed. Illuminated city rooftops with on-frame 5 Dec 2026 03:00 CET. HTTP Last-Modified 02:00:06 UTC."
+    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed Rosenheim rooftops and the distant Alps. HTTP Last-Modified Sun, 13 Dec 2026 08:09:31 GMT. Provider-hosted still."
   },
   {
     "id": "austria-toelzer-huette-current",

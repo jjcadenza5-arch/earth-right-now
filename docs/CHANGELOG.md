@@ -1,3 +1,7 @@
+## 2026-12-13 Bangkok — Local outings, rail and European camera renewals
+
+Added 24 tracked placements from 22 Viator products across 16 camera destinations. Fresh provider images renewed five European camera pages, restoring 20 previously saved offers.
+
 ## 2026-12-13 Bangkok — New Zealand camera renewals and trip-planning links
 
 Added 18 tracked placements from 16 Viator products across 11 camera destinations. Fresh provider images renewed six New Zealand camera pages, restoring 31 previously saved offers.
