@@ -1,3 +1,7 @@
+## 2026-12-13 Bangkok — Regional outing links and Aletsch camera renewals
+
+Added 7 verified Viator placements across 7 current camera destinations. Fresh provider images at Bettmerhorn and Moosfluh restored 19 saved offers.
+
 ## 2026-12-13 Bangkok — Local outings, rail and European camera renewals
 
 Added 24 tracked placements from 22 Viator products across 16 camera destinations. Fresh provider images renewed five European camera pages, restoring 20 previously saved offers.
