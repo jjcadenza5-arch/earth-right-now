@@ -1,3 +1,7 @@
+## 2026-12-14 — Local tours and onward transport from camera destinations
+
+Added 12 placements across 9 current camera pages. The batch includes 11 verified Viator products and an existing Trip.com airport car rental link placed on the Akaigawa camera page.
+
 ## 2026-12-13 Bangkok — Regional outings and Aletsch village camera renewals
 
 Added 12 verified Viator placements from 11 products across 11 current camera destinations. Renewed Bettmeralp Village and Riederfurka from provider images, restoring 20 saved offers.
