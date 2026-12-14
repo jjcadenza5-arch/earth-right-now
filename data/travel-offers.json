@@ -4262,6 +4262,27 @@
     "evidence": "Current first-party destination inventory reviewed and exact tracked GETHTTP200 retains matching destination path and ERNpid/mcid/medium parameters. Reuses existing owner-verified Viator identity; no separate owner click-through, attribution, booking or income inferred. Broad regional activities only: Matamata airfield is9km north of town, and Bay of Islands tours may depart elsewhere. No airfield flight, camera-site access, Jacks Bay departure/pickup, included transfer, safety, exact product, price or date availability promised. Expiry bounded to existing Viator partner evidence, not renewed account approval."
   },
   {
+    "id": "trip-com-hotel-743489",
+    "placeId": "nz-jacks-bay-ridge",
+    "title": "The Duke of Marlborough",
+    "destinationScope": "A waterfront stay in Russell, in the Bay of Islands. Check travel from Russell to the places you plan to visit.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://www.trip.com/hotels/russell-1-hotel-detail-743489/the-duke-of-marlborough/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D22180090",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-14T13:48:10Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-14T13:48:10Z",
+    "manualOpenVerified": false,
+    "evidence": "The owner-generated URL returned HTTP 200 with The Duke of Marlborough (Russell) in the page title and retained all supplied tracking parameters."
+  },
+  {
     "id": "viator-jacks-bay-regional-activities",
     "placeId": "nz-jacks-bay-ridge",
     "title": "Explore activities across the Bay of Islands",

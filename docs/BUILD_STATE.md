@@ -1,3 +1,7 @@
+## 2026-12-14 — Russell stay on the Jacks Bay camera page
+
+Added The Duke of Marlborough as the first Jacks Bay stay option. Verified that the supplied Trip.com link opens the Russell property with its tracking parameters intact.
+
 ## 2026-12-14 — Local tours and onward transport from camera destinations
 
 Added 12 placements across 9 current camera pages. The batch includes 11 verified Viator products and an existing Trip.com airport car rental link placed on the Akaigawa camera page.
