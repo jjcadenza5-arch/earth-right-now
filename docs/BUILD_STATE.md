@@ -1,3 +1,7 @@
+## 2026-12-14 — Center Hotels Plaza stay in Reykjavík
+
+Added Reykjavík’s first stay offer. Verified that the supplied Trip.com link opens the correct property with its tracking parameters intact.
+
 ## 2026-12-14 — Onward transport and fresh camera checks
 
 Added 7 placements from previously verified tracked links across 6 camera pages. Refreshed three camera checks and restored 7 saved offers. Candidate new Viator products returned access errors and were not included.

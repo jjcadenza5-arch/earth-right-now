@@ -2956,6 +2956,27 @@
     "evidence": "Reuses ERN's current verified Rotorua Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
   },
   {
+    "id": "trip-com-hotel-2564571",
+    "placeId": "reykjavik",
+    "title": "Center Hotels Plaza",
+    "destinationScope": "In central Reykjavík near the Old Harbour. Confirm hotel arrival and transport arrangements.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://www.trip.com/hotels/reykjavik-hotel-detail-2564571/center-hotels-plaza/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D22180090",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-14T15:25:17Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-14T15:25:17Z",
+    "manualOpenVerified": false,
+    "evidence": "The owner-generated URL returned HTTP 200 with Center Hotels Plaza (Reykjavik) in the page title and retained all supplied tracking parameters."
+  },
+  {
     "id": "viator-reykjavik-public",
     "title": "Explore Reykjavík tours & activities",
     "placeId": "reykjavik",
