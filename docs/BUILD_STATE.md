@@ -1,3 +1,7 @@
+## 2026-12-14 — Onward transport and fresh camera checks
+
+Added 7 placements from previously verified tracked links across 6 camera pages. Refreshed three camera checks and restored 7 saved offers. Candidate new Viator products returned access errors and were not included.
+
 ## 2026-12-14 — Russell stay on the Jacks Bay camera page
 
 Added The Duke of Marlborough as the first Jacks Bay stay option. Verified that the supplied Trip.com link opens the Russell property with its tracking parameters intact.

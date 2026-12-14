@@ -8362,8 +8362,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.skisantafe.com/conditions/webcams",
     "officialUrl": "https://www.skisantafe.com/conditions/webcams",
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-14T13:57:09Z",
+    "lastSuccessfulCheck": "2026-12-14T13:57:09Z",
     "quality": 75,
     "freshness": 90,
     "moment": 78,
@@ -8374,7 +8374,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.skisantafe.com/conditions/webcams",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. Two downloaded base-camera frames had distinct SHA-256 digests and showed snow by the lodge. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "Reviewed two distinct JPEG frames from the official Ski Santa Fe base camera endpoint on 14 December 2026. Snow and base facilities visible; provider did not supply a capture time."
   },
   {
     "id": "ca-sun-peaks-day-lodge-current",
