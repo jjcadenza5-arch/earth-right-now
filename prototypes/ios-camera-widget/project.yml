@@ -1,0 +1,35 @@
+name: ERNCamera
+options:
+  bundleIdPrefix: app.earthrightnow
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  ERNCamera:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.earthrightnow.camera.prototype
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: ERN Camera
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: CameraWidget
+        embed: true
+  CameraWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widget
+    info:
+      path: Generated/Widget-Info.plist
+      properties:
+        CFBundleDisplayName: ERN Camera
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.earthrightnow.camera.prototype.widget
+        SKIP_INSTALL: YES

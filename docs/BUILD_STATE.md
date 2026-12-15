@@ -1,3 +1,7 @@
+## 2026-12-15 — iPhone camera widget prototype
+
+Added a WidgetKit prototype for the Mount Ruapehu camera on a dedicated branch. It shows an attributed GeoNet snapshot with the provider update time and opens the ERN destination on tap. Source and project configuration checked locally. Xcode build and device behavior remain to be checked on a Mac.
+
 ## 2026-12-14 — Center Hotels Plaza stay in Reykjavík
 
 Added Reykjavík’s first stay offer. Verified that the supplied Trip.com link opens the correct property with its tracking parameters intact.
