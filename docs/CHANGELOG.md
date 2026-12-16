@@ -1,3 +1,7 @@
+## 2026-12-16 — Viewing and trip planning on five camera pages
+
+Added original viewing and travel guidance for Reykjavík, Faulensee, Jacks Bay Ridge, Lajes do Pico Harbour and New Chitose Airport. A local build generated the guidance on all five pages. Existing camera and affiliate records supply the page context.
+
 ## 2026-12-14 — Center Hotels Plaza stay in Reykjavík
 
 Added Reykjavík’s first stay offer. Verified that the supplied Trip.com link opens the correct property with its tracking parameters intact.
