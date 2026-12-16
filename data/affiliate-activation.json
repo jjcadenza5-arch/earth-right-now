@@ -224,6 +224,17 @@
           ]
         }
       }
+    },
+    "airalo": {
+      "destinationLinks": {
+        "japan": {
+          "state": "BROWSER_VERIFIED",
+          "trackingUrl": "https://airalo.tpo.mx/uSCyyKDD",
+          "destinationPage": "https://www.airalo.com/japan-esim",
+          "verifiedAt": "2026-12-16T17:37:54.041Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
