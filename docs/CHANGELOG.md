@@ -1,3 +1,7 @@
+## 2026-12-16 — Airalo Japan eSIM at New Chitose Airport
+
+Registered Airalo via Travelpayouts and added the owner-generated Japan eSIM link to the airport’s trip-planning inventory. A browser click-through reached the Japan eSIM page with affiliate tracking present. Public rendering follows the existing camera freshness rule. The STV image request returned HTTP 403 from the review environment, so the camera evidence date was preserved.
+
 ## 2026-12-16 — Viewing and trip planning on five camera pages
 
 Added original viewing and travel guidance for Reykjavík, Faulensee, Jacks Bay Ridge, Lajes do Pico Harbour and New Chitose Airport. A local build generated the guidance on all five pages. Existing camera and affiliate records supply the page context.
