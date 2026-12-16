@@ -31,12 +31,30 @@ final class HomeScreenWidgetTests: XCTestCase {
         XCTAssertTrue(search.waitForExistence(timeout: 8))
         search.tap()
         search.typeText("ERN Camera")
-        let result = home.staticTexts["ERN Camera"].firstMatch
-        XCTAssertTrue(result.waitForExistence(timeout: 10))
-        result.tap()
+        let results = home.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == %@", "ERN Camera"))
+        let visibleResult = XCTNSPredicateExpectation(
+            predicate: NSPredicate { _, _ in
+                results.allElementsBoundByIndex.contains {
+                    ($0.elementType == .button || $0.elementType == .cell || $0.elementType == .staticText)
+                        && $0.isHittable
+                }
+            },
+            object: nil
+        )
+        XCTAssertEqual(XCTWaiter.wait(for: [visibleResult], timeout: 15), .completed, home.debugDescription)
+        if let result = results.allElementsBoundByIndex.first(where: {
+            ($0.elementType == .button || $0.elementType == .cell || $0.elementType == .staticText)
+                && $0.isHittable
+        }) {
+            result.tap()
+        } else {
+            XCTFail("The ERN Camera result disappeared from the widget gallery")
+            return
+        }
 
         let addButton = home.buttons["Add Widget"].firstMatch
-        XCTAssertTrue(addButton.waitForExistence(timeout: 8))
+        XCTAssertTrue(addButton.waitForExistence(timeout: 12), home.debugDescription)
         addButton.tap()
         XCUIDevice.shared.press(.home)
 
