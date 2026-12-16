@@ -1,6 +1,6 @@
 ## 2026-12-16 — iPhone widget simulator checks
 
-The macOS workflow built the companion app and widget extension, then installed and launched the app in an iPhone simulator. Added a UI test for adding the widget, checking the GeoNet update time and opening the camera page in Safari. The first Home Screen test is tracked in [GitHub Actions](https://github.com/jjcadenza5-arch/earth-right-now/actions/runs/49722208603).
+The macOS workflow built the companion app and widget extension, then installed and launched the app in an iPhone simulator. Added a UI test for adding the widget, checking the GeoNet update time and opening the camera page in Safari. The final [iPhone simulator run](https://github.com/jjcadenza5-arch/earth-right-now/actions/runs/49728448015) passed. It added the widget, confirmed a fresh GeoNet update time, saved a Home Screen screenshot and opened the Mount Ruapehu page in Safari. The companion app forwards the widget’s camera link to Safari. Physical iPhone testing is pending.
 
 ## 2026-12-15 — iPhone camera widget prototype
 
