@@ -9,7 +9,17 @@ A native iOS 17+ Home Screen widget with a fixed pilot camera at Mount Ruapehu. 
 3. From the simulator Home Screen, enter edit mode, find **ERN Camera**, and add a small or medium widget.
 4. Tap the widget and confirm it opens the Mount Ruapehu page in Safari.
 
-To install on a physical iPhone, select your signing team for the app and widget targets in Xcode and use unique bundle identifiers if required.
+## Try on your iPhone
+
+The [end-to-end simulator test](https://github.com/jjcadenza5-arch/earth-right-now/actions/runs/49728448015) added the widget, found a fresh GeoNet update time, and opened the Mount Ruapehu page in Safari.
+
+1. On a Mac with Xcode and XcodeGen, download this branch, run `xcodegen generate` from this directory, and open `ERNCamera.xcodeproj`.
+2. Connect an iPhone running iOS 17 or later. Unlock it, trust the Mac if prompted, and follow Xcode’s prompt to enable Developer Mode if needed.
+3. Add your Apple Account in Xcode Settings. In Signing & Capabilities, enable automatic signing and choose the same team for **ERNCamera** and **CameraWidget**. If Xcode reports that the bundle identifiers are taken, give the app a unique identifier and keep the widget identifier identical with `.widget` appended.
+4. Select the **ERNCamera** scheme and your iPhone, then press Run. On the iPhone Home Screen, touch and hold an empty area, choose **Edit → Add Widget**, and search for **ERN Camera**.
+5. Confirm the widget shows a Mount Ruapehu snapshot and update time. Tap it and verify that the browser opens `earthrightnow.app/places/nz-ruapehu/`.
+
+[Apple’s guide to running an app on a physical device](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices)
 
 ## Source
 
