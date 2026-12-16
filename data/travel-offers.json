@@ -17521,5 +17521,25 @@
     "placementReviewedAt": "2026-12-14T13:57:09Z",
     "manualOpenVerified": false,
     "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 46277P2. Date availability, bookings and commission attribution untested."
+  },
+  {
+    "id": "airalo-japan-esim--japan-shinchitose2-stv-view",
+    "placeId": "japan-shinchitose2-stv-view",
+    "title": "Japan eSIM for mobile data",
+    "destinationScope": "Mobile data for travel in Japan. Check phone compatibility, data allowance and activation instructions with Airalo.",
+    "provider": "Airalo",
+    "partnerId": "airalo",
+    "intent": "services",
+    "url": "https://airalo.tpo.mx/uSCyyKDD",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-16T17:37:54.041Z",
+    "expiresAt": "2027-03-16T17:37:54.041Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
+    "placementReviewedAt": "2026-12-16T17:37:54.041Z",
+    "evidence": "The owner supplied the Travelpayouts tracked link. Browser click-through reached Airalo’s Japan eSIM page with Impact affiliate tracking present."
   }
 ]
