@@ -75,6 +75,8 @@ on:
       - "data/traffic-growth-priorities.json"
       - "data/business-growth-signals.json"
       - "data/affiliate-platform-research.json"
+      - "data/affiliate-activation.json"
+      - "data/affiliate-revenue-readiness.json"
       - "data/commercial-link-opportunities.json"
       - "data/business-readiness.json"
       - "data/provider-observations.json"
