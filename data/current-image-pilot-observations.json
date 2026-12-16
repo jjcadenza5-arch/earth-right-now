@@ -9,24 +9,6 @@
   ],
   "observations": [
     {
-      "observedAt": "2026-11-14T06:57:23.371Z",
-      "utcDate": "2026-11-14",
-      "event": "schedule",
-      "state": "RENEWED",
-      "items": [
-        {
-          "id": "yellowstone-biscuit-basin-current-image",
-          "evidenceTimestamp": "Sat, 14 Nov 2026 06:45:05 GMT",
-          "evidenceAgeMinutes": 12.3
-        },
-        {
-          "id": "nz-ruapehu-current-image",
-          "evidenceTimestamp": "Sat, 14 Nov 2026 06:51:02 GMT",
-          "evidenceAgeMinutes": 6.4
-        }
-      ]
-    },
-    {
       "observedAt": "2026-11-15T07:06:21.620Z",
       "utcDate": "2026-11-15",
       "event": "schedule",
@@ -545,6 +527,24 @@
           "id": "nz-ruapehu-current-image",
           "evidenceTimestamp": "Tue, 15 Dec 2026 19:42:02 GMT",
           "evidenceAgeMinutes": 6.7
+        }
+      ]
+    },
+    {
+      "observedAt": "2026-12-16T11:54:18.711Z",
+      "utcDate": "2026-12-16",
+      "event": "schedule",
+      "state": "RENEWED",
+      "items": [
+        {
+          "id": "yellowstone-biscuit-basin-current-image",
+          "evidenceTimestamp": "Wed, 16 Dec 2026 11:45:05 GMT",
+          "evidenceAgeMinutes": 9.2
+        },
+        {
+          "id": "nz-ruapehu-current-image",
+          "evidenceTimestamp": "Wed, 16 Dec 2026 11:51:02 GMT",
+          "evidenceAgeMinutes": 3.3
         }
       ]
     }
