@@ -370,6 +370,26 @@
     "nz-hastings": [
       "The aerodrome view shows the open fields and sky around Hastings. Check the frame time before using it to judge visibility.",
       "The listed Hawke’s Bay tour offers pickup in Hastings. Confirm your pickup point, schedule and inclusions with the operator."
+    ],
+    "reykjavik": [
+      "Open the Icelandic Met Office camera to judge visibility over Reykjavík. Check the image timestamp first, especially if cloud or daylight conditions are changing.",
+      "Use the city view to plan time outdoors in Reykjavík. For trips beyond the city, check forecasts and road conditions for the route you’ll actually take."
+    ],
+    "ch-faulensee-lake": [
+      "Look southeast across the rooftops toward Lake Thun. On a clear day, use the far shore and mountain backdrop to judge visibility before a lakeside walk.",
+      "If you’re planning a boat trip, check whether your sailing stops at Faulensee or departs from another pier. The view looks across the lake from above the village."
+    ],
+    "nz-jacks-bay-ridge": [
+      "This elevated view looks across wooded slopes toward the Bay of Islands. Check the distant water and headlands for visibility, particularly when the shaded foreground looks dark.",
+      "For a visit to Russell or a boat trip, check the departure point before booking. The camera looks across the region from Jacks Bay Ridge."
+    ],
+    "lajes-pico-harbour": [
+      "Open the handoff to Espaço Talassa for a view of Lajes do Pico Harbour. Look for harbour activity and visibility along the waterfront.",
+      "For whale watching, use the meeting point on your booking and confirm the departure with the operator. The harbour view can give you a sense of local conditions before heading out."
+    ],
+    "japan-shinchitose2-stv-view": [
+      "Open the STV camera and check the timestamp for a recent look at visibility over the runway and airport grounds. The photo on this page is archival.",
+      "For a flight, check your airline’s status. If you’re continuing to Sapporo, check the train schedule or confirm your rental car pickup location before leaving the terminal."
     ]
   }
 }
