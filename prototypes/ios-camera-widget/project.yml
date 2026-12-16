@@ -33,3 +33,21 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.earthrightnow.camera.prototype.widget
         SKIP_INSTALL: YES
+  HomeScreenWidgetTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    dependencies:
+      - target: ERNCamera
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  ERNCamera:
+    build:
+      targets:
+        ERNCamera: all
+    test:
+      targets:
+        - HomeScreenWidgetTests
