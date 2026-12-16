@@ -27,7 +27,7 @@ final class HomeScreenWidgetTests: XCTestCase {
         XCTAssertTrue(addWidget.waitForExistence(timeout: 8))
         addWidget.tap()
 
-        let search = home.searchFields.firstMatch
+        let search = home.searchFields["Search Widgets"]
         XCTAssertTrue(search.waitForExistence(timeout: 8))
         search.tap()
         search.typeText("ERN Camera")
