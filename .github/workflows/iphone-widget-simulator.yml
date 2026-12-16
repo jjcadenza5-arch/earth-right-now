@@ -33,3 +33,15 @@ jobs:
           test -d "$app/PlugIns/CameraWidget.appex"
           xcrun simctl install "$device" "$app"
           xcrun simctl launch "$device" app.earthrightnow.camera.prototype
+          echo "ERN_SIMULATOR=$device" >> "$GITHUB_ENV"
+      - name: Add the widget and open its camera
+        run: |
+          xcodebuild -project ERNCamera.xcodeproj -scheme ERNCamera \
+            -destination "platform=iOS Simulator,id=$ERN_SIMULATOR" \
+            -parallel-testing-enabled NO -resultBundlePath "${RUNNER_TEMP}/ERNWidgetTests.xcresult" test
+      - name: Save simulator test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ERN-widget-test-evidence
+          path: ${{ runner.temp }}/ERNWidgetTests.xcresult
