@@ -53,7 +53,9 @@ final class HomeScreenWidgetTests: XCTestCase {
             return
         }
 
-        let addButton = home.buttons["Add Widget"].firstMatch
+        let addButton = home.buttons.matching(
+            NSPredicate(format: "label ENDSWITH %@", "Add Widget")
+        ).firstMatch
         XCTAssertTrue(addButton.waitForExistence(timeout: 12), home.debugDescription)
         addButton.tap()
         XCUIDevice.shared.press(.home)
