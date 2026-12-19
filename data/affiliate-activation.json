@@ -257,6 +257,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "kkday": {
+      "destinationLinks": {
+        "yehliu-geopark": {
+          "state": "BROWSER_VERIFIED",
+          "trackingUrl": "https://kkday.tpo.mx/WRH5jhsI",
+          "destinationPage": "https://www.kkday.com/en/product/19391-new-taipei-wanli-yehliu-geopark-tickets",
+          "verifiedAt": "2026-12-19T19:33:56.372Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
