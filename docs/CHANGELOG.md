@@ -1,3 +1,7 @@
+## 2026-12-19 — Two Reykjavík activity links
+
+Added the guided Reykjavík food walk and Sky Lagoon visit with private Reykjavík transfer. Each tracked Viator URL returned the exact product page and retained ERN tracking parameters. The existing destination source and partner verification dates were preserved.
+
 ## 2026-12-16 — Airalo Japan eSIM at New Chitose Airport
 
 Registered Airalo via Travelpayouts and added the owner-generated Japan eSIM link to the airport’s trip-planning inventory. A browser click-through reached the Japan eSIM page with affiliate tracking present. Public rendering follows the existing camera freshness rule. The STV provider page displayed the runway still stamped 02:31 JST on 17 December. Renewed the source check using that browser evidence.
