@@ -1,3 +1,7 @@
+## Viator link renewal — third December batch
+
+Verified 43 of 55 tracked product URLs with affiliate parameters intact and renewed their 69 placements. Twelve URLs returned HTTP 403 and kept their existing dates. Updated the Nikkō tour title to identify Tōshō-gū Shrine and Kegon Falls, matching the Viator listing. After this batch, 384 Viator placements still have a 26 December verification deadline.
+
 ## 2026-12-19 — Second Viator link renewal batch
 
 Renewed 52 placements across 45 tracked product URLs after each returned the matching Viator product with ERN tracking. Corrected the Auckland to Waiheke ferry on Auckland Viaduct Harbour and Okahu Bay to identify the one-way ticket shown by the provider. The offer catalog has 453 Viator placements still carrying a 26 December deadline after these changes.
