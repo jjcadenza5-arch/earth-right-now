@@ -1,3 +1,7 @@
+## 2026-12-19 — Affiliate click-through checks and Auckland offer label
+
+Checked seven tracked offers. Viator Auckland, Klook Auckland, Tiqets Statue of Liberty and three Trip.com hotel links reached the intended pages with tracking present. Welcome Pickups reached its tracked Auckland route but returned an HTTP 403 verification page. The Viator Auckland link now identifies the selected Hobbiton and Waitomo Caves day trip on the Auckland Viaduct Harbour and Okahu Bay pages. Existing partner and offer expiry dates were retained pending account and link renewal evidence.
+
 ## 2026-12-19 — Trip-planning cards by travel need
 
 Destination pages keep the first reviewed offer and first accommodation option visible. The remaining visible slot favors a different planning need where available. Additional verified offers retain their existing order in the expandable list. Source and link verification, offer disclosures and attribution remain in place.
