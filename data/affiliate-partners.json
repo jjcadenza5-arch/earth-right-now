@@ -64,5 +64,27 @@
     "enabled": true,
     "verifiedAt": "2026-12-16T17:37:54.041Z",
     "expiresAt": "2027-03-16T17:37:54.041Z"
+  },
+  {
+    "id": "radical-storage",
+    "name": "Radical Storage via Travelpayouts",
+    "intent": "services",
+    "baseUrl": "https://radicalstorage.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-19T15:42:49.945Z",
+    "expiresAt": "2027-03-19T15:42:49.945Z"
+  },
+  {
+    "id": "go-city",
+    "name": "Go City via Travelpayouts",
+    "intent": "activities",
+    "baseUrl": "https://gocity.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-19T15:42:49.945Z",
+    "expiresAt": "2027-03-19T15:42:49.945Z"
   }
 ]
