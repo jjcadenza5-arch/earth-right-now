@@ -1,3 +1,7 @@
+## 2026-12-19 — Radical Storage and Go City affiliate partners
+
+Added one verified Travelpayouts offer per partner. Radical Storage’s Kyoto Station luggage storage appears on Fushimi Inari, and Go City’s New York All-Inclusive Pass appears on the New York Harbor camera page. Both owner-generated links returned HTTP 200 on the intended product with affiliate attribution parameters. Offer visibility follows the existing camera freshness rule.
+
 ## 2026-12-19 — Airalo Japan eSIM placements
 
 Added six placements of the existing verified Airalo Japan eSIM link to five Kyoto camera pages and Takayama. Retained the original tracking URL and verification dates. No additional unique tracked URL was added.
