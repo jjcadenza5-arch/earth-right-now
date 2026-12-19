@@ -135,7 +135,13 @@
           "destination": "japan",
           "trackingUrl": "https://airalo.tpo.mx/uSCyyKDD",
           "placeIds": [
-            "japan-shinchitose2-stv-view"
+            "japan-shinchitose2-stv-view",
+            "takayama-miyagawa",
+            "kyoto-fushimi-inari",
+            "kyoto-kifune-shrine",
+            "kyoto-kiyomizuzaka",
+            "kyoto-hanamikoji",
+            "kyoto-nishiki-market"
           ],
           "verifiedAt": "2026-12-16T17:37:54.041Z"
         }
@@ -161,7 +167,7 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 851,
+    "offerCount": 857,
     "uniquePlaceCount": 305,
     "byProgram": {
       "viator": 610,
@@ -169,7 +175,7 @@
       "tiqets": 5,
       "welcome-pickups": 5,
       "trip-com": 208,
-      "airalo": 1
+      "airalo": 7
     },
     "uniqueTrackedUrlsByProgram": {
       "viator": 416,
