@@ -1,3 +1,7 @@
+## 2026-12-19 — Viator product link renewal batch
+
+Checked 38 distinct tracked product URLs for current camera destinations. Renewed 36 placements using 24 URLs that returned their matching products with ERN tracking parameters. Fourteen URLs returned HTTP 403 in the review environment and retained their existing deadlines. No new links or placements were added.
+
 ## 2026-12-19 — Travelpayouts partner and link review
 
 Renewed Klook, Tiqets and Welcome Pickups partner verification from owner project screenshots showing program and link-tool access. Rechecked all 18 distinct tracked URLs. Fifteen Klook and Tiqets URLs reached the intended destinations with affiliate attribution, renewing 31 placements. All three Welcome Pickups URLs reached tracked destination routes but returned verification pages; their five placements kept their existing deadlines.
