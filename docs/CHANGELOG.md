@@ -1,3 +1,7 @@
+## Kiwitaxi Auckland Airport transfer
+
+Registered Kiwitaxi via Travelpayouts and added its airport transfer to the Auckland Viaduct Harbour destination. The owner-generated tracked link opened the Auckland Airport transfer page in a browser and retained affiliate attribution. The card asks visitors to confirm their own route, capacity and price.
+
 ## Yehliu admission prominence and Sirmione renewal
 
 Moved the verified KKday park admission into the first visible planning card at Yehliu. Renewed the Sirmione photography walk after the exact tracked Viator product loaded successfully. Two candidate Auckland products returned HTTP 403 and were held for recheck. Kiwitaxi Auckland Airport is a prospective partner placement awaiting an owner-generated Travelpayouts link.
