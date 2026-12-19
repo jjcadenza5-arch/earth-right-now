@@ -36,6 +36,26 @@
     "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
+    "id": "kiwitaxi-auckland-airport-private-transfer",
+    "placeId": "auckland-viaduct-harbour",
+    "title": "Private Auckland Airport transfer",
+    "destinationScope": "Choose your hotel or drop-off address from Auckland Airport (AKL). Check the pickup details, vehicle capacity and fare before booking.",
+    "provider": "Kiwitaxi",
+    "partnerId": "kiwitaxi",
+    "intent": "transport",
+    "url": "https://kiwitaxi.tpo.mx/yammzmof",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-19T19:49:13.501Z",
+    "expiresAt": "2027-03-19T19:49:13.501Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
+    "placementReviewedAt": "2026-12-19T19:49:13.501Z",
+    "evidence": "The owner-generated Travelpayouts link opened the Auckland Airport transfer page in a browser, with Travelpayouts attribution parameters and the airport selected."
+  },
+  {
     "id": "welcome-pickups-auckland-transfer",
     "title": "Auckland airport transfer",
     "placeId": "auckland-viaduct-harbour",
