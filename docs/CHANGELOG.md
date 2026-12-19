@@ -1,3 +1,7 @@
+## Viator link renewal — fourth December batch
+
+Verified 48 of 60 tracked products and renewed their 59 placements. Twelve URLs returned HTTP 403 and kept their existing dates. Clarified the Koombana Bay dolphin eco-cruise and the private Bavarian Alps and Lake Tegernsee tour from Munich. After this batch, 325 Viator placements still carry a 26 December verification deadline.
+
 ## Viator link renewal — third December batch
 
 Verified 43 of 55 tracked product URLs with affiliate parameters intact and renewed their 69 placements. Twelve URLs returned HTTP 403 and kept their existing dates. Updated the Nikkō tour title to identify Tōshō-gū Shrine and Kegon Falls, matching the Viator listing. After this batch, 384 Viator placements still have a 26 December verification deadline.
