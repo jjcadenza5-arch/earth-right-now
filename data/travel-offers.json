@@ -28,11 +28,12 @@
     "url": "https://tiqets.tpo.mx/cCt55uo7",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T13:52:00Z",
-    "expiresAt": "2026-12-27T13:52:00Z",
+    "verifiedAt": "2026-12-19T16:26:35.209Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
     "evidence": "Human generated a destination-specific Tiqets/Statue of Liberty link through the verified Travelpayouts ERN Project and confirmed it opens the Statue of Liberty Tiqets page correctly. ERN place IDs were consolidated on 2026-10-03; this verified Statue of Liberty link now maps to the canonical New York Harbor place.",
     "id": "tiqets-statue-liberty-close",
-    "placeId": "new-york-harbor"
+    "placeId": "new-york-harbor",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "welcome-pickups-auckland-transfer",
@@ -85,9 +86,10 @@
     "url": "https://klook.tpo.mx/RHEyOza2",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T14:10:00Z",
-    "expiresAt": "2026-12-27T14:10:00Z",
-    "evidence": "Human generated a destination-specific Klook/Tokyo link through the verified Travelpayouts ERN Project and confirmed it opens the Tokyo destination page correctly."
+    "verifiedAt": "2026-12-19T16:26:40.390Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Human generated a destination-specific Klook/Tokyo link through the verified Travelpayouts ERN Project and confirmed it opens the Tokyo destination page correctly.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-sydney-activities",
@@ -102,9 +104,10 @@
     "url": "https://klook.tpo.mx/1tpoK4dK",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T14:18:00Z",
-    "expiresAt": "2026-12-27T14:18:00Z",
-    "evidence": "Human generated a destination-specific Klook/Sydney link through the verified Travelpayouts ERN Project and confirmed it opens the Sydney destination page correctly."
+    "verifiedAt": "2026-12-19T16:26:40.557Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Human generated a destination-specific Klook/Sydney link through the verified Travelpayouts ERN Project and confirmed it opens the Sydney destination page correctly.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-honolulu-activities",
@@ -119,9 +122,10 @@
     "url": "https://klook.tpo.mx/D2fGjnFI",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T14:22:00Z",
-    "expiresAt": "2026-12-27T14:22:00Z",
-    "evidence": "Human generated a destination-specific Klook/Honolulu link through the verified Travelpayouts ERN Project and confirmed it opens the Honolulu destination page correctly."
+    "verifiedAt": "2026-12-19T16:26:40.402Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Human generated a destination-specific Klook/Honolulu link through the verified Travelpayouts ERN Project and confirmed it opens the Honolulu destination page correctly.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-kyoto-fushimi-inari",
@@ -136,9 +140,10 @@
     "url": "https://klook.tpo.mx/R6eK3qEH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Fushimi Inari."
+    "verifiedAt": "2026-12-19T16:26:44.570Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Fushimi Inari.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-kyoto-kifune-shrine",
@@ -153,9 +158,10 @@
     "url": "https://klook.tpo.mx/R6eK3qEH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Kifune Shrine."
+    "verifiedAt": "2026-12-19T16:26:44.570Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Kifune Shrine.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-kyoto-kiyomizuzaka",
@@ -170,9 +176,10 @@
     "url": "https://klook.tpo.mx/R6eK3qEH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Kiyomizu-zaka."
+    "verifiedAt": "2026-12-19T16:26:44.570Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Kiyomizu-zaka.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-kyoto-hanamikoji",
@@ -187,9 +194,10 @@
     "url": "https://klook.tpo.mx/R6eK3qEH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Hanamikoji Street."
+    "verifiedAt": "2026-12-19T16:26:44.570Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Hanamikoji Street.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-kyoto-nishiki-market",
@@ -204,9 +212,10 @@
     "url": "https://klook.tpo.mx/R6eK3qEH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Nishiki Market."
+    "verifiedAt": "2026-12-19T16:26:44.570Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated and opened the destination-specific Travelpayouts/Klook Kyoto link on 2026-10-02 and confirmed it resolves to a useful Kyoto Klook results page. Shared Kyoto destination link applied to ERN place: Nishiki Market.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-seoul-plaza",
@@ -221,9 +230,10 @@
     "url": "https://klook.tpo.mx/fJJX7vjK",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page."
+    "verifiedAt": "2026-12-19T16:26:44.393Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "tiqets-rome-spanish-steps",
@@ -238,9 +248,10 @@
     "url": "https://tiqets.tpo.mx/K9PVIj61",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Tiqets Rome destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Rome Tiqets destination/attractions page."
+    "verifiedAt": "2026-12-19T16:26:51.981Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Tiqets Rome destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Rome Tiqets destination/attractions page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-rovaniemi-santa-claus-village",
@@ -255,9 +266,10 @@
     "url": "https://klook.tpo.mx/6p7bRKjH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Rovaniemi destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Rovaniemi Klook results page."
+    "verifiedAt": "2026-12-19T16:26:51.580Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Rovaniemi destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Rovaniemi Klook results page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-bangkok-sukhumvit-road",
@@ -272,9 +284,10 @@
     "url": "https://klook.tpo.mx/R04u4nLi",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T15:50:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Bangkok destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Bangkok Klook destination/results page."
+    "verifiedAt": "2026-12-19T16:26:52.643Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Bangkok destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Bangkok Klook destination/results page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-singapore-port-area",
@@ -289,9 +302,10 @@
     "url": "https://klook.tpo.mx/QmJPVYKH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T15:55:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Singapore destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Singapore Klook destination/results page."
+    "verifiedAt": "2026-12-19T16:26:51.493Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Singapore destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Singapore Klook destination/results page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "tiqets-chicago-lakefront",
@@ -306,9 +320,10 @@
     "url": "https://tiqets.tpo.mx/mcVcA84b",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Tiqets Chicago destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Chicago Tiqets attractions page."
+    "verifiedAt": "2026-12-19T16:26:51.856Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Tiqets Chicago destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Chicago Tiqets attractions page.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "tiqets-london-savoy-place",
@@ -323,9 +338,10 @@
     "url": "https://tiqets.tpo.mx/4TLrfu8Q",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:05:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Tiqets London destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful London Tiqets attractions page. Shared London destination link applied to ERN place: Savoy Place Skyline."
+    "verifiedAt": "2026-12-19T16:27:02.452Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Tiqets London destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful London Tiqets attractions page. Shared London destination link applied to ERN place: Savoy Place Skyline.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "tiqets-london-abbey-road-crossing",
@@ -340,9 +356,10 @@
     "url": "https://tiqets.tpo.mx/4TLrfu8Q",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:05:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Tiqets London destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful London Tiqets attractions page. Shared London destination link applied to ERN place: Abbey Road Crossing."
+    "verifiedAt": "2026-12-19T16:27:02.452Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Tiqets London destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful London Tiqets attractions page. Shared London destination link applied to ERN place: Abbey Road Crossing.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-dublin-temple-bar",
@@ -425,9 +442,10 @@
     "url": "https://klook.tpo.mx/fJJX7vjK",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page. Shared Seoul destination link applied to ERN place: Gwanghwamun Plaza."
+    "verifiedAt": "2026-12-19T16:26:44.393Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page. Shared Seoul destination link applied to ERN place: Gwanghwamun Plaza.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-seoul-cheonggye-plaza",
@@ -442,9 +460,10 @@
     "url": "https://klook.tpo.mx/fJJX7vjK",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page. Shared Seoul destination link applied to ERN place: Cheonggyecheon Plaza."
+    "verifiedAt": "2026-12-19T16:26:44.393Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the Travelpayouts/Klook Seoul destination link on 2026-10-02 and confirmed the short tracked URL resolves to a useful Seoul Klook results page. Shared Seoul destination link applied to ERN place: Cheonggyecheon Plaza.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-cape-town-blouberg",
@@ -510,9 +529,10 @@
     "url": "https://klook.tpo.mx/DjkpjcEv",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-04T04:30:00Z",
-    "expiresAt": "2027-01-02T04:30:00Z",
-    "evidence": "Owner generated the ERN Klook/Travelpayouts Fiji tracked link and manually opened it on 2026-10-04, confirming a useful Fiji destination/results page. Applied to ERN place: Malolo Lailai."
+    "verifiedAt": "2026-12-19T16:27:07.280Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Owner generated the ERN Klook/Travelpayouts Fiji tracked link and manually opened it on 2026-10-04, confirming a useful Fiji destination/results page. Applied to ERN place: Malolo Lailai.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-zermatt-public",
@@ -837,9 +857,10 @@
     "url": "https://klook.tpo.mx/6p7bRKjH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T00:00:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Reuses the owner-verified Travelpayouts/Klook Rovaniemi destination link for ERN's Ounasvaara place in the same Rovaniemi destination scope; no new tracking URL was invented."
+    "verifiedAt": "2026-12-19T16:26:51.580Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Reuses the owner-verified Travelpayouts/Klook Rovaniemi destination link for ERN's Ounasvaara place in the same Rovaniemi destination scope; no new tracking URL was invented.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-singapore-sentosa-gateway",
@@ -854,9 +875,10 @@
     "url": "https://klook.tpo.mx/QmJPVYKH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T15:55:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Reuses the owner-verified Travelpayouts/Klook Singapore destination link for ERN's Sentosa Gateway place in the same Singapore destination scope; no new tracking URL was invented."
+    "verifiedAt": "2026-12-19T16:26:51.493Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Reuses the owner-verified Travelpayouts/Klook Singapore destination link for ERN's Sentosa Gateway place in the same Singapore destination scope; no new tracking URL was invented.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-dublin-port",
@@ -1619,9 +1641,10 @@
     "url": "https://klook.tpo.mx/QmJPVYKH",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T04:55:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Reuses the owner-verified Travelpayouts/Klook Singapore destination link for ERN's Woodlands Causeway place in the same Singapore destination scope. Klook's current 2026 Singapore destination inventory was rechecked before propagation; no new tracked URL or program approval was invented."
+    "verifiedAt": "2026-12-19T16:26:51.493Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Reuses the owner-verified Travelpayouts/Klook Singapore destination link for ERN's Woodlands Causeway place in the same Singapore destination scope. Klook's current 2026 Singapore destination inventory was rechecked before propagation; no new tracked URL or program approval was invented.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-fiji-castaway-island",
@@ -1636,9 +1659,10 @@
     "url": "https://klook.tpo.mx/DjkpjcEv",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T04:55:00Z",
-    "expiresAt": "2027-01-02T04:30:00Z",
-    "evidence": "Reuses the owner-verified Travelpayouts/Klook Fiji destination link for Castaway Island, which official Fiji/Outrigger sources place in the Mamanuca Islands. Klook's current 2026 Fiji inventory was rechecked before propagation; no new tracked URL or program approval was invented."
+    "verifiedAt": "2026-12-19T16:27:07.280Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Reuses the owner-verified Travelpayouts/Klook Fiji destination link for Castaway Island, which official Fiji/Outrigger sources place in the Mamanuca Islands. Klook's current 2026 Fiji inventory was rechecked before propagation; no new tracked URL or program approval was invented.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-isle-of-man-public",
@@ -2163,9 +2187,10 @@
     "url": "https://klook.tpo.mx/D2fGjnFI",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T14:22:00Z",
-    "expiresAt": "2026-12-27T14:22:00Z",
-    "evidence": "Reuses the owner-human-verified Klook Honolulu / Waikiki destination link for Waikiki Beach — South Shore, another healthy ERN place in the same exact destination scope."
+    "verifiedAt": "2026-12-19T16:26:40.402Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
+    "evidence": "Reuses the owner-human-verified Klook Honolulu / Waikiki destination link for Waikiki Beach — South Shore, another healthy ERN place in the same exact destination scope.",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-barbados-paynes-bay-public",
@@ -4182,11 +4207,12 @@
     "destinationScope": "Auckland",
     "url": "https://klook.tpo.mx/kZmdWsAo",
     "disclosure": "Affiliate link",
-    "verifiedAt": "2026-09-28T13:45:00Z",
-    "expiresAt": "2026-12-27T13:45:00Z",
+    "verifiedAt": "2026-12-19T16:27:07.811Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Human generated a destination-specific Klook/Auckland link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland destination page correctly. Same exact URL mapped to Muriwai Golf Links on 2026-10-29T04:19:19Z because the club identifies its location as Coast Road Muriwai Auckland. Auckland-wide activity planning only; no golf-course ticket, tee time, Muriwai-specific inventory or transport inclusion claimed. Original human verification date and expiry preserved. Bounded29Oct redirect reached the expected Auckland destination URL with affiliate parameters, but final-page connection timed out; no new successful landing/playback, purchase attribution or income verification claimed.",
     "verified": true,
-    "placementReviewedAt": "2026-10-29T04:19:19Z"
+    "placementReviewedAt": "2026-10-29T04:19:19Z",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-auckland-orewa-beach-activities",
@@ -4200,11 +4226,12 @@
     "destinationScope": "Auckland",
     "url": "https://klook.tpo.mx/kZmdWsAo",
     "disclosure": "Affiliate link",
-    "verifiedAt": "2026-09-28T13:45:00Z",
-    "expiresAt": "2026-12-27T13:45:00Z",
+    "verifiedAt": "2026-12-19T16:27:07.811Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Human generated a destination-specific Klook/Auckland link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland destination page correctly. Same exact URL manually mapped on 2026-10-29T04:33:34Z to Ōrewa — Beach within Auckland. Broad Auckland activities only; no beach activity, weather-station access, local-specific inventory, transfer or ticket guarantee. Original owner verification date/expiry retained. Prior29Oct bounded redirect reached expected Auckland destination with affiliate parameters but final-page connection timed out; no repeated request or new successful landing, purchase attribution or income verification claimed.",
     "verified": true,
-    "placementReviewedAt": "2026-10-29T04:33:34Z"
+    "placementReviewedAt": "2026-10-29T04:33:34Z",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "klook-auckland-grey-lynn-skyline-activities",
@@ -4218,11 +4245,12 @@
     "destinationScope": "Auckland",
     "url": "https://klook.tpo.mx/kZmdWsAo",
     "disclosure": "Affiliate link",
-    "verifiedAt": "2026-09-28T13:45:00Z",
-    "expiresAt": "2026-12-27T13:45:00Z",
+    "verifiedAt": "2026-12-19T16:27:07.811Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Human generated a destination-specific Klook/Auckland link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland destination page correctly. Same exact URL manually mapped on 2026-10-29T04:33:34Z to Auckland — Skyline from Grey Lynn within Auckland. Broad Auckland activities only; no beach activity, weather-station access, local-specific inventory, transfer or ticket guarantee. Original owner verification date/expiry retained. Prior29Oct bounded redirect reached expected Auckland destination with affiliate parameters but final-page connection timed out; no repeated request or new successful landing, purchase attribution or income verification claimed.",
     "verified": true,
-    "placementReviewedAt": "2026-10-29T04:33:34Z"
+    "placementReviewedAt": "2026-10-29T04:33:34Z",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-davos-jakobshorn-activities",
@@ -4257,11 +4285,12 @@
     "destinationScope": "Auckland",
     "url": "https://klook.tpo.mx/kZmdWsAo",
     "disclosure": "Affiliate link",
-    "verifiedAt": "2026-09-28T13:45:00Z",
-    "expiresAt": "2026-12-27T13:45:00Z",
+    "verifiedAt": "2026-12-19T16:27:07.811Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Existing exact owner-generated and owner-verified Klook Auckland destination URL manually mapped to Okahu Bay within Auckland. Original28Sep13:45Z verification and27Dec13:45Z expiry retained. Broad Auckland activities only, no Okahu-specific inventory, camera-site admission, boat access, water safety, transfer or availability promise. Prior29Oct bounded redirect/timeout evidence unchanged, no new successful landing, attribution or income claim.",
     "verified": true,
-    "placementReviewedAt": "2026-10-30T05:01:44Z"
+    "placementReviewedAt": "2026-10-30T05:01:44Z",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "viator-matamata-area-activities",
@@ -7214,10 +7243,11 @@
     "destinationScope": "Auckland",
     "url": "https://klook.tpo.mx/kZmdWsAo",
     "disclosure": "Affiliate link",
-    "verifiedAt": "2026-09-28T13:45:00Z",
-    "expiresAt": "2026-12-27T13:45:00Z",
+    "verifiedAt": "2026-12-19T16:27:07.811Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Human generated a destination-specific Klook/Auckland link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland destination page correctly.",
-    "verified": true
+    "verified": true,
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "trip-com-hotel-10548150",
@@ -7314,11 +7344,12 @@
     "url": "https://klook.tpo.mx/9ofY8SDC",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T14:02:00Z",
-    "expiresAt": "2026-12-27T14:02:00Z",
+    "verifiedAt": "2026-12-19T16:27:18.444Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z",
     "evidence": "Human generated a destination-specific Klook/New York link through the verified Travelpayouts ERN Project and confirmed it opens the New York destination page correctly. ERN place IDs were consolidated on 2026-10-03; this verified destination link now maps to the canonical New York Harbor place.",
     "id": "klook-new-york-skyline",
-    "placeId": "new-york-harbor"
+    "placeId": "new-york-harbor",
+    "verificationNote": "19 December 2026: the existing tracked link reached the matching destination with affiliate attribution present and HTTP 200."
   },
   {
     "id": "trip-com-hotel-730575",
