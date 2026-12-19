@@ -235,6 +235,28 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "radical-storage": {
+      "destinationLinks": {
+        "kyoto-central-station": {
+          "state": "HTTP_VERIFIED",
+          "trackingUrl": "https://radicalstorage.tpo.mx/qEElkNqz",
+          "destinationPage": "https://radicalstorage.com/luggage-storage/kyoto/kyoto-station-higashishiokoji-kamadonocho/luggage-storage-kyoto-central-station",
+          "verifiedAt": "2026-12-19T15:42:49.945Z",
+          "publicPlacementAllowed": true
+        }
+      }
+    },
+    "go-city": {
+      "destinationLinks": {
+        "new-york": {
+          "state": "HTTP_VERIFIED",
+          "trackingUrl": "https://gocity.tpo.mx/afUJRmwl",
+          "destinationPage": "https://gocity.com/en/new-york/passes/all-inclusive",
+          "verifiedAt": "2026-12-19T15:42:49.945Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
