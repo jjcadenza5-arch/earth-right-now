@@ -1,3 +1,7 @@
+## 2026-12-19 — Second Viator link renewal batch
+
+Renewed 52 placements across 45 tracked product URLs after each returned the matching Viator product with ERN tracking. Corrected the Auckland to Waiheke ferry on Auckland Viaduct Harbour and Okahu Bay to identify the one-way ticket shown by the provider. The offer catalog has 453 Viator placements still carrying a 26 December deadline after these changes.
+
 ## 2026-12-19 — Viator product link renewal batch
 
 Checked 38 distinct tracked product URLs for current camera destinations. Renewed 36 placements using 24 URLs that returned their matching products with ERN tracking parameters. Fourteen URLs returned HTTP 403 in the review environment and retained their existing deadlines. No new links or placements were added.
