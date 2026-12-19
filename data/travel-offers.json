@@ -4101,6 +4101,26 @@
     "evidence": "Current Viator 2026 Maho Beach inventory was independently rechecked. The active St. Maarten Maho Beach tour includes an extended Maho Beach stop. The tracked URL reuses ERN's owner-verified Viator partner identity P00322254 / mcid 42383. Optional downstream planning only; commercial value cannot affect Earth ranking."
   },
   {
+    "id": "kkday-yehliu-geopark-admission",
+    "placeId": "taiwan-yehliu",
+    "title": "Yehliu Geopark admission ticket",
+    "destinationScope": "Park admission in Wanli, New Taipei City. Check the selected ticket package, QR-code redemption and any park access changes before visiting.",
+    "provider": "KKday",
+    "partnerId": "kkday",
+    "intent": "activities",
+    "url": "https://kkday.tpo.mx/WRH5jhsI",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-19T19:33:56.372Z",
+    "expiresAt": "2027-03-19T19:33:56.372Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
+    "placementReviewedAt": "2026-12-19T19:33:56.372Z",
+    "evidence": "The owner-generated Travelpayouts link reached the Yehliu Geopark ticket and displayed the standard admission package. Affiliate parameters from Involve Asia were present."
+  },
+  {
     "id": "viator-yehliu-geopark-public",
     "title": "Explore Yehliu Geopark & Taiwan's North Coast",
     "placeId": "taiwan-yehliu",
@@ -17627,13 +17647,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T19:42:33.963Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 269334P2. Provider listing title: Private Walking Photography Tour in Sirmione."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 269334P2. Provider listing title: Private Walking Photography Tour in Sirmione.",
+    "verificationNote": "Tracked link returned the matching Viator Sirmione photography tour with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-sirmione-heritage-walk",
@@ -18107,25 +18128,5 @@
     "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
     "placementReviewedAt": "2026-12-19T19:25:33.653Z",
     "evidence": "Owner-generated Travelpayouts link resolved to the intended product with affiliate attribution parameters and HTTP 200. Reused unchanged for another Kyoto destination; verified the page and tracking on 19 December 2026."
-  },
-  {
-    "id": "kkday-yehliu-geopark-admission",
-    "placeId": "taiwan-yehliu",
-    "title": "Yehliu Geopark admission ticket",
-    "destinationScope": "Park admission in Wanli, New Taipei City. Check the selected ticket package, QR-code redemption and any park access changes before visiting.",
-    "provider": "KKday",
-    "partnerId": "kkday",
-    "intent": "activities",
-    "url": "https://kkday.tpo.mx/WRH5jhsI",
-    "affiliate": true,
-    "sponsored": false,
-    "disclosure": "Affiliate link",
-    "verified": true,
-    "verifiedAt": "2026-12-19T19:33:56.372Z",
-    "expiresAt": "2027-03-19T19:33:56.372Z",
-    "commissionClaimed": false,
-    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
-    "placementReviewedAt": "2026-12-19T19:33:56.372Z",
-    "evidence": "The owner-generated Travelpayouts link reached the Yehliu Geopark ticket and displayed the standard admission package. Affiliate parameters from Involve Asia were present."
   }
 ]
