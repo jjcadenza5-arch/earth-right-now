@@ -18107,5 +18107,25 @@
     "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
     "placementReviewedAt": "2026-12-19T19:25:33.653Z",
     "evidence": "Owner-generated Travelpayouts link resolved to the intended product with affiliate attribution parameters and HTTP 200. Reused unchanged for another Kyoto destination; verified the page and tracking on 19 December 2026."
+  },
+  {
+    "id": "kkday-yehliu-geopark-admission",
+    "placeId": "taiwan-yehliu",
+    "title": "Yehliu Geopark admission ticket",
+    "destinationScope": "Park admission in Wanli, New Taipei City. Check the selected ticket package, QR-code redemption and any park access changes before visiting.",
+    "provider": "KKday",
+    "partnerId": "kkday",
+    "intent": "activities",
+    "url": "https://kkday.tpo.mx/WRH5jhsI",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-19T19:33:56.372Z",
+    "expiresAt": "2027-03-19T19:33:56.372Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
+    "placementReviewedAt": "2026-12-19T19:33:56.372Z",
+    "evidence": "The owner-generated Travelpayouts link reached the Yehliu Geopark ticket and displayed the standard admission package. Affiliate parameters from Involve Asia were present."
   }
 ]
