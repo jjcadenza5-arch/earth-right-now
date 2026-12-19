@@ -97,5 +97,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-19T19:33:56.372Z",
     "expiresAt": "2027-03-19T19:33:56.372Z"
+  },
+  {
+    "id": "kiwitaxi",
+    "name": "Kiwitaxi via Travelpayouts",
+    "intent": "transport",
+    "baseUrl": "https://kiwitaxi.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-19T19:49:13.501Z",
+    "expiresAt": "2027-03-19T19:49:13.501Z"
   }
 ]
