@@ -1,3 +1,7 @@
+## 2026-12-19 — Viator partner verification renewed
+
+The owner showed the Earth Right Now Viator partner profile with the matching tracking ID and 8% commission rate. Renewed ERN’s verification record for the partner and four placements backed by tracked product checks conducted on 19 December. The remaining offer deadlines still apply individually.
+
 ## 2026-12-19 — Affiliate click-through checks and Auckland offer label
 
 Checked seven tracked offers. Viator Auckland, Klook Auckland, Tiqets Statue of Liberty and three Trip.com hotel links reached the intended pages with tracking present. Welcome Pickups reached its tracked Auckland route but returned an HTTP 403 verification page. The Viator Auckland link now identifies the selected Hobbiton and Waitomo Caves day trip on the Auckland Viaduct Harbour and Okahu Bay pages. Existing partner and offer expiry dates were retained pending account and link renewal evidence.
