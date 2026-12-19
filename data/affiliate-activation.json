@@ -268,6 +268,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "kiwitaxi": {
+      "destinationLinks": {
+        "auckland-airport": {
+          "state": "BROWSER_VERIFIED",
+          "trackingUrl": "https://kiwitaxi.tpo.mx/yammzmof",
+          "destinationPage": "https://kiwitaxi.com/en/new-zealand/auckland-airport",
+          "verifiedAt": "2026-12-19T19:49:13.501Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
