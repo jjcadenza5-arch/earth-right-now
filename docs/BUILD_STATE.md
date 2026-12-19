@@ -1,3 +1,7 @@
+## Kyoto Station luggage storage expansion
+
+Added the verified Radical Storage link to Hanamikoji, Kiyomizu-zaka and Nishiki Market. The tracked URL returned the intended Kyoto Station location with affiliate attribution. The cards ask visitors to check prefilled dates, bag count and pickup details. Nishiki Market follows the existing camera schedule and freshness rules.
+
 ## Viator link renewal — fifth December batch
 
 Verified 47 of 70 tracked product links and renewed 54 associated placements. Twenty-three URLs returned HTTP 403 and retained their deadlines. Clarified that the Aoraki / Mount Cook to Lake Tekapo listing is a one-way sightseeing tour. After this batch, 271 Viator placements still carry a 26 December verification deadline.
