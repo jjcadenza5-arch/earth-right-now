@@ -1,3 +1,7 @@
+## 2026-12-19 — Travelpayouts partner and link review
+
+Renewed Klook, Tiqets and Welcome Pickups partner verification from owner project screenshots showing program and link-tool access. Rechecked all 18 distinct tracked URLs. Fifteen Klook and Tiqets URLs reached the intended destinations with affiliate attribution, renewing 31 placements. All three Welcome Pickups URLs reached tracked destination routes but returned verification pages; their five placements kept their existing deadlines.
+
 ## 2026-12-19 — Viator partner verification renewed
 
 The owner showed the Earth Right Now Viator partner profile with the matching tracking ID and 8% commission rate. Renewed ERN’s verification record for the partner and four placements backed by tracked product checks conducted on 19 December. The remaining offer deadlines still apply individually.
