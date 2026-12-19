@@ -86,5 +86,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-19T15:42:49.945Z",
     "expiresAt": "2027-03-19T15:42:49.945Z"
+  },
+  {
+    "id": "kkday",
+    "name": "KKday via Travelpayouts",
+    "intent": "activities",
+    "baseUrl": "https://www.kkday.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-19T19:33:56.372Z",
+    "expiresAt": "2027-03-19T19:33:56.372Z"
   }
 ]
