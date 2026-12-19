@@ -1,3 +1,7 @@
+## 2026-12-19 — Trip-planning cards by travel need
+
+Destination pages keep the first reviewed offer and first accommodation option visible. The remaining visible slot favors a different planning need where available. Additional verified offers retain their existing order in the expandable list. Source and link verification, offer disclosures and attribution remain in place.
+
 ## 2026-12-19 — Radical Storage and Go City affiliate partners
 
 Added one verified Travelpayouts offer per partner. Radical Storage’s Kyoto Station luggage storage appears on Fushimi Inari, and Go City’s New York All-Inclusive Pass appears on the New York Harbor camera page. Both owner-generated links returned HTTP 200 on the intended product with affiliate attribution parameters. Offer visibility follows the existing camera freshness rule.
