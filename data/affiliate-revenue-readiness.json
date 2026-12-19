@@ -152,7 +152,10 @@
           "destination": "kyoto-central-station",
           "trackingUrl": "https://radicalstorage.tpo.mx/qEElkNqz",
           "placeIds": [
-            "kyoto-fushimi-inari"
+            "kyoto-fushimi-inari",
+            "kyoto-hanamikoji",
+            "kyoto-kiyomizuzaka",
+            "kyoto-nishiki-market"
           ],
           "verifiedAt": "2026-12-19T15:42:49.945Z"
         },
@@ -187,7 +190,7 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 859,
+    "offerCount": 862,
     "uniquePlaceCount": 305,
     "byProgram": {
       "viator": 610,
@@ -196,7 +199,7 @@
       "welcome-pickups": 5,
       "trip-com": 208,
       "airalo": 7,
-      "radical-storage": 1,
+      "radical-storage": 4,
       "go-city": 1
     },
     "uniqueTrackedUrlsByProgram": {
