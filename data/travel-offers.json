@@ -9,12 +9,13 @@
     "affiliate": true,
     "sponsored": false,
     "verified": true,
-    "verifiedAt": "2026-09-27T13:24:00Z",
+    "verifiedAt": "2026-12-19T15:59:00Z",
     "verificationNote": "On 19 December 2026 the tracked URL resolved to Viator’s selected Hobbiton and Waitomo Caves day trip (37991P3) with ERN tracking retained.",
     "linkScope": "experience",
     "resolvedBehavior": "SELECTED_PRODUCT",
     "partnerId": "viator",
-    "destinationScope": "A full-day trip departing Auckland. Confirm the meeting point, itinerary and inclusions with the operator."
+    "destinationScope": "A full-day trip departing Auckland. Confirm the meeting point, itinerary and inclusions with the operator.",
+    "expiresAt": "2027-03-19T15:59:00.000Z"
   },
   {
     "title": "Statue of Liberty tickets & tours",
@@ -9601,13 +9602,14 @@
     "affiliate": true,
     "sponsored": false,
     "verified": true,
-    "verifiedAt": "2026-09-27T13:24:00Z",
+    "verifiedAt": "2026-12-19T15:59:00Z",
     "verificationNote": "On 19 December 2026 the tracked URL resolved to Viator’s selected Hobbiton and Waitomo Caves day trip (37991P3) with ERN tracking retained.",
     "linkScope": "experience",
     "resolvedBehavior": "SELECTED_PRODUCT",
     "partnerId": "viator",
     "destinationScope": "A full-day trip departing Auckland. Confirm the meeting point, itinerary and inclusions with the operator.",
-    "placementReviewedAt": "2026-12-05T23:20:38Z"
+    "placementReviewedAt": "2026-12-05T23:20:38Z",
+    "expiresAt": "2027-03-19T15:59:00.000Z"
   },
   {
     "id": "viator-rovaniemi-airport-city-transfers--finland-ounasvaara",
@@ -17557,7 +17559,7 @@
     "disclosure": "Affiliate link",
     "verified": true,
     "verifiedAt": "2026-12-19T15:15:03.692Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "expiresAt": "2027-03-19T15:15:03.692Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-19T15:15:03.692Z",
@@ -17578,7 +17580,7 @@
     "disclosure": "Affiliate link",
     "verified": true,
     "verifiedAt": "2026-12-19T15:15:03.692Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "expiresAt": "2027-03-19T15:15:03.692Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-19T15:15:03.692Z",
