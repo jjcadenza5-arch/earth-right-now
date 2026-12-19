@@ -1,3 +1,7 @@
+## 2026-12-19 — Airalo Japan eSIM placements
+
+Added six placements of the existing verified Airalo Japan eSIM link to five Kyoto camera pages and Takayama. Retained the original tracking URL and verification dates. No additional unique tracked URL was added.
+
 ## 2026-12-19 — Camera playback and Victoria Harbour review
 
 Applied owner playback confirmations from review batch `32c5e7e296e9b618` to 15 existing source records after matching provider and embed URLs. Preserved existing permissions, source types and Watch Earth holds. The Hong Kong Observatory image showed Victoria Harbour with an on-image timestamp of 23:10 HKT on 19 December. Updated the existing external-image record after reviewing the provider JPEG.
