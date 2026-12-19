@@ -1,3 +1,7 @@
+## 2026-12-19 — Camera playback and Victoria Harbour review
+
+Applied owner playback confirmations from review batch `32c5e7e296e9b618` to 15 existing source records after matching provider and embed URLs. Preserved existing permissions, source types and Watch Earth holds. The Hong Kong Observatory image showed Victoria Harbour with an on-image timestamp of 23:10 HKT on 19 December. Updated the existing external-image record after reviewing the provider JPEG.
+
 ## 2026-12-19 — Two Reykjavík activity links
 
 Added the guided Reykjavík food walk and Sky Lagoon visit with private Reykjavík transfer. Each tracked Viator URL returned the exact product page and retained ERN tracking parameters. The existing destination source and partner verification dates were preserved.
