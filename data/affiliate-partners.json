@@ -18,8 +18,8 @@
     "affiliate": true,
     "sponsored": false,
     "enabled": true,
-    "verifiedAt": "2026-09-28T13:33:00Z",
-    "expiresAt": "2026-12-27T13:33:00Z"
+    "verifiedAt": "2026-12-19T16:09:00Z",
+    "expiresAt": "2027-03-19T16:09:00.000Z"
   },
   {
     "id": "tiqets",
@@ -29,8 +29,8 @@
     "affiliate": true,
     "sponsored": false,
     "enabled": true,
-    "verifiedAt": "2026-09-28T13:39:00Z",
-    "expiresAt": "2026-12-27T13:39:00Z"
+    "verifiedAt": "2026-12-19T16:25:00Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z"
   },
   {
     "id": "welcome-pickups",
@@ -40,8 +40,8 @@
     "affiliate": true,
     "sponsored": false,
     "enabled": true,
-    "verifiedAt": "2026-09-28T13:41:00Z",
-    "expiresAt": "2026-12-27T13:41:00Z"
+    "verifiedAt": "2026-12-19T16:25:00Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z"
   },
   {
     "id": "trip-com",
