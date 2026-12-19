@@ -1,3 +1,7 @@
+## Yehliu admission prominence and Sirmione renewal
+
+Moved the verified KKday park admission into the first visible planning card at Yehliu. Renewed the Sirmione photography walk after the exact tracked Viator product loaded successfully. Two candidate Auckland products returned HTTP 403 and were held for recheck. Kiwitaxi Auckland Airport is a prospective partner placement awaiting an owner-generated Travelpayouts link.
+
 ## KKday Yehliu Geopark ticket
 
 Registered KKday from the owner-generated Travelpayouts link and added one directly relevant admission offer to the Yehliu Geopark camera page. Browser verification followed the tracked redirect to the intended park ticket and confirmed the standard admission package was listed. The offer follows the existing source freshness and disclosure rules.
