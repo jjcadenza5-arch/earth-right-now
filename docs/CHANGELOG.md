@@ -1,3 +1,7 @@
+## Viator link renewal — fifth December batch
+
+Verified 47 of 70 tracked product links and renewed 54 associated placements. Twenty-three URLs returned HTTP 403 and retained their deadlines. Clarified that the Aoraki / Mount Cook to Lake Tekapo listing is a one-way sightseeing tour. After this batch, 271 Viator placements still carry a 26 December verification deadline.
+
 ## Viator link renewal — fourth December batch
 
 Verified 48 of 60 tracked products and renewed their 59 placements. Twelve URLs returned HTTP 403 and kept their existing dates. Clarified the Koombana Bay dolphin eco-cruise and the private Bavarian Alps and Lake Tegernsee tour from Munich. After this batch, 325 Viator placements still carry a 26 December verification deadline.
