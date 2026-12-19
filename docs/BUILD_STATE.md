@@ -1,3 +1,7 @@
+## KKday Yehliu Geopark ticket
+
+Registered KKday from the owner-generated Travelpayouts link and added one directly relevant admission offer to the Yehliu Geopark camera page. Browser verification followed the tracked redirect to the intended park ticket and confirmed the standard admission package was listed. The offer follows the existing source freshness and disclosure rules.
+
 ## Kyoto Station luggage storage expansion
 
 Added the verified Radical Storage link to Hanamikoji, Kiyomizu-zaka and Nishiki Market. The tracked URL returned the intended Kyoto Station location with affiliate attribution. The cards ask visitors to check prefilled dates, bag count and pickup details. Nishiki Market follows the existing camera schedule and freshness rules.
