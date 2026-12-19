@@ -195,7 +195,27 @@ for(const [id,items] of map){
   const offers=currentItems.length?offerForPlace(id):[];
   const locals=localForPlace(id);
   const stayOffer=offers.find(offer=>offer.intent==="stay");
-  const planningCards=offers.map(offer=>{
+  // Keep the first reviewed offer and the first stay visible. Fill remaining
+  // slots with different trip-planning needs before showing repeated options.
+  const planningGroup=offer=>["activities","culture","tickets"].includes(offer.intent)?"activities":offer.intent;
+  const featuredOffers=new Set([offers[0],stayOffer].filter(Boolean));
+  const featuredGroups=new Set([...featuredOffers].map(planningGroup));
+  for(const offer of offers){
+    if(featuredOffers.size>=3)break;
+    const group=planningGroup(offer);
+    if(featuredGroups.has(group))continue;
+    featuredOffers.add(offer);
+    featuredGroups.add(group);
+  }
+  for(const offer of offers){
+    if(featuredOffers.size>=3)break;
+    featuredOffers.add(offer);
+  }
+  const orderedOffers=[
+    ...offers.filter(offer=>featuredOffers.has(offer)),
+    ...offers.filter(offer=>!featuredOffers.has(offer))
+  ];
+  const planningCards=orderedOffers.map(offer=>{
     const provider=offer.provider||"Travel provider";
     const title=offer.title||"Plan with "+provider;
     const scope=typeof offer.destinationScope==="string"?offer.destinationScope.trim():"";
