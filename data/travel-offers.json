@@ -5248,13 +5248,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-19T04:39:59.477106Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:59.158Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-19T04:39:59.477106Z",
     "manualOpenVerified": false,
-    "evidence": "19Nov2026 exact tracked product request returned HTTP200 after redirect to Aomori/d50829-ttd/p-383992P60, retaining ERN pidP00322254/mcid42383/mediumlink. Returned primary HTML identifies You selected and Aomori: Private Custom Tour with Local Guide. Primary indexed product itinerary lists Hakkoda Mountains among custom Aomori stops. Legacy request slug Shinagawa-Walking-Tour is not the selected current title. Current returned selected-result page does not expose the dedicated itinerary; confirm Hakkoda routing, transport, fees and meeting point directly before selecting dates. No fixed mountain stop, camera-site pickup, date-specific availability, booking or commission attribution confirmed. Existing account/partner proof and26Dec expiry retained."
+    "evidence": "19Nov2026 exact tracked product request returned HTTP200 after redirect to Aomori/d50829-ttd/p-383992P60, retaining ERN pidP00322254/mcid42383/mediumlink. Returned primary HTML identifies You selected and Aomori: Private Custom Tour with Local Guide. Primary indexed product itinerary lists Hakkoda Mountains among custom Aomori stops. Legacy request slug Shinagawa-Walking-Tour is not the selected current title. Current returned selected-result page does not expose the dedicated itinerary; confirm Hakkoda routing, transport, fees and meeting point directly before selecting dates. No fixed mountain stop, camera-site pickup, date-specific availability, booking or commission attribution confirmed. Existing account/partner proof and26Dec expiry retained.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-noboribetsu-toya-from-sapporo-selected",
@@ -12416,13 +12417,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:14:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:59.273Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:14:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Full day Oirase Stream and Lake Towada Tour."
+    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Full day Oirase Stream and Lake Towada Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-dunedin-larnach-shore-excursion--nz-dunedin-city",
@@ -12922,13 +12924,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:58.910Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Chitose Airport to Niseko Private Transfer | Licensed Driver."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Chitose Airport to Niseko Private Transfer | Licensed Driver.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-hida-folk-village-ticket",
@@ -12943,13 +12946,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:58.911Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Hida Folk Village Admission Ticket."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Hida Folk Village Admission Ticket.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-auckland-museum-admission--auckland-viaduct-harbour",
@@ -12964,13 +12968,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:58.778Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Auckland Museum General Admission Ticket."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Auckland Museum General Admission Ticket.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-auckland-museum-admission--nz-okahu-bay",
@@ -12985,13 +12990,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:15:58.778Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Auckland Museum General Admission Ticket."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip the Line: Auckland Museum General Admission Ticket.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-sapporo-sushi-class--japan-ohdori4-stv-view",
@@ -13069,13 +13075,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:04.820Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Keelung port pick up day tour ( private group)."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Keelung port pick up day tour ( private group).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-otago-monarch-cruise--nz-dunedin-city",
@@ -13132,13 +13139,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:04.039Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Ice Fishing on a Frozen Lake in Levi."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Ice Fishing on a Frozen Lake in Levi.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-napier-art-deco-vintage-bus",
@@ -13174,13 +13182,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:04.799Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Couples Tongariro Crossing Package."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Couples Tongariro Crossing Package.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-konigssee-berchtesgaden-salt-mine",
@@ -13531,13 +13540,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T07:58:03Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:02.940Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T07:58:03Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Tongariro Crossing Premium Guided Group Walk."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Tongariro Crossing Premium Guided Group Walk.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-taste-of-dunedin",
@@ -13573,13 +13583,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T07:58:03Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:03.391Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T07:58:03Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Kyoto Geisha District Walking Tour in Gion."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Kyoto Geisha District Walking Tour in Gion.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-gion-geisha-district-walk--kyoto-kiyomizuzaka",
@@ -13594,13 +13605,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T07:58:03Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:03.391Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T07:58:03Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Kyoto Geisha District Walking Tour in Gion."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Kyoto Geisha District Walking Tour in Gion.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-auckland-waiheke-return-ferry--auckland-viaduct-harbour",
@@ -13678,13 +13690,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T07:58:03Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:06.243Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T07:58:03Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Day trip to Santa Claus Village from Levi."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Day trip to Santa Claus Village from Levi.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-sirmione-garda-cruise-from-verona",
@@ -13825,13 +13838,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:08.165Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Auckland: Unleashed by Wētā Workshop Immersive Guided Tour."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Auckland: Unleashed by Wētā Workshop Immersive Guided Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-weta-workshop-unleashed--nz-okahu-bay",
@@ -13846,13 +13860,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:08.165Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Auckland: Unleashed by Wētā Workshop Immersive Guided Tour."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Auckland: Unleashed by Wētā Workshop Immersive Guided Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-dunedin-private-heritage-walk",
@@ -13909,13 +13924,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:08.498Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Tea Ceremony with Kimono and Professional Photoshoot in Kyoto."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Tea Ceremony with Kimono and Professional Photoshoot in Kyoto.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-kimono-tea-photos--kyoto-kiyomizuzaka",
@@ -13930,13 +13946,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:08.498Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Tea Ceremony with Kimono and Professional Photoshoot in Kyoto."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: Tea Ceremony with Kimono and Professional Photoshoot in Kyoto.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-lake-garda-market-cooking",
@@ -13972,13 +13989,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:08.412Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: New Chitose Airport(CTS): Private Transfer to/from Niseko/Sapporo."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: New Chitose Airport(CTS): Private Transfer to/from Niseko/Sapporo.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-aizu-samurai-lesson",
@@ -14224,13 +14242,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:09.714Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 321426P5. Provider title: Yellowstone Full-Day Upper Loop with Wildlife Adventure w/Lunch. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 321426P5. Provider title: Yellowstone Full-Day Upper Loop with Wildlife Adventure w/Lunch. Date availability and commission attribution are untested.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-tekapo-mount-hay-4wd",
@@ -14518,13 +14537,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:10.370Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 155438P1. Provider listing title: Whale and dolphin watching in Pico Island."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 155438P1. Provider listing title: Whale and dolphin watching in Pico Island.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-pico-vineyards",
@@ -14539,13 +14559,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:10.545Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 150568P2. Provider listing title: Wine Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 150568P2. Provider listing title: Wine Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-pico-island-highlights",
@@ -14560,13 +14581,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:14.580Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5561043P1. Provider listing title: Pico Island-Private tour : Highlights (+ optional wine tasting)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5561043P1. Provider listing title: Pico Island-Private tour : Highlights (+ optional wine tasting).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-lajes-half-day-cruise",
@@ -14581,13 +14603,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:14.558Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 289301P1. Provider listing title: Whale and Dolphin Watching in Pico Island - Half Day."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 289301P1. Provider listing title: Whale and Dolphin Watching in Pico Island - Half Day.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-la-palma-roque-stargazing",
@@ -14623,13 +14646,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:14.321Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 174545P69. Provider listing title: Takayama Jinya & Old Town Private Walking Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 174545P69. Provider listing title: Takayama Jinya & Old Town Private Walking Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-takayama-hirata-brewery",
@@ -14644,13 +14668,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:14.363Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13441P471. Provider listing title: Hirata Sake Brewery Tour in Hida Takayama."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13441P471. Provider listing title: Hirata Sake Brewery Tour in Hida Takayama.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-takayama-custom-day",
@@ -14665,13 +14690,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:14.209Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 88437P23. Provider listing title: Takayama Full Day Tour (Private Guide)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 88437P23. Provider listing title: Takayama Full Day Tour (Private Guide).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-kurama-kibune-forest",
@@ -14686,13 +14712,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:18.341Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5615577P34. Provider listing title: Kyoto Kurama to Kibune Guided Forest Hike."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5615577P34. Provider listing title: Kyoto Kurama to Kibune Guided Forest Hike.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-fushimi-nara-early",
@@ -14707,13 +14734,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:19.400Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 100507P15. Provider listing title: (Early Bird) Fushimi Inari & Nara Highlights Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 100507P15. Provider listing title: (Early Bird) Fushimi Inari & Nara Highlights Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-gion-kimono-orizuruya",
@@ -14728,13 +14756,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:18.707Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 293458P46. Provider listing title: Kimono Tea Ceremony Experience at Kyoto Orizuruya Gion."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 293458P46. Provider listing title: Kimono Tea Ceremony Experience at Kyoto Orizuruya Gion.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-levi-snowshoe-reindeer",
@@ -14749,13 +14778,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:18.382Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5496360P4. Provider listing title: Arctic Reindeer Farm Experience with Snowshoeing in the Wild."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5496360P4. Provider listing title: Arctic Reindeer Farm Experience with Snowshoeing in the Wild.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-levi-snowmobile-fishing",
@@ -14770,13 +14800,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:18.232Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13975P69. Provider listing title: Ice Fishing by Snowmobile from Levi, Finland."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13975P69. Provider listing title: Ice Fishing by Snowmobile from Levi, Finland.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-yehliu-keelung-houtong",
@@ -14791,13 +14822,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.374Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 59236P48. Provider listing title: Keelung Shore Excursion: Yehliu Geopark, Jiufen, Houton Cat Village Private Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 59236P48. Provider listing title: Keelung Shore Excursion: Yehliu Geopark, Jiufen, Houton Cat Village Private Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-yehliu-shifen-charter",
@@ -14812,13 +14844,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.392Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 65023P2. Provider listing title: Private Charter from Taipei:Yehliu Geopark and Shifen (6 Hours)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 65023P2. Provider listing title: Private Charter from Taipei:Yehliu Geopark and Shifen (6 Hours).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-auckland-americas-cup-sailing",
@@ -14896,13 +14929,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.679Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 195225P4. Provider listing title: Art, History & Waterfront Views in DUMBO."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 195225P4. Provider listing title: Art, History & Waterfront Views in DUMBO.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-taitung-around-island",
@@ -14938,13 +14972,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.765Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427786P26. Provider listing title: Kyoto Early Morning E Biking Tour Fushimi Inari Kiyomizu Temple."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427786P26. Provider listing title: Kyoto Early Morning E Biking Tour Fushimi Inari Kiyomizu Temple.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-fushimi-kiyomizu-ebike--kyoto-fushimi-inari",
@@ -14959,13 +14994,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.765Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427786P26. Provider listing title: Kyoto Early Morning E Biking Tour Fushimi Inari Kiyomizu Temple."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427786P26. Provider listing title: Kyoto Early Morning E Biking Tour Fushimi Inari Kiyomizu Temple.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-marlborough-mussel-cruise",
@@ -15043,13 +15079,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:22.189Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 363930P1. Provider listing title: Pico Mountain Climb the Highest Point of Portugal 2351m."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 363930P1. Provider listing title: Pico Mountain Climb the Highest Point of Portugal 2351m.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-sapporo-otaru-private",
@@ -15127,13 +15164,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:25.712Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 15946P13. Provider listing title: Short Morning Cycling Tour in Hida."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 15946P13. Provider listing title: Short Morning Cycling Tour in Hida.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-napier-ebike-hire",
@@ -15190,13 +15228,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:25.570Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13286P8. Provider listing title: Yellowstone Old Faithful Snowcoach Tour from Jackson Hole."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 13286P8. Provider listing title: Yellowstone Old Faithful Snowcoach Tour from Jackson Hole.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-tongariro-discovery-rotorua",
@@ -15211,13 +15250,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:25.631Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 7711P3. Provider listing title: Tongariro Discovery Walk."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 7711P3. Provider listing title: Tongariro Discovery Walk.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-brooklyn-navy-yard-highlights",
@@ -15253,13 +15293,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:25.966Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 164413P1. Provider listing title: Private Sail New York with Brooklyn Sail (Reserve the entire boat)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 164413P1. Provider listing title: Private Sail New York with Brooklyn Sail (Reserve the entire boat).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-sapporo-shikotsu-festival--japan-sapporo-station",
@@ -15358,13 +15399,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:25.460Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 62558P7. Provider listing title: Ramen workshop in beautiful Gion."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 62558P7. Provider listing title: Ramen workshop in beautiful Gion.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-marlborough-vineyard-cycling",
@@ -15400,13 +15442,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.692Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 103687P3. Provider listing title: Private Keelung Food Tour with Local Markets & Tastings."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 103687P3. Provider listing title: Private Keelung Food Tour with Local Markets & Tastings.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-keelung-heping-jiufen",
@@ -15421,13 +15464,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.613Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 62353P42. Provider listing title: Jiufen, Heping Island Park & Keelung Night Market Day Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 62353P42. Provider listing title: Jiufen, Heping Island Park & Keelung Night Market Day Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-kiyomizu-pottery",
@@ -15442,13 +15486,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.779Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 51978P27. Provider listing title: Electric Potter's Wheel Experience in Kyoto: Make Your Own Souvenir."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 51978P27. Provider listing title: Electric Potter's Wheel Experience in Kyoto: Make Your Own Souvenir.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-gion-kiyomizu-walk--kyoto-kiyomizuzaka",
@@ -15463,13 +15508,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.557Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 21490P133. Provider listing title: Kiyomizu Temple and Backstreets of Gion Half Day Group Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 21490P133. Provider listing title: Kiyomizu Temple and Backstreets of Gion Half Day Group Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-kyoto-gion-kiyomizu-walk--kyoto-hanamikoji",
@@ -15484,13 +15530,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.557Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 21490P133. Provider listing title: Kiyomizu Temple and Backstreets of Gion Half Day Group Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 21490P133. Provider listing title: Kiyomizu Temple and Backstreets of Gion Half Day Group Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-pico-food-wine-madalena",
@@ -15505,13 +15552,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T15:13:13Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:29.416Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T15:13:13Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 150568P7. Provider listing title: Wine & Food Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 150568P7. Provider listing title: Wine & Food Tour.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-pico-private-half-day-wine",
@@ -15526,13 +15574,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T15:13:13Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:33.454Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T15:13:13Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 349152P2. Provider listing title: Private Pico Wine Tour (Half Day)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 349152P2. Provider listing title: Private Pico Wine Tour (Half Day).",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-otago-castle-admission--nz-dunedin-city",
@@ -15631,13 +15680,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T15:13:13Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-19T18:16:33.473Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T15:13:13Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 46120P18. Provider listing title: Northern Lights Hunting Photography Tour in Levi."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 46120P18. Provider listing title: Northern Lights Hunting Photography Tour in Levi.",
+    "verificationNote": "19 December 2026: the tracked link returned the matching Viator product with HTTP 200 and ERN’s affiliate parameters."
   },
   {
     "id": "viator-auckland-private-heritage",
