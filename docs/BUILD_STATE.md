@@ -1,3 +1,7 @@
+## 2026-12-20 — Saily Taiwan eSIM
+
+Registered Saily via Travelpayouts as ERN’s 14th enabled affiliate program. Added the owner-generated link to Yehliu Geopark and Taitung Jinzun. Browser review confirmed it reached Saily’s Taiwan eSIM plans with affiliate parameters intact. Both placements carry the affiliate disclosure and ask visitors to check compatibility, plan details and activation before purchase.
+
 ## 2026-12-20 — Viator offer renewals and Taiwan eSIM candidate
 
 Renewed 47 placements across 23 places after 24 distinct tracked Viator links returned matching landing pages. Four links returned a more specific or different offer than the ERN listing and were left out of this renewal. The 26 December verification queue totals 98 placements. Identified Saily’s Taiwan eSIM page for Taiwan travel planning, pending an owner-generated Travelpayouts link.
