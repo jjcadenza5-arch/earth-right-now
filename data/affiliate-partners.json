@@ -119,5 +119,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-20T12:19:15.995Z",
     "expiresAt": "2027-03-20T12:19:15.995Z"
+  },
+  {
+    "id": "bikesbooking",
+    "name": "BikesBooking via Travelpayouts",
+    "intent": "transport",
+    "baseUrl": "https://bikesbooking.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-20T12:31:14.396Z",
+    "expiresAt": "2027-03-20T12:31:14.396Z"
   }
 ]
