@@ -1,3 +1,7 @@
+## 2026-12-20 — Viator activity and transport renewals
+
+Verified and renewed 15 tracked placements across 10 destinations. Fourteen links returned HTTP 403 during this check. One Taiwan tour was held for itinerary confirmation. The December 26 queue now totals 65 placements.
+
 ## 2026-12-20 — Further Viator offer renewals
 
 Renewed 18 tracked Viator offers across 15 destinations after verifying matching landing pages with tracking intact. Twelve links returned HTTP 403 during this pass and still await verification. The 26 December queue totals 80 placements. The Saily Taiwan placements remain in the catalog and depend on current camera verification for public display.
