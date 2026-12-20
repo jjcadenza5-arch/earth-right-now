@@ -2185,9 +2185,10 @@
     "url": "https://www.viator.com/Anguilla/d810-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T05:58:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Anguilla inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed."
+    "verifiedAt": "2026-12-20T12:25:06.720Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Anguilla inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-meads-bay-public--anguilla-sandy-ground",
@@ -2202,9 +2203,10 @@
     "url": "https://www.viator.com/Anguilla/d810-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T05:58:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Anguilla Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:06.720Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Anguilla Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-maui-kihei-public",
@@ -2219,9 +2221,10 @@
     "url": "https://www.viator.com/Kihei/d51007-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T05:58:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Maui / Kihei inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed."
+    "verifiedAt": "2026-12-20T12:25:06.953Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Maui / Kihei inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-maui-kihei-public--us-haleakala-crater",
@@ -2236,9 +2239,10 @@
     "url": "https://www.viator.com/Kihei/d51007-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T05:58:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Maui / Kihei Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:06.953Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Maui / Kihei Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "klook-honolulu-waikiki-south-shore",
@@ -2505,9 +2509,10 @@
     "url": "https://www.viator.com/Cyprus/d47-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Cyprus inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed."
+    "verifiedAt": "2026-12-20T12:25:07.270Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Cyprus inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-cyprus-troodos-public--cyprus-paphos-seafront",
@@ -2522,9 +2527,10 @@
     "url": "https://www.viator.com/Cyprus/d47-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Cyprus Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.270Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Cyprus Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-cyprus-troodos-public--cyprus-polemi-vineyard",
@@ -2539,9 +2545,10 @@
     "url": "https://www.viator.com/Cyprus/d47-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Cyprus Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.270Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Cyprus Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-gibraltar-rock-public",
@@ -2556,9 +2563,10 @@
     "url": "https://www.viator.com/Gibraltar/d50813-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Gibraltar inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed."
+    "verifiedAt": "2026-12-20T12:25:07.130Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Gibraltar inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-gibraltar-rock-public--gibraltar-camp-little-bay",
@@ -2573,9 +2581,10 @@
     "url": "https://www.viator.com/Gibraltar/d50813-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Gibraltar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.130Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Gibraltar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-gibraltar-rock-public--gibraltar-sandy-bay",
@@ -2590,9 +2599,10 @@
     "url": "https://www.viator.com/Gibraltar/d50813-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Gibraltar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.130Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Gibraltar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-queenstown-alps-public",
@@ -2607,9 +2617,10 @@
     "url": "https://www.viator.com/Queenstown/d407-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Queenstown inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed."
+    "verifiedAt": "2026-12-20T12:25:07.086Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Queenstown inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; no new partner approval is claimed.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-queenstown-alps-public--nz-coronet-peak",
@@ -2624,9 +2635,10 @@
     "url": "https://www.viator.com/Queenstown/d407-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Queenstown Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.086Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Queenstown Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-queenstown-alps-public--nz-remarkables",
@@ -2641,9 +2653,10 @@
     "url": "https://www.viator.com/Queenstown/d407-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:10:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Reuses ERN's verified Queenstown Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:07.086Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's verified Queenstown Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-great-smoky-mountains-public",
@@ -2730,9 +2743,10 @@
     "url": "https://www.viator.com/Lucerne/d576-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:20:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Lucerne destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:19.906Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Lucerne destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-cancun-public",
@@ -2747,9 +2761,10 @@
     "url": "https://www.viator.com/Cancun/d631-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:20:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Cancún destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:27.279Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Cancún destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-yellowstone-public",
@@ -2854,9 +2869,10 @@
     "url": "https://www.viator.com/Mykonos/d958-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:20:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Mykonos destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:26.935Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Mykonos destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-ushuaia-public",
@@ -2871,9 +2887,10 @@
     "url": "https://www.viator.com/Ushuaia/d933-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:20:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Ushuaia destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:26.942Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Ushuaia destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-longyearbyen-public",
@@ -2888,9 +2905,10 @@
     "url": "https://www.viator.com/Longyearbyen/d4354-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:20:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
-    "evidence": "Current Viator 2026 Longyearbyen destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:26.532Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 Longyearbyen destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-kruger-public",
@@ -3003,9 +3021,10 @@
     "url": "https://www.viator.com/Helsinki/d803-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:26.878Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-tbilisi-public",
@@ -3020,9 +3039,10 @@
     "url": "https://www.viator.com/Tbilisi/d22516-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:32.621Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-san-diego-public",
@@ -3037,9 +3057,10 @@
     "url": "https://www.viator.com/San-Diego/d736-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:32.128Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-rotorua-public",
@@ -3054,9 +3075,10 @@
     "url": "https://www.viator.com/Rotorua/d395-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:14.283Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-rotorua-public--rotorua-skyline-city-lake",
@@ -3071,9 +3093,10 @@
     "url": "https://www.viator.com/Rotorua/d395-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Reuses ERN's current verified Rotorua Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:14.283Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's current verified Rotorua Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "trip-com-hotel-2564571",
@@ -3109,9 +3132,10 @@
     "url": "https://www.viator.com/Reykjavik/d905-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:32.108Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-cannes-public",
@@ -3126,9 +3150,10 @@
     "url": "https://www.viator.com/Cannes/d786-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:32.176Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-heidelberg-public",
@@ -3143,9 +3168,10 @@
     "url": "https://www.viator.com/Heidelberg/d24030-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified."
+    "verifiedAt": "2026-12-20T12:25:14.015Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-heidelberg-public--heidelberg-konigstuhl",
@@ -3160,9 +3186,10 @@
     "url": "https://www.viator.com/Heidelberg/d24030-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T06:40:00Z",
-    "expiresAt": "2026-12-26T06:40:00Z",
-    "evidence": "Reuses ERN's current verified Heidelberg Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:14.015Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's current verified Heidelberg Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-nuremberg-public",
@@ -3177,12 +3204,13 @@
     "url": "https://www.viator.com/Nuremberg/d5628-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:32.151Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
     "verificationEvidenceUrl": "https://www.viator.com/Nuremberg/d5628-ttd",
     "manualOpenVerified": false,
-    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE"
+    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-plitvice-lakes-public",
@@ -3197,12 +3225,13 @@
     "url": "https://www.viator.com/Plitvice-Lakes-National-Park/d27086-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:38.118Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
     "verificationEvidenceUrl": "https://www.viator.com/Plitvice-Lakes-National-Park/d27086-ttd",
     "manualOpenVerified": false,
-    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE"
+    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-dresden-public",
@@ -3217,12 +3246,13 @@
     "url": "https://www.viator.com/Dresden/d22375-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:15.358Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
     "verificationEvidenceUrl": "https://www.viator.com/Dresden/d22375-ttd",
     "manualOpenVerified": false,
-    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE"
+    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-dresden-public--radebeul-wackerbarth",
@@ -3237,9 +3267,10 @@
     "url": "https://www.viator.com/Dresden/d22375-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
-    "evidence": "Reuses ERN's current verified Dresden Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "verifiedAt": "2026-12-20T12:25:15.358Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses ERN's current verified Dresden Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-garmisch-partenkirchen-public",
@@ -3254,12 +3285,13 @@
     "url": "https://www.viator.com/Garmisch-Partenkirchen/d22133-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:38.074Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
     "verificationEvidenceUrl": "https://www.viator.com/Garmisch-Partenkirchen/d22133-ttd",
     "manualOpenVerified": false,
-    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE"
+    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-brasov-public",
@@ -3274,12 +3306,13 @@
     "url": "https://www.viator.com/Brasov/d23067-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:10:00Z",
-    "expiresAt": "2026-12-26T07:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:38.372Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
     "verificationEvidenceUrl": "https://www.viator.com/Brasov/d23067-ttd",
     "manualOpenVerified": false,
-    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE"
+    "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-monaco-public",
@@ -3294,13 +3327,14 @@
     "url": "https://www.viator.com/Monte-Carlo/d50269-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:14.223Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Monte-Carlo/d50269-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-b"
+    "verificationBatch": "2026-10-07-destination-family-batch-b",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-monaco-public--monaco-monte-carlo-beach",
@@ -3315,12 +3349,13 @@
     "url": "https://www.viator.com/Monte-Carlo/d50269-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:14.223Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Monte-Carlo/d50269-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Reuses ERN's current Monaco / Monte-Carlo Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "evidence": "Reuses ERN's current Monaco / Monte-Carlo Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-koh-samui-public",
@@ -3335,13 +3370,14 @@
     "url": "https://www.viator.com/Koh-Samui/d347-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:14.235Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Koh-Samui/d347-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-b"
+    "verificationBatch": "2026-10-07-destination-family-batch-b",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-koh-samui-public--thailand-koh-samui-lipa-noi-mandarin",
@@ -3356,12 +3392,13 @@
     "url": "https://www.viator.com/Koh-Samui/d347-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:14.235Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Koh-Samui/d347-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Reuses ERN's current Koh Samui Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "evidence": "Reuses ERN's current Koh Samui Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-jasper-public",
@@ -3376,13 +3413,14 @@
     "url": "https://www.viator.com/Jasper/d5421-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.679Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Jasper/d5421-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-b"
+    "verificationBatch": "2026-10-07-destination-family-batch-b",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-jasper-public--canada-maligne-lake",
@@ -3397,12 +3435,13 @@
     "url": "https://www.viator.com/Jasper/d5421-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.679Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Jasper/d5421-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Reuses ERN's current Jasper Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "evidence": "Reuses ERN's current Jasper Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-budapest-public",
@@ -3417,13 +3456,14 @@
     "url": "https://www.viator.com/Budapest/d499-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:38.731Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Budapest/d499-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-b"
+    "verificationBatch": "2026-10-07-destination-family-batch-b",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-zanzibar-public",
@@ -3438,13 +3478,14 @@
     "url": "https://www.viator.com/Zanzibar/d5590-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.671Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Zanzibar/d5590-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-b"
+    "verificationBatch": "2026-10-07-destination-family-batch-b",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-zanzibar-public--zanzibar-kiwengwa",
@@ -3459,12 +3500,13 @@
     "url": "https://www.viator.com/Zanzibar/d5590-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T07:40:00Z",
-    "expiresAt": "2026-12-26T07:52:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.671Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Zanzibar/d5590-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Reuses ERN's current Zanzibar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged."
+    "evidence": "Reuses ERN's current Zanzibar Viator destination link for another healthy ERN place inside the same destination scope. Tracking parameters are unchanged.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-whistler-public",
@@ -3479,13 +3521,14 @@
     "url": "https://www.viator.com/Whistler/d618-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T08:10:00Z",
-    "expiresAt": "2026-12-26T08:10:00Z",
+    "verifiedAt": "2026-12-20T12:25:38.821Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Whistler/d618-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Whistler destination inventory was independently rechecked on the exact Whistler destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-c"
+    "verificationBatch": "2026-10-07-destination-family-batch-c",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-addo-public",
@@ -4471,12 +4514,13 @@
     "url": "https://www.viator.com/Bay-of-Islands/d755-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T05:01:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T12:25:20.226Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Bay-of-Islands/d755-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Current first-party destination inventory reviewed and exact tracked GETHTTP200 retains matching destination path and ERNpid/mcid/medium parameters. Reuses existing owner-verified Viator identity; no separate owner click-through, attribution, booking or income inferred. Broad regional activities only: Matamata airfield is9km north of town, and Bay of Islands tours may depart elsewhere. No airfield flight, camera-site access, Jacks Bay departure/pickup, included transfer, safety, exact product, price or date availability promised. Expiry bounded to existing Viator partner evidence, not renewed account approval."
+    "evidence": "Current first-party destination inventory reviewed and exact tracked GETHTTP200 retains matching destination path and ERNpid/mcid/medium parameters. Reuses existing owner-verified Viator identity; no separate owner click-through, attribution, booking or income inferred. Broad regional activities only: Matamata airfield is9km north of town, and Bay of Islands tours may depart elsewhere. No airfield flight, camera-site access, Jacks Bay departure/pickup, included transfer, safety, exact product, price or date availability promised. Expiry bounded to existing Viator partner evidence, not renewed account approval.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-kerikeri-bay-of-islands-activities",
@@ -4492,13 +4536,14 @@
     "url": "https://www.viator.com/Bay-of-Islands/d755-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T05:01:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T12:25:20.226Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Bay-of-Islands/d755-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Same exact current Viator Bay of Islands URL manually mapped to Kerikeri Airport within that region. Preserves original30Oct05:01:44Z inventory/link verification, manualOpenVerifiedfalse and existing26Dec13:17Z partner-bounded expiry. Prior exact tracked GETHTTP200/retained ERNpid/mcid/medium evidence reused, no new owner click-through or account renewal. Broad regional activities may depart elsewhere; no airport pickup, flight, camera-site admission, transfer inclusion, exact availability, safety or income promise.",
-    "placementReviewedAt": "2026-10-30T05:30:27Z"
+    "placementReviewedAt": "2026-10-30T05:30:27Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "welcome-pickups-okahu-auckland-transfer",
@@ -5109,12 +5154,13 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-05T02:29:07Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.613Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-05T02:29:07Z",
-    "evidence": "5Nov2026 exact tracked Perth destination URL rendered200+results with Perth/WesternAustralia/Australia breadcrumbs and city sightseeing/SwanRiver/Rottnest options. Geographically relevant broader Perth planning from this metropolitan beach, not a specific activity at the beach. Check each itinerary, departure/meeting point, travel to it, dates and operator terms. No beach pickup/admission, surf instruction, swimming safety, operating availability, booking or income implied. Existing owner/account/partner proof and expiry retained; no prices/ratings/provider prose copied. Two placements reuse one newly checked tracked destinationURL, not two unique links or programs."
+    "evidence": "5Nov2026 exact tracked Perth destination URL rendered200+results with Perth/WesternAustralia/Australia breadcrumbs and city sightseeing/SwanRiver/Rottnest options. Geographically relevant broader Perth planning from this metropolitan beach, not a specific activity at the beach. Check each itinerary, departure/meeting point, travel to it, dates and operator terms. No beach pickup/admission, surf instruction, swimming safety, operating availability, booking or income implied. Existing owner/account/partner proof and expiry retained; no prices/ratings/provider prose copied. Two placements reuse one newly checked tracked destinationURL, not two unique links or programs.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-au-swanbourne-beach-perth-activities",
@@ -5129,12 +5175,13 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-05T02:29:07Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T12:25:19.613Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-05T02:29:07Z",
-    "evidence": "5Nov2026 exact tracked Perth destination URL rendered200+results with Perth/WesternAustralia/Australia breadcrumbs and city sightseeing/SwanRiver/Rottnest options. Geographically relevant broader Perth planning from this metropolitan beach, not a specific activity at the beach. Check each itinerary, departure/meeting point, travel to it, dates and operator terms. No beach pickup/admission, surf instruction, swimming safety, operating availability, booking or income implied. Existing owner/account/partner proof and expiry retained; no prices/ratings/provider prose copied. Two placements reuse one newly checked tracked destinationURL, not two unique links or programs."
+    "evidence": "5Nov2026 exact tracked Perth destination URL rendered200+results with Perth/WesternAustralia/Australia breadcrumbs and city sightseeing/SwanRiver/Rottnest options. Geographically relevant broader Perth planning from this metropolitan beach, not a specific activity at the beach. Check each itinerary, departure/meeting point, travel to it, dates and operator terms. No beach pickup/admission, surf instruction, swimming safety, operating availability, booking or income implied. Existing owner/account/partner proof and expiry retained; no prices/ratings/provider prose copied. Two placements reuse one newly checked tracked destinationURL, not two unique links or programs.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-rigi-kulm-ticket-options",
