@@ -12,11 +12,13 @@ const dailyTable=`<table><thead><tr><th>Day (UTC)</th><th>Visitors</th><th>Page 
 const hostCount=(hosts=[])=>{const set=new Set(hosts);return (x.referrers||[]).filter(r=>set.has(String(r.value||"").toLowerCase())||hosts.some(h=>String(r.value||"").toLowerCase().endsWith("."+h))).reduce((n,r)=>n+num(r.count),0)};
 const googleRefs=hostCount(["google.com","google.co.th","google.co.uk","google.de","google.fr","google.co.jp"]);
 const facebookRefs=hostCount(["facebook.com","fb.com"]);
+const chatgptRefs=hostCount(["chatgpt.com","chat.openai.com"]);
 const cards=[
  ["Visitors",num(x.visitors?.approxUnique),"Approx. unique"],
  ["Page views",num(x.visitors?.pageViews),"All ERN pages"],
  ["Google referrals",googleRefs,"Search referral page views"],
  ["Facebook referrals",facebookRefs,"Social referral page views"],
+ ["ChatGPT referrals",chatgptRefs,"Identifiable referral page views"],
  ["Place opens",total(x.places),"Destination/window opens"],
  ["Searches",eventCount("earth_search"),"Search events"],
  ["Zero results",eventCount("earth_search_zero"),"Search gaps"],
@@ -31,7 +33,7 @@ const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 <section><h2>Daily visitors</h2>${dailyTable}</section>
 <div class="grid"><section><h2>Top destinations</h2>${table(x.places,"Place ID","Opens")}</section><section><h2>Top searches</h2>${table(x.searches,"Search","Count")}</section></div>
 <div class="grid"><section><h2>Zero-result searches</h2>${table(x.searchGaps,"Search gap","Count")}<p class="warn">Use as research demand only; never auto-add a destination.</p></section><section><h2>Live-source clicks</h2>${table(x.externalSources,"External source ID","Opens")}</section></div>
-<div class="grid"><section><h2>Affiliate / commercial clicks</h2>${table(x.commercialOffers,"Offer ID","Opens")}<p class="warn">Clicks are not bookings, conversions or revenue.</p></section><section><h2>Referral sources</h2>${table(x.referrers,"Referrer host","Page views")}</section></div>
+<div class="grid"><section><h2>Affiliate / commercial clicks</h2>${table(x.commercialOffers,"Offer ID","Opens")}<p class="warn">Clicks are not bookings, conversions or revenue. ChatGPT referral counts use identifiable referrer hosts only and may miss visits without a referrer.</p></section><section><h2>Referral sources</h2>${table(x.referrers,"Referrer host","Page views")}</section></div>
 <section><h2>Reading the numbers</h2><p class="note"><strong>Place opens</strong> aggregate destination/window-open activity. <strong>Live-source clicks</strong> are outbound opens to provider sources. <strong>Commercial clicks</strong> count only verified travel-option outbound opens. Daily visitor counts are privacy-preserving aggregate unique visitors by UTC day.</p><p class="privacy">Privacy: aggregate counters only. No raw IP addresses, precise coordinates or per-event rows are stored. Search text resembling email addresses, URLs or phone numbers is discarded.</p></section>
 </main></body></html>`;
 fs.writeFileSync(output,html);console.log("Private ERN owner analytics dashboard written.");
