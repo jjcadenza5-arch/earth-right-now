@@ -1,3 +1,7 @@
+## 2026-12-20 — Viator destination checks and self-guided tour candidate
+
+Renewed 16 Viator placements after each tracked URL returned the matching destination listing. The remaining 26 December verification queue totals 145 Viator placements. Identified WeGoTrip’s New York self-guided tours page as a potential offer for New York Harbor, pending an owner-generated affiliate link.
+
 ## 2026-12-20 — BikesBooking Auckland bicycle rentals
 
 Registered BikesBooking via Travelpayouts and added its Auckland bicycle rental search to Auckland Viaduct Harbour. The owner-generated URL returned the city’s bicycle rental page with affiliate tracking intact. The card directs visitors to check availability and pickup details for their dates.
