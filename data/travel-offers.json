@@ -15724,13 +15724,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:39.887Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5683NAVY. Provider listing title: Brooklyn Navy Yard Highlights Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5683NAVY. Provider listing title: Brooklyn Navy Yard Highlights Tour.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-brooklyn-private-sailing",
@@ -16532,13 +16533,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:39.879Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 60652P3. Provider listing title: Tandem Skydive 16,500ft from Franz Josef."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 60652P3. Provider listing title: Tandem Skydive 16,500ft from Franz Josef.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-fox-glacier-valley-walk--nz-franz-josef-glacier",
@@ -17031,13 +17033,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:44.392Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 113645P2. Provider listing title: Pilot’s Choice: 2 Glaciers & Snow Landing – 35min."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 113645P2. Provider listing title: Pilot’s Choice: 2 Glaciers & Snow Landing – 35min.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-levi-sirkka-evening-snowmobile",
@@ -17138,13 +17141,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:47.902Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 28287P7. Provider listing title: Mount Cook Spectacular Helicopter Flight from Fox Glacier."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 28287P7. Provider listing title: Mount Cook Spectacular Helicopter Flight from Fox Glacier.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-tongariro-whitewater",
@@ -17268,13 +17272,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:51.794Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3203_1B. Provider listing title: Bay of Islands Tall Ship Sailing on R. Tucker Thompson Including BBQ Lunch."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3203_1B. Provider listing title: Bay of Islands Tall Ship Sailing on R. Tucker Thompson Including BBQ Lunch.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-sirmione-regional-market-cooking",
@@ -17289,13 +17294,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:51.448Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 68460P270. Provider listing title: Local market visit and private cooking class at a Cesarina's home at Lake Garda."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 68460P270. Provider listing title: Local market visit and private cooking class at a Cesarina's home at Lake Garda.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-napier-nature-architecture",
@@ -17373,13 +17379,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:44:01Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:53.727Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:44:01Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 41935P145. Provider listing title: Speleology Tour in Cueva de Las Palomas in La Palma."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 41935P145. Provider listing title: Speleology Tour in Cueva de Las Palomas in La Palma.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-dunedin-port-city-highlights",
@@ -17458,13 +17465,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:44:01Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:22:57.631Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:44:01Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3910_CRW_B. Provider listing title: Cape Reinga and 90 Mile Beach Tour from Bay of Islands."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3910_CRW_B. Provider listing title: Cape Reinga and 90 Mile Beach Tour from Bay of Islands.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-yehliu-jiufen-keelung-private",
@@ -17757,13 +17765,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:23:04.782Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 26702P6. Provider listing title: Taste the Valley Wine Tour in Marlborough with Wine Tasting."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 26702P6. Provider listing title: Taste the Valley Wine Tour in Marlborough with Wine Tasting.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-graz-private-old-town",
@@ -17778,13 +17787,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:23:04.175Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 265552P17. Provider listing title: Graz Old Town Highlights Private Walking Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 265552P17. Provider listing title: Graz Old Town Highlights Private Walking Tour.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-bay-islands-waterfall-kayak",
@@ -17862,13 +17872,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:23:06.764Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 8283P266. Provider listing title: SwissExperiences - Gruyères Cheese & Chocolate Tour from Bern."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 8283P266. Provider listing title: SwissExperiences - Gruyères Cheese & Chocolate Tour from Bern.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "viator-bay-islands-kawiti-caves",
@@ -17969,13 +17980,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:23:10.519Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 201139P19. Provider listing title: Private Walking Tour in Sirmione Heritage & Castle."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 201139P19. Provider listing title: Private Walking Tour in Sirmione Heritage & Castle.",
+    "verificationNote": "The tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity."
   },
   {
     "id": "trip-com-car-rental-new-chitose-airport--japan-akaigawa-stv-view",
