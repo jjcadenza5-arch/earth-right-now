@@ -1,3 +1,7 @@
+## 2026-12-20 — High-coverage Viator destination links
+
+Rechecked 15 distinct tracked destination URLs and renewed 62 placements after all resolved to the expected destination with affiliate tracking intact. Five cards now describe Panama City tours to match the destination listing. The catalog has 208 Viator placements retaining a 26 December verification deadline. QEEQ car rental at Auckland Airport is a candidate for ERN’s Auckland planning section, pending an owner-generated link.
+
 ## Kiwitaxi Auckland Airport transfer
 
 Registered Kiwitaxi via Travelpayouts and added its airport transfer to the Auckland Viaduct Harbour destination. The owner-generated tracked link opened the Auckland Airport transfer page in a browser and retained affiliate attribution. The card asks visitors to confirm their own route, capacity and price.
