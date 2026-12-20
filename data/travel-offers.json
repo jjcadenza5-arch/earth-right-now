@@ -14163,13 +14163,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T10:36:15Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:17.343Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T10:36:15Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: NYC Circle Line Night Cruise with Lady Liberty and Skyline Views."
+    "evidence": "Tracked URL returned HTTP 200, kept the ERN tracking parameters and displayed this Viator product title: NYC Circle Line Night Cruise with Lady Liberty and Skyline Views.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-lugana-wine-tasting",
@@ -14770,13 +14771,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:17.572Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 474433P4. Provider title: Tour to Lake Garda, Sirmione, Desenzano, Borghetto from Verona. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 474433P4. Provider title: Tour to Lake Garda, Sirmione, Desenzano, Borghetto from Verona. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-dunedin-gardens-highlights",
@@ -14898,13 +14900,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:22.336Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 12337P4. Provider title: Auckland Rangitoto Island Guided Daytime Kayaking Tour. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 12337P4. Provider title: Auckland Rangitoto Island Guided Daytime Kayaking Tour. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "trip-com-hotel-7524975",
@@ -15421,13 +15424,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:27.300Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 39241P2. Provider listing title: Marlborough Sounds Greenshell Mussel Tasting Cruise."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 39241P2. Provider listing title: Marlborough Sounds Greenshell Mussel Tasting Cruise.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-auckland-harbour-dinner",
@@ -15442,13 +15446,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:27.140Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2954004POAD. Provider listing title: Auckland Harbour Sailboat Cruise Including Three Course Dinner."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2954004POAD. Provider listing title: Auckland Harbour Sailboat Cruise Including Three Course Dinner.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-la-palma-fuencaliente-ebike",
@@ -16142,13 +16147,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T15:13:13Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:29.908Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T15:13:13Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3920AKLKELTAR. Provider listing title: SEA LIFE Kelly Tarlton's General Admission."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3920AKLKELTAR. Provider listing title: SEA LIFE Kelly Tarlton's General Admission.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-auckland-museum-maori--nz-okahu-bay",
@@ -16401,13 +16407,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:29.971Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427485P2. Provider listing title: Tekapo Shuttle: Lake Tekapo to Mt Cook National Park."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 427485P2. Provider listing title: Tekapo Shuttle: Lake Tekapo to Mt Cook National Park.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-tekapo-mt-cook-one-way",
@@ -16553,13 +16560,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:33.021Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 379826P1. Provider listing title: Full Day Tour of the Sights and Tastes of the West Coast."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 379826P1. Provider listing title: Full Day Tour of the Sights and Tastes of the West Coast.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-napier-aquarium",
@@ -16574,13 +16582,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:33.080Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 57778P4. Provider listing title: National Aquarium of New Zealand in Napier General Admission."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 57778P4. Provider listing title: National Aquarium of New Zealand in Napier General Admission.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-picton-motuara-wildlife",
@@ -16659,13 +16668,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:35.640Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 201173P20. Provider listing title: Gruyères Castle, Cheese & Chocolate Small Group | From Bern."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 201173P20. Provider listing title: Gruyères Castle, Cheese & Chocolate Small Group | From Bern.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-otago-port-penguin--nz-dunedin-city",
@@ -16745,13 +16755,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:35.732Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 66991P5. Provider listing title: 3 Hours Hole in the Rock Cruise and Bay of Islands Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 66991P5. Provider listing title: 3 Hours Hole in the Rock Cruise and Bay of Islands Tour.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-bay-islands-small-group",
@@ -16766,13 +16777,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:35.839Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 479840P1. Provider listing title: Bay of Islands Scenic Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 479840P1. Provider listing title: Bay of Islands Scenic Tour.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-greymouth-tranzalpine",
@@ -16787,13 +16799,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:38.692Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 59907P4. Provider listing title: TranzAlpine Train Journey from Greymouth to Christchurch."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 59907P4. Provider listing title: TranzAlpine Train Journey from Greymouth to Christchurch.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-okahu-rangitoto-sunset",
@@ -16808,13 +16821,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:38.499Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 48027P2. Provider listing title: Sunset kayak tour to Rangitoto Island | Auckland."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 48027P2. Provider listing title: Sunset kayak tour to Rangitoto Island | Auckland.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-okahu-rangitoto-sea-kayak",
@@ -16850,13 +16864,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:37:38.631Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 207305P418. Provider listing title: Highlights & Hidden Gems of Bern: Small Group Guided Walking Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 207305P418. Provider listing title: Highlights & Hidden Gems of Bern: Small Group Guided Walking Tour.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-tekapo-mount-hay-farm",
