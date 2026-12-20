@@ -301,6 +301,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "wegotrip": {
+      "destinationLinks": {
+        "new-york": {
+          "state": "HTTP_VERIFIED",
+          "trackingUrl": "https://wegotrip.tpo.mx/6Xmzb60y",
+          "destinationPage": "https://wegotrip.com/new-york-city-d5128581/",
+          "verifiedAt": "2026-12-20T15:05:55.960Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
