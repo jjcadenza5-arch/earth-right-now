@@ -8,6 +8,7 @@ const eventCount=name=>n((x.events||[]).find(r=>r.value===name)?.count);
 const refCount=test=>(x.referrers||[]).filter(r=>test(String(r.value||"").toLowerCase())).reduce((a,r)=>a+n(r.count),0);
 const google=refCount(v=>v==="google.com"||v.endsWith(".google.com")||/^google\.[a-z.]+$/.test(v));
 const facebook=refCount(v=>v==="facebook.com"||v.endsWith(".facebook.com")||v==="fb.com"||v.endsWith(".fb.com"));
+const chatgpt=refCount(v=>v==="chatgpt.com"||v.endsWith(".chatgpt.com")||v==="chat.openai.com"||v.endsWith(".chat.openai.com"));
 const topPlaces=(x.places||[]).slice(0,6),topSearches=(x.searches||[]).slice(0,6),gaps=(x.searchGaps||[]).slice(0,5);
 const direct=(x.referrers||[]).find(r=>r.value==="direct")?.count||0;
 const shares=eventCount("share_clicked"),planning=eventCount("travel_option_opened");
@@ -20,6 +21,8 @@ const actions=[];
 if(topPlaces.length)actions.push("Use destination-specific deep links for the strongest current places rather than repeatedly sharing only the homepage.");
 if(zeroRate>=0.25)actions.push("Zero-result search share is materially high; prioritize repeated genuine gaps for source research, but never publish weak substitutes merely to capture search traffic.");
 if(google>0)actions.push("Protect crawlable place/country pages and source-derived freshness; Google is already sending measurable referrals.");
+if(chatgpt>0)actions.push("Review the current destination pages and useful wording behind AI search referrals; identifiable referral page views are not bookings.");
+else actions.push("Monitor identifiable ChatGPT referrals; zero observed referrals do not establish zero AI visibility.");
 if(facebook>0)actions.push("Continue selective manual social sharing, rotating destination and editorial-collection deep links so aggregate referral quality can be compared across entry pages.");
 if(shares===0)actions.push("Share instrumentation is newly enabled; wait for genuine visitor actions before inferring which pages are naturally shareable.");
 else actions.push("Use aggregate share counts together with place opens to identify pages that people actively pass along.");
@@ -34,6 +37,7 @@ Window: ${x.windowDays||30} days
 - Page views: **${n(x.visitors?.pageViews)}**
 - Google-family referrals: **${google}**
 - Facebook-family referrals: **${facebook}**
+- ChatGPT referral page views (identifiable hosts only): **${chatgpt}**
 - Direct/unknown referrals: **${n(direct)}**
 - Earth searches: **${searches}**
 - Zero-result searches: **${zeros}** (${(zeroRate*100).toFixed(1)}%)
