@@ -141,5 +141,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-20T15:05:55.960Z",
     "expiresAt": "2027-03-20T15:05:55.960Z"
+  },
+  {
+    "id": "saily",
+    "name": "Saily via Travelpayouts",
+    "intent": "services",
+    "baseUrl": "https://saily.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-20T15:20:56.607Z",
+    "expiresAt": "2027-03-20T15:20:56.607Z"
   }
 ]
