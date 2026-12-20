@@ -312,6 +312,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "saily": {
+      "destinationLinks": {
+        "taiwan": {
+          "state": "BROWSER_VERIFIED",
+          "trackingUrl": "https://saily.tpo.mx/GA3Hfh94",
+          "destinationPage": "https://saily.com/esim-taiwan/",
+          "verifiedAt": "2026-12-20T15:20:56.607Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
