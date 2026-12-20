@@ -16872,8 +16872,8 @@
   {
     "id": "viator-okahu-rangitoto-sea-kayak",
     "placeId": "nz-okahu-bay",
-    "title": "Guided Rangitoto sea kayak and island walk",
-    "destinationScope": "Check the launch point in east Auckland, weather and fitness requirements.",
+    "title": "Rangitoto Island sea kayak and summit walk",
+    "destinationScope": "Kayak from the St Heliers area and walk to Rangitoto’s summit. Check the launch point, weather and fitness requirements.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -16882,13 +16882,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 48027P4. Provider listing title: Auckland: Day Sea Kayak Tour of Rangitoto Island."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-bern-small-group-gems",
@@ -17066,8 +17067,8 @@
   {
     "id": "viator-levi-northern-lights-bbq",
     "placeId": "levi-ski-resort",
-    "title": "Levi northern lights snowmobile outing with barbecue",
-    "destinationScope": "Confirm pickup, licence requirements and weather.",
+    "title": "Levi northern lights snowmobile tour",
+    "destinationScope": "Confirm pickup, licence requirements and inclusions. Aurora sightings depend on conditions.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -17076,13 +17077,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 193692P40. Provider listing title: Levi Northern lights by snowmobile."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-fox-glacier-twin-flight--nz-fox-glacier",
@@ -17434,8 +17436,8 @@
   {
     "id": "viator-kyoto-gion-performance",
     "placeId": "kyoto-hanamikoji",
-    "title": "Gion cultural walk and traditional performance",
-    "destinationScope": "Confirm meeting point, seating and programme for your date.",
+    "title": "Gion walking tour and maiko experience",
+    "destinationScope": "Check the meeting point and the programme for your chosen date.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -17444,13 +17446,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:44:01Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:44:01Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 21490P132. Provider listing title: Kyoto Meet the Geisha Maiko with Gion Walking Tour."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-bay-islands-cape-reinga",
@@ -17541,8 +17544,8 @@
   {
     "id": "viator-untersberg-private-wwii",
     "placeId": "germany-untersberg-stoehrhaus",
-    "title": "Private Obersalzberg and Eagle’s Nest history tour",
-    "destinationScope": "Meets in the Berchtesgaden area. Confirm seasonal access and pickup.",
+    "title": "Private Eagle’s Nest and Obersalzberg history tour",
+    "destinationScope": "Departs in the Berchtesgaden area. Confirm seasonal access, pickup and included admission.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -17551,19 +17554,20 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 172727P2. Provider listing title: Berchtesgaden-Obersalzberg Private Half Day WWII Historical Tour."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-kerikeri-shore-excursion",
     "placeId": "nz-jacks-bay-ridge",
-    "title": "Kerikeri highlights shore excursion from Paihia",
-    "destinationScope": "Confirm departure point, accessibility and ship-return timing.",
+    "title": "Historic Kerikeri shore excursion with lunch",
+    "destinationScope": "For Bay of Islands cruise passengers. Confirm the pickup point and return time for your ship.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -17572,13 +17576,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 66975P1. Provider listing title: Shore Excursion To Historic Kerikeri Including Lunch."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-franz-to-queenstown-transfer",
@@ -17626,8 +17631,8 @@
   {
     "id": "viator-tekapo-aoraki-glacier-flight",
     "placeId": "nz-lake-tekapo",
-    "title": "Aoraki and glacier helicopter flight with planned snow landing",
-    "destinationScope": "Departs near Mount Cook Village. Allow time from Tekapo and check weather.",
+    "title": "Aoraki / Mount Cook and glaciers helicopter flight",
+    "destinationScope": "Allow time to travel from Tekapo. Confirm the departure point and whether conditions permit a snow landing.",
     "provider": "Viator",
     "partnerId": "viator",
     "intent": "activities",
@@ -17636,13 +17641,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:36:20.933Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3434P21. Provider listing title: Mount Cook and The Glaciers 55-Minute Helicopter Flight."
+    "evidence": "Viator product listing and prior successful tracked HTTP check reviewed together.",
+    "verificationNote": "Viator’s exact product listing was reviewed against this offer. The prior HTTP check reached the same product with ERN tracking intact."
   },
   {
     "id": "viator-marlborough-wineries-pickup",
