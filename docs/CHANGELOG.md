@@ -1,3 +1,7 @@
+## 2026-12-20 — Search for trip planning options in Places
+
+The Places directory search now matches eligible trip planning offer titles, destination scope and intent as well as destination and local names. This helps visitors find a place by an activity or travel need, including a cruise or eSIM, without adding links or changing camera-first ranking. The existing current-view, offer verification, safe URL and active affiliate partner gates remain unchanged. Local Node syntax and focused term extraction checks passed; deployment validation for `dd7c9f53312a683a096e2208beb4db0e5d27de3c` is pending. No commission figures are inferred from search or clicks; paid traffic remains paused.
+
 ## 2026-12-20 — New Zealand travel planning restored
 
 Reviewed fresh AOPA NZ provider stills for four destinations. After deployment, verified 56 sponsored links in the destination pages for Dunedin (21), Taiaroa Head (14), Omaka (12) and Greymouth (9). The three existing current pages in the directory before this release were Victoria Harbour, Ruapehu and Biscuit Basin. Prioritize current camera coverage and measure confirmed affiliate commissions separately from offer counts.
