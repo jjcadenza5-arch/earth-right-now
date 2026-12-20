@@ -1,3 +1,7 @@
+## 2026-12-20 — Six Viator product descriptions clarified
+
+Matched six tracked offers to exact Viator products and renewed their placement records. The revised copy clarifies Rangitoto launch geography, the Levi snowmobile tour, the Kyoto maiko experience, the Obersalzberg history tour, the Kerikeri shore excursion and the Aoraki helicopter flight. Twenty-two placements remain due December 26 after Viator returned access errors.
+
 ## 2026-12-20 — Viator renewal retry
 
 Renewed 12 placements across nine destinations after retrying the 40 links that previously returned access errors. Twenty-two links still returned HTTP 403. Six loaded but await confirmation of details beyond the landing-page title. The December 26 queue totals 28 placements.
