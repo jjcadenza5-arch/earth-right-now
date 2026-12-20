@@ -5361,13 +5361,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-05T13:53:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:52.083Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-05T13:53:14Z",
     "manualOpenVerified": false,
-    "evidence": "5 November2026 exact tracked page rendered in browser, retaining ERN pid=P00322254/mcid42383/medium=link. Independent tracked HTTP200 retained URL. Exact tracked regional category page rendered 11 results, including town walking/history activities. These are separate valley trip-planning options, not a Stöhrhaus tour, hut accommodation, pickup or included mountain transport. Hut operator says staffed season ended18October2026; check departure, season, route and inclusions independently. No selected-date availability request or checkout; no price, rating or supplier prose copied. Existing owner/account/partner proof and expiry retained; no new approval, owner click-through, booking, commission attribution or earnings claimed."
+    "evidence": "5 November2026 exact tracked page rendered in browser, retaining ERN pid=P00322254/mcid42383/medium=link. Independent tracked HTTP200 retained URL. Exact tracked regional category page rendered 11 results, including town walking/history activities. These are separate valley trip-planning options, not a Stöhrhaus tour, hut accommodation, pickup or included mountain transport. Hut operator says staffed season ended18October2026; check departure, season, route and inclusions independently. No selected-date availability request or checkout; no price, rating or supplier prose copied. Existing owner/account/partner proof and expiry retained; no new approval, owner click-through, booking, commission attribution or earnings claimed.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-geraldton-regional-activities",
@@ -5382,13 +5383,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-12T03:04:33.655181Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:51.178Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-12T03:04:33.655181Z",
     "manualOpenVerified": false,
-    "evidence": "12Nov2026 exact tracked Geraldton destination page rendered in browser, retaining existing ERN pidP00322254/mcid42383/mediumlink. Page identifies Geraldton and regional attractions; not marina admission, marina pickup or a promise of specific products/date availability. Existing owner/partner proof and expiry retained; no booking, commission attribution, earnings or copied supplier prose claimed."
+    "evidence": "12Nov2026 exact tracked Geraldton destination page rendered in browser, retaining existing ERN pidP00322254/mcid42383/mediumlink. Page identifies Geraldton and regional attractions; not marina admission, marina pickup or a promise of specific products/date availability. Existing owner/partner proof and expiry retained; no booking, commission attribution, earnings or copied supplier prose claimed.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-tegernsee-from-munich-selected",
@@ -5689,13 +5691,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-28T02:54:03.899Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:52.295Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-28T02:54:03.899Z",
     "manualOpenVerified": false,
-    "evidence": "28 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected Akaroa Harbour Nature Cruise 3661AHC. Black Cat Cruises confirms 61 Beach Road check-in and weather-dependent sailing. Date availability, bookings and commission attribution untested."
+    "evidence": "28 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected Akaroa Harbour Nature Cruise 3661AHC. Black Cat Cruises confirms 61 Beach Road check-in and weather-dependent sailing. Date availability, bookings and commission attribution untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-greymouth-west-coast-full-day-selected",
@@ -5732,13 +5735,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-29T02:03:53.560Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:52.841Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-29T02:03:53.560Z",
     "manualOpenVerified": false,
-    "evidence": "29 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected Knights of the Sky product 16787P1. Primary itinerary lists museum admission. Museum and reseller use different address wording; visitor guidance asks buyers to verify the museum entrance. Dates, bookings and commission attribution untested."
+    "evidence": "29 Nov exact tracked HTTP 200 retained ERN tracking parameters and selected Knights of the Sky product 16787P1. Primary itinerary lists museum admission. Museum and reseller use different address wording; visitor guidance asks buyers to verify the museum entrance. Dates, bookings and commission attribution untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-taiaroa-head-otago-wildlife-selected",
@@ -5885,13 +5889,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-02T04:39:52.079Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:55.679Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-02T04:39:52.079Z",
     "manualOpenVerified": false,
-    "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 26494P2. Date availability, bookings and commission attribution untested."
+    "evidence": "2 Dec exact tracked HTTP 200 retained ERN tracking parameters and selected Viator product 26494P2. Date availability, bookings and commission attribution untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-schynige-platte-cogwheel-return",
@@ -10690,13 +10695,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T01:00:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:55.550Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T01:00:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained the existing ERN tracking parameters, and identified the selected product as Kunsthaus Graz Museum Entrance Ticket."
+    "evidence": "Tracked URL returned HTTP 200, retained the existing ERN tracking parameters, and identified the selected product as Kunsthaus Graz Museum Entrance Ticket.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-takayama-old-town-walk",
@@ -10865,13 +10871,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T01:00:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:55.471Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T01:00:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained the existing ERN tracking parameters, and identified the selected product as Ylläs: Snowshoeing Tour to Kesänki Fell."
+    "evidence": "Tracked URL returned HTTP 200, retained the existing ERN tracking parameters, and identified the selected product as Ylläs: Snowshoeing Tour to Kesänki Fell.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-yllas-northern-lights",
@@ -11190,13 +11197,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T01:28:26Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:54.894Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T01:28:26Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Bern Private Walking Tour with a Local Guide."
+    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Bern Private Walking Tour with a Local Guide.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-kyoto-gion-night-walk--kyoto-hanamikoji",
@@ -11453,13 +11461,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T01:28:26Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:00.793Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T01:28:26Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Grand Teton Wildlife Safari in a Enclosed or Open-Air Vehicle (season dependent)."
+    "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Grand Teton Wildlife Safari in a Enclosed or Open-Air Vehicle (season dependent).",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-cape-kidnappers-gannet-tour",
@@ -13114,13 +13123,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:37:23Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:00.127Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:37:23Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200 and retained ERN tracking parameters. Viator listing title: Circle Line: Landmarks and Brooklyn Cruise."
+    "evidence": "Tracked URL returned HTTP 200 and retained ERN tracking parameters. Viator listing title: Circle Line: Landmarks and Brooklyn Cruise.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-kurama-guided-hike",
@@ -13683,13 +13693,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T04:57:25Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:59.988Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T04:57:25Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Christmas Horse-Drawn Sleigh/Carriage Ride from Salzburg."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Christmas Horse-Drawn Sleigh/Carriage Ride from Salzburg.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "trip-com-car-rental-new-chitose-airport",
@@ -13725,13 +13736,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-06T07:58:03Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:09:59.863Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-06T07:58:03Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip-the-Line: Eagle's Nest in Berchtesgaden Tour from Salzburg."
+    "evidence": "Tracked URL returned HTTP 200, retained ERN tracking parameters and displayed the listing title Skip-the-Line: Eagle's Nest in Berchtesgaden Tour from Salzburg.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-verbier-private-ski-lesson",
@@ -14618,13 +14630,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:04.799Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 76545P105. Provider title: Bern: Chocolate Tasting and Walking Tour with a Local. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 76545P105. Provider title: Bern: Chocolate Tasting and Walking Tour with a Local. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-yellowstone-wildlife-lunch",
@@ -14793,13 +14806,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:04.807Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 52853P7. Provider title: City Highlights, Larnach Castle Gardens Tour. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 52853P7. Provider title: City Highlights, Larnach Castle Gardens Tour. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-napier-wine-half-day",
@@ -14814,13 +14828,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:04.897Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 38389P4. Provider title: Small Group - Half-Day Hawke's Bay Winery Tour. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 38389P4. Provider title: Small Group - Half-Day Hawke's Bay Winery Tour. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-franz-josef-kayak-walk",
@@ -14835,13 +14850,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T09:52:17Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:04.735Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T09:52:17Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 7653P2. Provider title: Small Group Lake Mapourika Kayak & Hike in Okarito Kiwi Sanctuary. Date availability and commission attribution are untested."
+    "evidence": "Tracked HTTP 200 redirect retained ERN's existing parameters and product 7653P2. Provider title: Small Group Lake Mapourika Kayak & Hike in Okarito Kiwi Sanctuary. Date availability and commission attribution are untested.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-omaka-full-day-wine",
@@ -15031,13 +15047,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:08.803Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5593930P4. Provider listing title: La Palma: Stargazing Private Tour at Roque De Los Muchachos."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5593930P4. Provider listing title: La Palma: Stargazing Private Tour at Roque De Los Muchachos.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-takayama-jinya",
@@ -15272,13 +15289,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T12:45:04Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:08.859Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T12:45:04Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3567SAILNZ. Provider listing title: America's Cup Sailing Experience on Auckland's Waitemata Harbour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 3567SAILNZ. Provider listing title: America's Cup Sailing Experience on Auckland's Waitemata Harbour.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-otago-royal-albatross-wildlife--nz-taiaroa-head",
@@ -15622,13 +15640,14 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T17:10:08.860Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 64335P2. Provider listing title: Napier Shore Excursion to Cape Kidnappers Gannet Colony."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 64335P2. Provider listing title: Napier Shore Excursion to Cape Kidnappers Gannet Colony.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-yellowstone-old-faithful-snowcoach",
