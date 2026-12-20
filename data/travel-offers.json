@@ -76,6 +76,26 @@
     "evidence": "The owner-generated Travelpayouts link returned HTTP 200 at QEEQ’s Auckland Airport car rental page and retained its Travelpayouts source and affiliate sub-ID."
   },
   {
+    "id": "bikesbooking-auckland-bicycle-rental",
+    "placeId": "auckland-viaduct-harbour",
+    "title": "Compare bicycle rentals in Auckland",
+    "destinationScope": "Citywide bicycle rental search. Check availability for your dates and confirm pickup location before booking.",
+    "provider": "BikesBooking",
+    "partnerId": "bikesbooking",
+    "intent": "transport",
+    "url": "https://bikesbooking.tpo.mx/BUWbInRU",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-20T12:31:14.396Z",
+    "expiresAt": "2027-03-20T12:31:14.396Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-20T12:31:14.396Z",
+    "evidence": "The owner-generated Travelpayouts link returned HTTP 200 at BikesBooking’s Auckland bicycle rental search and retained its affiliate parameters."
+  },
+  {
     "id": "welcome-pickups-auckland-transfer",
     "title": "Auckland airport transfer",
     "placeId": "auckland-viaduct-harbour",
