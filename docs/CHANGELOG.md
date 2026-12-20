@@ -1,3 +1,7 @@
+## 2026-12-20 — New Zealand travel planning restored
+
+Reviewed fresh AOPA NZ provider stills for four destinations. After deployment, verified 56 sponsored links in the destination pages for Dunedin (21), Taiaroa Head (14), Omaka (12) and Greymouth (9). The three existing current pages in the directory before this release were Victoria Harbour, Ruapehu and Biscuit Basin. Prioritize current camera coverage and measure confirmed affiliate commissions separately from offer counts.
+
 ## 2026-12-20 — Six Viator product descriptions clarified
 
 Matched six tracked offers to exact Viator products and renewed their placement records. The revised copy clarifies Rangitoto launch geography, the Levi snowmobile tour, the Kyoto maiko experience, the Obersalzberg history tour, the Kerikeri shore excursion and the Aoraki helicopter flight. Twenty-two placements remain due December 26 after Viator returned access errors.
