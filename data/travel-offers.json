@@ -18255,6 +18255,26 @@
     "evidence": "Owner-generated Travelpayouts link resolved to the intended product with affiliate attribution parameters and HTTP 200."
   },
   {
+    "id": "wegotrip-new-york-audio-tours",
+    "placeId": "new-york-harbor",
+    "title": "Explore self-guided New York audio tours",
+    "destinationScope": "Citywide audio tour listings. Confirm the route, language, delivery date and any included admission before booking.",
+    "provider": "WeGoTrip",
+    "partnerId": "wegotrip",
+    "intent": "activities",
+    "url": "https://wegotrip.tpo.mx/6Xmzb60y",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-20T15:05:55.960Z",
+    "expiresAt": "2027-03-20T15:05:55.960Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-20T15:05:55.960Z",
+    "evidence": "The owner-generated Travelpayouts link returned HTTP 200 at WeGoTrip’s New York City tour listing and retained its Travelpayouts source and affiliate sub-ID."
+  },
+  {
     "id": "radical-storage-kyoto-central-station--kyoto-hanamikoji",
     "placeId": "kyoto-hanamikoji",
     "title": "Luggage storage near Kyoto Station",
