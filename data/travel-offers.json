@@ -3646,13 +3646,14 @@
     "url": "https://www.viator.com/Montevideo/d4515-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T08:10:00Z",
-    "expiresAt": "2026-12-26T08:10:00Z",
+    "verifiedAt": "2026-12-20T14:42:30.159Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Montevideo/d4515-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Montevideo destination inventory was independently rechecked on the exact destination page. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-c"
+    "verificationBatch": "2026-10-07-destination-family-batch-c",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-faroe-islands-public--faroe-nolsoy",
@@ -3687,13 +3688,14 @@
     "url": "https://www.viator.com/Western-Norway/d22278-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T08:50:00Z",
-    "expiresAt": "2026-12-26T08:50:00Z",
+    "verifiedAt": "2026-12-20T14:42:30.060Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Western-Norway/d22278-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Western Norway inventory was rechecked and includes Flåm Railway / Nærøyfjord / fjord-planning products. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-d"
+    "verificationBatch": "2026-10-07-destination-family-batch-d",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-panama-canal-future-public",
@@ -3814,13 +3816,14 @@
     "url": "https://www.viator.com/Rio-de-Janeiro/d712-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T08:50:00Z",
-    "expiresAt": "2026-12-26T08:50:00Z",
+    "verifiedAt": "2026-12-20T14:42:30.256Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Rio-de-Janeiro/d712-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Rio destination inventory was rechecked; active city tours explicitly include Copacabana and major Rio landmarks. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-d"
+    "verificationBatch": "2026-10-07-destination-family-batch-d",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-santa-ana-el-salvador-public",
@@ -3835,13 +3838,14 @@
     "url": "https://www.viator.com/Santa-Ana/d25291-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T08:50:00Z",
-    "expiresAt": "2026-12-26T08:50:00Z",
+    "verifiedAt": "2026-12-20T14:42:30.350Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Santa-Ana/d25291-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Santa Ana inventory was rechecked and includes active Santa Ana Volcano hiking experiences. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-d"
+    "verificationBatch": "2026-10-07-destination-family-batch-d",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-purace-national-park-public",
@@ -3963,13 +3967,14 @@
     "url": "https://www.viator.com/Da-Nang/d4680-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:20:00Z",
-    "expiresAt": "2026-12-26T10:20:00Z",
+    "verifiedAt": "2026-12-20T14:42:36.388Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Da-Nang/d4680-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Da Nang inventory was rechecked and includes 1,000+ tours plus My Khe Beach and major Da Nang attractions. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-e"
+    "verificationBatch": "2026-10-07-destination-family-batch-e",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-mumbai-public",
@@ -3984,13 +3989,14 @@
     "url": "https://www.viator.com/Mumbai/d953-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:20:00Z",
-    "expiresAt": "2026-12-26T10:20:00Z",
+    "verifiedAt": "2026-12-20T14:42:36.229Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Mumbai/d953-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator October 2026 Mumbai destination inventory was rechecked and remains active across sightseeing, culture, cruises and transfers. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-e"
+    "verificationBatch": "2026-10-07-destination-family-batch-e",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-jaipur-public",
@@ -4005,13 +4011,14 @@
     "url": "https://www.viator.com/en-GB/Jaipur/d4627-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:20:00Z",
-    "expiresAt": "2026-12-26T10:20:00Z",
+    "verifiedAt": "2026-12-20T14:42:36.351Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/en-GB/Jaipur/d4627-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Jaipur destination inventory was rechecked and remains active with extensive city and heritage-tour coverage. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-e"
+    "verificationBatch": "2026-10-07-destination-family-batch-e",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-varanasi-public",
@@ -4134,13 +4141,14 @@
     "url": "https://www.viator.com/Honolulu/d59070-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:41:00Z",
-    "expiresAt": "2026-12-26T10:41:00Z",
+    "verifiedAt": "2026-12-20T14:42:36.443Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Honolulu/d59070-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Honolulu inventory was rechecked and shows 400+ tours, including multiple Waikiki-based cruises, snorkel trips, island tours and Pearl Harbor departures. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-f"
+    "verificationBatch": "2026-10-07-destination-family-batch-f",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-kaikoura-public",
@@ -4452,12 +4460,13 @@
     "url": "https://www.viator.com/en-GB/Davos/d24630-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T01:15:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:41.085Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/en-GB/Davos/d24630-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Reviewed current first-party Viator Davos 2026 destination inventory, including city walks, transfers and mountain activities. Manually mapped to the Davos/Jakobshorn camera using ERN existing owner-verified Viator identity P00322254 / mcid42383. Broad Davos options do not promise Jakobshorn admission, open lifts, transport inclusion or availability on a chosen date. This exact tracked URL was not owner-click-verified; no attribution, booking or income confirmed. Independent tracked-URL GET returned HTTP200 with exact Davos path and all three ERN tracking parameters retained; this is link availability, not owner click-through or conversion attribution."
+    "evidence": "Reviewed current first-party Viator Davos 2026 destination inventory, including city walks, transfers and mountain activities. Manually mapped to the Davos/Jakobshorn camera using ERN existing owner-verified Viator identity P00322254 / mcid42383. Broad Davos options do not promise Jakobshorn admission, open lifts, transport inclusion or availability on a chosen date. This exact tracked URL was not owner-click-verified; no attribution, booking or income confirmed. Independent tracked-URL GET returned HTTP200 with exact Davos path and all three ERN tracking parameters retained; this is link availability, not owner click-through or conversion attribution.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "klook-auckland-okahu-bay-activities",
@@ -4620,13 +4629,14 @@
     "url": "https://www.viator.com/Nelson/d22292-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T06:43:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:41.330Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Nelson/d22292-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current primary destination inventory reviewed30Oct; exact tracked GET200 retained destination and ERN pid=P00322254/mcid42383/medium=link. Existing owner-verified Viator identity reused; manualOpenVerifiedfalse and partner-bounded26Dec13:17Z expiry retained. No new owner click-through/account renewal/conversion proof. Destination-wide activities only; no exact camera-site access, pickup, included transport, fare, date, availability, safety, booking or income promise. Richmond is in Tasman near Nelson; clearly labelled broad Nelson/Tasman-area planning, departures may be elsewhere.",
-    "placementReviewedAt": "2026-10-30T06:43:00Z"
+    "placementReviewedAt": "2026-10-30T06:43:00Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-sapporo-cts-airport-transfer",
@@ -4709,13 +4719,14 @@
     "url": "https://www.viator.com/Lofoten/d33309-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-03T08:39:07Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:41.606Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Lofoten/d33309-ttd",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "placementReviewedAt": "2026-11-03T08:39:07Z",
-    "evidence": "3Nov primary current Lofoten category inventory reviewed, regional sightseeing, hiking, cruises and seasonal excursions. Exact tracked GET200 at08:35:32Z retained d33309 destination and existing ERNpidP00322254/mcid42383/mediumlink. Historical owner/account/partner proofs and26Dec partner expiry preserved. One manual regional placement, not an exact Gimsøy/Lillevik pickup or operator endorsement. Products depart from different Lofoten towns and require separate transport/season/address/availability checks. No copied prices/reviews/inclusions/images, guaranteed aurora/safety/availability, booking, attribution or revenue claim."
+    "evidence": "3Nov primary current Lofoten category inventory reviewed, regional sightseeing, hiking, cruises and seasonal excursions. Exact tracked GET200 at08:35:32Z retained d33309 destination and existing ERNpidP00322254/mcid42383/mediumlink. Historical owner/account/partner proofs and26Dec partner expiry preserved. One manual regional placement, not an exact Gimsøy/Lillevik pickup or operator endorsement. Products depart from different Lofoten towns and require separate transport/season/address/availability checks. No copied prices/reviews/inclusions/images, guaranteed aurora/safety/availability, booking, attribution or revenue claim.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-mpala-nanyuki-regional",
@@ -4731,11 +4742,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-03T14:27:42Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:41.021Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-03T14:27:42Z"
+    "placementReviewedAt": "2026-11-03T14:27:42Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-ramsau-seasonal-salzburg",
@@ -4872,11 +4884,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T02:49:09Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:46.999Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T02:49:09Z"
+    "placementReviewedAt": "2026-11-04T02:49:09Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-fremantle-walking-options",
@@ -4933,11 +4946,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T04:38:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:46.954Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T04:38:14Z"
+    "placementReviewedAt": "2026-11-04T04:38:14Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-lancelin-dunes-activities",
@@ -5134,11 +5148,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-05T01:56:37Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:46.851Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-05T01:56:37Z"
+    "placementReviewedAt": "2026-11-05T01:56:37Z",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-bunbury-koombana-cruise-options",
@@ -5277,12 +5292,13 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-05T10:43:21Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T14:42:47.395Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-11-05T10:43:21Z",
-    "evidence": "5Nov exact tracked Interlaken destination page rendered200+results with LakeThun regional options. Broader regional trip planning, not Niederhorn admission/ticket/pickup or an included connection. Check exact activity, departure, route, transport, dates, season and operator requirements. No date-selected availability or checkout completed. Existing owner/account/partner proofs and expiry retained, no prices/ratings/copied provider prose, booking or income claim."
+    "evidence": "5Nov exact tracked Interlaken destination page rendered200+results with LakeThun regional options. Broader regional trip planning, not Niederhorn admission/ticket/pickup or an included connection. Check exact activity, departure, route, transport, dates, season and operator requirements. No date-selected availability or checkout completed. Existing owner/account/partner proofs and expiry retained, no prices/ratings/copied provider prose, booking or income claim.",
+    "verificationNote": "Tracked link rechecked on 2026-12-20 UTC. Viator returned the matching destination listing with HTTP 200 and ERN affiliate parameters."
   },
   {
     "id": "viator-zugspitze-summit-excursions",
