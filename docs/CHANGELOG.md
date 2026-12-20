@@ -1,3 +1,7 @@
+## 2026-12-20 — December 26 Viator renewal queue review
+
+Reviewed all 64 distinct URLs in the 65-placement queue. Renewed 19 placements across 16 destinations. Forty URLs returned HTTP 403 and five await confirmation that the landing page matches the offer scope. The December 26 queue now totals 46 placements.
+
 ## 2026-12-20 — Viator activity and transport renewals
 
 Verified and renewed 15 tracked placements across 10 destinations. Fourteen links returned HTTP 403 during this check. One Taiwan tour was held for itinerary confirmation. The December 26 queue now totals 65 placements.
