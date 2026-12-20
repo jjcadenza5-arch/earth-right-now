@@ -56,6 +56,26 @@
     "evidence": "The owner-generated Travelpayouts link opened the Auckland Airport transfer page in a browser, with Travelpayouts attribution parameters and the airport selected."
   },
   {
+    "id": "qeeq-auckland-airport-car-rental",
+    "placeId": "auckland-viaduct-harbour",
+    "title": "Compare Auckland Airport car rentals",
+    "destinationScope": "Self-drive rentals at Auckland Airport (AKL). Check pickup location, rental terms and the total price for your dates.",
+    "provider": "QEEQ",
+    "partnerId": "qeeq",
+    "intent": "transport",
+    "url": "https://qeeq.tpo.mx/zKQ513oE",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-20T12:19:15.995Z",
+    "expiresAt": "2027-03-20T12:19:15.995Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "placementReviewedAt": "2026-12-20T12:19:15.995Z",
+    "evidence": "The owner-generated Travelpayouts link returned HTTP 200 at QEEQ’s Auckland Airport car rental page and retained its Travelpayouts source and affiliate sub-ID."
+  },
+  {
     "id": "welcome-pickups-auckland-transfer",
     "title": "Auckland airport transfer",
     "placeId": "auckland-viaduct-harbour",
