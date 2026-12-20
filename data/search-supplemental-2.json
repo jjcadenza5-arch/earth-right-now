@@ -1381,8 +1381,8 @@
     "permission": "LINK_ONLY",
     "health": "HEALTHY",
     "playback": "EXTERNAL",
-    "checkedAt": "2026-12-13T00:54:44Z",
-    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
+    "checkedAt": "2026-12-20T20:09:31.128Z",
+    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -1416,7 +1416,7 @@
     "story": "Look across Lake Tekapo and the surrounding ranges from the Mt John camera. This is a refreshed still image, not continuous video. Check local access, weather and operator arrangements before planning a lake or mountain visit. Multiple camera directions from this network count as one Lake Tekapo panorama destination.",
     "rightsBasis": "First-party camera page and parent webcam page reviewed; copyright Tekapo Tourism Ltd, all rights reserved. Parent identifies camera technology and Air Safaris sponsorship; about-us page identifies the independent publisher. Attributed LINK_ONLY handoff with original ERN description only, no media, logo, provider prose, iframe or thumbnail reuse. No link restriction observed; no embedding/reuse permission inferred.",
     "rightsSourceUrl": "https://tekapotourism.nz/about_us.html",
-    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Lake tekapo and the surrounding hills visible. HTTP Last-Modified 13 December 2026 00:44:13 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 20:06:49 UTC. Lake and mountains visible in the north-facing image."
   },
   {
     "country": "New Zealand",
@@ -3891,8 +3891,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-13T00:54:44Z",
-    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
+    "checkedAt": "2026-12-20T20:09:31.128Z",
+    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3912,7 +3912,7 @@
     "sourceUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "officialUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "story": "Open the current camera images for Fox Glacier ice, the valley floor and changing cloud. The reviewed Victoria Flats still shows textured ice and nearby vegetation, with distant terrain lost in mist. The provider also has a historical glacier-change slideshow; that is archival context, not today's image. Check the capture clock and official visitor notices before choosing a walk or guided trip; the image does not establish ice access or flight operation.",
-    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Glacier ice and rock slopes in the provider’s victoria flats image visible. HTTP Last-Modified 13 December 2026 00:41:28 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:05 UTC. River and steep valley walls visible in the provider’s first camera view."
   },
   {
     "country": "New Zealand",
@@ -3926,8 +3926,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-13T00:54:44Z",
-    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
+    "checkedAt": "2026-12-20T20:09:31.128Z",
+    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3947,7 +3947,7 @@
     "sourceUrl": "https://snowgrass.nz/franz/index.html",
     "officialUrl": "https://snowgrass.nz/franz/index.html",
     "story": "Check refreshed stills of the Franz Josef Glacier valley at the camera provider. The reviewed frame shows steep valley walls and streams, while cloud hides the upper valley and glacier detail. The page header is a destination photograph, not the dated current frame. Camera uploads may pause in this remote setting; inspect the clock and official access notices before planning a visit. The camera does not confirm a route is open or that a helicopter excursion will operate.",
-    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Glacier ice and valley walls visible. HTTP Last-Modified 13 December 2026 00:45:29 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:59:48 UTC. Glacier ice and steep valley walls visible beneath cloud in the provider’s first camera view."
   },
   {
     "country": "Australia",
