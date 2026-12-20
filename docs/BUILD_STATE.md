@@ -1,3 +1,7 @@
+## 2026-12-20 — BikesBooking Auckland bicycle rentals
+
+Registered BikesBooking via Travelpayouts and added its Auckland bicycle rental search to Auckland Viaduct Harbour. The owner-generated URL returned the city’s bicycle rental page with affiliate tracking intact. The card directs visitors to check availability and pickup details for their dates.
+
 ## 2026-12-20 — Viator destination renewals
 
 Verified 30 tracked destination listings and renewed their 47 placements. All links resolved to the expected Viator destination with tracking intact. The catalog has 161 Viator placements retaining a 26 December deadline. BikesBooking Auckland bicycle rentals is a prospective placement awaiting a tracked Travelpayouts link.
