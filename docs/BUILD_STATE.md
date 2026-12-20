@@ -1,3 +1,7 @@
+## 2026-12-20 — QEEQ Auckland Airport car rentals
+
+Registered QEEQ via Travelpayouts and added the verified Auckland Airport car rental link to the Auckland Viaduct Harbour destination page. The owner-generated link loaded airport-specific rental listings with affiliate tracking present. This adds a self-drive option alongside existing private transfers.
+
 ## 2026-12-20 — High-coverage Viator destination links
 
 Rechecked 15 distinct tracked destination URLs and renewed 62 placements after all resolved to the expected destination with affiliate tracking intact. Five cards now describe Panama City tours to match the destination listing. The catalog has 208 Viator placements retaining a 26 December verification deadline. QEEQ car rental at Auckland Airport is a candidate for ERN’s Auckland planning section, pending an owner-generated link.
