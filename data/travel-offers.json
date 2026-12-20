@@ -4037,13 +4037,14 @@
     "url": "https://www.viator.com/Varanasi-tours/Cultural-and-Theme-Tours/d22015-g4?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:20:00Z",
-    "expiresAt": "2026-12-26T10:20:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.375Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Varanasi-tours/Cultural-and-Theme-Tours/d22015-g4",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator 2026 Varanasi cultural inventory was rechecked and includes active Ganges, heritage and Kashi Vishwanath-area experiences. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-e"
+    "verificationBatch": "2026-10-07-destination-family-batch-e",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-chisinau-public",
@@ -4058,13 +4059,14 @@
     "url": "https://www.viator.com/en-GB/Chisinau-tours/City-Tours/d25271-g12-c5330?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-07T10:20:00Z",
-    "expiresAt": "2026-12-26T10:20:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.441Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/en-GB/Chisinau-tours/City-Tours/d25271-g12-c5330",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "Current Viator October 2026 Chișinău city-tour inventory was rechecked and remains active, with broader Moldova cultural and day-tour coverage available. The tracked URL uses ERN's already owner-verified Viator partner identity P00322254 / mcid 42383; this exact destination URL was not separately owner-click-verified.",
-    "verificationBatch": "2026-10-07-destination-family-batch-e"
+    "verificationBatch": "2026-10-07-destination-family-batch-e",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-bled-public",
@@ -4167,14 +4169,15 @@
     "url": "https://www.viator.com/Kaikoura/d34937-ttd/p-66962P1?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-02T06:14:52.197Z",
-    "expiresAt": "2026-12-26T10:41:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.053Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/Kaikoura/d34937-ttd/p-66962P1",
     "manualOpenVerified": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "evidence": "The exact tracked Viator product 66962P1 returned HTTP 200 with ERN tracking parameters on 2 December. Booking, sightings and commission attribution untested.",
     "verificationBatch": "2026-12-02-kaikoura-exact-product",
-    "placementReviewedAt": "2026-12-02T06:14:52.197Z"
+    "placementReviewedAt": "2026-12-02T06:14:52.197Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-taitung-east-coast-public",
@@ -4505,12 +4508,13 @@
     "url": "https://www.viator.com/North-Island-attractions/Matamata/d128-a12102?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T05:01:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.616Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/North-Island-attractions/Matamata/d128-a12102",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
-    "evidence": "Current first-party destination inventory reviewed and exact tracked GETHTTP200 retains matching destination path and ERNpid/mcid/medium parameters. Reuses existing owner-verified Viator identity; no separate owner click-through, attribution, booking or income inferred. Broad regional activities only: Matamata airfield is9km north of town, and Bay of Islands tours may depart elsewhere. No airfield flight, camera-site access, Jacks Bay departure/pickup, included transfer, safety, exact product, price or date availability promised. Expiry bounded to existing Viator partner evidence, not renewed account approval."
+    "evidence": "Current first-party destination inventory reviewed and exact tracked GETHTTP200 retains matching destination path and ERNpid/mcid/medium parameters. Reuses existing owner-verified Viator identity; no separate owner click-through, attribution, booking or income inferred. Broad regional activities only: Matamata airfield is9km north of town, and Bay of Islands tours may depart elsewhere. No airfield flight, camera-site access, Jacks Bay departure/pickup, included transfer, safety, exact product, price or date availability promised. Expiry bounded to existing Viator partner evidence, not renewed account approval.",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "trip-com-hotel-743489",
@@ -4679,13 +4683,14 @@
     "url": "https://www.viator.com/New-York-City-tours/Airport-and-Ground-Transfers/d687-g15-c52?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-30T07:58:00Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.628Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "verificationEvidenceUrl": "https://www.viator.com/New-York-City-tours/Airport-and-Ground-Transfers/d687-g15-c52",
     "manualOpenVerified": false,
     "verificationMethod": "CURRENT_DESTINATION_INVENTORY_PLUS_OWNER_VERIFIED_AFFILIATE_ID_REUSE",
     "evidence": "30Oct current primary transfer inventory reviewed and exact tracked GET200 retained destination/category and existing ERNpid=P00322254/mcid42383/medium=link. Existing owner-verified Viator identity reused; manualOpenVerifiedfalse and26Dec13:17Z partner-bounded expiry preserved. Current owner29Oct camera proof reused without renewal. Distinct transport intent complements existing activities. Primary current category includes JFK/LGA/EWR arrival/departure options, with Manhattan/Brooklyn coverage varying by selected product/address and potential supplements. No exact Brooklyn camera-site pickup/dropoff, standard borough-wide fare, route, wait time, luggage or child-seat promise. No copied product imagery/prices/reviews/inclusions, fixed fare/time, roundtrip, current availability, safety, booking, attribution or income guarantee.",
-    "placementReviewedAt": "2026-10-30T07:58:00Z"
+    "placementReviewedAt": "2026-10-30T07:58:00Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-rovaniemi-airport-city-transfers",
@@ -4768,11 +4773,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-03T14:27:42Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:25.800Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-03T14:27:42Z"
+    "placementReviewedAt": "2026-11-03T14:27:42Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-hermitage-mount-cook-tours",
@@ -4788,11 +4794,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T01:28:19Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:29.900Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T01:28:19Z"
+    "placementReviewedAt": "2026-11-04T01:28:19Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-kepler-day-hike-te-anau",
@@ -4808,11 +4815,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T01:28:19Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:29.916Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T01:28:19Z"
+    "placementReviewedAt": "2026-11-04T01:28:19Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-fox-glacier-guided-heli-hike",
@@ -4870,11 +4878,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T02:49:09Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:29.128Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T02:49:09Z"
+    "placementReviewedAt": "2026-11-04T02:49:09Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-mandurah-regional-activities",
@@ -4911,11 +4920,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T03:34:54Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:30.659Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T03:34:54Z"
+    "placementReviewedAt": "2026-11-04T03:34:54Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-fremantle-rottnest-ferry",
@@ -4973,11 +4983,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T04:38:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:29.745Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T04:38:14Z"
+    "placementReviewedAt": "2026-11-04T04:38:14Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-bern-cultural-walks",
@@ -4993,11 +5004,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T11:04:32Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:29.468Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T11:04:32Z"
+    "placementReviewedAt": "2026-11-04T11:04:32Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-bern-cathedral-area-tours",
@@ -5013,11 +5025,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T11:04:32Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:41.686Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T11:04:32Z"
+    "placementReviewedAt": "2026-11-04T11:04:32Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-glacier3000-planning-options",
@@ -5033,11 +5046,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T11:56:33Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:42.192Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T11:56:33Z"
+    "placementReviewedAt": "2026-11-04T11:56:33Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-glacier3000-independent-ticket",
@@ -5074,11 +5088,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T12:41:19Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:42.458Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T12:41:19Z"
+    "placementReviewedAt": "2026-11-04T12:41:19Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-sirmione-from-verona-options",
@@ -5094,11 +5109,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T12:41:19Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:43.212Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T12:41:19Z"
+    "placementReviewedAt": "2026-11-04T12:41:19Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-cortina-town-visit-options",
@@ -5114,11 +5130,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T13:20:07Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:43.020Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T13:20:07Z"
+    "placementReviewedAt": "2026-11-04T13:20:07Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-cortina-regional-day-options",
@@ -5134,11 +5151,12 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-11-04T13:20:07Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-20T15:31:42.711Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_BROWSER_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
-    "placementReviewedAt": "2026-11-04T13:20:07Z"
+    "placementReviewedAt": "2026-11-04T13:20:07Z",
+    "verificationNote": "On 20 December 2026 the tracked URL returned HTTP 200 on Viator with ERN tracking parameters intact. The landing-page title matched the listed activity or destination."
   },
   {
     "id": "viator-bunbury-regional-activities",
