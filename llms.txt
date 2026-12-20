@@ -34,6 +34,9 @@ Crawlable ERN destination pages expose common and local-language aliases where c
 
 ERN search is accent-insensitive and can use curated local-language place aliases. These aliases improve retrieval only; they do not change source health, source truth, editorial ranking or commercial treatment.
 
+## Trip planning after viewing
+The Places directory supports searching by destination, reviewed local names and eligible travel options. Visitors can filter for trip planning resources at https://earthrightnow.app/places/?resources=planning. Individual destination pages may link to hotels, activities, transport and other travel services when their current-view and partner verification gates permit. The camera is the primary experience; visitors choose whether to open a clearly identified provider link. Affiliate links can earn ERN a commission on eligible purchases and do not influence camera ranking. Check the provider for availability, prices and booking conditions.
+
 ## Attribution
 Third-party cameras, streams and source pages remain owned/operated by their providers unless explicitly stated otherwise. ERN acts as a discovery bridge and curator.
 
