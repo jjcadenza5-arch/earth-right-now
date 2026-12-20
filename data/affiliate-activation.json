@@ -279,6 +279,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "qeeq": {
+      "destinationLinks": {
+        "auckland-airport": {
+          "state": "HTTP_VERIFIED",
+          "trackingUrl": "https://qeeq.tpo.mx/zKQ513oE",
+          "destinationPage": "https://www.qeeq.com/car-rental-deals/?airport=99054&lang=en",
+          "verifiedAt": "2026-12-20T12:19:15.995Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
