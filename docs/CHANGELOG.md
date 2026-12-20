@@ -1,3 +1,7 @@
+## 2026-12-20 — WeGoTrip New York audio tours
+
+Registered WeGoTrip via Travelpayouts and added a citywide self-guided audio tour option to New York Harbor. The owner-generated URL returned the New York listings and retained affiliate tracking. The card directs visitors to check the route, language, delivery date and any included admission.
+
 ## 2026-12-20 — Viator destination checks and self-guided tour candidate
 
 Renewed 16 Viator placements after each tracked URL returned the matching destination listing. The remaining 26 December verification queue totals 145 Viator placements. Identified WeGoTrip’s New York self-guided tours page as a potential offer for New York Harbor, pending an owner-generated affiliate link.
