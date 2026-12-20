@@ -18,7 +18,7 @@
       "note": "Viator partner relationship and tracked-link capability are active. Destination placement must still use an exact verified partner URL and remain editorially downstream from Earth discovery."
     },
     "travelpayouts": {
-      "verifiedDestinationLinks": 18,
+      "verifiedDestinationLinks": 19,
       "byProgram": {
         "klook": 8,
         "tiqets": 2,
@@ -29,7 +29,8 @@
         "kkday": 1,
         "kiwitaxi": 1,
         "qeeq": 1,
-        "bikesbooking": 1
+        "bikesbooking": 1,
+        "wegotrip": 1
       },
       "links": [
         {
@@ -207,6 +208,15 @@
             "auckland-viaduct-harbour"
           ],
           "verifiedAt": "2026-12-20T12:31:14.396Z"
+        },
+        {
+          "program": "wegotrip",
+          "destination": "new-york",
+          "trackingUrl": "https://wegotrip.tpo.mx/6Xmzb60y",
+          "placeIds": [
+            "new-york-harbor"
+          ],
+          "verifiedAt": "2026-12-20T15:05:55.960Z"
         }
       ],
       "note": "These links have human verification evidence in affiliate-activation.json. Revenue still depends on actual public placement, click attribution, an eligible purchase, and partner rules."
@@ -230,7 +240,7 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 866,
+    "offerCount": 867,
     "uniquePlaceCount": 305,
     "byProgram": {
       "viator": 610,
@@ -244,7 +254,8 @@
       "kkday": 1,
       "kiwitaxi": 1,
       "qeeq": 1,
-      "bikesbooking": 1
+      "bikesbooking": 1,
+      "wegotrip": 1
     },
     "uniqueTrackedUrlsByProgram": {
       "viator": 416,
@@ -258,7 +269,8 @@
       "kkday": 1,
       "kiwitaxi": 1,
       "qeeq": 1,
-      "bikesbooking": 1
+      "bikesbooking": 1,
+      "wegotrip": 1
     },
     "definition": "Verified current affiliate offers exposed through ERN's public travel-offer layer, backed by an enabled current affiliate partner, and attached to a currently HEALTHY LIVE_VIDEO / LIVE_IMAGE / EXTERNAL_LIVE ERN place across core or supplemental discovery.",
     "note": "Source-eligible counts reconciled after fresh Sultanahmet recorded-footage and Progreso unavailable-player review. Both DEGRADED sources are excluded; all link, partner and historical camera verification dates remain unchanged. This is eligibility accounting, not measured traffic or revenue. On 12 Dec, added 14 source-eligible Viator placements on existing destinations using 12 new product URLs. The dated release build renders 11 of the new placements and 148 total offers on 16 current-view pages. The later 12 Dec playback renewal renders 248 offers on 30 current-view pages. Grand Targhee’s two offers are excluded while the summit player awaits recovery. A later 12 Dec batch added 23 Viator placements using 21 selected product URLs on 15 current camera destinations, including the first affiliate offers at Lajes do Pico Harbour. The next 12 Dec batch added 24 Viator placements using 20 distinct tracked products on 16 current camera destinations. On 12 Dec, added 20 placements on 12 current camera pages, including 12 new Viator products and placements of two existing Trip.com rail links. Added the first stay offer on Lajes do Pico Harbour, using the owner-generated Trip.com link for Fonte Natura Resort. Added 18 tracked placements from 16 Viator products across 11 camera destinations. Fresh provider images renewed six New Zealand camera pages, restoring 31 previously saved offers. Added 24 tracked placements from 22 Viator products across 16 camera destinations. Fresh provider images renewed five European camera pages, restoring 20 previously saved offers. Added 7 verified Viator placements across 7 current camera destinations. Fresh provider images at Bettmerhorn and Moosfluh restored 19 saved offers. Added Faulensee’s first stay offer using the owner-generated Trip.com link for Strandhotel Seeblick. Added 12 verified Viator placements from 11 products across 11 current camera destinations. Renewed Bettmeralp Village and Riederfurka from provider images, restoring 20 saved offers. Added 12 placements across 9 current camera pages. The batch includes 11 verified Viator products and an existing Trip.com airport car rental link placed on the Akaigawa camera page. Added the first Jacks Bay stay offer using the owner-generated Trip.com link for The Duke of Marlborough in Russell. Added 7 placements from previously verified tracked links across 6 camera pages. Refreshed three camera checks and restored 7 saved offers. Candidate new Viator products returned access errors and were not included. Added Reykjavík’s first stay offer using the owner-generated Trip.com link for Center Hotels Plaza.",
