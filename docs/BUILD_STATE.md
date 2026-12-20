@@ -1,3 +1,7 @@
+## 2026-12-20 — Further Viator offer renewals
+
+Renewed 18 tracked Viator offers across 15 destinations after verifying matching landing pages with tracking intact. Twelve links returned HTTP 403 during this pass and still await verification. The 26 December queue totals 80 placements. The Saily Taiwan placements remain in the catalog and depend on current camera verification for public display.
+
 ## 2026-12-20 — Saily Taiwan eSIM
 
 Registered Saily via Travelpayouts as ERN’s 14th enabled affiliate program. Added the owner-generated link to Yehliu Geopark and Taitung Jinzun. Browser review confirmed it reached Saily’s Taiwan eSIM plans with affiliate parameters intact. Both placements carry the affiliate disclosure and ask visitors to check compatibility, plan details and activation before purchase.
