@@ -290,6 +290,17 @@
           "publicPlacementAllowed": true
         }
       }
+    },
+    "bikesbooking": {
+      "destinationLinks": {
+        "auckland": {
+          "state": "HTTP_VERIFIED",
+          "trackingUrl": "https://bikesbooking.tpo.mx/BUWbInRU",
+          "destinationPage": "https://bikesbooking.com/en/rent-a-bicycle-in-Auckland/",
+          "verifiedAt": "2026-12-20T12:31:14.396Z",
+          "publicPlacementAllowed": true
+        }
+      }
     }
   },
   "firstTravelpayoutsWave": {
