@@ -1,3 +1,7 @@
+## 2026-12-20 — Viator offer renewals and Taiwan eSIM candidate
+
+Renewed 47 placements across 23 places after 24 distinct tracked Viator links returned matching landing pages. Four links returned a more specific or different offer than the ERN listing and were left out of this renewal. The 26 December verification queue totals 98 placements. Identified Saily’s Taiwan eSIM page for Taiwan travel planning, pending an owner-generated Travelpayouts link.
+
 ## 2026-12-20 — WeGoTrip New York audio tours
 
 Registered WeGoTrip via Travelpayouts and added a citywide self-guided audio tour option to New York Harbor. The owner-generated URL returned the New York listings and retained affiliate tracking. The card directs visitors to check the route, language, delivery date and any included admission.
