@@ -130,5 +130,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-20T12:31:14.396Z",
     "expiresAt": "2027-03-20T12:31:14.396Z"
+  },
+  {
+    "id": "wegotrip",
+    "name": "WeGoTrip via Travelpayouts",
+    "intent": "activities",
+    "baseUrl": "https://wegotrip.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-20T15:05:55.960Z",
+    "expiresAt": "2027-03-20T15:05:55.960Z"
   }
 ]
