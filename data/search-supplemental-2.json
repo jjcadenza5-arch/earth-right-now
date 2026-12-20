@@ -7505,8 +7505,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/greymouthaeroclub.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-13T00:54:44Z",
-    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
+    "checkedAt": "2026-12-20T19:58:55.742Z",
+    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7517,7 +7517,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Airfield buildings and the runway approach visible. HTTP Last-Modified 13 December 2026 00:40:03 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:40:03 UTC. Airfield buildings and wet ground under low cloud."
   },
   {
     "id": "nz-awatere-valley-aopa-current",
@@ -7571,8 +7571,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/omaka1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-20T19:58:55.742Z",
+    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7583,7 +7583,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:02Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:02 UTC. Fields and tree lines across the plains with hills beyond."
   },
   {
     "id": "germany-wendelstein-current",
@@ -7802,8 +7802,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/portotago-taiaroa3.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-20T19:58:55.742Z",
+    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7814,7 +7814,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:30:06Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:35:07 UTC. Grassy headland, lighthouse and harbour entrance visible."
   },
   {
     "id": "nz-geraldine-downs-aopa-current",
@@ -7967,8 +7967,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/dh1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-20T19:58:55.742Z",
+    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7979,7 +7979,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:04Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:05 UTC. City buildings, water and hills under broken cloud."
   },
   {
     "id": "nz-haast-aopa-current",
