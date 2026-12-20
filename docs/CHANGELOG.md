@@ -1,3 +1,7 @@
+## 2026-12-20 — Viator listing scope corrections
+
+Corrected and renewed six placements using five tracked links. Selected product labels now reflect Puracé National Natural Park, the Cape Peninsula, Verbier ski rental and two Taiwan itineraries. The December 26 queue totals 40 placements whose URLs returned access errors in the latest review.
+
 ## 2026-12-20 — December 26 Viator renewal queue review
 
 Reviewed all 64 distinct URLs in the 65-placement queue. Renewed 19 placements across 16 destinations. Forty URLs returned HTTP 403 and five await confirmation that the landing page matches the offer scope. The December 26 queue now totals 46 placements.
