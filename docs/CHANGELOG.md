@@ -1,3 +1,7 @@
+## 2026-12-21 — Year-round homepage shortcut and camera review
+
+Pages release af5680edf8167c7013bd6c3dc7b785b319f3a6e9 passed smoke and deployed visitor checks. Confirmed year-round link above Watch Earth, Tuikku image dated 21 Dec 15:45 Helsinki and Levi Hotel Spa on Discover. Levi village and Yehliu video playback unverified. Yehliu links to official YouTube watch page with no renewal or commercial activation. No earnings verified.
+
 ## 2026-12-21 — Year-round trip ideas
 
 dbfe657e4858eda2d2a114c2884bcf7db052a36d passed Pages, Operations and syntax. Verified /discover/#year-round with eight destinations selected using Sep 21–Dec 19 Search Console page data. Ten existing offers surfaced across Wānaka, Brooklyn, Greymouth, Sapporo, Bern and Hong Kong. Levi and Yehliu remain informational pending fresh camera checks. No new product URLs, conversions or search lift claimed.
