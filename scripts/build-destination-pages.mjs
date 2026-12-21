@@ -248,7 +248,7 @@ for(const [id,items] of map){
       +(scope&&scope!==title?'<p>'+esc(scope)+'</p>':'')
       +'<p class="ern-note">'+esc(provider)+' · '+disclosure+'</p>'
       +'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(offer.id)+'" target="_blank" '+rel
-      +' aria-label="'+esc('View '+title+' on '+provider)+'">View on '+esc(provider)+' →</a></li>';
+      +' aria-label="'+esc((offer.intent==="stay"?"Check rates and availability for ":"View ")+title+' on '+provider)+'">'+(offer.intent==="stay"?"Check rates and availability on ":"View on ")+esc(provider)+' →</a></li>';
   });
   const extraPlanning=planningCards.length>3
     ?'<details><summary>More trip planning options ('+(planningCards.length-3)+')</summary><ul class="ern-plan-list">'+planningCards.slice(3).join("")+'</ul></details>'
@@ -261,7 +261,7 @@ for(const [id,items] of map){
   const venues=locals.filter(x=>x.type!=="visitor information");
   const visitorHtml=visitorInfo.length?'<section id="before-you-go"><h2>Before you go</h2><p class="ern-note">Reviewed visitor information for this destination. Check the linked operator for current routes, access and service notices. These entries are not paid placements; a camera view does not confirm access or opening hours.</p><ul>'+visitorInfo.map(x=>'<li><a '+(x.externalWindowRequired===true?'target="_blank" ':'')+'href="'+esc(safe(x.url))+'" rel="noopener noreferrer">'+esc(x.name)+'</a> — '+esc(x.summary)+' <span class="ern-note">Visitor information reviewed <time datetime="'+esc(date(x.verifiedAt))+'">'+esc(date(x.verifiedAt).slice(0,10))+'</time>.</span></li>').join("")+'</ul></section>':"";
   const localHtml=venues.length?'<h2 id="local-places">Reviewed local places</h2><p class="ern-note">Reviewed local places are shown for visitor usefulness. These entries are not paid placements.</p><ul>'+venues.slice(0,4).map(x=>'<li><a href="'+esc(safe(x.url))+'" rel="noopener noreferrer">'+esc(x.name)+'</a> — '+esc(x.summary||x.type||"Local place")+(x.address?' · '+esc(x.address):'')+' <span class="ern-note">Local listing reviewed <time datetime="'+esc(date(x.verifiedAt))+'">'+esc(date(x.verifiedAt).slice(0,10))+'</time>.</span></li>').join("")+'</ul>':"";
-  const journeyNav='<nav class="ern-breadcrumb" aria-label="On this destination page"><a href="#earth-views">Earth views</a>'+(visitorInfo.length?' · <a href="#before-you-go">Before you go</a>':'')+(venues.length?' · <a href="#local-places">Local places</a>':'')+(offers.length?' · <a href="#planning-links">Plan your visit ('+offers.length+')</a>':'')+(related.length?' · <a href="#related-places">Related places</a>':'')+'</nav>';
+  const journeyNav='<nav class="ern-breadcrumb" aria-label="On this destination page"><a href="#earth-views">Earth views</a>'+(visitorInfo.length?' · <a href="#before-you-go">Before you go</a>':'')+(venues.length?' · <a href="#local-places">Local places</a>':'')+(offers.length?' · <a href="#planning-links">Plan your visit ('+offers.length+')</a>':'')+(stayOffer?' · <a href="#where-to-stay">Where to stay</a>':'')+(related.length?' · <a href="#related-places">Related places</a>':'')+'</nav>';
   const coordinateText=Number.isFinite(lat)&&Number.isFinite(lon)?((preferred.coordinateBasis?"Map reference":"Coordinates")+": "+lat+", "+lon):null;
   const coordinateNote=preferred.coordinateNote?'<p class="ern-note">'+esc(preferred.coordinateNote)+'</p>':"";
   const facts=[city?"City: "+city:null,state?"State/region: "+state:null,!state&&preferred.region?"Region: "+preferred.region:null,preferred.country?"Country: "+preferred.country:null,aliases.length?"Also known as: "+aliases.join(", "):null,preferred.timeZone?"Time zone: "+preferred.timeZone:null,coordinateText].filter(Boolean).join(" · ");
@@ -451,7 +451,7 @@ const skiCards=skiAreas.map(([name,fit,tip,stay,id,cam,report],i)=>{
     if(!place.hasPlanning)return view;
     const offers=offerForPlace(key);
     const pick=offers.find(o=>o.affiliate&&!o.sponsored&&o.intent==="stay"&&o.destinationScope?.startsWith("In "+label+" "))||offers.find(o=>o.affiliate&&!o.sponsored&&o.intent==="activities");
-    const direct=pick?'<a href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+' · '+esc(pick.provider)+' ↗</a>':"";
+    const direct=pick?'<a href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+(pick.intent==="stay"?" · Check rates on ":" · ")+esc(pick.provider)+' ↗</a>':"";
     return view+'<a href="'+url+'#planning-links">'+label+' travel options ('+offers.length+')</a>'+direct;
   }).join("");
   return '<article id="area-'+i+'"><small>'+fit+'</small><h2>'+name+'</h2><p>'+tip+'</p><p><strong>Where to stay</strong> '+stay+'</p><div><a href="https://'+cam+'">Resort webcams ↗</a><a href="https://'+report+'">Lifts &amp; conditions ↗</a>' +links+'</div></article>';
@@ -549,7 +549,7 @@ for(const [index,[country,slug,title]] of winterRoutes.slice(0,2).entries()){
     const destination=base+"places/"+key+"/";
     const offers=place?.current&&place.hasPlanning?offerForPlace(key):[];
     const pick=offers.find(o=>o.id===offerId&&o.affiliate&&!o.sponsored&&o.intent==="stay");
-    const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+' · '+esc(pick.provider)+' ↗</a>':"";
+    const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+(pick.intent==="stay"?" · Check rates on ":" · ")+esc(pick.provider)+' ↗</a>':"";
     const view=place?.current?'<a href="'+destination+'">'+esc(place.title)+' camera</a>':"";
     const more=offers.length?'<a href="'+destination+'#planning-links">Travel options ('+offers.length+')</a>':"";
     return '<article id="stop-'+i+'"><small>'+esc(fit)+'</small><h2>'+esc(name)+'</h2><p>'+esc(tip)+'</p><p><strong>Where to stay</strong> '+esc(stay)+'</p><div><a href="https://'+esc(official)+'">'+esc(action)+' ↗</a>'+view+more+direct+'</div></article>';
@@ -647,7 +647,7 @@ const japanCards=japanStops.map(([name,fit,tip,label,official,action,offerId,key
   const url=base+"places/"+key+"/";
   const offers=place?.current&&place.hasPlanning?offerForPlace(key):[];
   const pick=offers.find(o=>o.id===offerId&&o.affiliate&&!o.sponsored);
-  const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+' · '+esc(pick.provider)+' ↗</a>':"";
+  const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+(pick.intent==="stay"?" · Check rates on ":" · ")+esc(pick.provider)+' ↗</a>':"";
   const camera=place?.current?'<a href="'+url+'">'+esc(label)+' camera</a>':"";
   const more=offers.length?'<a href="'+url+'#planning-links">'+esc(label)+' travel options ('+offers.length+')</a>':"";
   const extra=i===1?'<a href="https://www.niseko.ne.jp/en/livecamera/">Niseko webcams ↗</a>':i===0?'<a href="https://www.kiroro.co.jp/livecamera/">Slope cameras ↗</a>':"";
