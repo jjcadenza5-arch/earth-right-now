@@ -1,3 +1,7 @@
+## 2026-12-21 — Destination search wording and Wānaka
+
+Pages and release tests passed at 07d2b37bb6fb1dca9cdd17518cb45cf53e5188b0 after reconciling placement totals. Verified seven public titles. Roys Peak and Sapporo Station had current images. Muju, Mendoza, Cocolí, New York Harbor and Copacabana showed status only. Verified Wānaka town water taxi placement with original Viator URL. No affiliate click, revenue or ranking gain inferred. Recheck provider timestamps before any further renewals.
+
 ## 2026-12-21 — Hotel links across ERN
 
 454fe93026fd34819db2108caf42f5728b70443a passed Pages, Operations and syntax. Verified 11 Check rates links across the four winter guides and Where to stay on Graz. Auckland had no displayed stay. No affiliate test clicks. Google Search Console Oct 5–Nov 1 export recorded 137 clicks on 5,502 impressions. Review hotel fit for Dongargarh, Mount Cook Village, Istanbul Taksim and Rotorua (12/6/5/5 historical clicks, no matching stay records). Refresh data before estimating impact. Weekly target USD 100 across ERN, revenue unknown.
