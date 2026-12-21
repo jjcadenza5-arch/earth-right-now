@@ -691,7 +691,80 @@ const discoverIndexData={"@context":"https://schema.org","@graph":[
  {"@type":"ItemList","@id":base+"discover/#list","name":"Discover Earth Right Now","numberOfItems":discoverRows.length,"itemListElement":discoverRows.map((x,i)=>({"@type":"ListItem","position":i+1,"name":x.title,"url":x.url}))}
 ]};
 const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+esc(x.title)+'</strong></a><span>'+x.count+' current/schedule-verified place'+(x.count===1?'':'s')+'</span><small>'+esc(x.description)+'</small></li>').join("");
-const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
+// Editorial choices remain visible independently of affiliate eligibility.
+const tripIdeas=[
+  [
+    "wanaka-roys-peak-town-view",
+    "Wānaka, New Zealand",
+    "Lake trip from town",
+    "The Roys Peak camera looks down on town. For a day on the lake, confirm the boat departure point in Wānaka and the return time from Mou Waho before planning a walk on the island.",
+    "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view"
+  ],
+  [
+    "levi-ski-resort",
+    "Levi, Finland",
+    "A village base",
+    "For a trip without a car, compare the walk from your hotel to the village centre with the pickup point for your outing. Check which activities run on your dates.",
+    "trip-com-hotel-2164910"
+  ],
+  [
+    "taiwan-yehliu",
+    "Yehliu, Taiwan",
+    "North coast on foot",
+    "Choose an overnight stay near the park for an early start. For a day trip from Taipei, check the last return bus and leave time for the walk back to the stop.",
+    "kkday-yehliu-geopark-admission",
+    "trip-com-hotel-1012342"
+  ],
+  [
+    "new-york-harbor",
+    "Brooklyn, New York",
+    "Two waterfront routes",
+    "The skyline camera overlooks the East River from the Navy Yard. Choose a guided visit there or a public walk in Brooklyn Bridge Park. Allow travel time between the two.",
+    "viator-brooklyn-navy-yard-highlights",
+    "trip-com-hotel-7618961"
+  ],
+  [
+    "nz-greymouth",
+    "Greymouth, New Zealand",
+    "West Coast by rail",
+    "For a train journey east to Christchurch, check the departure day before reserving a room. Ask your hotel about luggage storage if you plan a walk before boarding.",
+    "viator-greymouth-tranzalpine",
+    "trip-com-hotel-1372665"
+  ],
+  [
+    "japan-sapporo-station",
+    "Sapporo, Japan",
+    "Airport to city",
+    "Compare your arrival time at New Chitose with the last train to Sapporo. If you have an early departure the next day, check the route from the hotel to the platform.",
+    "trip-com-train-new-chitose-airport-to-sapporo-hokkaido--japan-sapporo-station",
+    "trip-com-hotel-705159"
+  ],
+  [
+    "switzerland-bern-casino",
+    "Bern, Switzerland",
+    "Old Town on foot",
+    "Start with the cathedral skyline, then choose a walk through the Old Town. If you arrive by train, check the meeting point before taking your bags to the hotel.",
+    "viator-bern-unesco-walk",
+    "trip-com-hotel-2134821"
+  ],
+  [
+    "hong-kong-victoria-harbour",
+    "Hong Kong",
+    "Evening on the harbour",
+    "Check visibility across the water before choosing an evening cruise. Confirm which side of the harbour your boat leaves from and whether it returns to the same pier.",
+    "viator-victoria-harbour-evening-cruise-selected"
+  ]
+];
+const tripCards=tripIdeas.map(([key,name,theme,tip,...ids])=>{
+  const place=placeRows.find(row=>row.id===key);
+  if(!place)return "";
+  const eligible=place.current&&place.hasPlanning?offerForPlace(key):[];
+  const links=ids.map(id=>eligible.find(o=>o.id===id&&o.affiliate&&!o.sponsored)).filter(Boolean).map(o=>
+    '<a href="'+esc(safeHttpUrl(o.url))+'" target="_blank" rel="sponsored noopener noreferrer" data-offer-id="'+esc(o.id)+'">'+esc(o.title)+' · '+esc(o.provider)+' ↗</a>').join("");
+  return '<li><small>'+esc(theme)+'</small><h3><a href="'+base+'places/'+encodeURIComponent(key)+'/">'+esc(name)+' →</a></h3><p>'+esc(tip)+'</p>'+ (links?'<div class="trip-links">'+links+'</div>':'')+'</li>';
+}).join("");
+const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
+const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}#year-round{margin-top:3rem}#year-round h3{margin:.25rem 0}.trip-links a{display:block;padding:.65rem 0;border-top:1px solid #41605e;font-size:.94rem}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p><a href="#year-round">Explore year-round trip ideas ↓</a></p><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+tripSection+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
 fs.writeFileSync("discover/index.html",discoverIndexHtml);
 
 const localizedDiscoverRows=[];
