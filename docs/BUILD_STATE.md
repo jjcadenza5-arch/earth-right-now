@@ -1,3 +1,7 @@
+## 2026-12-21 — Winter in Japan
+
+Published /discover/winter-in-japan/ at 27e6e0e11b2b2572f5880a13810621c127d6a41e. Pages, syntax and Operations passed. Verified eight sections and six shortcuts (three Trip.com stays, two Viator transfers, one Viator outing). Six internal planning counts 7/14/26/12/4/5 sum to 68 placements with overlap. Takayama and Kibune remain editorial only at check time. No partner clicks or earnings inferred. Guide linked from Discover, Mountains & Snow, Swiss guide and sitemap.
+
 ## 2026-12-21 — Swiss ski guide planning links
 
 Pages and Operations passed for 5a8a0d491cba1a5a8c878a4a93f15be6d5ee2378. Verified all five public counts in Chrome. Zermatt 1, Davos 2, Bettmeralp 11, Riederalp 9 and Engelberg 4. Guide features four Trip.com stays and one Viator shortcut among these 27 placements, with disclosure. No partner clicks generated. Dated stills reviewed, including low visibility on Titlis and Bettmeralp. Davos uses a separate Feratel link with the rejected player still held. No proof dates for commercial offers changed. Glacier 3000 obscured, St Moritz and Bettmerhorn lack confirmed timestamps, Grindelwald lacks a matched offer.
