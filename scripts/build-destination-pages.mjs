@@ -440,9 +440,109 @@ const skiCards=skiAreas.map(([name,fit,tip,stay,id,cam,report],i)=>{
   }).join("");
   return '<article id="area-'+i+'"><small>'+fit+'</small><h2>'+name+'</h2><p>'+tip+'</p><p><strong>Where to stay</strong> '+stay+'</p><div><a href="https://'+cam+'">Resort webcams ↗</a><a href="https://'+report+'">Lifts &amp; conditions ↗</a>' +links+'</div></article>';
 }).join("");
+const winterCss='*{box-sizing:border-box}body{margin:0;background:#edf5f5;color:#123740;font:17px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:clamp(16px,4vw,46px)}header{background:linear-gradient(120deg,#0e3548,#11655e);color:white;padding:clamp(20px,4vw,44px);border-radius:24px;margin:22px 0}h1{font-size:clamp(34px,6vw,64px);line-height:1.06;letter-spacing:-.04em;margin:.35em 0}p{max-width:68ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));gap:18px}article{padding:24px;background:white;border-radius:18px;display:flex;flex-direction:column;scroll-margin:16px}h2{margin:4px 0;font-size:29px}article p{margin:6px 0 14px}small{color:#106761;font-weight:700}a{color:#075e61;font-weight:650;text-underline-offset:3px}div,nav{display:flex;flex-wrap:wrap;gap:10px}div{margin-top:auto;padding-top:10px}div a,nav a{padding:10px 13px;border-radius:12px;background:#e2f3ef;text-decoration:none;font-size:15px}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #d78915}footer{padding:20px 0}';
+const japanUrl=base+"discover/winter-in-japan/";
+const japanLink='<p><a href="'+japanUrl+'">Winter in Japan · Skiing, hot springs and snow trips →</a></p>';
+const japanStops=[
+  [
+    "Kiroro",
+    "Ski from a resort base",
+    "Stay in Akaigawa if you want to start near the lifts. From Sapporo, arrange both legs of the transfer before buying a day pass. Compare the base camera with the upper lift report before choosing a lesson time.",
+    "Kiroro resort",
+    "www.kiroro.co.jp/dashboard/",
+    "Snow and lifts",
+    "trip-com-hotel-107951613",
+    "japan-akaigawa-stv-view"
+  ],
+  [
+    "Niseko",
+    "Fly in with ski bags",
+    "Choose your arrival area before booking a ride. A hotel in Annupuri and a hotel in Hirafu need different drop-offs. Confirm your terminal, ski bag space and the policy for delayed flights. The airport camera only shows the runway.",
+    "New Chitose Airport",
+    "www.niseko.ne.jp/en/niseko-lift-status/",
+    "Lift status",
+    "viator-chitose-niseko-private-transfer",
+    "japan-shinchitose2-stv-view"
+  ],
+  [
+    "Rusutsu",
+    "Start from Sapporo",
+    "Compare a return day trip with a night at the resort. Work backwards from your return pickup to allow time for rental returns. When comparing private transfers, check whether the fare covers a return. Confirm the pickup address separately from the station shown on camera.",
+    "Sapporo Station",
+    "rusutsu.com/en/lift-and-trail-status/",
+    "Trails and lifts",
+    "viator-rusutsu-sapporo-private-transfer--japan-sapporo-station",
+    "japan-sapporo-station"
+  ],
+  [
+    "Sapporo",
+    "A snow day without downhill skiing",
+    "Start with the view down the ski jump at Okurayama. For a day on foot, check a guided snowshoe outing and confirm the meeting point, footwear and included equipment. Treat the stadium as a separate sightseeing stop.",
+    "Okurayama ski jump",
+    "www.jrhokkaido.co.jp/global/english/travel/airport.html",
+    "Airport trains",
+    "viator-sapporo-snowshoe--japan-okurayama-stadium",
+    "japan-okurayama-stadium"
+  ],
+  [
+    "Hakkoda",
+    "Mountain scenery and an onsen",
+    "Choose Aomori city for transport flexibility or Sukayu for a mountain stay. Check the ropeway and return bus before setting out. The Okawara camera shows the mountain outline from a distance. It cannot establish safe ski routes.",
+    "Okawara",
+    "hakkoda-ropeway.jp/en/fare_time/",
+    "Ropeway hours",
+    "trip-com-hotel-1652546",
+    "japan-hakkoda-mountains"
+  ],
+  [
+    "Noboribetsu",
+    "Hot springs after skiing",
+    "Allow about 15 minutes by bus from JR Noboribetsu Station to the onsen area, plus waiting time. Stay near Jigokudani to explore in daylight before your bath. Follow local signs if snow or ice closes a path.",
+    "Jigokudani valley",
+    "www.visit-hokkaido.jp/en/spa/spot/detail_10157.html",
+    "Valley access",
+    "trip-com-hotel-842622",
+    "japan-noboribetsu-jigokudani"
+  ],
+  [
+    "Takayama",
+    "A slow day in the Japanese Alps",
+    "Use the Miyagawa river view to decide whether to start with a walk or breakfast indoors. Stay near the station for an early onward train, or closer to the old town for a short walk back after dinner. Leave room for winter travel delays.",
+    "Miyagawa and Kaji Bridge",
+    "www.japan.travel/en/sports/snow/snow-travel/hida-takayama/",
+    "Hida winter guide",
+    "trip-com-hotel-99850696",
+    "takayama-miyagawa"
+  ],
+  [
+    "Kibune, Kyoto",
+    "A forest outing from Kyoto",
+    "Check the Kifune Shrine view before leaving central Kyoto. Snow is occasional. Allow for the onward journey via Demachiyanagi and Kibuneguchi, and check the last bus back. A Tokyo–Kyoto train ticket covers only the intercity leg.",
+    "Kifune Shrine",
+    "kyoto.travel/en/getting-around/comfortable-access-to-kurama-kibune/",
+    "Local connections",
+    "trip-com-train-tokyo-to-kyoto--kyoto-kifune-shrine",
+    "kyoto-kifune-shrine"
+  ]
+];
+const japanCards=japanStops.map(([name,fit,tip,label,official,action,offerId,key],i)=>{
+  const place=placeRows.find(p=>p.id===key);
+  const url=base+"places/"+key+"/";
+  const offers=place?.current&&place.hasPlanning?offerForPlace(key):[];
+  const pick=offers.find(o=>o.id===offerId&&o.affiliate&&!o.sponsored);
+  const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+' · '+esc(pick.provider)+' ↗</a>':"";
+  const camera=place?.current?'<a href="'+url+'">'+esc(label)+' camera</a>':"";
+  const more=offers.length?'<a href="'+url+'#planning-links">'+esc(label)+' travel options ('+offers.length+')</a>':"";
+  const extra=i===1?'<a href="https://www.niseko.ne.jp/en/livecamera/">Niseko webcams ↗</a>':i===0?'<a href="https://www.kiroro.co.jp/livecamera/">Slope cameras ↗</a>':"";
+  return '<article id="stop-'+i+'"><small>'+esc(fit)+'</small><h2>'+esc(name)+'</h2><p>'+esc(tip)+'</p><div>'+camera+extra+'<a href="https://'+esc(official)+'">'+esc(action)+' ↗</a>'+more+direct+'</div></article>';
+}).join("");
+const japanHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winter in Japan | Where to ski, see snow and stay near hot springs | Earth Right Now</title><meta name="description" content="Compare Kiroro, Niseko and Rusutsu, plan an onsen break or explore Takayama and Kyoto in winter with cameras, transport tips and resort reports."><link rel="canonical" href="'+japanUrl+'"><style>'+winterCss+'header{background:linear-gradient(125deg,#112f48,#275879)}.booking{background:#114e54;color:white}article{border-top:4px solid #84c8c0}</style></head><body><main><a href="/">Earth Right Now</a> / <a href="/discover/mountains-snow/">Mountains &amp; Snow</a><header>JAPAN &nbsp; / &nbsp; WINTER GUIDE<h1>Where to go in Japan this winter</h1><p>For a ski holiday, compare Kiroro, Niseko and Rusutsu. For a slower trip, pair Sapporo with a night in Noboribetsu. Already on Honshu? Look at Hakkoda, Takayama or Kibune.</p><nav aria-label="Choose a destination">'+japanStops.map(([name],i)=>'<a href="#stop-'+i+'">'+esc(name)+'</a>').join("")+'</nav></header>'+
+'<p>Check camera timestamps in Japan time. Use the resort report for open runs and the transport operator for departures. City and airport views only show local conditions.</p><p><small>Booking links to Trip.com and Viator are affiliate links. ERN may earn a commission if you book through them.</small></p><section>'+japanCards+'</section><footer><a href="'+skiUrl+'">Compare Swiss ski resorts →</a> · <a href="/places/?resources=planning">Explore more destinations →</a></footer></main>'+analyticsScript+'</body></html>';
+fs.mkdirSync("discover/winter-in-japan",{recursive:true});
+fs.writeFileSync("discover/winter-in-japan/index.html",japanHtml);
 const skiHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where to ski in Switzerland | 7 resorts, webcams &amp; snow reports | Earth Right Now</title><meta name="description" content="Compare seven Swiss ski resorts by train access, where to stay and skiing style. Check official webcams, lift status and snow reports before you leave."><link rel="canonical" href="'+skiUrl+'"><style>'+
-'*{box-sizing:border-box}body{margin:0;background:#edf5f5;color:#123740;font:17px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:clamp(16px,4vw,46px)}header{background:linear-gradient(120deg,#0e3548,#11655e);color:white;padding:clamp(20px,4vw,44px);border-radius:24px;margin:22px 0}h1{font-size:clamp(34px,6vw,64px);line-height:1.06;letter-spacing:-.04em;margin:.35em 0}p{max-width:68ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));gap:18px}article{padding:24px;background:white;border-radius:18px;display:flex;flex-direction:column;scroll-margin:16px}h2{margin:4px 0;font-size:29px}article p{margin:6px 0 14px}small{color:#106761;font-weight:700}a{color:#075e61;font-weight:650;text-underline-offset:3px}div,nav{display:flex;flex-wrap:wrap;gap:10px}div{margin-top:auto;padding-top:10px}div a,nav a{padding:10px 13px;border-radius:12px;background:#e2f3ef;text-decoration:none;font-size:15px}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #d78915}footer{padding:20px 0}</style></head><body><main><a href="/">Earth Right Now</a> / <a href="/discover/mountains-snow/">Mountains &amp; Snow</a><header>SWITZERLAND &nbsp; / &nbsp; SKI GUIDE<h1>Where to ski in Switzerland</h1><p>Coming from Lucerne for the day? Start with Engelberg. For a car-free week, look at Bettmeralp in the Aletsch Arena. For a snowpark near the train, try Davos.</p><nav aria-label="Jump to a resort">'+skiAreas.map(([name],i)=>'<a href="#area-'+i+'">'+name+'</a>').join("")+'</nav></header>'+
-'<p>Open the resort webcam and check its timestamp. Then confirm open runs, lift hours and your route back on the official report. A clear view alone cannot tell you whether a piste is open.</p><p><a href="https://www.sbb.ch/en">Check train and bus connections with SBB ↗</a></p><p><small>Travel partner links on this guide and destination pages are affiliate links. ERN may earn a commission if you book through them.</small></p><section>'+skiCards+'</section><footer><a href="/places/?resources=planning">Explore more destinations with travel options →</a></footer></main>'+analyticsScript+'</body></html>';
+winterCss+'</style></head><body><main><a href="/">Earth Right Now</a> / <a href="/discover/mountains-snow/">Mountains &amp; Snow</a><header>SWITZERLAND &nbsp; / &nbsp; SKI GUIDE<h1>Where to ski in Switzerland</h1><p>Coming from Lucerne for the day? Start with Engelberg. For a car-free week, look at Bettmeralp in the Aletsch Arena. For a snowpark near the train, try Davos.</p><nav aria-label="Jump to a resort">'+skiAreas.map(([name],i)=>'<a href="#area-'+i+'">'+name+'</a>').join("")+'</nav></header>'+
+'<p>Open the resort webcam and check its timestamp. Then confirm open runs, lift hours and your route back on the official report. A clear view alone cannot tell you whether a piste is open.</p><p><a href="https://www.sbb.ch/en">Check train and bus connections with SBB ↗</a></p><p><small>Travel partner links on this guide and destination pages are affiliate links. ERN may earn a commission if you book through them.</small></p><section>'+skiCards+'</section><footer>'+japanLink+'<a href="/places/?resources=planning">Explore more destinations with travel options →</a></footer></main>'+analyticsScript+'</body></html>';
 fs.mkdirSync("discover/skiing-in-switzerland",{recursive:true});
 fs.writeFileSync("discover/skiing-in-switzerland/index.html",skiHtml);
 
@@ -456,7 +556,7 @@ for(const def of discoverDefinitions){
     {"@type":"ItemList","@id":url+"#list","name":def.title,"numberOfItems":rows.length,"itemListElement":rows.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.title,"url":base+"places/"+encodeURIComponent(p.id)+"/"}))},
     {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Earth Right Now","item":base},{"@type":"ListItem","position":2,"name":"Discover","item":base+"discover/"},{"@type":"ListItem","position":3,"name":def.title,"item":url}]}
   ]};
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(def.title)+' — Earth Right Now</title><meta name="description" content="'+esc(def.description)+'"><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+url+'">'+feedAlternate+''+discoveryAlternates(def.id)+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(def.title)+' — Earth Right Now"><meta property="og:description" content="'+esc(def.description)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap}.discover-nav,.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}.discover-nav a,.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}.collection-share{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f2f8f6;border-radius:999px;padding:.65rem .9rem;font:inherit;cursor:pointer}</style></head><body><main><nav class="ern-breadcrumb" aria-label="Breadcrumb"><a href="'+base+'">Earth Right Now</a><span>›</span><a href="'+base+'discover/">Discover</a><span>›</span><span aria-current="page">'+esc(def.title)+'</span></nav>'+languageNav("en",def.id)+'<h1>'+esc(def.title)+'</h1><p class="intro">'+esc(def.description)+' ERN only lists destinations whose current/scheduled truth passes the same fail-closed discovery rules used elsewhere.</p>'+(def.id==="mountains-snow"?skiLink:"")+'<nav class="discover-nav" aria-label="Explore categories">'+discoverDefinitions.filter(x=>x.id!==def.id).map(x=>'<a href="'+base+'discover/'+x.id+'/">'+esc(x.title)+'</a>').join("")+'</nav><p><button class="collection-share" type="button">Share this collection</button></p><ul class="grid">'+items+'</ul>'+collectionShareScript('Copied','Explore this Earth Right Now collection.')+'</main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(def.title)+' — Earth Right Now</title><meta name="description" content="'+esc(def.description)+'"><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+url+'">'+feedAlternate+''+discoveryAlternates(def.id)+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(def.title)+' — Earth Right Now"><meta property="og:description" content="'+esc(def.description)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap}.discover-nav,.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}.discover-nav a,.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}.collection-share{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f2f8f6;border-radius:999px;padding:.65rem .9rem;font:inherit;cursor:pointer}</style></head><body><main><nav class="ern-breadcrumb" aria-label="Breadcrumb"><a href="'+base+'">Earth Right Now</a><span>›</span><a href="'+base+'discover/">Discover</a><span>›</span><span aria-current="page">'+esc(def.title)+'</span></nav>'+languageNav("en",def.id)+'<h1>'+esc(def.title)+'</h1><p class="intro">'+esc(def.description)+' ERN only lists destinations whose current/scheduled truth passes the same fail-closed discovery rules used elsewhere.</p>'+(def.id==="mountains-snow"?skiLink+japanLink:"")+'<nav class="discover-nav" aria-label="Explore categories">'+discoverDefinitions.filter(x=>x.id!==def.id).map(x=>'<a href="'+base+'discover/'+x.id+'/">'+esc(x.title)+'</a>').join("")+'</nav><p><button class="collection-share" type="button">Share this collection</button></p><ul class="grid">'+items+'</ul>'+collectionShareScript('Copied','Explore this Earth Right Now collection.')+'</main>'+analyticsScript+'</body></html>';
   const dir="discover/"+def.id;fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+"/index.html",html);
   discoverRows.push({id:def.id,title:def.title,description:def.description,count:rows.length,url,lastmod:latestDate(rows)||latestDate(sources)||staticLastmod});
 }
@@ -465,7 +565,7 @@ const discoverIndexData={"@context":"https://schema.org","@graph":[
  {"@type":"ItemList","@id":base+"discover/#list","name":"Discover Earth Right Now","numberOfItems":discoverRows.length,"itemListElement":discoverRows.map((x,i)=>({"@type":"ListItem","position":i+1,"name":x.title,"url":x.url}))}
 ]};
 const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+esc(x.title)+'</strong></a><span>'+x.count+' current/schedule-verified place'+(x.count===1?'':'s')+'</span><small>'+esc(x.description)+'</small></li>').join("");
-const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+skiLink+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
+const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+skiLink+japanLink+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
 fs.writeFileSync("discover/index.html",discoverIndexHtml);
 
 const localizedDiscoverRows=[];
@@ -511,6 +611,7 @@ const recentUpdatesHtml='<!doctype html><html lang="en"><head><meta charset="utf
 fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
+  {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
   {loc:base+"places/",lastmod:latestDate(sources)||staticLastmod},
