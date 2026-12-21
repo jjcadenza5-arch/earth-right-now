@@ -837,7 +837,7 @@ const tripIdeas=[
 ];
 for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const place=placeRows.find(row=>row.id===key);
-  if(!place)throw Error("Missing destination "+key);
+  if(!place)continue;
   const offers=place.current&&place.hasPlanning?offerForPlace(key):[];
   const url=base+"discover/"+slug+"/";
   const cards=sections.map(([heading,body,source,label,id])=>{
@@ -905,7 +905,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
