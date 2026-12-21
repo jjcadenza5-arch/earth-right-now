@@ -426,16 +426,23 @@ const skiAreas=[
   ]
 ];
 const skiCards=skiAreas.map(([name,fit,tip,stay,id,cam,report],i)=>{
-  const place=placeRows.find(p=>p.id===id);
-  const url=base+"places/"+id+"/";
-  const label=name==="Gstaad"?"Glacier 3000":name;
-  const view=place?.current?'<a href="'+url+'">'+label+' on ERN</a>':"";
-  const plan=place?.hasPlanning?'<a href="'+url+'#planning-links">'+label+' travel options ↗</a>':"";
-  return '<article id="area-'+i+'"><small>'+fit+'</small><h2>'+name+'</h2><p>'+tip+'</p><p><strong>Where to stay</strong> '+stay+'</p><div><a href="https://'+cam+'">Resort webcams ↗</a><a href="https://'+report+'">Lifts &amp; conditions ↗</a>'+view+plan+'</div></article>';
+  const options=name==="Aletsch Arena"?[["swiss-bettmeralp-village","Bettmeralp"],["swiss-riederalp-village","Riederalp"],[id,"Bettmerhorn"]]:[[id,name==="Gstaad"?"Glacier 3000":name]];
+  const links=options.map(([key,label])=>{
+    const place=key&&placeRows.find(p=>p.id===key);
+    if(!place?.current)return "";
+    const url=base+"places/"+key+"/";
+    const view='<a href="'+url+'">'+label+' camera</a>';
+    if(!place.hasPlanning)return view;
+    const offers=offerForPlace(key);
+    const pick=offers.find(o=>o.affiliate&&!o.sponsored&&o.intent==="stay"&&o.destinationScope?.startsWith("In "+label+" "))||offers.find(o=>o.affiliate&&!o.sponsored&&o.intent==="activities");
+    const direct=pick?'<a href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+' · '+esc(pick.provider)+' ↗</a>':"";
+    return view+'<a href="'+url+'#planning-links">'+label+' travel options ('+offers.length+')</a>'+direct;
+  }).join("");
+  return '<article id="area-'+i+'"><small>'+fit+'</small><h2>'+name+'</h2><p>'+tip+'</p><p><strong>Where to stay</strong> '+stay+'</p><div><a href="https://'+cam+'">Resort webcams ↗</a><a href="https://'+report+'">Lifts &amp; conditions ↗</a>' +links+'</div></article>';
 }).join("");
 const skiHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where to ski in Switzerland | 7 resorts, webcams &amp; snow reports | Earth Right Now</title><meta name="description" content="Compare seven Swiss ski resorts by train access, where to stay and skiing style. Check official webcams, lift status and snow reports before you leave."><link rel="canonical" href="'+skiUrl+'"><style>'+
 '*{box-sizing:border-box}body{margin:0;background:#edf5f5;color:#123740;font:17px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:clamp(16px,4vw,46px)}header{background:linear-gradient(120deg,#0e3548,#11655e);color:white;padding:clamp(20px,4vw,44px);border-radius:24px;margin:22px 0}h1{font-size:clamp(34px,6vw,64px);line-height:1.06;letter-spacing:-.04em;margin:.35em 0}p{max-width:68ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));gap:18px}article{padding:24px;background:white;border-radius:18px;display:flex;flex-direction:column;scroll-margin:16px}h2{margin:4px 0;font-size:29px}article p{margin:6px 0 14px}small{color:#106761;font-weight:700}a{color:#075e61;font-weight:650;text-underline-offset:3px}div,nav{display:flex;flex-wrap:wrap;gap:10px}div{margin-top:auto;padding-top:10px}div a,nav a{padding:10px 13px;border-radius:12px;background:#e2f3ef;text-decoration:none;font-size:15px}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #d78915}footer{padding:20px 0}</style></head><body><main><a href="/">Earth Right Now</a> / <a href="/discover/mountains-snow/">Mountains &amp; Snow</a><header>SWITZERLAND &nbsp; / &nbsp; SKI GUIDE<h1>Where to ski in Switzerland</h1><p>Coming from Lucerne for the day? Start with Engelberg. For a car-free week, look at Bettmeralp in the Aletsch Arena. For a snowpark near the train, try Davos.</p><nav aria-label="Jump to a resort">'+skiAreas.map(([name],i)=>'<a href="#area-'+i+'">'+name+'</a>').join("")+'</nav></header>'+
-'<p>Open the resort webcam and check its timestamp. Then confirm open runs, lift hours and your route back on the official report. A clear view alone cannot tell you whether a piste is open.</p><p><a href="https://www.sbb.ch/en">Check train and bus connections with SBB ↗</a></p><p><small>Some ERN destination pages include affiliate links. We may earn a commission if you book through them.</small></p><section>'+skiCards+'</section><footer><a href="/places/?resources=planning">Explore more destinations with travel options →</a></footer></main>'+analyticsScript+'</body></html>';
+'<p>Open the resort webcam and check its timestamp. Then confirm open runs, lift hours and your route back on the official report. A clear view alone cannot tell you whether a piste is open.</p><p><a href="https://www.sbb.ch/en">Check train and bus connections with SBB ↗</a></p><p><small>Travel partner links on this guide and destination pages are affiliate links. ERN may earn a commission if you book through them.</small></p><section>'+skiCards+'</section><footer><a href="/places/?resources=planning">Explore more destinations with travel options →</a></footer></main>'+analyticsScript+'</body></html>';
 fs.mkdirSync("discover/skiing-in-switzerland",{recursive:true});
 fs.writeFileSync("discover/skiing-in-switzerland/index.html",skiHtml);
 
