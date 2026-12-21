@@ -3332,15 +3332,15 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "story": "Look northeast across Okahu Bay toward the harbour and distant coastal hills in a refreshed still. A rooftop occupies the foreground; this is a broad outlook, not a beach close-up or boating-safety assessment.",
     "aliases": [
       "Auckland  Okahu Bay & Harbour webcam"
     ],
     "rightsSourceUrl": "https://www.okahu.com/OkahuCams.html",
     "rightsBasis": "Public provider-hosted camera page links exact image; first-party Okahu regional camera listing identifies the location. Attributed ordinary external page link and original wording only. No incoming-link restriction found on reviewed pages; no image, thumbnail, iframe, logo or provider prose reused. No media ownership, reuse licence, camera-site public access or aviation endorsement inferred.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:47:01Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 18:32:02 NZDT. Okahu Bay NE, rooftop, harbour and distant hills under low cloud."
   },
   {
     "id": "nz-jacks-bay-ridge-current",
@@ -3369,15 +3369,15 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-13T00:54:44Z",
-    "lastSuccessfulCheck": "2026-12-13T00:54:44Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "story": "Look from Jacks Ridge across wooded slopes toward the Bay of Islands in a refreshed still. The foreground is shaded and the view is distant; check public access and any activity departure point separately.",
     "aliases": [
       "Jacks Bay  Bay of Islands Ridge Outlook webcam"
     ],
     "rightsSourceUrl": "https://www.okahu.com/JacksCams.html",
     "rightsBasis": "Public provider-hosted camera page links exact image; first-party Okahu regional camera listing identifies the location. Attributed ordinary external page link and original wording only. No incoming-link restriction found on reviewed pages; no image, thumbnail, iframe, logo or provider prose reused. No media ownership, reuse licence, camera-site public access or aviation endorsement inferred.",
-    "freshnessEvidence": "Provider JPEG returned HTTP 200 and was visually reviewed on 13 December 2026. Jacks bay and surrounding ridge visible. HTTP Last-Modified 13 December 2026 00:53:48 UTC. Provider-hosted still."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 18:33:02 NZDT. Jacks Ridge NNW, wooded hills, bay and distant islands."
   },
   {
     "country": "New Zealand",
@@ -4207,8 +4207,8 @@
     "externalWindowRequired": true,
     "freshness": 90,
     "moment": 78,
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
@@ -4226,8 +4226,8 @@
     "quality": 88,
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam4/",
-    "story": "Look across Bern’s old-town roofs toward the cathedral tower, with the Aare on the right, in an external refreshed still. The reviewed view includes streets, autumn trees and a Swiss flag in the foreground; cloud limits the distant hills. Use it for a first look before a town walk, then check the provider timestamp and individual attraction opening times. The camera does not establish cathedral or tower admission, and archive or timelapse controls show earlier images.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:40:22Z on 12 Dec. Provider-hosted refreshed still."
+    "story": "Look across Bern’s old-town roofs toward the cathedral tower, with the Aare on the right, in an external refreshed still. The illuminated tower stands out before sunrise. Look for the Swiss flag on the right. Use it for a first look before a town walk, then check the provider timestamp and individual attraction opening times. The camera does not establish cathedral or tower admission, and archive or timelapse controls show earlier images.",
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 06:30 CET. Casino Bern, illuminated cathedral tower, streets and flag."
   },
   {
     "country": "Switzerland",
@@ -4741,8 +4741,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
-    "checkedAt": "2026-12-13T08:17:58Z",
-    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4750,10 +4750,10 @@
     "quality": 90,
     "freshness": 90,
     "moment": 80,
-    "story": "Look south from Stöhrhaus over wooded ridges, the Berchtesgaden valley and snowy Alpine peaks in a refreshed still. The hut operator lists the 2026 staffed season ending 18 October. Check current hut and mountain-route notices; this panorama does not confirm an open hut, transport connection or safe walking conditions.",
+    "story": "Look south from Stöhrhaus toward the Berchtesgaden valley. Before sunrise, lights can show through low cloud while the ridges remain dark. Check current hut and mountain-route notices separately.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed the mountain ridges above Berchtesgaden. HTTP Last-Modified Sun, 13 Dec 2026 08:10:17 GMT. Provider-hosted still."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 06:30 CET. Stöhrhaus south view, dark ridge and valley lights beneath cloud. Limited visibility before sunrise."
   },
   {
     "id": "germany-zugspitze-summit-current",
@@ -7113,8 +7113,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/",
-    "checkedAt": "2026-12-13T08:17:58Z",
-    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "quality": 85,
     "freshness": 90,
     "moment": 75,
@@ -7125,7 +7125,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/helmut-list-halle/infos/",
     "rightsBasis": "Camera-specific information explicitly permits links to this exact webcam page. ERN uses only an attributed external handoff and original descriptive text. Conditional image-use permissions remain with the provider; no image, logo, thumbnail, crop, iframe or time-lapse copied or embedded.",
-    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed the Graz skyline and hills beyond. HTTP Last-Modified Sun, 13 Dec 2026 08:10:02 GMT. Provider-hosted still."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 06:30 CET. Helmut List Halle, city lights and Schlossberg skyline."
   },
   {
     "id": "germany-murnau-southern-fields-current",
@@ -8066,19 +8066,19 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/ianaxford.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-21T05:36:28.958Z",
+    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
-    "story": "Sunlit roofs and the long sweep of the coast are visible despite small marks on the lens.",
+    "story": "Follow the curve of the Napier coastline beyond the city rooftops. Check the time printed beneath the image before planning a waterfront walk.",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:45:02Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 18:29 NZDT. Ian Axford Memorial Webcam, Napier rooftops and curving shoreline."
   },
   {
     "id": "nz-hastings-current",
