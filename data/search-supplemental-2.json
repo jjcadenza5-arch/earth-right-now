@@ -5784,19 +5784,19 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "attribution": "Japan Meteorological Agency (JMA) — Hakkoda Mountains — Okawara View",
-    "checkedAt": "2026-12-05T23:08:49Z",
-    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
+    "checkedAt": "2026-12-21T05:46:04.372Z",
+    "lastSuccessfulCheck": "2026-12-21T05:46:04.372Z",
     "quality": 75,
     "freshness": 90,
     "moment": 70,
-    "story": "See Hakkoda’s long mountain skyline beyond bare woodland from the Okawara camera. Small traces of snow mark the higher ground; the wide view is useful for the overall outline rather than close summit detail.",
+    "story": "Look across the woodland at Okawara toward the Hakkoda Mountains. Follow the ridge from right to left to see where low clouds hide the higher slopes. Check the image time before planning a visit.",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:21 GMT. Cloud limits visibility at some viewpoints. External provider page only."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:46:04.372Z. Image dated 21 December 2026 at 14:40 JST. Foreground woods and lower ridge visible beneath low cloud."
   },
   {
     "id": "japan-mount-kurikoma-jma-current",
@@ -6627,8 +6627,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "attribution": "Japan Meteorological Agency (JMA) — Noboribetsu — Jigokudani Valley",
-    "checkedAt": "2026-12-05T23:08:49Z",
-    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
+    "checkedAt": "2026-12-21T05:46:04.372Z",
+    "lastSuccessfulCheck": "2026-12-21T05:46:04.372Z",
     "quality": 78,
     "freshness": 90,
     "moment": 70,
@@ -6639,7 +6639,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:28 GMT. Cloud limits visibility at some viewpoints. External provider page only."
+    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:46:04.372Z. Image dated 21 December 2026 at 14:36 JST. Valley slopes and walkway visible."
   },
   {
     "id": "japan-hokkaido-komagatake-jma-current",
