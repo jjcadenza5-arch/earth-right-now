@@ -1,3 +1,7 @@
+## 2026-12-21 — Business Hub verification metadata
+
+Pages passed for 7439411b42e6eda0b4ff76f71fffa26ea7a370d2. Confirmed the exact business-profile-verification tag once alongside the original Google tag in the public homepage head. Only JSON-LD whitespace compacted to meet the size budget. Business Hub acceptance remains separate.
+
 ## 2026-12-21 — Wānaka and Levi trip guides
 
 d64dfac7e8b35991375a52f121350953a4a4e8a6 passed Pages, syntax and Operations. Added /discover/wanaka-roys-peak-or-mou-waho/ and /discover/where-to-stay-in-levi-without-a-car/ with destination and Discover links, sitemap entries, breadcrumbs and four conditional shortcuts to existing offers. Final live on-page audit returned HTTP 200, both indexable and zero issues. Check Search Console after crawling. No ranking, sales or commission claim.
