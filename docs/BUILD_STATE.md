@@ -1,3 +1,7 @@
+## 2026-12-21 — Year-round trip ideas
+
+dbfe657e4858eda2d2a114c2884bcf7db052a36d passed Pages, Operations and syntax. Verified /discover/#year-round with eight destinations selected using Sep 21–Dec 19 Search Console page data. Ten existing offers surfaced across Wānaka, Brooklyn, Greymouth, Sapporo, Bern and Hong Kong. Levi and Yehliu remain informational pending fresh camera checks. No new product URLs, conversions or search lift claimed.
+
 ## 2026-12-21 — Brooklyn and Mendoza camera recovery
 
 Pages and Operations passed at 81519582c0c93268766ab9d65bb05143fe02a175. Public New York Harbor current image via separate link-only Brooklyn provider still (two changing frames), 17 sponsored links. Municipal Mendoza player verified, no tracked product confirmed. EarthCam Jersey City and Rio showed finite one-hour timelines. Muju map only and Canal Authority multimedia HTTP/2 errors. Leave those holds intact. Five added Hokkaido placements reuse existing URLs, verified New Chitose 15, Jigokudani 6, Odori 21 and Okurayama 14. No revenue claim.
