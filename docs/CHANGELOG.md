@@ -1,3 +1,7 @@
+## 2026-12-21 — Four Japanese destinations restored
+
+Pages and Operations passed for 6deb0341816fe934fcd15e3f727b250ad25ebf77. Verified the public planning directory rose from 19 to 23 after reload. Okurayama 12, Akaigawa STV 7, Noboribetsu 5 and Hakkoda 4 total 28 displayed options. Initial connection resets cleared on retry. No affiliate clicks or earnings inferred. Revisit Kampenwand and Ramsau in daylight, Tsurumi when cloud clears and Rosenheim after the provider resolves its outage.
+
 ## 2026-12-21 — Six more destinations with 62 travel options
 
 Pages and Operations passed for 16a201136692e066e717f4071c3705da4ccef11f. Reviewed dated provider images and checked all six published destination counts in Chrome. Okahu Bay 15, Napier 14, Jacks Ridge 10, Bern 11, Graz 7 and Untersberg 5. Public planning directory rose from 13 to 19. Glacier 3000 was obscured and Sirmione showed heavy interference. Leave those checks unchanged pending clearer images. No new affiliate links or commission claims. Continue with daytime Alpine and Hokkaido camera reviews.
