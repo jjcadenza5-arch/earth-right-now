@@ -1,3 +1,7 @@
+## 2026-12-21 — Brooklyn and Mendoza camera recovery
+
+Pages and Operations passed at 81519582c0c93268766ab9d65bb05143fe02a175. Public New York Harbor current image via separate link-only Brooklyn provider still (two changing frames), 17 sponsored links. Municipal Mendoza player verified, no tracked product confirmed. EarthCam Jersey City and Rio showed finite one-hour timelines. Muju map only and Canal Authority multimedia HTTP/2 errors. Leave those holds intact. Five added Hokkaido placements reuse existing URLs, verified New Chitose 15, Jigokudani 6, Odori 21 and Okurayama 14. No revenue claim.
+
 ## 2026-12-21 — Destination search wording and Wānaka
 
 Pages and release tests passed at 07d2b37bb6fb1dca9cdd17518cb45cf53e5188b0 after reconciling placement totals. Verified seven public titles. Roys Peak and Sapporo Station had current images. Muju, Mendoza, Cocolí, New York Harbor and Copacabana showed status only. Verified Wānaka town water taxi placement with original Viator URL. No affiliate click, revenue or ranking gain inferred. Recheck provider timestamps before any further renewals.
