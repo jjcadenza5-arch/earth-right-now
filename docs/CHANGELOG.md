@@ -1,3 +1,7 @@
+## 2026-12-21 — Swiss ski guide planning links
+
+Pages and Operations passed for 5a8a0d491cba1a5a8c878a4a93f15be6d5ee2378. Verified all five public counts in Chrome. Zermatt 1, Davos 2, Bettmeralp 11, Riederalp 9 and Engelberg 4. Guide features four Trip.com stays and one Viator shortcut among these 27 placements, with disclosure. No partner clicks generated. Dated stills reviewed, including low visibility on Titlis and Bettmeralp. Davos uses a separate Feratel link with the rejected player still held. No proof dates for commercial offers changed. Glacier 3000 obscured, St Moritz and Bettmerhorn lack confirmed timestamps, Grindelwald lacks a matched offer.
+
 ## 2026-12-21 — Swiss skiing guide
 
 Published /discover/skiing-in-switzerland/ from db153d50c6559d6c76bbae0e31d972b66c7b2ece. Pages, syntax and Operations passed. Browser confirmed seven official webcam links and seven conditions links. No resort planning shortcuts rendered at launch. Reverify Swiss cameras and eligible offers next. Discover, Mountains & Snow and sitemap link to the guide. No indexing or revenue assumed.
