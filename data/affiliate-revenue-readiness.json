@@ -251,14 +251,14 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 872,
+    "offerCount": 877,
     "uniquePlaceCount": 307,
     "byProgram": {
-      "viator": 612,
+      "viator": 614,
       "klook": 22,
       "tiqets": 5,
       "welcome-pickups": 5,
-      "trip-com": 209,
+      "trip-com": 212,
       "airalo": 7,
       "radical-storage": 4,
       "go-city": 1,
