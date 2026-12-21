@@ -1,3 +1,7 @@
+## 2026-12-21 — Hotel links across ERN
+
+454fe93026fd34819db2108caf42f5728b70443a passed Pages, Operations and syntax. Verified 11 Check rates links across the four winter guides and Where to stay on Graz. Auckland had no displayed stay. No affiliate test clicks. Google Search Console Oct 5–Nov 1 export recorded 137 clicks on 5,502 impressions. Review hotel fit for Dongargarh, Mount Cook Village, Istanbul Taksim and Rotorua (12/6/5/5 historical clicks, no matching stay records). Refresh data before estimating impact. Weekly target USD 100 across ERN, revenue unknown.
+
 ## 2026-12-21 — Homepage winter guide navigation
 
 Verified all four links on the live homepage above Watch Earth (Switzerland, Japan, Austria, Germany). Seven interface languages, English guides. Pages, Operations and syntax passed for d04d098c99fd010592e1fca56362ae8b50ddb914. Affiliate links unchanged. Check guide search clicks and confirmed commissions next. No growth or earnings verified.
