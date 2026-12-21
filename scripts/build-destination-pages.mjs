@@ -116,8 +116,17 @@ for(const [id,items] of map){
   const aucklandCamera=id==="auckland-viaduct-harbour"&&leadSource?.truth==="LIVE_VIDEO"&&leadSource.playback==="EMBED";
   const exactPageName=leadSource?title:pageName;
   const heading=aucklandCamera?"Auckland Viaduct Harbour Live Webcam":exactPageName+(leadSource?(imageOnly?" — current image":" live now"):" — place information");
-  const searchTitle=aucklandCamera?heading:exactPageName+pageViewSuffix;
-  const desc=aucklandCamera
+  const travelCopy={
+    "wanaka-roys-peak-town-view":["Roys Peak Webcam – Wānaka","Check the Roys Peak webcam overlooking Wānaka town in New Zealand. Look at the photo time before comparing lake visibility with conditions on the trail."],
+    "south-korea-muju-deogyusan":["Muju Deogyusan Resort Webcam","Check the camera status at Muju Deogyusan Resort in South Korea. Confirm lift operations with the resort before travelling to the mountain."],
+    "mendoza-plaza-independencia":["Plaza Independencia Webcam – Mendoza","Check municipal camera details for Plaza Independencia in Mendoza, Argentina. Check the square’s camera status before planning a city walk."],
+    "panama-canal-cocoli-locks":["Cocolí Locks Webcam – Panama Canal","Check the Panama Canal Authority camera status for Cocolí Locks. Ship movements vary throughout the day, so check the image time before watching."],
+    "japan-sapporo-station":["Sapporo Station Railway Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
+    "new-york-harbor":["New York Harbor & Skyline Webcam","Check New York Harbor camera availability and compare Manhattan skyline views from the waterfront. Confirm ferry times separately before heading to the pier."],
+    "rio-copacabana":["Copacabana Beach Webcam – Rio","Check the Copacabana Beach camera status in Rio de Janeiro. Look for haze along the shore and check local beach flags before swimming."]
+  }[id];
+  const searchTitle=travelCopy?travelCopy[0]+(indexable?pageViewSuffix:" Status"):aucklandCamera?heading:exactPageName+pageViewSuffix;
+  const desc=travelCopy?(indexable?travelCopy[1]:"No current view verified. "+travelCopy[1]):aucklandCamera
     ?"Watch the live webcam at Auckland Viaduct Harbour, New Zealand. See boats, ferries and waterfront activity, then find arrival and travel details."
     :currentItems.length
     ?(excerpt("See "+destinationName+" now with Earth Right Now. "+story))
