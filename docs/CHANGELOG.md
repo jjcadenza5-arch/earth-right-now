@@ -1,3 +1,7 @@
+## 2026-12-21 — Homepage winter guide navigation
+
+Verified all four links on the live homepage above Watch Earth (Switzerland, Japan, Austria, Germany). Seven interface languages, English guides. Pages, Operations and syntax passed for d04d098c99fd010592e1fca56362ae8b50ddb914. Affiliate links unchanged. Check guide search clicks and confirmed commissions next. No growth or earnings verified.
+
 ## 2026-12-21 — Austria and Germany winter guides
 
 f35430a382d5c8be01d7522729e91436509c2f46 passed syntax, Pages and Operations. Published /discover/winter-in-austria/ and /discover/winter-in-germany/ with four stops each. Confirmed all four guides link to the other three in Chrome. Added country and place links, sitemap entries and structured breadcrumbs. Verified four direct Trip.com shortcuts and destination counts Ramsau 4, Graz 7, Tegelberg 4, Berchtesgaden 5. Renewed Ramsau and Tegelberg after daylight review. Zugspitze north and Kampenwand fully obscured. No affiliate clicks, indexing, traffic lift or income inferred.
