@@ -1,3 +1,7 @@
+## 2026-12-21 — Austria and Germany winter guides
+
+f35430a382d5c8be01d7522729e91436509c2f46 passed syntax, Pages and Operations. Published /discover/winter-in-austria/ and /discover/winter-in-germany/ with four stops each. Confirmed all four guides link to the other three in Chrome. Added country and place links, sitemap entries and structured breadcrumbs. Verified four direct Trip.com shortcuts and destination counts Ramsau 4, Graz 7, Tegelberg 4, Berchtesgaden 5. Renewed Ramsau and Tegelberg after daylight review. Zugspitze north and Kampenwand fully obscured. No affiliate clicks, indexing, traffic lift or income inferred.
+
 ## 2026-12-21 — Winter in Japan
 
 Published /discover/winter-in-japan/ at 27e6e0e11b2b2572f5880a13810621c127d6a41e. Pages, syntax and Operations passed. Verified eight sections and six shortcuts (three Trip.com stays, two Viator transfers, one Viator outing). Six internal planning counts 7/14/26/12/4/5 sum to 68 placements with overlap. Takayama and Kibune remain editorial only at check time. No partner clicks or earnings inferred. Guide linked from Discover, Mountains & Snow, Swiss guide and sitemap.
