@@ -1,3 +1,7 @@
+## 2026-12-21 — Swiss skiing guide
+
+Published /discover/skiing-in-switzerland/ from db153d50c6559d6c76bbae0e31d972b66c7b2ece. Pages, syntax and Operations passed. Browser confirmed seven official webcam links and seven conditions links. No resort planning shortcuts rendered at launch. Reverify Swiss cameras and eligible offers next. Discover, Mountains & Snow and sitemap link to the guide. No indexing or revenue assumed.
+
 ## 2026-12-21 — Four Japanese destinations restored
 
 Pages and Operations passed for 6deb0341816fe934fcd15e3f727b250ad25ebf77. Verified the public planning directory rose from 19 to 23 after reload. Okurayama 12, Akaigawa STV 7, Noboribetsu 5 and Hakkoda 4 total 28 displayed options. Initial connection resets cleared on retry. No affiliate clicks or earnings inferred. Revisit Kampenwand and Ramsau in daylight, Tsurumi when cloud clears and Rosenheim after the provider resolves its outage.
