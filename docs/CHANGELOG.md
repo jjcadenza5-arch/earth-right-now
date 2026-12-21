@@ -1,3 +1,7 @@
+## 2026-12-21 — Wānaka and Levi trip guides
+
+d64dfac7e8b35991375a52f121350953a4a4e8a6 passed Pages, syntax and Operations. Added /discover/wanaka-roys-peak-or-mou-waho/ and /discover/where-to-stay-in-levi-without-a-car/ with destination and Discover links, sitemap entries, breadcrumbs and four conditional shortcuts to existing offers. Final live on-page audit returned HTTP 200, both indexable and zero issues. Check Search Console after crawling. No ranking, sales or commission claim.
+
 ## 2026-12-21 — Year-round homepage shortcut and camera review
 
 Pages release af5680edf8167c7013bd6c3dc7b785b319f3a6e9 passed smoke and deployed visitor checks. Confirmed year-round link above Watch Earth, Tuikku image dated 21 Dec 15:45 Helsinki and Levi Hotel Spa on Discover. Levi village and Yehliu video playback unverified. Yehliu links to official YouTube watch page with no renewal or commercial activation. No earnings verified.
