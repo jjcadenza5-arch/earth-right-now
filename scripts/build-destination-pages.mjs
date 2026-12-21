@@ -79,6 +79,86 @@ for(const s of sources){
 fs.rmSync("places",{recursive:true,force:true});
 fs.mkdirSync("places",{recursive:true});
 
+const decisionGuides=[
+  [
+    "wanaka-roys-peak-town-view",
+    "wanaka-roys-peak-or-mou-waho",
+    "Roys Peak or Mou Waho Island? A Wānaka day trip guide",
+    "Compare the Roys Peak hike with a Mou Waho Island water taxi from Wānaka. Check trail closures, departure points and how to plan around the weather.",
+    "Wānaka, New Zealand",
+    "Choose Roys Peak for a long climb with a view back over town. Choose Mou Waho for a boat crossing and time to explore an island. If you have just one day, pick one before you reserve transport.",
+    [
+      [
+        "Can you hike Roys Peak on your dates?",
+        "The Department of Conservation lists a 16 km return walk. The track closes for lambing from 1 October through 10 November each year. Check the latest alerts before making plans, especially for snow or ice on the upper track.",
+        "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
+        "Check track alerts and access"
+      ],
+      [
+        "Where does the walk start?",
+        "Arrange a drop-off at Roys Peak car park on Wānaka–Mount Aspiring Road. If you drive, allow time for a full car park. Agree on a return pickup before leaving town and give yourself time for the descent."
+      ],
+      [
+        "What does the water taxi include?",
+        "The Mou Waho water taxi leaves from Wānaka Marina. Check the meeting point on your voucher and how much time you get ashore. For an independent visit, ask about the walk from the landing to the island lake before booking.",
+        "https://wanaka.co.nz/listing/wanaka-water-taxi/27381/",
+        "Read the local water taxi guide",
+        "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view"
+      ],
+      [
+        "What if the summit is in cloud?",
+        "Check the time on the Roys Peak image. Low cloud can hide the view while the waterfront stays clear. Before switching to a boat trip, confirm the sailing with the operator. If both options are uncertain, keep the morning free for a lakeside walk in town."
+      ]
+    ]
+  ],
+  [
+    "levi-ski-resort",
+    "where-to-stay-in-levi-without-a-car",
+    "Where to stay in Levi without a car",
+    "Compare three Levi village hotels, plan the transfer from Kittilä Airport and check ski bus stops before booking a car-free trip to Finnish Lapland.",
+    "Levi, Finland",
+    "For a first trip without a car, start with Levi village. Pick a hotel by the journey you will make every day. A short walk to a ski bus, a restaurant or a pool can matter more than the distance from the airport.",
+    [
+      [
+        "How do you get from Kittilä Airport to Levi?",
+        "Look up the airport bus for your arrival date. Match the stop to your hotel entrance and check the walk with luggage. For late arrivals, confirm the last departure and hotel check-in before reserving a room.",
+        "https://www.levi.fi/en/info/general/arrival-at-levi/",
+        "Check airport connections"
+      ],
+      [
+        "For time off the slopes",
+        "Levi Hotel Spa is worth comparing if part of your group wants to swim while others ski. Check whether pool admission is included for each guest and whether the facilities are open on your dates.",
+        "https://www.levi.fi/en/services/levi-hotel-spa/",
+        "See the spa facilities",
+        "trip-com-hotel-2164910"
+      ],
+      [
+        "For a central village base",
+        "Break Sokos Hotel Levi puts you in the village centre. If you plan to rent skis, map the route between the hotel, equipment pickup and the slopes. Ask where you can store gear overnight.",
+        "https://www.levi.fi/en/services/break-sokos-hotel-levi/",
+        "See the hotel location",
+        "trip-com-hotel-2156632"
+      ],
+      [
+        "For a group sharing rooms",
+        "At Hotel Hullu Poro, compare the room layouts for your group. Check bed arrangements, breakfast and cancellation terms against the same dates at the other hotels before comparing total cost.",
+        "https://www.levi.fi/en/services/hotel-hullu-poro/",
+        "Compare room options",
+        "trip-com-hotel-2145630"
+      ],
+      [
+        "Will the ski bus cover your day?",
+        "Use the Zero Point building at the Front Slopes as a reference on the ski bus map. Check the route back from your last lift and whether a ticket is included. Outside ski season, confirm local transport separately.",
+        "https://www.levi.fi/en/ski/levi-ski-resort-services/ski-bus/",
+        "Check seasonal bus routes"
+      ]
+    ]
+  ]
+];
+function guideLink(key){
+  const guide=decisionGuides.find(row=>row[0]===key);
+  return guide?'<p><a href="/discover/'+guide[1]+'/">'+esc(guide[2])+' →</a></p>':"";
+}
 const placeRows=[];
 const urls=[];
 const buildNow=new Date();
@@ -300,7 +380,7 @@ for(const [id,items] of map){
   const shareText=currentItems.length?"See "+destinationName+" with Earth Right Now — See before you go.":"Explore "+destinationName+" and its ERN source status.";
   const shareButton='<button class="ern-cta ern-share" id="sharePlace" type="button">Share this place</button>';
   const shareScript='<script>(()=>{const b=document.getElementById("sharePlace");if(!b)return;const payload={title:document.title,text:'+JSON.stringify(shareText)+',url:location.href};b.addEventListener("click",async()=>{try{let shared=false;if(navigator.share){await navigator.share(payload);shared=true}else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(payload.url);shared=true;const old=b.textContent;b.textContent="Copied";setTimeout(()=>b.textContent=old,1200)}if(shared)globalThis.ERN_EVENT?.("share_clicked",{placeId:'+JSON.stringify(id)+',route:location.pathname})}catch{}})})()</script>';
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(searchTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="'+(indexable?"index,follow":"noindex,follow")+'"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="icon" href="'+base+'assets/ern-icon-512.png" type="image/png" sizes="512x512"><meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Right Now — See before you go."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta name="twitter:description" content="'+esc(desc)+'"><meta name="twitter:image" content="'+base+'assets/ern-social-card.png"><meta name="twitter:image:alt" content="Earth Right Now — See before you go."><meta name="theme-color" content="#062f2b"><link rel="canonical" href="'+url+'">'+feedAlternate+'<script type="application/ld+json">'+JSON.stringify(graph).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:radial-gradient(circle at 70% 0,#0b4d45,#062f2b 48%,#041f1c);color:#f2f8f6;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:880px;margin:auto;padding:64px 24px 88px}a{color:#a9d9cd}h1{font-family:Georgia,serif;font-size:clamp(2.4rem,7vw,5rem);font-weight:500;line-height:.98;letter-spacing:-.035em;margin:.25em 0}h2{margin-top:2.4rem;font-size:1.15rem}section[id],h2[id]{scroll-margin-top:24px}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}ul{padding-left:1.2rem}li{margin:.85rem 0;color:#d8e6e2}.ern-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#a9c7bf}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap;color:#a8beb8;font-size:.9rem}.ern-cta{display:inline-block;margin:1.6rem .5rem 1.6rem 0;padding:.82rem 1.05rem;border:1px solid rgba(255,255,255,.35);background:#fff;color:#123b34;border-radius:999px;text-decoration:none;font-weight:800}.ern-note{color:#a8beb8;font-size:.9rem}.ern-camera-lead{margin:1rem 0 1.5rem}.ern-camera-lead.has-photo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:center;margin:1rem 0 1.5rem}.ern-camera-lead figure{margin:0}.ern-camera-lead img{display:block;width:100%;height:auto;border-radius:12px}.ern-camera-lead figcaption{margin-top:.35rem}.ern-camera-lead .ern-cta{margin:.4rem 0}.ern-plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;list-style:none;padding:0}.ern-plan-card:target{outline:2px solid #a9d9cd;scroll-margin-top:24px}.ern-plan-card{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px;background:rgba(255,255,255,.06)}.ern-plan-card h3,.ern-plan-card p{margin:0 0 .6rem}.ern-plan-card a{display:inline-block;padding:.65rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:9px;background:rgba(255,255,255,.08);font-weight:650;text-decoration:none}.ern-plan-card a:hover{text-decoration:underline;background:rgba(255,255,255,.15)}</style></head><body><main>'+breadcrumb+'<p class="ern-kicker">Earth Right Now · See before you go.</p><h1>'+esc(heading)+'</h1><p>'+esc(where)+'</p>'+cameraLead+journeyNav+viewsHtml+factsHtml+guidanceHtml+visitorHtml+localHtml+planningHtml+relatedHtml+'<p>'+'<a class="ern-cta" href="'+base+'?guide='+encodeURIComponent("Show me "+title)+'">Ask ERN Guide →</a>'+shareButton+'</p>'+countryGuide(preferred.country)+trustLinks+'<p class="ern-note">ERN distinguishes live video, refreshed live images, provider-hosted external live sources and reference images. Reference images are never presented as live. A source check confirms ERN verification at that time; it is not a promise about weather, visibility or uninterrupted provider availability.</p>'+shareScript+'</main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(searchTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="'+(indexable?"index,follow":"noindex,follow")+'"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="icon" href="'+base+'assets/ern-icon-512.png" type="image/png" sizes="512x512"><meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Right Now — See before you go."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta name="twitter:description" content="'+esc(desc)+'"><meta name="twitter:image" content="'+base+'assets/ern-social-card.png"><meta name="twitter:image:alt" content="Earth Right Now — See before you go."><meta name="theme-color" content="#062f2b"><link rel="canonical" href="'+url+'">'+feedAlternate+'<script type="application/ld+json">'+JSON.stringify(graph).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:radial-gradient(circle at 70% 0,#0b4d45,#062f2b 48%,#041f1c);color:#f2f8f6;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:880px;margin:auto;padding:64px 24px 88px}a{color:#a9d9cd}h1{font-family:Georgia,serif;font-size:clamp(2.4rem,7vw,5rem);font-weight:500;line-height:.98;letter-spacing:-.035em;margin:.25em 0}h2{margin-top:2.4rem;font-size:1.15rem}section[id],h2[id]{scroll-margin-top:24px}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}ul{padding-left:1.2rem}li{margin:.85rem 0;color:#d8e6e2}.ern-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#a9c7bf}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap;color:#a8beb8;font-size:.9rem}.ern-cta{display:inline-block;margin:1.6rem .5rem 1.6rem 0;padding:.82rem 1.05rem;border:1px solid rgba(255,255,255,.35);background:#fff;color:#123b34;border-radius:999px;text-decoration:none;font-weight:800}.ern-note{color:#a8beb8;font-size:.9rem}.ern-camera-lead{margin:1rem 0 1.5rem}.ern-camera-lead.has-photo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:center;margin:1rem 0 1.5rem}.ern-camera-lead figure{margin:0}.ern-camera-lead img{display:block;width:100%;height:auto;border-radius:12px}.ern-camera-lead figcaption{margin-top:.35rem}.ern-camera-lead .ern-cta{margin:.4rem 0}.ern-plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;list-style:none;padding:0}.ern-plan-card:target{outline:2px solid #a9d9cd;scroll-margin-top:24px}.ern-plan-card{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px;background:rgba(255,255,255,.06)}.ern-plan-card h3,.ern-plan-card p{margin:0 0 .6rem}.ern-plan-card a{display:inline-block;padding:.65rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:9px;background:rgba(255,255,255,.08);font-weight:650;text-decoration:none}.ern-plan-card a:hover{text-decoration:underline;background:rgba(255,255,255,.15)}</style></head><body><main>'+breadcrumb+'<p class="ern-kicker">Earth Right Now · See before you go.</p><h1>'+esc(heading)+'</h1><p>'+esc(where)+'</p>'+cameraLead+journeyNav+guideLink(id)+viewsHtml+factsHtml+guidanceHtml+visitorHtml+localHtml+planningHtml+relatedHtml+'<p>'+'<a class="ern-cta" href="'+base+'?guide='+encodeURIComponent("Show me "+title)+'">Ask ERN Guide →</a>'+shareButton+'</p>'+countryGuide(preferred.country)+trustLinks+'<p class="ern-note">ERN distinguishes live video, refreshed live images, provider-hosted external live sources and reference images. Reference images are never presented as live. A source check confirms ERN verification at that time; it is not a promise about weather, visibility or uninterrupted provider availability.</p>'+shareScript+'</main>'+analyticsScript+'</body></html>';
   const dir="places/"+slug(id);
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(dir+"/index.html",html);
@@ -755,13 +835,27 @@ const tripIdeas=[
     "viator-victoria-harbour-evening-cruise-selected"
   ]
 ];
+for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
+  const place=placeRows.find(row=>row.id===key);
+  if(!place)throw Error("Missing destination "+key);
+  const offers=place.current&&place.hasPlanning?offerForPlace(key):[];
+  const url=base+"discover/"+slug+"/";
+  const cards=sections.map(([heading,body,source,label,id])=>{
+    const offer=offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored);
+    const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
+    return '<article><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
+  }).join("");
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through Trip.com or Viator. Check prices and availability with the provider.</small></p><section>'+cards+'</section><footer><a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
+  fs.mkdirSync("discover/"+slug,{recursive:true});
+  fs.writeFileSync("discover/"+slug+"/index.html",html);
+}
 const tripCards=tripIdeas.map(([key,name,theme,tip,...ids])=>{
   const place=placeRows.find(row=>row.id===key);
   if(!place)return "";
   const eligible=place.current&&place.hasPlanning?offerForPlace(key):[];
   const links=ids.map(id=>eligible.find(o=>o.id===id&&o.affiliate&&!o.sponsored)).filter(Boolean).map(o=>
     '<a href="'+esc(safeHttpUrl(o.url))+'" target="_blank" rel="sponsored noopener noreferrer" data-offer-id="'+esc(o.id)+'">'+esc(o.title)+' · '+esc(o.provider)+' ↗</a>').join("");
-  return '<li><small>'+esc(theme)+'</small><h3><a href="'+base+'places/'+encodeURIComponent(key)+'/">'+esc(name)+' →</a></h3><p>'+esc(tip)+'</p>'+ (links?'<div class="trip-links">'+links+'</div>':'')+'</li>';
+  return '<li><small>'+esc(theme)+'</small><h3><a href="'+base+'places/'+encodeURIComponent(key)+'/">'+esc(name)+' →</a></h3><p>'+esc(tip)+'</p>'+guideLink(key)+ (links?'<div class="trip-links">'+links+'</div>':'')+'</li>';
 }).join("");
 const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
 const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}#year-round{margin-top:3rem}#year-round h3{margin:.25rem 0}.trip-links a{display:block;padding:.65rem 0;border-top:1px solid #41605e;font-size:.94rem}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p><a href="#year-round">Explore year-round trip ideas ↓</a></p><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+tripSection+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
@@ -811,6 +905,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
+  ...decisionGuides.map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
