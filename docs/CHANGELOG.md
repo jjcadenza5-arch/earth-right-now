@@ -1,3 +1,7 @@
+## 2026-12-22 — Phuket playback and Asia guide expansion
+
+43a5adbbf210911fd40f47066174e3e8967b2454 passed syntax, Operations and Pages. Karon Beach external player advanced with a growing live edge. Phuket tour link active. Sukhumvit stayed at zero with no decoded video, so no Bangkok refresh or booking activation. Five guides now 338–359 words, all HTTP 200 and indexable with zero on-page audit issues. Six affiliate links across four guides. Updated Woodlands and Phuket camera titles verified publicly. Compare future CTR against the prior baseline after Google recrawls. No indexing or revenue claim.
+
 ## 2026-12-22 — Thailand and Asia guides
 
 d9f4a0c2e2e28ba42452021fea0e8d4cda90a5aa passed syntax, Operations and Pages. Discover and sitemap include Bangkok, Phuket, Woodlands, Hong Kong and Noboribetsu. All five returned 200 and were indexable with low word-count warnings. Woodlands LTA image verified. Thai playback unconfirmed, so both Thai guides currently show official resources only. Five booking links across the other three. GSC Nov 23–Dec 20 showed 73 clicks and 5,564 impressions vs 134 and 5,211 in the preceding 28 days. Indexing and earnings unconfirmed.
