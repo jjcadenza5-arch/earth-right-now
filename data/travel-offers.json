@@ -18637,5 +18637,25 @@
     "manualOpenVerified": false,
     "evidence": "Tracked URL returned HTTP 200, retained the ERN tracking parameters and displayed the selected product. Listing title: Shared Departure Transfer : Sapporo City to Shin Chitose Airport.",
     "verificationNote": "Tracked link rechecked on 19 December 2026. Viator returned HTTP 200 for the matching product 60559P22 with ERN’s tracking parameters."
+  },
+  {
+    "id": "kiwitaxi-auckland-airport-private-transfer--nz-okahu-bay",
+    "placeId": "nz-okahu-bay",
+    "title": "Private Auckland Airport transfer",
+    "destinationScope": "From Auckland Airport, enter your accommodation address to check service and prices. Confirm any onward trip to Ōkahu Bay separately.",
+    "provider": "Kiwitaxi",
+    "partnerId": "kiwitaxi",
+    "intent": "transport",
+    "url": "https://kiwitaxi.tpo.mx/yammzmof",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-19T19:49:13.501Z",
+    "expiresAt": "2027-03-19T19:49:13.501Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_BROWSER_REDIRECT_REVIEW",
+    "placementReviewedAt": "2026-12-22T19:31:23Z",
+    "evidence": "The owner-generated Travelpayouts link opened the Auckland Airport transfer page in a browser, with Travelpayouts attribution parameters and the airport selected."
   }
 ]
