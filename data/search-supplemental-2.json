@@ -753,8 +753,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=50301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=50301",
     "attribution": "Japan Meteorological Agency (JMA) — Mount Aso — Kusasenri View",
-    "checkedAt": "2026-10-25T00:24:00Z",
-    "lastSuccessfulCheck": "2026-10-25T00:24:00Z",
+    "checkedAt": "2026-12-22T13:30:45Z",
+    "lastSuccessfulCheck": "2026-12-22T13:30:45Z",
     "quality": 75,
     "freshness": 95,
     "moment": 70,
@@ -765,7 +765,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Interactive first-party JMA browser review completed 2026-10-25T00:24:00Z. Outcome SUCCESS. Actual default latest rendered camera image inspected. Visible image overlay 2026/10/25 09:15:55; control09:16,30/30, separate from review time. Catalog timezone Asia/Tokyo, not printed beside overlay; not independently measured camera clock. Scene: Aso Kusasenri: identifiable dark volcanic ridgeline, grassy foreground and white plume beneath textured cloud. No eruption/steam composition/alert-level inference. Latest counter30/30 or31/31 as recorded; no earlier-frame/archive/time-lapse playback selected. Refreshed still only, not continuous-video evidence. No outage/eruption/safe-access/air-quality/alert-level conclusion from appearance alone; use official JMA notices and local instructions. Existing attributed external handoff only, no image/media reuse, embedding or rights expansion."
+    "freshnessEvidence": "JMA Kusasenri latest image 31/31 decoded at 640px, control dated 22 Dec 2026 22:22 local. Refreshed image only. Consult official notices for access."
   },
   {
     "id": "japan-mount-unzen-jma-current",
