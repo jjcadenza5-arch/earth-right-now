@@ -80,6 +80,173 @@ fs.rmSync("places",{recursive:true,force:true});
 fs.mkdirSync("places",{recursive:true});
 
 const decisionGuides=[
+  [
+    "bangkok-sukhumvit-road",
+    "bangkok-airport-to-sukhumvit",
+    "Bangkok airport to Sukhumvit hotels",
+    "Compare the Airport Rail Link from Suvarnabhumi with a private transfer to Sukhumvit. Check your hotel entrance, baggage and arrival time.",
+    "Bangkok, Thailand",
+    "Two hotels with Sukhumvit in the name can be a long way apart. Pin the lobby and the nearest station exit before choosing how to get there.",
+    [
+      [
+        "Which Bangkok airport?",
+        "Look for BKK on your ticket. At Suvarnabhumi the Airport Rail Link is on level B1 of the main terminal. If your ticket says DMK, use directions from Don Mueang instead.",
+        "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK",
+        "Suvarnabhumi transport options"
+      ],
+      [
+        "When rail makes sense",
+        "For a hotel near Asok, compare a train to Makkasan and a walk to Phetchaburi MRT for the ride to Sukhumvit. Include the interchange walk and the distance down the side street with your luggage."
+      ],
+      [
+        "When to reserve a car",
+        "For a late landing or a family with bags, compare the whole vehicle price with the group’s fares plus any final taxi. Confirm the meeting point, tolls and how long the driver waits after delays.",
+        "",
+        "",
+        "welcome-pickups-bangkok-transfer"
+      ],
+      [
+        "Keep the first evening flexible",
+        "A view of Sukhumvit shows one stretch of road. Before paying for a timed tour, check whether it picks up at your hotel or starts across town. Save a fixed departure for the next morning.",
+        "",
+        "",
+        "klook-bangkok-sukhumvit-road"
+      ]
+    ]
+  ],
+  [
+    "thailand-phuket-karon",
+    "phuket-airport-to-karon-beach",
+    "Phuket airport to Karon Beach",
+    "Plan the trip from Phuket Airport to Karon Beach by Smart Bus or car. Compare hotel access, late arrivals and pickup zones for island tours.",
+    "Karon, Phuket, Thailand",
+    "Choose the Smart Bus if the Karon stop leaves you with an easy walk. A hotel above the beach can make a door-to-door ride worth the extra cost.",
+    [
+      [
+        "Find the airport stop",
+        "The Smart Bus operator directs passengers to Exit 3 at the domestic terminal. If you arrive internationally, allow time to reach that terminal before counting on a particular departure.",
+        "https://www.phuketsmartbus.com/blog/phuket-smart-bus-stop-at-phuket-airport",
+        "Airport boarding directions"
+      ],
+      [
+        "Karon or Kata?",
+        "The coastal bus serves both beaches. Ask your hotel which stop is closest to reception, especially near the southern end of Karon. Trace the walking route around resort grounds.",
+        "https://phuket.airportthai.co.th/service/transportation/detail/151",
+        "Phuket Airport bus route"
+      ],
+      [
+        "Landing late",
+        "Compare the last bus with when you expect to leave baggage claim. If the connection looks tight, price a car for your entire party and confirm late check-in with reception."
+      ],
+      [
+        "Before reserving an island tour",
+        "Look for Karon in the pickup area and check whether the advertised start time refers to the hotel or the pier. A beach view cannot tell you whether a boat will sail. Confirm changes with the operator.",
+        "",
+        "",
+        "viator-phuket-public"
+      ]
+    ]
+  ],
+  [
+    "singapore-woodlands-causeway",
+    "woodlands-causeway-to-singapore",
+    "Woodlands Causeway to Singapore",
+    "Crossing from Johor Bahru to Singapore? Read Woodlands traffic images in the right direction and choose flexible admission times for your day.",
+    "Woodlands, Singapore",
+    "Heading into Singapore from Johor Bahru? The Causeway image marked “Towards Johor” shows the opposite direction. Look at the direction label before judging the queue.",
+    [
+      [
+        "Read the Woodlands views",
+        "Open Woodlands Checkpoint and compare the timestamps. The view towards BKE shows traffic heading onward into Singapore. Neither image tells you the time needed to clear both checkpoints.",
+        "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html",
+        "LTA traffic cameras"
+      ],
+      [
+        "Allow for the full journey",
+        "For a bus trip, include getting to the departure stop, clearing formalities, waiting to board again and the onward ride from Woodlands. A clear stretch of road only answers one part of that calculation."
+      ],
+      [
+        "Which ticket should you buy?",
+        "For a same-day crossing, compare open admission with a timed slot. Check the last entry time and whether you must reserve a separate slot after buying a voucher.",
+        "",
+        "",
+        "klook-singapore-woodlands-causeway"
+      ],
+      [
+        "If the show is the reason for the trip",
+        "For an early performance with no late seating, consider crossing the night before. On the return journey, check the Johor-bound view again and confirm the last service with your carrier."
+      ]
+    ]
+  ],
+  [
+    "hong-kong-victoria-harbour",
+    "victoria-harbour-ferry-or-cruise",
+    "Hong Kong Star Ferry or harbour cruise?",
+    "Compare a Star Ferry crossing with a Victoria Harbour evening cruise. Choose your Hong Kong pier, check boarding times and plan the ride back.",
+    "Hong Kong",
+    "Take the Star Ferry if you want to finish on the other side of Victoria Harbour. For an evening on the water, compare cruise routes and where each boat returns.",
+    [
+      [
+        "Choose the right pier",
+        "From Tsim Sha Tsui, choose Central or Wan Chai according to what comes next. Check the timetable for that route and direction, especially if you plan to take the ferry back after dinner.",
+        "https://starferry.com.hk/en/service",
+        "Star Ferry routes and fares"
+      ],
+      [
+        "When a crossing is enough",
+        "For a short visit, start on the Kowloon promenade while there is daylight, then cross as the lights come on. Leave time to wait for another sailing if the pier is busy."
+      ],
+      [
+        "What does the cruise include?",
+        "Compare time underway, indoor seating, any refreshments and the exact boarding pier. Check whether a sailing returns to its starting point before making a restaurant reservation.",
+        "",
+        "",
+        "viator-victoria-harbour-evening-cruise-selected"
+      ],
+      [
+        "If visibility drops",
+        "Check the skyline from shore before committing to a sailing. For a prepaid cruise read the operator’s weather and cancellation terms. Haze can affect the view even when boats are running."
+      ]
+    ]
+  ],
+  [
+    "japan-noboribetsu-jigokudani",
+    "noboribetsu-day-trip-or-overnight",
+    "Noboribetsu day trip or onsen stay?",
+    "Compare a Sapporo day tour with an overnight stay in Noboribetsu Onsen. Plan the station bus, dinner check-in and a visit to Hell Valley.",
+    "Noboribetsu, Hokkaido, Japan",
+    "If the baths and a relaxed dinner are your priorities, stay overnight. If Hell Valley and Lake Toya are the main draw, compare the sightseeing stops on a day tour.",
+    [
+      [
+        "Getting from the station",
+        "JR Noboribetsu Station is about eight kilometres from the hot spring town. Match the connecting bus to your train and check the return before setting off for Jigokudani.",
+        "https://noboribetsu-spa.jp/en/access/",
+        "Noboribetsu transport guide"
+      ],
+      [
+        "One night at Dai-ichi Takimotokan",
+        "Compare the room-only and meal plans for your dates. Ask about the latest dinner arrival and luggage storage so a walk through Hell Valley fits around check-in.",
+        "",
+        "",
+        "trip-com-hotel-842622"
+      ],
+      [
+        "Returning to Sapporo the same day",
+        "Check how much time the itinerary leaves at each stop. A photo stop in the valley may leave little time for a bath. Confirm admission and towel arrangements separately.",
+        "",
+        "",
+        "viator-noboribetsu-lake-toya-nature--japan-noboribetsu-jigokudani"
+      ],
+      [
+        "Driving from New Chitose",
+        "An airport rental makes sense if you are combining several overnight stops. Compare pickup hours, winter equipment and parking at your inn. Leave room for weather delays before a return flight.",
+        "",
+        "",
+        "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani"
+      ]
+    ]
+  ]
+,
 
   [
     "new-york-harbor",
@@ -921,6 +1088,38 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "bangkok-sukhumvit-road",
+    "Bangkok, Thailand",
+    "Bangkok airport to Sukhumvit hotels",
+    "Two hotels with Sukhumvit in the name can be a long way apart. Pin the lobby and the nearest station exit before choosing how to get there.",
+    "welcome-pickups-bangkok-transfer",
+    "klook-bangkok-sukhumvit-road"
+  ],
+  [
+    "thailand-phuket-karon",
+    "Karon, Phuket, Thailand",
+    "Phuket airport to Karon Beach",
+    "Choose the Smart Bus if the Karon stop leaves you with an easy walk. A hotel above the beach can make a door-to-door ride worth the extra cost.",
+    "viator-phuket-public"
+  ],
+  [
+    "singapore-woodlands-causeway",
+    "Woodlands, Singapore",
+    "Woodlands Causeway to Singapore",
+    "Heading into Singapore from Johor Bahru? The Causeway image marked “Towards Johor” shows the opposite direction. Look at the direction label before judging the queue.",
+    "klook-singapore-woodlands-causeway"
+  ],
+  [
+    "japan-noboribetsu-jigokudani",
+    "Noboribetsu, Hokkaido, Japan",
+    "Noboribetsu day trip or onsen stay?",
+    "If the baths and a relaxed dinner are your priorities, stay overnight. If Hell Valley and Lake Toya are the main draw, compare the sightseeing stops on a day tour.",
+    "trip-com-hotel-842622",
+    "viator-noboribetsu-lake-toya-nature--japan-noboribetsu-jigokudani",
+    "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani"
+  ]
+,
+  [
     "wanaka-roys-peak-town-view",
     "Wānaka, New Zealand",
     "Lake trip from town",
@@ -994,7 +1193,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   }).join("");
   const shortTitle=key==="wanaka-roys-peak-town-view"?"Wānaka: Roys Peak or Mou Waho Island?":title;
   const trail={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Earth Right Now",base],["Year-round trip ideas",base+"discover/#year-round"],[title,url]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))};
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through Trip.com or Viator. Check prices and availability with the provider.</small></p><section>'+cards+'</section><footer><a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p><section>'+cards+'</section><footer><a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
   fs.mkdirSync("discover/"+slug,{recursive:true});
   fs.writeFileSync("discover/"+slug+"/index.html",html);
 }
@@ -1054,7 +1253,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
