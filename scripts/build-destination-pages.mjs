@@ -81,6 +81,144 @@ fs.mkdirSync("places",{recursive:true});
 
 const decisionGuides=[
   [
+    "japan-nozawa-onsen",
+    "nozawa-onsen-hotel-or-ryokan",
+    "Nozawa Onsen hotel or ryokan?",
+    "Compare Nozawa Grand Hotel and Kiriya Ryokan, plan the bus from Iiyama and decide how many lift days to buy for a winter stay.",
+    "Nozawa Onsen, Nagano, Japan",
+    "Choose your room around the first and last hours of your day. A skier with an early lesson needs a short route to the rental desk. A family arriving late needs a check-in time that works with the last bus.",
+    [
+      [
+        "From Iiyama Station to your door",
+        "Match your train arrival with the bus to Nozawa Onsen. Allow time to collect ski bags and find the stop. Ask your host which village stop to use and whether they can collect you. A short walk on a map can feel much longer uphill with luggage in snow.",
+        "https://en.nozawaski.com/access/coming-train-bus/",
+        "Resort train and bus connections"
+      ],
+      [
+        "When to choose Nozawa Grand Hotel",
+        "If you plan to ski on checkout day, ask whether you can leave luggage, change clothes and collect your bags before the return bus. Compare the total room price for your party including breakfast. Ask when breakfast starts if you have a morning lesson.",
+        "",
+        "",
+        "trip-com-nozawa-grand-hotel"
+      ],
+      [
+        "What to check at Kiriya Ryokan",
+        "If dinner at the inn is part of the trip, confirm your chosen meal plan and the latest arrival for dinner before reserving the train. Check the bedding and bathroom arrangement for the exact room type. Ask about dietary requests before paying a nonrefundable rate.",
+        "",
+        "",
+        "trip-com-hotel-5152314"
+      ],
+      [
+        "Two nights can mean one ski day",
+        "For an evening arrival and a midday departure, price one full day first. Compare the extra cost of another lift session with the usable time after collecting gear, changing and returning rentals. Check the dates covered by each ticket.",
+        "https://en.nozawaski.com/the-mountain/lift-ticket/ticket-prices/",
+        "Official lift ticket options"
+      ],
+      [
+        "A winter day away from the slopes",
+        "For a snow monkey and Zenkō-ji excursion, verify the departure point in Nozawa and how far you will walk. Keep this day outside your consecutive lift pass if possible. Check the expected return against dinner service at your inn.",
+        "",
+        "",
+        "viator-nozawa-onsen-winter-day-trip"
+      ]
+    ]
+  ],
+  [
+    "japan-shinchitose2-stv-view",
+    "new-chitose-to-niseko-or-kiroro",
+    "New Chitose to Niseko or Kiroro?",
+    "Compare airport transfers to Niseko, a Sapporo stop before Kiroro and a Hokkaido rental car. Check ski bag space and late arrivals before booking.",
+    "New Chitose Airport, Hokkaido, Japan",
+    "Start with the exact hotel entrance and the time you expect to leave baggage claim. A direct ride to Niseko and a transfer from Sapporo to Kiroro have different starting points. Check both ends before comparing prices.",
+    [
+      [
+        "Going straight to Niseko",
+        "Give the driver your flight number, terminal, accommodation address and the length of your longest ski bag. Ask for a vehicle quote that includes everyone and all equipment. Check when waiting charges begin if your flight lands on time but oversized baggage takes longer.",
+        "",
+        "",
+        "viator-chitose-niseko-private-transfer"
+      ],
+      [
+        "Is a scheduled bus practical?",
+        "Find the boarding point for your terminal and check the operator’s seasonal timetable for your date. Compare the final stop with your hotel. If you need another ride, confirm that the hotel can collect you at the scheduled arrival time and ask what happens after delays.",
+        "https://www.hokkaido-airports.com/en/new-chitose/access/bus/",
+        "Airport bus information"
+      ],
+      [
+        "When to spend the first night in Sapporo",
+        "For a late arrival, compare the train and a city hotel with a late private pickup. Factor in a second morning of travel. Before booking a room, confirm late check-in and check where the next day’s driver can stop.",
+        "/discover/new-chitose-airport-to-sapporo/",
+        "Compare Sapporo train and hotel options",
+        "trip-com-train-new-chitose-airport-to-sapporo-hokkaido"
+      ],
+      [
+        "Connecting from Sapporo to Kiroro",
+        "The transfer here starts in Sapporo or Kiroro. Select the direction before paying and arrange the airport leg separately. Compare a one-way price with the total for both journeys, especially if your return flight leaves early.",
+        "",
+        "",
+        "viator-kiroro-sapporo-private-transfer--japan-shinchitose2-stv-view"
+      ],
+      [
+        "Staying at Yu Kiroro",
+        "Ask the property whether your rate includes any transfers, meals or lift access. Match the check-in time to your arrival and ask where you can store ski gear. Confirm the departure meeting point before your final day.",
+        "",
+        "",
+        "trip-com-hotel-43251834--japan-shinchitose2-stv-view"
+      ],
+      [
+        "Driving between resorts",
+        "Price winter equipment, parking and fuel alongside the rental. Allow time for collecting the car, refuelling and returning to the terminal. If winter driving is unfamiliar, compare a transfer with a rental for just the city portion of the trip.",
+        "",
+        "",
+        "trip-com-car-rental-new-chitose-airport"
+      ]
+    ]
+  ],
+  [
+    "taitung-jinzun",
+    "taitung-jinzun-where-to-stay",
+    "Taitung city or a Jinzun coast stay?",
+    "Choose between a Taitung city base and a Jinzun homestay. Compare rail connections, coastal transport and guided east Taiwan itineraries.",
+    "Jinzun, Donghe Township, Taiwan",
+    "Stay on the coast if your priority is an early morning at Jinzun. Choose a city base if you want more flexibility for dinner and an onward train. The key question is how you will get back after your last coastal stop.",
+    [
+      [
+        "Start with the station and the return ride",
+        "Search for your train to Taitung, then plan the separate journey to Donghe Township. Save the accommodation address in Chinese and ask for a pickup landmark. Before committing to a late train, confirm how you will reach the property after dark.",
+        "https://tip.railway.gov.tw/tra-tip-web/tip?lang=EN_US&lang=en",
+        "Taiwan Railway timetable and reservations"
+      ],
+      [
+        "A night at Moonlit Seaview Homestay",
+        "Ask which room faces the ocean and where you can pick up breakfast if you leave early. Compare the full cost of a coastal stay, including transfers and dinner, with two separate journeys from Taitung city. Confirm parking if you plan to drive.",
+        "",
+        "",
+        "trip-com-hotel-19832601"
+      ],
+      [
+        "Plan a morning at Jinzun",
+        "Check the official visitor information before choosing a meeting point. A coastal lookout, a beach entrance and a harbour can have different access routes. Send the same map pin to everyone in your party. For water activities, confirm conditions with the operator on the day.",
+        "https://www.eastcoast-nsa.gov.tw/en/attractions/detail/76/",
+        "Official Jinzun visitor guide"
+      ],
+      [
+        "Four days starting in Taipei",
+        "For an eastern Taiwan tour, ask where you sleep each night and how much time the group spends in Taitung. If Jinzun is essential, get the stop confirmed before paying. A county name in an itinerary can cover a long stretch of coastline.",
+        "",
+        "",
+        "viator-eastern-taiwan-private-tour"
+      ],
+      [
+        "Check the paddleboarding departure",
+        "This outing starts in Hualien. Confirm the pickup point and the actual water location before arranging accommodation. Ask what equipment is provided and how weather changes affect refunds. If you are already staying in Jinzun, compare the travel time with a locally arranged outing.",
+        "",
+        "",
+        "viator-taitung-paddleboard-from-hualien"
+      ]
+    ]
+  ]
+,
+  [
     "nz-okahu-bay",
     "auckland-harbour-hotels-and-tours",
     "Auckland harbour hotels, ferries and tours",
@@ -1345,6 +1483,30 @@ const tripIdeas=[
     "viator-aomori-hakkoda-custom-selected"
   ],
   [
+    "japan-nozawa-onsen",
+    "Nozawa Onsen, Nagano, Japan",
+    "Ski village stays",
+    "Choose your room around the first and last hours of your day. A skier with an early lesson needs a short route to the rental desk. A family arriving late needs a check-in time that works with the last bus.",
+    "trip-com-nozawa-grand-hotel",
+    "trip-com-hotel-5152314"
+  ],
+  [
+    "japan-shinchitose2-stv-view",
+    "New Chitose Airport, Hokkaido, Japan",
+    "Hokkaido ski transfers",
+    "Start with the exact hotel entrance and the time you expect to leave baggage claim. A direct ride to Niseko and a transfer from Sapporo to Kiroro have different starting points. Check both ends before comparing prices.",
+    "viator-chitose-niseko-private-transfer",
+    "trip-com-train-new-chitose-airport-to-sapporo-hokkaido"
+  ],
+  [
+    "taitung-jinzun",
+    "Jinzun, Donghe Township, Taiwan",
+    "Taiwan coast stays",
+    "Stay on the coast if your priority is an early morning at Jinzun. Choose a city base if you want more flexibility for dinner and an onward train. The key question is how you will get back after your last coastal stop.",
+    "trip-com-hotel-19832601",
+    "viator-eastern-taiwan-private-tour"
+  ],
+  [
     "swiss-titlis-summit",
     "Engelberg, Switzerland",
     "Titlis from Lucerne or overnight",
@@ -1542,7 +1704,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["auckland-harbour-hotels-and-tours","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["nozawa-onsen-hotel-or-ryokan","new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","auckland-harbour-hotels-and-tours","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
