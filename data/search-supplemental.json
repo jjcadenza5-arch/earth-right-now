@@ -5419,19 +5419,19 @@
     "permission": "LINK_ONLY",
     "health": "HEALTHY",
     "playback": "EXTERNAL",
-    "sourceUrl": "https://www.nps.gov/grsm/learn/photosmultimedia/webcams.htm",
+    "sourceUrl": "https://grsmnfgap.air-resource.net/",
     "attribution": "U.S. National Park Service",
-    "checkedAt": "2026-10-06T02:05:00Z",
-    "lastSuccessfulCheck": "2026-10-06T02:05:00Z",
+    "checkedAt": "2026-12-22T11:10:34Z",
+    "lastSuccessfulCheck": "2026-12-22T11:10:34Z",
     "quality": 97,
     "freshness": 99,
     "moment": 97,
-    "story": "Official NPS current view southward from Newfound Gap.",
+    "story": "The National Park Service links to this southeast view from Newfound Gap.",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
     "rightsBasis": "Official NPS webcam page; link-only.",
-    "freshnessEvidence": "NPS states its park web cameras update digital images approximately every 15 minutes and lists Newfound Gap as a current webcam."
+    "freshnessEvidence": "NPS-linked Newfound Gap camera decoded 2560px image labelled 12/22/2026 06:00 AM EST."
   },
   {
     "id": "us-smokies-purchase-knob-current",
@@ -13100,8 +13100,8 @@
     "sourceUrl": "https://www.nps.gov/media/webcam/view.htm?id=A483238F-BAE9-C9E2-BE362FE8240C5E7F&r=/acad/learn/photosmultimedia/webcams.htm",
     "officialUrl": "https://www.nps.gov/media/webcam/view.htm?id=A483238F-BAE9-C9E2-BE362FE8240C5E7F&r=/acad/learn/photosmultimedia/webcams.htm",
     "attribution": "U.S. National Park Service / Dawnland LLC — Jordan Pond House camera",
-    "checkedAt": "2026-10-13T04:10:52.669039Z",
-    "lastSuccessfulCheck": "2026-10-13T04:10:52.669039Z",
+    "checkedAt": "2026-12-22T11:10:34Z",
+    "lastSuccessfulCheck": "2026-12-22T11:10:34Z",
     "quality": 65,
     "freshness": 95,
     "moment": 60,
@@ -13111,7 +13111,7 @@
     "searchSupplemental": true,
     "rightsBasis": "NPS publishes this public camera context page and identifies its Dawnland LLC partnership. ERN provides an attributed external link only; third-party image copyright is not assumed public domain, and no embedding, hotlinking or footage reuse permission is inferred.",
     "rightsSourceUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
-    "freshnessEvidence": "Actual deployed-browser image decoded 1920x1080. Visible source captures advanced from 2026-10-13 00:06:26 to 00:08:26 Eastern local time, with foreground plant positions changing. The NPS page polls at 60 seconds; one observed capture difference is two minutes, not a guaranteed cadence. Night infrared foreground inspected; no continuous-video claim."
+    "freshnessEvidence": "NPS Jordan Pond House 1920px still advanced from 06:08:10 to 06:09:22 Eastern, 22 Dec 2026."
   },
   {
     "id": "japan-asama-oiwake-current",
