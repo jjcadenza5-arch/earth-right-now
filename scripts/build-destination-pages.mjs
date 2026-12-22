@@ -638,7 +638,7 @@ for(const [id,items] of map){
     "singapore-woodlands-causeway":["Woodlands Causeway Traffic Camera","Check the Woodlands Causeway view towards Johor, compare the BKE direction on LTA and read the image timestamp before crossing."],
     "thailand-phuket-karon":["Karon Beach Webcam – Phuket","See Karon Beach from Marina Phuket Resort, check the camera status and compare airport bus and taxi options for your hotel."],
     "wanaka-roys-peak-town-view":["Roys Peak Webcam – Wānaka","Check the Roys Peak webcam overlooking Wānaka town in New Zealand. Look at the photo time before comparing lake visibility with conditions on the trail."],
-    "south-korea-muju-deogyusan":["Muju Resort Webcam","Check the camera status at Muju Deogyusan Resort in South Korea. Confirm lift operations with the resort before travelling to the mountain."],
+    "south-korea-muju-deogyusan":["Muju Resort Webcam","Check Muju Deogyusan Resort webcam availability and confirm lift operations before planning a ski day in South Korea."],
     "mendoza-plaza-independencia":["Plaza Independencia Webcam – Mendoza","Check municipal camera details for Plaza Independencia in Mendoza, Argentina. Check the square’s camera status before planning a city walk."],
     "panama-canal-cocoli-locks":["Cocolí Locks Webcam – Panama Canal","Check the Panama Canal Authority camera status for Cocolí Locks. Ship movements vary throughout the day, so check the image time before watching."],
     "japan-sapporo-station":["Sapporo Station Railway Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
@@ -1315,7 +1315,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const url=base+"discover/"+slug+"/";
   const cards=sections.map(([heading,body,source,label,id])=>{
     const offer=offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored);
-    const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
+    const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(/^Explore /i.test(offer.title)?"":offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
     return '<article'+(id==="viator-phuket-public"?' id="island-tours"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
   }).join("");
   const shortTitle=key==="wanaka-roys-peak-town-view"?"Wānaka: Roys Peak or Mou Waho Island?":title;
