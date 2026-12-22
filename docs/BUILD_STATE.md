@@ -1,3 +1,7 @@
+## 2026-12-22 — Nozawa, New Chitose and Taitung guides
+
+de90cbd9098c4d6bb59d9ac45e2fdd1af404ca83 passed Pages, Syntax and Operations. Three Discover guides returned HTTP 200, indexable with no audit issues. IndexNow accepted all three URLs. Five affiliate placements on New Chitose. Nozawa image age and Jinzun playback unconfirmed, so official planning links only on those guides. No camera evidence changed. Prior Auckland, Brooklyn and Hakkoda guides remain publicly available with no confirmed Google indexing or change in rolling destination click totals.
+
 ## 2026-12-22 — Search discovery for Auckland, Hakkoda and Brooklyn
 
 Pages run 51082209553 passed at 307c859e126565f3a28973cfce390975de5a8112. Existing IndexNow key now also published at the default filename. Three guides and related views linked in llms.txt. Six public pages returned 200 and indexable. Google initially reported all three guides unknown. Tracking enabled. Google processed sitemap and updates feed (171 and 45 entries respectively, overlapping, zero errors). IndexNow verified and accepted three guides. Actual indexing and referral growth unconfirmed.
