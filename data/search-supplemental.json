@@ -9017,8 +9017,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://himos.fi/en/skiing/webcams/",
     "attribution": "Himos Ski Resort",
-    "checkedAt": "2026-10-06T10:05:00Z",
-    "lastSuccessfulCheck": "2026-10-06T10:05:00Z",
+    "checkedAt": "2026-12-22T11:29:25Z",
+    "lastSuccessfulCheck": "2026-12-22T11:29:25Z",
     "quality": 94,
     "freshness": 99,
     "moment": 94,
@@ -9026,7 +9026,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Himos webcam page; ERN links externally.",
-    "freshnessEvidence": "The current Himos webcam page exposes multiple named slope images and current resort conditions.",
+    "freshnessEvidence": "Official Himos west slope image decoded at 1920px. Image path dated 2026-12-22 13:24:37 local.",
     "searchSupplemental": true
   },
   {
