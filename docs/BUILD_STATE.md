@@ -1,3 +1,7 @@
+## 2026-12-22 — Auckland, Hakkoda and Brooklyn booking guides
+
+eeeb72e6e0ba518b30fd3637555f20c4138a46f2 passed 122 release tests, Syntax, Operations and Pages. Published Auckland harbour and Hakkoda accommodation guides and expanded Brooklyn with airport transfers and island visits. Three public URLs returned 200 and indexable with zero on-page audit issues. External link counts matched 5, 4 and 6 affiliate placements plus 1, 1 and 4 editorial links respectively. Existing offers only, with unchanged eligibility rules. No indexing, booking or earnings outcome confirmed.
+
 ## 2026-12-22 — Booking visibility and camera checks
 
 2855bb0cb9cc4b3027011f90bd129ba74fe00fb3 passed all 122 release tests and Pages. Verified localized comparison entry above winter links in English and eight placements across Auckland (Ōkahu Bay), Brooklyn and Hakkoda. Prioritized by owner report in Operations 2282, without publishing private counts. Aso and Panorama official stills verified dated Dec 22 and pages returned 200 and indexable. No commission, indexing or uplift claim.
