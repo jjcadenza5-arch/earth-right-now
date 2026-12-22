@@ -886,6 +886,7 @@ for(const [id,items] of map){
     "panama-canal-cocoli-locks":["Cocolí Locks Webcam – Panama Canal","Check the Panama Canal Authority camera status for Cocolí Locks. Ship movements vary throughout the day, so check the image time before watching."],
     "japan-sapporo-station":["Sapporo Station Railway Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
     "new-york-harbor":["New York Harbor & Skyline Webcam","Check New York Harbor camera availability and compare Manhattan skyline views from the waterfront. Confirm ferry times separately before heading to the pier."],
+    "taitung-jinzun":["Jinzun Coast Webcam – Taitung","Check the official Jinzun camera in eastern Taiwan and compare Taitung city hotels with coastal stays before planning your trip."],
     "rio-copacabana":["Copacabana Beach Webcam – Rio","Check the Copacabana Beach camera status in Rio de Janeiro. Look for haze along the shore and check local beach flags before swimming."]
   }[id];
   const searchTitle=travelCopy?travelCopy[0]+(indexable?pageViewSuffix:" Status"):aucklandCamera?heading:exactPageName+pageViewSuffix;
