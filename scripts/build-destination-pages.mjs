@@ -1216,13 +1216,21 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
-    "swiss-titlis-summit",
-    "Engelberg, Switzerland",
-    "Titlis from Lucerne or overnight",
-    "For an early mountain start, compare these two Engelberg hotels. If you stay in Lucerne, check the train and lift package before buying separate tickets.",
-    "trip-com-hotel-2488690",
-    "trip-com-hotel-3122134",
-    "viator-titlis-lucerne-train-and-lift"
+    "nz-okahu-bay",
+    "Auckland, New Zealand",
+    "Harbour stay and city transfers",
+    "The camera looks across Ōkahu Bay. The Sebel is at Viaduct Harbour in the city centre. Check the pier on your cruise ticket and use your hotel address for airport pickup.",
+    "trip-com-hotel-2565038--nz-okahu-bay",
+    "viator-auckland-harbour-cruise--nz-okahu-bay",
+    "welcome-pickups-okahu-auckland-transfer"
+  ],
+  [
+    "new-york-harbor",
+    "Brooklyn, New York",
+    "Two waterfront routes",
+    "The skyline camera overlooks the East River from the Navy Yard. Choose a guided visit there or a public walk in Brooklyn Bridge Park. Allow travel time between the two.",
+    "viator-brooklyn-navy-yard-highlights",
+    "trip-com-hotel-7618961"
   ],
   [
     "japan-hakkoda-mountains",
@@ -1232,6 +1240,15 @@ const tripIdeas=[
     "trip-com-hotel-1652546",
     "trip-com-hotel-1678795",
     "viator-aomori-hakkoda-custom-selected"
+  ],
+  [
+    "swiss-titlis-summit",
+    "Engelberg, Switzerland",
+    "Titlis from Lucerne or overnight",
+    "For an early mountain start, compare these two Engelberg hotels. If you stay in Lucerne, check the train and lift package before buying separate tickets.",
+    "trip-com-hotel-2488690",
+    "trip-com-hotel-3122134",
+    "viator-titlis-lucerne-train-and-lift"
   ],
   [
     "nz-lake-tekapo",
@@ -1257,9 +1274,14 @@ const tripIdeas=[
     "Confirm the departure village and weather policy before reserving a flight. An overnight stay gives you another chance to fly if the operator can reschedule.",
     "trip-com-hotel-2197384",
     "viator-franz-josef-helicopter"
-  ]
-,
-  ["us-smokies-newfound-gap","Newfound Gap, USA","Smoky Mountains from Gatlinburg","Check US 441 conditions and confirm the overlook is on your itinerary before choosing a tour.","viator-great-smoky-mountains-public--us-smokies-newfound-gap"],
+  ],
+  [
+    "us-smokies-newfound-gap",
+    "Newfound Gap, USA",
+    "Smoky Mountains from Gatlinburg",
+    "Check US 441 conditions and confirm the overlook is on your itinerary before choosing a tour.",
+    "viator-great-smoky-mountains-public--us-smokies-newfound-gap"
+  ],
   [
     "bangkok-sukhumvit-road",
     "Bangkok, Thailand",
@@ -1290,8 +1312,7 @@ const tripIdeas=[
     "trip-com-hotel-842622",
     "viator-noboribetsu-lake-toya-nature--japan-noboribetsu-jigokudani",
     "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani"
-  ]
-,
+  ],
   [
     "wanaka-roys-peak-town-view",
     "Wānaka, New Zealand",
@@ -1313,14 +1334,6 @@ const tripIdeas=[
     "Choose an overnight stay near the park for an early start. For a day trip from Taipei, check the last return bus and leave time for the walk back to the stop.",
     "kkday-yehliu-geopark-admission",
     "trip-com-hotel-1012342"
-  ],
-  [
-    "new-york-harbor",
-    "Brooklyn, New York",
-    "Two waterfront routes",
-    "The skyline camera overlooks the East River from the Navy Yard. Choose a guided visit there or a public walk in Brooklyn Bridge Park. Allow travel time between the two.",
-    "viator-brooklyn-navy-yard-highlights",
-    "trip-com-hotel-7618961"
   ],
   [
     "nz-greymouth",
