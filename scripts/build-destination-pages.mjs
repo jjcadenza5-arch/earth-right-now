@@ -83,8 +83,8 @@ const decisionGuides=[
   [
     "bangkok-sukhumvit-road",
     "bangkok-airport-to-sukhumvit",
-    "Bangkok airport to Sukhumvit hotels",
-    "Compare the Airport Rail Link from Suvarnabhumi with a private transfer to Sukhumvit. Check your hotel entrance, baggage and arrival time.",
+    "BKK to Sukhumvit by train or taxi?",
+    "Bangkok airport to Sukhumvit by train or taxi? Compare the Makkasan connection, hotel entrance, late arrivals and the full cost for your group.",
     "Bangkok, Thailand",
     "Two hotels with Sukhumvit in the name can be a long way apart. Pin the lobby and the nearest station exit before choosing how to get there.",
     [
@@ -111,14 +111,22 @@ const decisionGuides=[
         "",
         "",
         "klook-bangkok-sukhumvit-road"
+      ],
+      [
+        "How to compare two hotel addresses",
+        "For a short stay, put the first morning’s destination on your map alongside the airport route. A hotel beside the right station exit can save you a road crossing twice a day. Ask reception for the entrance pin in Thai and English, especially if the property has a separate driveway for cars."
+      ],
+      [
+        "A quick budget for four people",
+        "Add four airport train fares, four onward fares and one shared ride if the last stretch is too far to walk. Compare that total with a single car quote. Count suitcases as well as seats. A larger vehicle can change which route costs less."
       ]
     ]
   ],
   [
     "thailand-phuket-karon",
     "phuket-airport-to-karon-beach",
-    "Phuket airport to Karon Beach",
-    "Plan the trip from Phuket Airport to Karon Beach by Smart Bus or car. Compare hotel access, late arrivals and pickup zones for island tours.",
+    "Phuket Airport to Karon by bus or taxi?",
+    "Find the Phuket Smart Bus stop at Exit 3, compare the walk to your Karon hotel with a taxi ride and check island tour pickup before booking.",
     "Karon, Phuket, Thailand",
     "Choose the Smart Bus if the Karon stop leaves you with an easy walk. A hotel above the beach can make a door-to-door ride worth the extra cost.",
     [
@@ -144,14 +152,22 @@ const decisionGuides=[
         "",
         "",
         "viator-phuket-public"
+      ],
+      [
+        "Is a beachfront room worth it?",
+        "For a beach holiday, ask where guests actually reach the sand. A room with a sea view may sit uphill, while a garden room near the front gate can shorten every walk. For several early excursions, ask where the tour van waits and whether breakfast starts before pickup."
+      ],
+      [
+        "Plan the ride back to the airport",
+        "Save the airport-bound stop separately from your arrival pin. Check the direction with the driver and work backwards from your airline’s check-in deadline. If missing one departure would put your flight at risk, arrange a pickup with reception the evening before and confirm the price for all your luggage."
       ]
     ]
   ],
   [
     "singapore-woodlands-causeway",
     "woodlands-causeway-to-singapore",
-    "Woodlands Causeway to Singapore",
-    "Crossing from Johor Bahru to Singapore? Read Woodlands traffic images in the right direction and choose flexible admission times for your day.",
+    "Johor Bahru to Singapore via Woodlands",
+    "Read Woodlands Causeway camera directions, check for queues from Johor Bahru and decide when to book Singapore attraction tickets after crossing.",
     "Woodlands, Singapore",
     "Heading into Singapore from Johor Bahru? The Causeway image marked “Towards Johor” shows the opposite direction. Look at the direction label before judging the queue.",
     [
@@ -175,14 +191,22 @@ const decisionGuides=[
       [
         "If the show is the reason for the trip",
         "For an early performance with no late seating, consider crossing the night before. On the return journey, check the Johor-bound view again and confirm the last service with your carrier."
+      ],
+      [
+        "Work backwards from the door",
+        "Suppose a gallery admits visitors until 4 pm and you want two hours inside before a 5 pm close. Your practical deadline is 3 pm. Subtract the ride from Woodlands and the walk from the station before deciding whether you can afford another wait at the border."
+      ],
+      [
+        "A plan for a delayed arrival",
+        "Keep a flexible first stop close to the station you will use in Singapore. If the crossing runs late, skip that stop and go straight to the booked attraction. Save the entrance pin as well as the address. Large venues sometimes have separate entrances for ticket collection and admission."
       ]
     ]
   ],
   [
     "hong-kong-victoria-harbour",
     "victoria-harbour-ferry-or-cruise",
-    "Hong Kong Star Ferry or harbour cruise?",
-    "Compare a Star Ferry crossing with a Victoria Harbour evening cruise. Choose your Hong Kong pier, check boarding times and plan the ride back.",
+    "Victoria Harbour cruise or Star Ferry?",
+    "Choose a Hong Kong Star Ferry crossing to Central or Wan Chai, or compare evening Victoria Harbour cruises by boarding pier, seating and return time.",
     "Hong Kong",
     "Take the Star Ferry if you want to finish on the other side of Victoria Harbour. For an evening on the water, compare cruise routes and where each boat returns.",
     [
@@ -206,14 +230,22 @@ const decisionGuides=[
       [
         "If visibility drops",
         "Check the skyline from shore before committing to a sailing. For a prepaid cruise read the operator’s weather and cancellation terms. Haze can affect the view even when boats are running."
+      ],
+      [
+        "Two ways to plan the same evening",
+        "If dinner is in Central, take the crossing from Tsim Sha Tsui and walk onward from the pier. If you are sleeping in Kowloon and want to end the evening there, look for a round trip that disembarks on the Kowloon side. Include the return fare when comparing separate crossings."
+      ],
+      [
+        "Travelling with someone who needs a seat?",
+        "Ask whether the ticket reserves a seat or simply admits you aboard. Check whether you can reach the viewing deck without stairs and whether the sheltered seats have a clear view. If photography is the priority, find out whether you can step outside to avoid reflections through glass."
       ]
     ]
   ],
   [
     "japan-noboribetsu-jigokudani",
     "noboribetsu-day-trip-or-overnight",
-    "Noboribetsu day trip or onsen stay?",
-    "Compare a Sapporo day tour with an overnight stay in Noboribetsu Onsen. Plan the station bus, dinner check-in and a visit to Hell Valley.",
+    "Noboribetsu from Sapporo or overnight?",
+    "Visit Noboribetsu from Sapporo or stay at an onsen hotel? Compare Hell Valley walking time, the station bus, dinner plans and Lake Toya tours.",
     "Noboribetsu, Hokkaido, Japan",
     "If the baths and a relaxed dinner are your priorities, stay overnight. If Hell Valley and Lake Toya are the main draw, compare the sightseeing stops on a day tour.",
     [
@@ -243,6 +275,14 @@ const decisionGuides=[
         "",
         "",
         "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani"
+      ],
+      [
+        "A slower overnight itinerary",
+        "Leave your bag at the inn if storage is available and walk to the valley while there is daylight. Check the posted path conditions before choosing a longer route. Keep the evening for dinner and a bath. The next morning, choose your bus around the train you want to catch."
+      ],
+      [
+        "Compare prices for the same party",
+        "Enter the actual number of adults and children before comparing room plans. Check whether the displayed price covers one person or the entire room and which meals each guest receives. If you want a private bath, confirm whether it is in the room or needs a separate reservation at the property."
       ]
     ]
   ]
@@ -511,6 +551,8 @@ for(const [id,items] of map){
   const exactPageName=leadSource?title:pageName;
   const heading=aucklandCamera?"Auckland Viaduct Harbour Live Webcam":exactPageName+(leadSource?(imageOnly?" — current image":" live now"):" — place information");
   const travelCopy={
+    "singapore-woodlands-causeway":["Woodlands Causeway Traffic Camera","Check the Woodlands Causeway view towards Johor, compare the BKE direction on LTA and read the image timestamp before crossing."],
+    "thailand-phuket-karon":["Karon Beach Webcam – Phuket","See Karon Beach from Marina Phuket Resort, check the camera status and compare airport bus and taxi options for your hotel."],
     "wanaka-roys-peak-town-view":["Roys Peak Webcam – Wānaka","Check the Roys Peak webcam overlooking Wānaka town in New Zealand. Look at the photo time before comparing lake visibility with conditions on the trail."],
     "south-korea-muju-deogyusan":["Muju Deogyusan Resort Webcam","Check the camera status at Muju Deogyusan Resort in South Korea. Confirm lift operations with the resort before travelling to the mountain."],
     "mendoza-plaza-independencia":["Plaza Independencia Webcam – Mendoza","Check municipal camera details for Plaza Independencia in Mendoza, Argentina. Check the square’s camera status before planning a city walk."],
