@@ -12701,8 +12701,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.marinaphuket.com/en/live",
     "attribution": "Marina Phuket Resort",
-    "checkedAt": "2026-10-08T07:12:00Z",
-    "lastSuccessfulCheck": "2026-10-08T07:12:00Z",
+    "checkedAt": "2026-12-22T08:14:19Z",
+    "lastSuccessfulCheck": "2026-12-22T08:14:19Z",
     "quality": 97,
     "freshness": 99,
     "moment": 98,
@@ -12711,7 +12711,7 @@
     "watchHold": true,
     "searchSupplemental": true,
     "rightsBasis": "Official Marina Phuket Resort live-view page. Conservatively link-only; the existence of an iframe/player does not by itself establish ERN embed/reuse permission.",
-    "freshnessEvidence": "Official Marina Phuket Resort page currently labels the page 'Phuket Live View' and exposes a Karon Beach live player."
+    "freshnessEvidence": "Marina Karon LIVE player decoded 1280px video advancing 33.95 to 43.28s with growing live edge."
   },
   {
     "id": "japan-izu-oshima-port-live",
