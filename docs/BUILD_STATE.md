@@ -1,3 +1,7 @@
+## 2026-12-22 — Search discovery for Auckland, Hakkoda and Brooklyn
+
+Pages run 51082209553 passed at 307c859e126565f3a28973cfce390975de5a8112. Existing IndexNow key now also published at the default filename. Three guides and related views linked in llms.txt. Six public pages returned 200 and indexable. Google initially reported all three guides unknown. Tracking enabled. Google processed sitemap and updates feed (171 and 45 entries respectively, overlapping, zero errors). IndexNow verified and accepted three guides. Actual indexing and referral growth unconfirmed.
+
 ## 2026-12-22 — Auckland, Hakkoda and Brooklyn booking guides
 
 eeeb72e6e0ba518b30fd3637555f20c4138a46f2 passed 122 release tests, Syntax, Operations and Pages. Published Auckland harbour and Hakkoda accommodation guides and expanded Brooklyn with airport transfers and island visits. Three public URLs returned 200 and indexable with zero on-page audit issues. External link counts matched 5, 4 and 6 affiliate placements plus 1, 1 and 4 editorial links respectively. Existing offers only, with unchanged eligibility rules. No indexing, booking or earnings outcome confirmed.
