@@ -80,6 +80,153 @@ fs.rmSync("places",{recursive:true,force:true});
 fs.mkdirSync("places",{recursive:true});
 
 const decisionGuides=[
+
+  [
+    "new-york-harbor",
+    "brooklyn-waterfront-where-to-stay",
+    "Brooklyn waterfront hotels and tours",
+    "Plan a New York stay near Brooklyn Bridge Park. Compare a DUMBO walk with a Brooklyn Navy Yard tour and find the ferry stop for Pier 1.",
+    "Brooklyn, New York",
+    "For a first evening with Manhattan views, head to Brooklyn Bridge Park. For a closer look at the working waterfront in the camera view, choose a Navy Yard visit. The two outings have different entrances and access rules.",
+    [
+      [
+        "Which ferry stop serves Pier 1?",
+        "Look for DUMBO/Fulton Ferry on the route map. A map search for Brooklyn Bridge Park can also send you to Pier 6 at Atlantic Avenue. For a short sunset visit, start at Pier 1 and decide how far to walk once you see the light.",
+        "https://brooklynbridgepark.org/places-to-see/pier-1/",
+        "Find Pier 1 and ferry routes"
+      ],
+      [
+        "Is a waterfront room worth it?",
+        "Consider 1 Hotel Brooklyn Bridge if you want to walk back after sunset or return to the park before breakfast. Compare the exact room view with the price of a standard room. If you plan to spend all day out, the public waterfront may give you the view you came for.",
+        "",
+        "",
+        "trip-com-hotel-7618961"
+      ],
+      [
+        "Walk the bridge or meet in DUMBO?",
+        "For a guided crossing, check which side of the East River the tour starts on. A walk that ends in Brooklyn works well before dinner in DUMBO. Leave luggage at your hotel and check whether the route uses stairs.",
+        "https://brooklynbridgepark.org/plan-your-visit/maps-and-directions/",
+        "Park map and directions",
+        "viator-brooklyn-bridge-dumbo-walk"
+      ],
+      [
+        "Can you walk into the Navy Yard?",
+        "Access to the industrial campus is restricted. Buildings 77 and 92 have public areas, but the skyline camera location is not a visitor entrance. For a tour, use the gate on your confirmation and check identification requirements.",
+        "https://www.brooklynnavyyard.org/directions-map/",
+        "Check Navy Yard access",
+        "viator-brooklyn-navy-yard-highlights"
+      ]
+    ]
+  ],
+  [
+    "japan-sapporo-station",
+    "new-chitose-airport-to-sapporo",
+    "New Chitose Airport to Sapporo by train",
+    "Compare the airport train and a private transfer to Sapporo, check reserved seating and decide whether to stay by JR Sapporo Station.",
+    "Sapporo, Japan",
+    "Take the airport train if your hotel is close to JR Sapporo Station and you can manage your bags. For a group with skis or a late arrival, compare the full cost of reaching the hotel door before choosing.",
+    [
+      [
+        "What train ticket do you need?",
+        "Search from New Chitose Airport to Sapporo for your arrival date. Allow time to collect bags before choosing a departure. JR Hokkaido requires a reserved seat ticket for the reserved section. Check whether your fare includes that seat before boarding.",
+        "https://www.jrhokkaido.co.jp/global/english/travel/airport.html",
+        "Check JR Hokkaido train options",
+        "trip-com-train-new-chitose-airport-to-sapporo-hokkaido--japan-sapporo-station"
+      ],
+      [
+        "When does a private transfer make sense?",
+        "Add up rail fares for the whole group and any onward taxi. Compare that with a vehicle quote that includes your terminal and hotel address. Give the operator the length of ski bags and confirm how long a driver waits if the flight is delayed.",
+        "",
+        "",
+        "viator-sapporo-cts-airport-transfer--japan-sapporo-station"
+      ],
+      [
+        "Should you sleep near the station?",
+        "JR Tower Hotel Nikko Sapporo is a useful option for an early rail departure. Compare its rate with a room near your evening plans, including the cost of returning to the station. Ask the hotel for the easiest entrance with luggage.",
+        "",
+        "",
+        "trip-com-hotel-705159"
+      ],
+      [
+        "What if the flight arrives late?",
+        "Check the last usable train before paying for a nonrefundable room. Work backwards from your hotel’s latest check-in and leave time for the final walk. If the connection is tight, get written confirmation of late arrival arrangements."
+      ]
+    ]
+  ],
+  [
+    "switzerland-bern-casino",
+    "bern-old-town-day-trip-or-overnight",
+    "Bern Old Town day trip or overnight stay",
+    "Plan a Bern Old Town walk from the station, compare a guided tour with an overnight stay and check what the Bern-Ticket covers.",
+    "Bern, Switzerland",
+    "Choose a day trip for a walk from the station to the clock tower and cathedral. Stay overnight if you want an unhurried evening in the Old Town and a second chance to see the rooftops in clearer weather.",
+    [
+      [
+        "A short walk from Bern station",
+        "Follow the Old Town streets towards the Zytglogge, then continue towards the cathedral. If you have a train to catch, set a turnaround time at the clock tower. Seeing the clock from the street and going inside are separate plans.",
+        "https://bern.com/en/explore/tourist-attractions/attractions/zytglogge-clock-tower",
+        "Check clock tower visits"
+      ],
+      [
+        "When is a guide useful?",
+        "Choose a guided walk if you want the stories behind the fountains and arcades. Check the tour language, end point and whether any interiors are included. If your train arrives shortly before the start, allow time to find the meeting point.",
+        "https://bern.com/en/news/stories-and-recommendations/bern-walking-tour",
+        "Explore a self-guided route",
+        "viator-bern-unesco-walk"
+      ],
+      [
+        "What does the Bern-Ticket cover?",
+        "Eligible overnight guests in the municipality receive local travel in Libero zones 100 and 101. The booking confirmation covers the local journey to the accommodation on arrival. Ask your host for the activation code. Buy the intercity journey to Bern separately.",
+        "https://bern.com/en/inform/bern-ticket/bern-ticket-for-overnight-guests",
+        "Check guest ticket rules"
+      ],
+      [
+        "Where to stay for one night",
+        "Compare Best Western Plus Hotel Bern with a station-area room for the same dates. Ask whether you can leave bags before check-in and after checkout. That can give you a second morning in the Old Town without carrying luggage.",
+        "",
+        "",
+        "trip-com-hotel-2134821"
+      ]
+    ]
+  ],
+  [
+    "nz-greymouth",
+    "greymouth-to-christchurch-tranzalpine",
+    "Greymouth to Christchurch by TranzAlpine",
+    "Plan an eastbound TranzAlpine trip from Greymouth. Find the station check-in desk, compare an overnight stay and fit in a West Coast outing.",
+    "Greymouth, New Zealand",
+    "Confirm the eastbound train on your date before booking a West Coast hotel. If you want to visit the Pancake Rocks too, put that outing on the previous day so a late return cannot cost you the train.",
+    [
+      [
+        "Which direction should you book?",
+        "Choose Greymouth as the origin and Christchurch as the destination. Check the travel date, seating category and change terms together. If you need a rental car in Christchurch, confirm collection hours against the train arrival time.",
+        "",
+        "",
+        "viator-greymouth-tranzalpine"
+      ],
+      [
+        "Where do you check in?",
+        "Go to the i-SITE inside Greymouth Railway Station at 164 Mackay Street. Collect your boarding pass and luggage labels, then leave labelled bags at the counter. Keep medication, a warm layer and your camera with you. Follow the check-in time on your confirmation.",
+        "https://www.greatjourneysnz.com/destinations/greymouth/greymouth-railway-station/",
+        "Check station and luggage instructions"
+      ],
+      [
+        "Is it worth staying the night?",
+        "An overnight stay gives you more room for delays if you are coming from the glaciers. Compare Copthorne Hotel Greymouth with your other options by asking about bag storage and the route to the station. If returning a car, check the drop-off address first.",
+        "",
+        "",
+        "trip-com-hotel-1372665"
+      ],
+      [
+        "Can you fit in Punakaiki?",
+        "For a two-night visit, use the middle day for the Pancake Rocks. With one night, check your arrival against the tour pickup before paying. If the only available tour is on train day, compare its promised return with station check-in, not the departure time.",
+        "",
+        "",
+        "viator-greymouth-punakaiki"
+      ]
+    ]
+  ]
+,
   [
     "wanaka-roys-peak-town-view",
     "wanaka-roys-peak-or-mou-waho",
@@ -907,7 +1054,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
