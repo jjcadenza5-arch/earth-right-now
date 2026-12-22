@@ -1,3 +1,7 @@
+## 2026-12-22 — Nozawa and Jinzun provider checks and guide discovery
+
+49b43a5436de634c89c3244be1e38e8ba24f2d3c passed 122 release tests, Syntax, Operations and Pages. Both Nozawa resort JPEGs refreshed between checks. Jinzun external listing matched the active official channel and watch page. No decoded video in browser, so embedded playback proof remains unchanged. Browser confirmed 3 Nozawa, 3 Taitung and 5 New Chitose sponsored links and new Discover and Japan navigation. Added llms.txt entries. Both place pages and three guides audited 200, indexable, no issues after retrying one Nozawa guide 503. Three guide URLs unknown to Google at inspection, added to indexing tracker. No verified conversion or earnings change.
+
 ## 2026-12-22 — Nozawa, New Chitose and Taitung guides
 
 de90cbd9098c4d6bb59d9ac45e2fdd1af404ca83 passed Pages, Syntax and Operations. Three Discover guides returned HTTP 200, indexable with no audit issues. IndexNow accepted all three URLs. Five affiliate placements on New Chitose. Nozawa image age and Jinzun playback unconfirmed, so official planning links only on those guides. No camera evidence changed. Prior Auckland, Brooklyn and Hakkoda guides remain publicly available with no confirmed Google indexing or change in rolling destination click totals.
