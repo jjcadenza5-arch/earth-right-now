@@ -1,3 +1,7 @@
+## 2026-12-22 — Camera search and guide booking updates
+
+b4a6f1c3746735a1fc63d3a91e708634deca7dd7 passed Pages, syntax and Operations. Davis dated still verified (Nov 23–Dec 20 baseline 1 click, 1952 impressions). Newfound Gap and Jordan Pond remain noindex pending fresh checks. Bangkok Soi 11 external guide reference explicitly unverified, no source promotion. Linked Karon tour section from Bangkok. Added Sapporo departure transfer and food walk plus Brooklyn sailing from existing inventory. All four guides 200 and indexable. No CTR or revenue outcome yet.
+
 ## 2026-12-22 — Phuket playback and Asia guide expansion
 
 43a5adbbf210911fd40f47066174e3e8967b2454 passed syntax, Operations and Pages. Karon Beach external player advanced with a growing live edge. Phuket tour link active. Sukhumvit stayed at zero with no decoded video, so no Bangkok refresh or booking activation. Five guides now 338–359 words, all HTTP 200 and indexable with zero on-page audit issues. Six affiliate links across four guides. Updated Woodlands and Phuket camera titles verified publicly. Compare future CTR against the prior baseline after Google recrawls. No indexing or revenue claim.
