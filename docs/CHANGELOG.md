@@ -1,3 +1,7 @@
+## 2026-12-22 — Four year-round booking guides
+
+229fa5c71ac02e2cb2b4e71a0e3acd61e2f3eceb passed Pages, syntax and Operations. Discover, destination pages and sitemap now link to Brooklyn waterfront, New Chitose to Sapporo, Bern Old Town and Greymouth to Christchurch guides. Eleven existing offers selected subject to availability. Live audit returned HTTP 200, four indexable pages, 6/4/5/4 external links including eight official references, zero audit issues. No Google indexing, booking or revenue claim.
+
 ## 2026-12-21 — Business Hub verification metadata
 
 Pages passed for 7439411b42e6eda0b4ff76f71fffa26ea7a370d2. Confirmed the exact business-profile-verification tag once alongside the original Google tag in the public homepage head. Only JSON-LD whitespace compacted to meet the size budget. Business Hub acceptance remains separate.
