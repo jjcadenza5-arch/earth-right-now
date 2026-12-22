@@ -9441,8 +9441,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.panoramaresort.com/panorama-today/mountain-webcams",
     "attribution": "Panorama Mountain Resort",
-    "checkedAt": "2026-10-06T10:40:00Z",
-    "lastSuccessfulCheck": "2026-10-06T10:40:00Z",
+    "checkedAt": "2026-12-22T13:30:45Z",
+    "lastSuccessfulCheck": "2026-12-22T13:30:45Z",
     "quality": 96,
     "freshness": 99,
     "moment": 96,
@@ -9450,7 +9450,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Panorama Mountain Resort webcam page; ERN links externally.",
-    "freshnessEvidence": "Panorama's current official page publishes named Summit, Champagne Express, Mile 1, Goldie plateau, Village and Showoff camera views with current temperatures.",
+    "freshnessEvidence": "Official Panorama page loaded 2688px Summit and Champagne and 3840px Mile 1 stills dated 20261222_0710. Camera clock zone not confirmed. Check individual timestamps.",
     "searchSupplemental": true
   },
   {
