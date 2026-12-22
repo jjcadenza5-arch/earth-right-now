@@ -81,6 +81,95 @@ fs.mkdirSync("places",{recursive:true});
 
 const decisionGuides=[
   [
+    "nz-okahu-bay",
+    "auckland-harbour-hotels-and-tours",
+    "Auckland harbour hotels, ferries and tours",
+    "Choose a Viaduct Harbour hotel, compare airport transfers and decide between an Auckland cruise, a Waiheke ferry and kayaking from Ōkahu Bay.",
+    "Auckland, New Zealand",
+    "Start with the address on your first ticket. A downtown hotel works well for a morning ferry. A kayak trip from Ōkahu Bay starts farther east, so plan a separate ride to the beach.",
+    [
+      [
+        "Where to stay for an early sailing",
+        "The Sebel Auckland Viaduct Harbour puts you on the city waterfront. Trace the walking route from the entrance to the pier shown on your ticket. If you are checking out before a cruise, ask reception about storing bags until you return. Include the time to collect them before your next departure.",
+        "",
+        "",
+        "trip-com-hotel-2565038--nz-okahu-bay"
+      ],
+      [
+        "Getting from the airport to the waterfront",
+        "Use your hotel address for the transfer quote. Check how many suitcases the vehicle can carry and whether the driver waits if your flight is delayed. For a family arriving late, compare the whole vehicle price with the total cost of separate fares and the final ride to reception.",
+        "",
+        "",
+        "welcome-pickups-okahu-auckland-transfer"
+      ],
+      [
+        "A few hours on the harbour",
+        "A sightseeing cruise suits a short stay when you want to return to the city for dinner. Check the boarding cut-off, the return pier and sheltered seating. Leave a gap between disembarking and a restaurant reservation, especially if you need to cross the waterfront.",
+        "",
+        "",
+        "viator-auckland-harbour-cruise--nz-okahu-bay"
+      ],
+      [
+        "A full day on Waiheke",
+        "The ferry offer below is for one direction. Price the journey back before comparing it with a return fare or a guided island day. Check which sailing your ticket covers and allow time to get from your last stop on Waiheke back to the terminal.",
+        "https://at.govt.nz/bus-train-ferry/ferry-services/using-ferries",
+        "Auckland Transport ferry information",
+        "viator-auckland-waiheke-return-ferry--nz-okahu-bay"
+      ],
+      [
+        "Paddling from Ōkahu Bay",
+        "Confirm the launch point with your guide. Ask how much of the day is spent paddling, whether the group walks on Rangitoto and what footwear to bring. The camera gives a view from shore. Your guide decides whether wind and water conditions allow the trip to run.",
+        "",
+        "",
+        "viator-okahu-rangitoto-day-kayak"
+      ]
+    ]
+  ],
+  [
+    "japan-hakkoda-mountains",
+    "hakkoda-where-to-stay",
+    "Hakkoda onsen stay or Aomori hotel?",
+    "Compare Sukayu Onsen Ryokan with a city stay in Aomori. Plan Hakkoda Ropeway access, mountain transport, dinner times and a day tour.",
+    "Aomori Prefecture, Japan",
+    "Choose Sukayu if the bath and an unhurried evening are the main reasons for your trip. Aomori makes a practical base when you have an early train or several day trips with different meeting points.",
+    [
+      [
+        "One night at Sukayu Onsen Ryokan",
+        "Start with the latest arrival the inn accepts for dinner. Work backwards through the mountain journey before booking your train. Compare the meal plans for your whole party and ask which bathing arrangements are available during your stay. Keep your first evening free if transport connections are tight.",
+        "",
+        "",
+        "trip-com-hotel-1652546"
+      ],
+      [
+        "Two nights in Aomori",
+        "For a city itinerary, map Hotel JAL City Aomori against your actual tour pickup point and the station. If you have an early departure, ask when breakfast begins and whether you can leave luggage after checkout. Include the cost of getting back to the city after your mountain visit.",
+        "",
+        "",
+        "trip-com-hotel-1678795"
+      ],
+      [
+        "When to check the ropeway",
+        "Check the operator’s hours for your date, including the final ride down. Compare that time with your onward transport. If you have a dinner booking at the inn, choose an earlier descent. Visibility in a mountain photograph tells you little about whether the ropeway is operating.",
+        "https://hakkoda-ropeway.jp/en/fare_time/",
+        "Hakkoda Ropeway hours and fares"
+      ],
+      [
+        "What to ask a private guide",
+        "Send the guide your preferred stops in order of importance. Ask whether the quote includes a vehicle, whether Hakkoda fits the route and whether the driver can finish at Sukayu with your luggage. Confirm any extra charges for a different drop-off point before paying.",
+        "",
+        "",
+        "viator-aomori-hakkoda-custom-selected"
+      ],
+      [
+        "A separate day for Oirase and Lake Towada",
+        "Treat this as a separate excursion when comparing itineraries. Check which stops are accessible in your travel month and how much walking is included. If the pickup is in Aomori, reserve the previous night in town or confirm an alternative meeting place with the operator.",
+        "",
+        "",
+        "viator-aomori-oirase-towada-tour"
+      ]
+    ]
+  ],
+  [
     "us-smokies-newfound-gap",
     "gatlinburg-to-newfound-gap",
     "Gatlinburg to Newfound Gap by car or tour",
@@ -376,6 +465,20 @@ const decisionGuides=[
         "",
         "",
         "viator-brooklyn-private-sailing"
+      ],
+      [
+        "From the airport to Brooklyn",
+        "Enter your arrival airport and the full Brooklyn hotel address before comparing transfers. A Manhattan quote can be misleading for a DUMBO stay. Check the luggage allowance, tolls and waiting time, especially if your group is arriving on different flights.",
+        "",
+        "",
+        "viator-new-york-airport-transfers"
+      ],
+      [
+        "Visit the islands or see them from a boat?",
+        "Choose an island visit if you want to walk around Liberty Island or explore the Ellis Island museum. Compare the official ferry ticket with the guided option. Check where the guide joins you, whether ferry tickets are included and what access you get. A sightseeing cruise can pass the statue without landing.",
+        "https://www.nps.gov/stli/planyourvisit/index.htm",
+        "National Park Service visitor information",
+        "viator-liberty-ellis-guided"
       ]
     ]
   ],
@@ -1439,7 +1542,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["auckland-harbour-hotels-and-tours","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
