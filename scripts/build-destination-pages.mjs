@@ -119,6 +119,18 @@ const decisionGuides=[
       [
         "A quick budget for four people",
         "Add four airport train fares, four onward fares and one shared ride if the last stretch is too far to walk. Compare that total with a single car quote. Count suitcases as well as seats. A larger vehicle can change which route costs less."
+      ],
+      [
+        "Check the street near Soi 11",
+        "This alternative camera listing covers the Soi 11 junction. Playback is unverified. Check the player for a moving picture before using it to judge traffic. A single junction cannot tell you how long the airport journey will take.",
+        "https://www.skylinewebcams.com/en/webcam/thailand/central-thailand/bangkok/sukhumvit.html",
+        "Try the Soi 11 camera at SkylineWebcams"
+      ],
+      [
+        "Flying on to Phuket?",
+        "Check which Bangkok airport your Phuket flight leaves from before arranging the return transfer. If you are staying at Karon, check the tour pickup area before reserving an island trip.",
+        "https://earthrightnow.app/discover/phuket-airport-to-karon-beach/#island-tours",
+        "Check Karon pickups and Phuket tour options"
       ]
     ]
   ],
@@ -285,9 +297,7 @@ const decisionGuides=[
         "Enter the actual number of adults and children before comparing room plans. Check whether the displayed price covers one person or the entire room and which meals each guest receives. If you want a private bath, confirm whether it is in the room or needs a separate reservation at the property."
       ]
     ]
-  ]
-,
-
+  ],
   [
     "new-york-harbor",
     "brooklyn-waterfront-where-to-stay",
@@ -322,6 +332,13 @@ const decisionGuides=[
         "https://www.brooklynnavyyard.org/directions-map/",
         "Check Navy Yard access",
         "viator-brooklyn-navy-yard-highlights"
+      ],
+      [
+        "A skyline view from the water",
+        "If several people are travelling together, compare the total charter price with the cost of individual sightseeing tickets. Confirm the departure marina, passenger limit and weather policy. A Brooklyn waterfront hotel may still be a subway ride from the boat.",
+        "",
+        "",
+        "viator-brooklyn-private-sailing"
       ]
     ]
   ],
@@ -357,6 +374,20 @@ const decisionGuides=[
       [
         "What if the flight arrives late?",
         "Check the last usable train before paying for a nonrefundable room. Work backwards from your hotel’s latest check-in and leave time for the final walk. If the connection is tight, get written confirmation of late arrival arrangements."
+      ],
+      [
+        "Planning dinner after the train ride",
+        "For an evening food walk, compare the meeting point with your hotel on a map. Allow time to leave bags and find the right exit. If your flight lands late in the day, book for the second evening and check dietary requests before paying.",
+        "",
+        "",
+        "viator-sapporo-night-food-walk--japan-sapporo-station"
+      ],
+      [
+        "Back to New Chitose for your flight",
+        "A shared airport transfer can save a trip across town with luggage. Confirm your hotel falls in the collection area and check the earliest pickup, possible stops and terminal drop-off. This option runs from the city to the airport.",
+        "",
+        "",
+        "viator-sapporo-shared-airport-departure--japan-sapporo-station"
       ]
     ]
   ],
@@ -432,8 +463,7 @@ const decisionGuides=[
         "viator-greymouth-punakaiki"
       ]
     ]
-  ]
-,
+  ],
   [
     "wanaka-roys-peak-town-view",
     "wanaka-roys-peak-or-mou-waho",
@@ -551,6 +581,9 @@ for(const [id,items] of map){
   const exactPageName=leadSource?title:pageName;
   const heading=aucklandCamera?"Auckland Viaduct Harbour Live Webcam":exactPageName+(leadSource?(imageOnly?" — current image":" live now"):" — place information");
   const travelCopy={
+    "antarctica-davis-station":["Davis Station Webcam – Antarctica","See the Australian Antarctic Program’s Davis Station webcam image. Check the local timestamp and compare the latest still with the station time-lapse."],
+    "us-smokies-newfound-gap":["Newfound Gap Webcam – Smokies","Find the National Park Service view south from Newfound Gap in the Great Smoky Mountains. Check the image time before judging visibility."],
+    "us-acadia-jordan-pond":["Jordan Pond Webcam – Acadia","Find the Jordan Pond House camera at Acadia National Park. Check the timestamp and daylight before looking for the lake and mountains."],
     "singapore-woodlands-causeway":["Woodlands Causeway Traffic Camera","Check the Woodlands Causeway view towards Johor, compare the BKE direction on LTA and read the image timestamp before crossing."],
     "thailand-phuket-karon":["Karon Beach Webcam – Phuket","See Karon Beach from Marina Phuket Resort, check the camera status and compare airport bus and taxi options for your hotel."],
     "wanaka-roys-peak-town-view":["Roys Peak Webcam – Wānaka","Check the Roys Peak webcam overlooking Wānaka town in New Zealand. Look at the photo time before comparing lake visibility with conditions on the trail."],
@@ -1231,7 +1264,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const cards=sections.map(([heading,body,source,label,id])=>{
     const offer=offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored);
     const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
-    return '<article><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
+    return '<article'+(id==="viator-phuket-public"?' id="island-tours"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
   }).join("");
   const shortTitle=key==="wanaka-roys-peak-town-view"?"Wānaka: Roys Peak or Mou Waho Island?":title;
   const trail={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Earth Right Now",base],["Year-round trip ideas",base+"discover/#year-round"],[title,url]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))};
