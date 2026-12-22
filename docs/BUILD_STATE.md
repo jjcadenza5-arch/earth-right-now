@@ -1,3 +1,7 @@
+## 2026-12-22 — Thailand and Asia guides
+
+d9f4a0c2e2e28ba42452021fea0e8d4cda90a5aa passed syntax, Operations and Pages. Discover and sitemap include Bangkok, Phuket, Woodlands, Hong Kong and Noboribetsu. All five returned 200 and were indexable with low word-count warnings. Woodlands LTA image verified. Thai playback unconfirmed, so both Thai guides currently show official resources only. Five booking links across the other three. GSC Nov 23–Dec 20 showed 73 clicks and 5,564 impressions vs 134 and 5,211 in the preceding 28 days. Indexing and earnings unconfirmed.
+
 ## 2026-12-22 — Four year-round booking guides
 
 229fa5c71ac02e2cb2b4e71a0e3acd61e2f3eceb passed Pages, syntax and Operations. Discover, destination pages and sitemap now link to Brooklyn waterfront, New Chitose to Sapporo, Bern Old Town and Greymouth to Christchurch guides. Eleven existing offers selected subject to availability. Live audit returned HTTP 200, four indexable pages, 6/4/5/4 external links including eight official references, zero audit issues. No Google indexing, booking or revenue claim.
