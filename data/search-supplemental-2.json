@@ -8528,8 +8528,8 @@
     "sourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "officialUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "rightsSourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-22T16:51:10Z",
+    "lastSuccessfulCheck": "2026-12-22T16:51:10Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -8539,7 +8539,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official English resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:56:29 GMT. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "Official resort livecams page linked both 1280px JPEGs. On 22 December 2026 the browser reported Yamabiko D modification advancing from 23:49:20 to 23:50:20 and Paradise from 23:49:07 to 23:51:07 (browser local). File updates only, no capture clock or summit claim."
   },
   {
     "id": "swiss-engstligenalp-current",
@@ -8838,5 +8838,38 @@
     "rightsBasis": "External link to the provider viewer listed by Davos Klosters Mountains. No embedding or media reuse.",
     "freshnessEvidence": "Visually reviewed 2026-12-21T08:45:47.939Z. Provider frame 21 December 2026 09:37 CET. The summit building and snowy approach stand out against low cloud. Use the timestamp on the panorama and check the official report for open pistes.",
     "alternateOfSourceId": "davos-jakobshorn-live"
+  },
+  {
+    "id": "taitung-jinzun-provider",
+    "placeId": "taitung-jinzun",
+    "title": "Jinzun — Taiwan East Coast live channel",
+    "country": "Taiwan",
+    "region": "Taitung County",
+    "timeZone": "Asia/Taipei",
+    "provider": "East Coast National Scenic Area",
+    "attribution": "East Coast National Scenic Area",
+    "categories": [
+      "Beaches & Water",
+      "Beautiful Earth"
+    ],
+    "truth": "EXTERNAL_LIVE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZdqHgQwvZOw",
+    "officialUrl": "https://www.eastcoast-nsa.gov.tw/en/service/live-camera/22/",
+    "rightsSourceUrl": "https://www.eastcoast-nsa.gov.tw/en/service/live-camera/22/",
+    "checkedAt": "2026-12-22T16:53:00Z",
+    "lastSuccessfulCheck": "2026-12-22T16:53:00Z",
+    "quality": 80,
+    "freshness": 80,
+    "moment": 73,
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "story": "Open the East Coast National Scenic Area channel to check the Jinzun coast. The provider lists this broadcast as live. Playback here is unconfirmed.",
+    "rightsBasis": "External link to the tourism authority broadcast identified on its Jinzun camera page. No embedding or rebroadcast.",
+    "freshnessEvidence": "22 December 2026. The official Jinzun page embeds ZdqHgQwvZOw. The authority channel Live tab marks that exact stream LIVE and the watch page showed five watching now. External listing verified only. No decoded frames, capture time or embedded playback proof."
   }
 ]
