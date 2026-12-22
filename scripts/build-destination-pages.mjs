@@ -216,8 +216,7 @@ const decisionGuides=[
         "viator-taitung-paddleboard-from-hualien"
       ]
     ]
-  ]
-,
+  ],
   [
     "nz-okahu-bay",
     "auckland-harbour-hotels-and-tours",
@@ -239,6 +238,13 @@ const decisionGuides=[
         "",
         "",
         "welcome-pickups-okahu-auckland-transfer"
+      ],
+      [
+        "Compare a private pickup for your group",
+        "Get a second quote for the same flight, destination and number of bags. Include child seats and extra stops in both quotes. If you are heading out on the water, check whether your accommodation can hold bags before check-in.",
+        "",
+        "",
+        "kiwitaxi-auckland-airport-private-transfer--nz-okahu-bay"
       ],
       [
         "A few hours on the harbour",
@@ -840,7 +846,7 @@ const tripChoices={
       "Sebel room rates"
     ],
     [
-      "welcome-pickups-auckland-transfer",
+      "kiwitaxi-auckland-airport-private-transfer",
       "Airport transfer prices"
     ],
     [
@@ -855,7 +861,7 @@ const tripChoices={
       "Sebel room rates"
     ],
     [
-      "welcome-pickups-okahu-auckland-transfer",
+      "kiwitaxi-auckland-airport-private-transfer--nz-okahu-bay",
       "Airport transfers"
     ],
     [
