@@ -831,6 +831,139 @@ const decisionGuides=[
     ]
   ]
 ];
+// Editorial shortcuts reuse only the current, place-specific offers already cleared for this page.
+const tripChoices={
+  "auckland-viaduct-harbour": [
+    "Compare airport pickup times with hotel check-in and leave a buffer before a harbour departure.",
+    [
+      "trip-com-hotel-2565038",
+      "Sebel room rates"
+    ],
+    [
+      "welcome-pickups-auckland-transfer",
+      "Airport transfer prices"
+    ],
+    [
+      "viator-auckland-activities-pilot",
+      "Hobbiton and Waitomo dates"
+    ]
+  ],
+  "nz-okahu-bay": [
+    "For an early sailing, check the departure pier before choosing a waterfront hotel.",
+    [
+      "trip-com-hotel-2565038--nz-okahu-bay",
+      "Sebel room rates"
+    ],
+    [
+      "welcome-pickups-okahu-auckland-transfer",
+      "Airport transfers"
+    ],
+    [
+      "viator-auckland-harbour-cruise--nz-okahu-bay",
+      "Harbour cruise dates"
+    ]
+  ],
+  "new-york-harbor": [
+    "Check the hotel address against your airport drop-off. For island visits, confirm the departure point and landing access.",
+    [
+      "trip-com-hotel-7618961",
+      "1 Hotel Brooklyn Bridge rates"
+    ],
+    [
+      "viator-new-york-airport-transfers",
+      "Airport transfers"
+    ],
+    [
+      "viator-liberty-ellis-guided",
+      "Liberty and Ellis Island tours"
+    ]
+  ],
+  "japan-nozawa-onsen": [
+    "Compare the same nights and guest count at both properties. Check dinner inclusions and the latest arrival time.",
+    [
+      "trip-com-nozawa-grand-hotel",
+      "Nozawa Grand Hotel rates"
+    ],
+    [
+      "trip-com-hotel-5152314",
+      "Kiriya Ryokan rates"
+    ]
+  ],
+  "japan-hakkoda-mountains": [
+    "Compare one night in the mountains with a city stay plus return transport. Check which meals the room includes.",
+    [
+      "trip-com-hotel-1652546",
+      "Sukayu Onsen rates"
+    ],
+    [
+      "trip-com-hotel-1678795",
+      "Hotel JAL City Aomori rates"
+    ]
+  ],
+  "japan-shinchitose2-stv-view": [
+    "For Niseko, check the vehicle capacity with ski bags. For a late arrival, compare an overnight stop in Sapporo.",
+    [
+      "viator-chitose-niseko-private-transfer",
+      "Private Niseko transfer"
+    ],
+    [
+      "trip-com-train-new-chitose-airport-to-sapporo-hokkaido",
+      "Sapporo train fares"
+    ],
+    [
+      "trip-com-hotel-43251834--japan-shinchitose2-stv-view",
+      "Yu Kiroro rates"
+    ]
+  ],
+  "taitung-jinzun": [
+    "For a coastal stay, arrange the last leg from the station. The four-day tour starts in Taipei.",
+    [
+      "trip-com-hotel-19832601",
+      "Moonlit Seaview rates"
+    ],
+    [
+      "viator-eastern-taiwan-private-tour",
+      "Taipei departure dates"
+    ]
+  ],
+  "levi-ski-resort": [
+    "Compare the total for your group, including breakfast and ski storage, for the same dates.",
+    [
+      "trip-com-hotel-2145630",
+      "Hotel Hullu Poro rates"
+    ],
+    [
+      "trip-com-hotel-2164910",
+      "Levi Hotel Spa rates"
+    ],
+    [
+      "trip-com-hotel-2156632",
+      "Break Sokos Hotel rates"
+    ]
+  ],
+  "wanaka-roys-peak-town-view": [
+    "Check the return sailing and weather cancellation policy before setting aside a day for Mou Waho Island.",
+    [
+      "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view",
+      "Mou Waho water taxi dates"
+    ]
+  ]
+};
+function tripShortcuts(key,offers,sections){
+  const [tip,...choices]=tripChoices[key]||[];
+  const links=choices.map(([id,label])=>{
+    const offer=offers.find(o=>o.id===id&&o.placeId===key&&o.affiliate&&!o.sponsored);
+    if(!offer)return "";
+    if(sections){
+      const index=sections.findIndex(row=>row[4]===id);
+      return index<0?"":'<a href="#choice-'+index+'">'+esc(label)+'</a>';
+    }
+    return '<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+esc(label)+' · '+esc(offer.provider)+' ↗</a>';
+  }).filter(Boolean);
+  if(!links.length)return "";
+  if(sections)return '<nav aria-label="Jump to booking details">'+links.join("")+'</nav><p>'+esc(tip)+'</p>';
+  return '<aside class="ern-trip" aria-label="Check rates and dates"><strong>Check rates and dates</strong><p>'+esc(tip)+'</p><p class="ern-note">Affiliate links · ERN may earn a commission if you book.</p><div>'+links.join("")+'</div></aside>';
+}
 function guideLink(key){
   const guide=decisionGuides.find(row=>row[0]===key);
   return guide?'<p><a href="/discover/'+guide[1]+'/">'+esc(guide[2])+' →</a></p>':"";
@@ -1064,7 +1197,7 @@ for(const [id,items] of map){
   const shareText=currentItems.length?"See "+destinationName+" with Earth Right Now — See before you go.":"Explore "+destinationName+" and its ERN source status.";
   const shareButton='<button class="ern-cta ern-share" id="sharePlace" type="button">Share this place</button>';
   const shareScript='<script>(()=>{const b=document.getElementById("sharePlace");if(!b)return;const payload={title:document.title,text:'+JSON.stringify(shareText)+',url:location.href};b.addEventListener("click",async()=>{try{let shared=false;if(navigator.share){await navigator.share(payload);shared=true}else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(payload.url);shared=true;const old=b.textContent;b.textContent="Copied";setTimeout(()=>b.textContent=old,1200)}if(shared)globalThis.ERN_EVENT?.("share_clicked",{placeId:'+JSON.stringify(id)+',route:location.pathname})}catch{}})})()</script>';
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(searchTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="'+(indexable?"index,follow":"noindex,follow")+'"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="icon" href="'+base+'assets/ern-icon-512.png" type="image/png" sizes="512x512"><meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Right Now — See before you go."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta name="twitter:description" content="'+esc(desc)+'"><meta name="twitter:image" content="'+base+'assets/ern-social-card.png"><meta name="twitter:image:alt" content="Earth Right Now — See before you go."><meta name="theme-color" content="#062f2b"><link rel="canonical" href="'+url+'">'+feedAlternate+'<script type="application/ld+json">'+JSON.stringify(graph).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:radial-gradient(circle at 70% 0,#0b4d45,#062f2b 48%,#041f1c);color:#f2f8f6;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:880px;margin:auto;padding:64px 24px 88px}a{color:#a9d9cd}h1{font-family:Georgia,serif;font-size:clamp(2.4rem,7vw,5rem);font-weight:500;line-height:.98;letter-spacing:-.035em;margin:.25em 0}h2{margin-top:2.4rem;font-size:1.15rem}section[id],h2[id]{scroll-margin-top:24px}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}ul{padding-left:1.2rem}li{margin:.85rem 0;color:#d8e6e2}.ern-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#a9c7bf}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap;color:#a8beb8;font-size:.9rem}.ern-cta{display:inline-block;margin:1.6rem .5rem 1.6rem 0;padding:.82rem 1.05rem;border:1px solid rgba(255,255,255,.35);background:#fff;color:#123b34;border-radius:999px;text-decoration:none;font-weight:800}.ern-note{color:#a8beb8;font-size:.9rem}.ern-camera-lead{margin:1rem 0 1.5rem}.ern-camera-lead.has-photo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:center;margin:1rem 0 1.5rem}.ern-camera-lead figure{margin:0}.ern-camera-lead img{display:block;width:100%;height:auto;border-radius:12px}.ern-camera-lead figcaption{margin-top:.35rem}.ern-camera-lead .ern-cta{margin:.4rem 0}.ern-plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;list-style:none;padding:0}.ern-plan-card:target{outline:2px solid #a9d9cd;scroll-margin-top:24px}.ern-plan-card{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px;background:rgba(255,255,255,.06)}.ern-plan-card h3,.ern-plan-card p{margin:0 0 .6rem}.ern-plan-card a{display:inline-block;padding:.65rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:9px;background:rgba(255,255,255,.08);font-weight:650;text-decoration:none}.ern-plan-card a:hover{text-decoration:underline;background:rgba(255,255,255,.15)}</style></head><body><main>'+breadcrumb+'<p class="ern-kicker">Earth Right Now · See before you go.</p><h1>'+esc(heading)+'</h1><p>'+esc(where)+'</p>'+cameraLead+journeyNav+guideLink(id)+viewsHtml+(id==="finland-himos"?'<section><h2>Choosing a slope view</h2><p>Compare the western and northern slopes on the Himos camera page. Check the time of each photograph separately. The cameras can update at different times, so one image may show older conditions. If you have booked a lesson, confirm the meeting area with the school before parking or collecting equipment.</p><h2>Half day or full day at Himos?</h2><p>Work backwards from the time you need to return your equipment. For a first lesson, ask whether the beginner area requires a separate pass and when the lesson finishes. If the group plans to split up, pick a meeting point everyone can reach on foot and keep a photo of the rental desk location.</p></section>':id==="nossob-kgalagadi"?'<section><h2>Watching wildlife at Nossob</h2><p>Read the date and time in the lower corner of the SANParks photograph. Compare the same patch of ground in successive frames to spot animals near the edge of the view. A quiet frame shows only the area in front of this camera. Wildlife can move through between photographs.</p><h2>When should you check again?</h2><p>Try comparing the view near dawn with the same scene later in the day. Use the time shown on the photograph to plan your next check from another time zone. Look for tracks and shadows around the water before zooming in. If the timestamp has stayed the same, you are still looking at the previous capture.</p></section>':"")+(id==="us-acadia-jordan-pond"?'<section><h2>Planning a meal at Jordan Pond House</h2><p>The camera can update even when the restaurant is closed for the season. Check service dates and reservation options before setting out. Allow time to reach the restaurant from your parking spot or shuttle stop.</p><a href="https://jordanpondhouse.com/">Check Jordan Pond House dining dates and reservations</a></section>':id==="south-korea-muju-deogyusan"?'<section><h2>Which Muju ticket fits your day?</h2><p>For a sightseeing trip to Deogyusan, ask about a return gondola ride for pedestrians and the last downhill departure. For a ski day, compare the lift session with your lesson start time. Leave time to collect boots and skis before the instructor meets you. If one person in the group wants to sightsee, agree on a meeting point at the base before buying tickets.</p><h2>How to read the Seolcheon camera</h2><p>Look for changes in the people near the lift and the outline of the slope. The photo can stay the same through several refresh countdowns. After dark, floodlights show only part of the mountain. Confirm the runs open for your session with the <a href="https://www.mdysresort.com/english/">resort</a>.</p><h2>Staying at Muju</h2><p>For a morning lesson, compare a night at the resort with travelling in on the day. If arriving by bus, ask the hotel which stop serves your building and how to reach reception with luggage. Check the return connection before committing to an evening session.</p><p>Check your ski dates with the resort before choosing a hotel. Confirm the distance from your room to the rental desk and whether the quoted rate includes lift access. A lit slope alone cannot confirm which lifts are running.</p><a href="https://www.mdysresort.com/english/acco/hotel_tirol.asp">View Hotel Tirol at the resort</a></section>':"")+(id==="antarctica-davis-station"?'<section><h2>How to read the Davis Station webcam</h2><p>Open the Australian Antarctic Program page and look for the date and local time below the station photograph. The camera publishes individual stills. A stationary picture is normal between updates. To check whether the view has changed, return later and compare the two capture times.</p><h2>Which image shows conditions now?</h2><p>Start with the dated photograph if you want the most recent view. The time-lapse plays earlier frames in sequence. It is useful for following cloud movement and changes in light, but the scene partway through the recording may be hours older than the photograph above it.</p><p>If you are comparing Davis with another Antarctic station, write down the local date as well as the hour. The same clock reading at different stations can refer to different moments. For a day-to-day comparison, choose frames from a similar local hour and look at the same fixed feature in each image.</p></section>':"")+factsHtml+guidanceHtml+visitorHtml+localHtml+planningHtml+relatedHtml+'<p>'+'<a class="ern-cta" href="'+base+'?guide='+encodeURIComponent("Show me "+title)+'">Ask ERN Guide →</a>'+shareButton+'</p>'+countryGuide(preferred.country)+trustLinks+'<p class="ern-note">ERN distinguishes live video, refreshed live images, provider-hosted external live sources and reference images. Reference images are never presented as live. A source check confirms ERN verification at that time; it is not a promise about weather, visibility or uninterrupted provider availability.</p>'+shareScript+'</main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(searchTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="'+(indexable?"index,follow":"noindex,follow")+'"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="icon" href="'+base+'assets/ern-icon-512.png" type="image/png" sizes="512x512"><meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Right Now — See before you go."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(searchTitle)+' | Earth Right Now"><meta name="twitter:description" content="'+esc(desc)+'"><meta name="twitter:image" content="'+base+'assets/ern-social-card.png"><meta name="twitter:image:alt" content="Earth Right Now — See before you go."><meta name="theme-color" content="#062f2b"><link rel="canonical" href="'+url+'">'+feedAlternate+'<script type="application/ld+json">'+JSON.stringify(graph).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:radial-gradient(circle at 70% 0,#0b4d45,#062f2b 48%,#041f1c);color:#f2f8f6;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:880px;margin:auto;padding:64px 24px 88px}a{color:#a9d9cd}h1{font-family:Georgia,serif;font-size:clamp(2.4rem,7vw,5rem);font-weight:500;line-height:.98;letter-spacing:-.035em;margin:.25em 0}h2{margin-top:2.4rem;font-size:1.15rem}section[id],h2[id]{scroll-margin-top:24px}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}ul{padding-left:1.2rem}li{margin:.85rem 0;color:#d8e6e2}.ern-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#a9c7bf}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap;color:#a8beb8;font-size:.9rem}.ern-cta{display:inline-block;margin:1.6rem .5rem 1.6rem 0;padding:.82rem 1.05rem;border:1px solid rgba(255,255,255,.35);background:#fff;color:#123b34;border-radius:999px;text-decoration:none;font-weight:800}.ern-note{color:#a8beb8;font-size:.9rem}.ern-trip{margin:1rem 0;padding:1rem;border:1px solid #54746e;border-radius:16px}.ern-trip p{margin:.4rem 0}.ern-trip div{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}.ern-trip a{background:#d6f5ed;color:#113936;padding:.75rem .9rem;border-radius:12px;font-weight:700;overflow-wrap:anywhere}.ern-camera-lead{margin:1rem 0 1.5rem}.ern-camera-lead.has-photo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:center;margin:1rem 0 1.5rem}.ern-camera-lead figure{margin:0}.ern-camera-lead img{display:block;width:100%;height:auto;border-radius:12px}.ern-camera-lead figcaption{margin-top:.35rem}.ern-camera-lead .ern-cta{margin:.4rem 0}.ern-plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;list-style:none;padding:0}.ern-plan-card:target{outline:2px solid #a9d9cd;scroll-margin-top:24px}.ern-plan-card{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px;background:rgba(255,255,255,.06)}.ern-plan-card h3,.ern-plan-card p{margin:0 0 .6rem}.ern-plan-card a{display:inline-block;padding:.65rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:9px;background:rgba(255,255,255,.08);font-weight:650;text-decoration:none}.ern-plan-card a:hover{text-decoration:underline;background:rgba(255,255,255,.15)}</style></head><body><main>'+breadcrumb+'<p class="ern-kicker">Earth Right Now · See before you go.</p><h1>'+esc(heading)+'</h1><p>'+esc(where)+'</p>'+cameraLead+journeyNav+guideLink(id)+tripShortcuts(id,offers)+viewsHtml+(id==="finland-himos"?'<section><h2>Choosing a slope view</h2><p>Compare the western and northern slopes on the Himos camera page. Check the time of each photograph separately. The cameras can update at different times, so one image may show older conditions. If you have booked a lesson, confirm the meeting area with the school before parking or collecting equipment.</p><h2>Half day or full day at Himos?</h2><p>Work backwards from the time you need to return your equipment. For a first lesson, ask whether the beginner area requires a separate pass and when the lesson finishes. If the group plans to split up, pick a meeting point everyone can reach on foot and keep a photo of the rental desk location.</p></section>':id==="nossob-kgalagadi"?'<section><h2>Watching wildlife at Nossob</h2><p>Read the date and time in the lower corner of the SANParks photograph. Compare the same patch of ground in successive frames to spot animals near the edge of the view. A quiet frame shows only the area in front of this camera. Wildlife can move through between photographs.</p><h2>When should you check again?</h2><p>Try comparing the view near dawn with the same scene later in the day. Use the time shown on the photograph to plan your next check from another time zone. Look for tracks and shadows around the water before zooming in. If the timestamp has stayed the same, you are still looking at the previous capture.</p></section>':"")+(id==="us-acadia-jordan-pond"?'<section><h2>Planning a meal at Jordan Pond House</h2><p>The camera can update even when the restaurant is closed for the season. Check service dates and reservation options before setting out. Allow time to reach the restaurant from your parking spot or shuttle stop.</p><a href="https://jordanpondhouse.com/">Check Jordan Pond House dining dates and reservations</a></section>':id==="south-korea-muju-deogyusan"?'<section><h2>Which Muju ticket fits your day?</h2><p>For a sightseeing trip to Deogyusan, ask about a return gondola ride for pedestrians and the last downhill departure. For a ski day, compare the lift session with your lesson start time. Leave time to collect boots and skis before the instructor meets you. If one person in the group wants to sightsee, agree on a meeting point at the base before buying tickets.</p><h2>How to read the Seolcheon camera</h2><p>Look for changes in the people near the lift and the outline of the slope. The photo can stay the same through several refresh countdowns. After dark, floodlights show only part of the mountain. Confirm the runs open for your session with the <a href="https://www.mdysresort.com/english/">resort</a>.</p><h2>Staying at Muju</h2><p>For a morning lesson, compare a night at the resort with travelling in on the day. If arriving by bus, ask the hotel which stop serves your building and how to reach reception with luggage. Check the return connection before committing to an evening session.</p><p>Check your ski dates with the resort before choosing a hotel. Confirm the distance from your room to the rental desk and whether the quoted rate includes lift access. A lit slope alone cannot confirm which lifts are running.</p><a href="https://www.mdysresort.com/english/acco/hotel_tirol.asp">View Hotel Tirol at the resort</a></section>':"")+(id==="antarctica-davis-station"?'<section><h2>How to read the Davis Station webcam</h2><p>Open the Australian Antarctic Program page and look for the date and local time below the station photograph. The camera publishes individual stills. A stationary picture is normal between updates. To check whether the view has changed, return later and compare the two capture times.</p><h2>Which image shows conditions now?</h2><p>Start with the dated photograph if you want the most recent view. The time-lapse plays earlier frames in sequence. It is useful for following cloud movement and changes in light, but the scene partway through the recording may be hours older than the photograph above it.</p><p>If you are comparing Davis with another Antarctic station, write down the local date as well as the hour. The same clock reading at different stations can refer to different moments. For a day-to-day comparison, choose frames from a similar local hour and look at the same fixed feature in each image.</p></section>':"")+factsHtml+guidanceHtml+visitorHtml+localHtml+planningHtml+relatedHtml+'<p>'+'<a class="ern-cta" href="'+base+'?guide='+encodeURIComponent("Show me "+title)+'">Ask ERN Guide →</a>'+shareButton+'</p>'+countryGuide(preferred.country)+trustLinks+'<p class="ern-note">ERN distinguishes live video, refreshed live images, provider-hosted external live sources and reference images. Reference images are never presented as live. A source check confirms ERN verification at that time; it is not a promise about weather, visibility or uninterrupted provider availability.</p>'+shareScript+'</main>'+analyticsScript+'</body></html>';
   const dir="places/"+slug(id);
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(dir+"/index.html",html);
@@ -1638,14 +1771,14 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   if(!place)continue;
   const offers=place.current&&place.hasPlanning?offerForPlace(key):[];
   const url=base+"discover/"+slug+"/";
-  const cards=sections.map(([heading,body,source,label,id])=>{
+  const cards=sections.map(([heading,body,source,label,id],index)=>{
     const offer=offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored);
     const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(/^Explore /i.test(offer.title)?"":offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
-    return '<article'+(id==="viator-phuket-public"?' id="island-tours"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
+    return '<article'+(id==="viator-phuket-public"?' id="island-tours"':tripChoices[key]?' id="choice-'+index+'"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
   }).join("");
   const shortTitle=key==="wanaka-roys-peak-town-view"?"Wānaka: Roys Peak or Mou Waho Island?":title;
   const trail={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Earth Right Now",base],["Year-round trip ideas",base+"discover/#year-round"],[title,url]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))};
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p><section>'+cards+'</section><footer><a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p>'+tripShortcuts(key,offers,sections)+'<section>'+cards+'</section><footer><a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
   fs.mkdirSync("discover/"+slug,{recursive:true});
   fs.writeFileSync("discover/"+slug+"/index.html",html);
 }
