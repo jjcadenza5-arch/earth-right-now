@@ -37,6 +37,13 @@ ERN search is accent-insensitive and can use curated local-language place aliase
 ## Trip planning after viewing
 The Places directory supports searching by destination, reviewed local names and eligible travel options. Visitors can filter for trip planning resources at https://earthrightnow.app/places/?resources=planning. Individual destination pages may link to hotels, activities, transport and other travel services when their current-view and partner verification gates permit. The camera is the primary experience; visitors choose whether to open a clearly identified provider link. Affiliate links can earn ERN a commission on eligible purchases and do not influence camera ranking. Check the provider for availability, prices and booking conditions.
 
+## Destination guides and camera views
+- [Auckland harbour hotels, ferries and tours](https://earthrightnow.app/discover/auckland-harbour-hotels-and-tours/) — Compare a harbour cruise with a Waiheke ferry. The [Ōkahu Bay view](https://earthrightnow.app/places/nz-okahu-bay/) shows a different part of the harbour from the downtown ferry terminal.
+- [Hakkoda onsen or Aomori hotel](https://earthrightnow.app/discover/hakkoda-where-to-stay/) — Compare mountain and city stays. Check the [Hakkoda view](https://earthrightnow.app/places/japan-hakkoda-mountains/) for visibility and the ropeway operator for service status.
+- [Brooklyn waterfront hotels and tours](https://earthrightnow.app/discover/brooklyn-waterfront-where-to-stay/) — Compare a DUMBO walk with a Navy Yard tour. See the [New York Harbor view](https://earthrightnow.app/places/new-york-harbor/) for waterfront context.
+
+Check each view’s source label and timestamp before describing conditions. Camera images cannot confirm transport schedules, tour availability or hotel inventory.
+
 ## Attribution
 Third-party cameras, streams and source pages remain owned/operated by their providers unless explicitly stated otherwise. ERN acts as a discovery bridge and curator.
 
