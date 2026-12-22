@@ -9171,8 +9171,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://nozawaski.com/winter/course/livecam_map/",
     "attribution": "Nozawa Onsen Snow Resort",
-    "checkedAt": "2026-12-02T04:49:32Z",
-    "lastSuccessfulCheck": "2026-12-02T04:49:32Z",
+    "checkedAt": "2026-12-22T16:51:10Z",
+    "lastSuccessfulCheck": "2026-12-22T16:51:10Z",
     "quality": 96,
     "freshness": 96,
     "moment": 96,
@@ -9180,7 +9180,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Nozawa Onsen Snow Resort live-camera map; ERN links externally.",
-    "freshnessEvidence": "On 2 December 2026 at 04:49:32 UTC, the provider-linked Yamabiko D course and Paradise course JPEGs both visibly showed snow. Last-Modified was 04:48:30 UTC and 04:48:36 UTC respectively. The separate Mount Kenashi summit still was dated 28 November and was not renewed.",
+    "freshnessEvidence": "Official resort livecams page linked both 1280px JPEGs. On 22 December 2026 the browser reported Yamabiko D modification advancing from 23:49:20 to 23:50:20 and Paradise from 23:49:07 to 23:51:07 (browser local). File updates only, no capture clock or summit claim.",
     "searchSupplemental": true
   },
   {
