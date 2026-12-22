@@ -1,3 +1,7 @@
+## 2026-12-22 — Booking visibility and camera checks
+
+2855bb0cb9cc4b3027011f90bd129ba74fe00fb3 passed all 122 release tests and Pages. Verified localized comparison entry above winter links in English and eight placements across Auckland (Ōkahu Bay), Brooklyn and Hakkoda. Prioritized by owner report in Operations 2282, without publishing private counts. Aso and Panorama official stills verified dated Dec 22 and pages returned 200 and indexable. No commission, indexing or uplift claim.
+
 ## 2026-12-22 — Himos, Nossob and Muju
 
 a54fa682336a785451a30ba1dd28d29d4075a1cf passed Pages, syntax and Operations. Verified dated Himos and Nossob photos. Both pages and expanded Muju returned HTTP 200, indexable, zero audit issues. Discover displayed seven existing hotel and six activity affiliate links across Engelberg, Hakkoda, Tekapo, Davos and Franz Josef. No new partner inventory or earnings confirmed. Cyprus and Bonaire playback unverified.
