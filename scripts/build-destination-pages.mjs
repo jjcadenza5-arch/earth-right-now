@@ -849,6 +849,69 @@ const decisionGuides=[
 ];
 // Editorial shortcuts reuse only the current, place-specific offers already cleared for this page.
 const tripChoices={
+  "thailand-phuket-karon": [
+    "Check whether your tour picks up at your Karon hotel or requires a separate ride to the pier.",
+    [
+      "viator-phuket-public",
+      "Explore Phuket tours"
+    ]
+  ],
+  "japan-noboribetsu-jigokudani": [
+    "Staying overnight? Check the last dinner seating before choosing your arrival time. For a day trip, confirm the departure point in Sapporo.",
+    [
+      "trip-com-hotel-842622",
+      "Dai-ichi Takimotokan rates"
+    ],
+    [
+      "viator-noboribetsu-lake-toya-nature--japan-noboribetsu-jigokudani",
+      "Lake Toya day tour from Sapporo"
+    ],
+    [
+      "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani",
+      "New Chitose car rental"
+    ]
+  ],
+  "japan-sapporo-station": [
+    "For a late arrival, compare the last train with a transfer that allows for baggage collection. Check the hotel’s latest check-in time.",
+    [
+      "trip-com-train-new-chitose-airport-to-sapporo-hokkaido--japan-sapporo-station",
+      "Airport train to Sapporo"
+    ],
+    [
+      "viator-sapporo-cts-airport-transfer--japan-sapporo-station",
+      "Private airport transfer"
+    ],
+    [
+      "trip-com-hotel-705159",
+      "JR Tower Hotel Nikko rates"
+    ]
+  ],
+  "switzerland-bern-casino": [
+    "Compare the end of the walk with your return train. If staying overnight, ask the hotel about luggage storage before check-in.",
+    [
+      "viator-bern-unesco-walk",
+      "Old Town walking tour"
+    ],
+    [
+      "trip-com-hotel-2134821",
+      "Best Western Plus Hotel Bern rates"
+    ]
+  ],
+  "nz-greymouth": [
+    "Check that the train starts in Greymouth. If adding a Punakaiki tour, confirm the return time before buying a same-day rail ticket.",
+    [
+      "viator-greymouth-tranzalpine",
+      "Train to Christchurch"
+    ],
+    [
+      "trip-com-hotel-1372665",
+      "Copthorne Greymouth rates"
+    ],
+    [
+      "viator-greymouth-punakaiki",
+      "Punakaiki tour"
+    ]
+  ],
   "us-smokies-newfound-gap":["If the overlook is your priority, look for Newfound Gap by name in the itinerary. Check the pickup point and cancellation deadline.",["viator-great-smoky-mountains-public--us-smokies-newfound-gap","Explore Gatlinburg tours"]],
   "singapore-woodlands-causeway":["Allow time for both checkpoints. Compare last entry times and ticket change rules before booking a same-day visit.",["klook-singapore-woodlands-causeway","Explore Singapore activities"]],
   "auckland-viaduct-harbour": [
@@ -974,7 +1037,7 @@ function tripShortcuts(key,offers,sections){
     if(!offer)return "";
     if(sections){
       const index=sections.findIndex(row=>row[4]===id);
-      return index<0?"":'<a href="#choice-'+index+'">'+esc(label)+'</a>';
+      return index<0?"":'<a href="#'+(id==="viator-phuket-public"?"island-tours":"choice-"+index)+'">'+esc(label)+'</a>';
     }
     return '<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+esc(label)+' · '+esc(offer.provider)+' ↗</a>';
   }).filter(Boolean);
@@ -1040,9 +1103,9 @@ for(const [id,items] of map){
     "thailand-phuket-karon":["Karon Beach Webcam – Phuket","See Karon Beach from Marina Phuket Resort, check the camera status and compare airport bus and taxi options for your hotel."],
     "wanaka-roys-peak-town-view":["Roys Peak Webcam – Wānaka","Check the Roys Peak webcam overlooking Wānaka town in New Zealand. Look at the photo time before comparing lake visibility with conditions on the trail."],
     "south-korea-muju-deogyusan":["Muju Resort Webcam","Check Muju Deogyusan Resort webcam availability and confirm lift operations before planning a ski day in South Korea."],
-    "mendoza-plaza-independencia":["Plaza Independencia Webcam – Mendoza","Check municipal camera details for Plaza Independencia in Mendoza, Argentina. Check the square’s camera status before planning a city walk."],
+    "mendoza-plaza-independencia":["Mendoza Plaza Independencia","See Plaza Independencia in Mendoza, Argentina. Check the image time and plan where to meet for a city walk or a tour pickup."],
     "panama-canal-cocoli-locks":["Cocolí Locks Webcam – Panama Canal","Check the Panama Canal Authority camera status for Cocolí Locks. Ship movements vary throughout the day, so check the image time before watching."],
-    "japan-sapporo-station":["Sapporo Station Railway Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
+    "japan-sapporo-station":["Sapporo Station Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
     "new-york-harbor":["New York Harbor & Skyline Webcam","Check New York Harbor camera availability and compare Manhattan skyline views from the waterfront. Confirm ferry times separately before heading to the pier."],
     "taitung-jinzun":["Jinzun Coast Webcam – Taitung","Check the official Jinzun camera in eastern Taiwan and compare Taitung city hotels with coastal stays before planning your trip."],
     "rio-copacabana":["Copacabana Beach Webcam – Rio","Check the Copacabana Beach camera status in Rio de Janeiro. Look for haze along the shore and check local beach flags before swimming."]
@@ -1140,7 +1203,7 @@ for(const [id,items] of map){
   const guidanceHtml=Array.isArray(viewingGuidance[id])?'<section aria-label="Viewing and visit guidance"><h2>What to look for and how to plan</h2>'+viewingGuidance[id].map(text=>'<p>'+esc(text)+'</p>').join('')+'</section>':'';
 
 
-  const crossingAdvice=id==="singapore-woodlands-causeway"?'<section><h2>Which direction should I check?</h2><p>Leaving Singapore for Johor Bahru? Use the view towards Johor. For a trip into Singapore, compare the view towards the Bukit Timah Expressway (BKE) on <a href="https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html">LTA traffic cameras</a>. Check both timestamps before comparing the queues.</p><p>If you are travelling by bus, a clear road can still mean a wait inside the checkpoint or at the boarding bay. Leave time for the onward journey from Woodlands to your attraction.</p></section>':id==="us-smokies-newfound-gap"?'<section><h2>Stopping at Newfound Gap?</h2><p>If you plan to park for more than 15 minutes, check the <a href="https://www.nps.gov/grsm/planyourvisit/fees.htm">park parking tag requirements</a> before driving up. A tag does not reserve a space. If you plan a walk, count the whole time your vehicle will be parked, including photo stops.</p></section>':"";
+  const crossingAdvice=id==="mendoza-plaza-independencia"?'<section><h2>Meeting a tour at Plaza Independencia?</h2><p>Ask for the street corner or a map pin before leaving your hotel. A camera view of the square may show a different entrance from the one your guide uses. For a winery excursion, confirm whether your ticket includes hotel pickup or requires you to meet the van in town.</p></section>':id==="singapore-woodlands-causeway"?'<section><h2>Which direction should I check?</h2><p>Leaving Singapore for Johor Bahru? Use the view towards Johor. For a trip into Singapore, compare the view towards the Bukit Timah Expressway (BKE) on <a href="https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html">LTA traffic cameras</a>. Check both timestamps before comparing the queues.</p><p>If you are travelling by bus, a clear road can still mean a wait inside the checkpoint or at the boarding bay. Leave time for the onward journey from Woodlands to your attraction.</p></section>':id==="us-smokies-newfound-gap"?'<section><h2>Stopping at Newfound Gap?</h2><p>If you plan to park for more than 15 minutes, check the <a href="https://www.nps.gov/grsm/planyourvisit/fees.htm">park parking tag requirements</a> before driving up. A tag does not reserve a space. If you plan a walk, count the whole time your vehicle will be parked, including photo stops.</p></section>':"";
   const offers=currentItems.length?offerForPlace(id):[];
   const locals=localForPlace(id);
   const stayOffer=offers.find(offer=>offer.intent==="stay");
@@ -1878,7 +1941,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
