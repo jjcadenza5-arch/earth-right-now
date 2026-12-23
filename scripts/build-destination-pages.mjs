@@ -1883,17 +1883,17 @@ const staticUrls=[
   ...discoverRows.map(x=>({loc:x.url,lastmod:x.lastmod})),
   ...localizedDiscoverRows,
   {loc:base+"about.html",lastmod:staticLastmod},
-  {loc:base+"contact.html",lastmod:staticLastmod},
+  {loc:base+"contact.html",lastmod:"2026-12-23"},
   {loc:base+"partners.html",lastmod:"2026-12-23"},
   {loc:base+"how-ern-works.html",lastmod:staticLastmod},
   {loc:base+"source-policy.html",lastmod:staticLastmod},
   {loc:base+"editorial-principles.html",lastmod:staticLastmod},
   {loc:base+"faq.html",lastmod:staticLastmod},
   {loc:base+"privacy.html",lastmod:staticLastmod},
-  {loc:base+"for-places.html",lastmod:staticLastmod},
+  {loc:base+"for-places.html",lastmod:"2026-12-23"},
   {loc:base+"now-moments.html",lastmod:staticLastmod},
   {loc:base+"stories.html",lastmod:staticLastmod},
-  {loc:base+"press.html",lastmod:staticLastmod}
+  {loc:base+"press.html",lastmod:"2026-12-23"}
 ];
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...staticUrls,...urls].map(u=>'  <url><loc>'+u.loc.replace(/&/g,"&amp;")+'</loc>'+(u.lastmod?'<lastmod>'+u.lastmod+'</lastmod>':'')+'</url>').join("\n")+'\n</urlset>\n';
 fs.writeFileSync("sitemap.xml",xml);
