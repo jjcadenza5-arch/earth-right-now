@@ -912,8 +912,20 @@ const tripChoices={
       "Punakaiki tour"
     ]
   ],
-  "us-smokies-newfound-gap":["If the overlook is your priority, look for Newfound Gap by name in the itinerary. Check the pickup point and cancellation deadline.",["viator-great-smoky-mountains-public--us-smokies-newfound-gap","Explore Gatlinburg tours"]],
-  "singapore-woodlands-causeway":["Allow time for both checkpoints. Compare last entry times and ticket change rules before booking a same-day visit.",["klook-singapore-woodlands-causeway","Explore Singapore activities"]],
+  "us-smokies-newfound-gap": [
+    "If the overlook is your priority, look for Newfound Gap by name in the itinerary. Check the pickup point and cancellation deadline.",
+    [
+      "viator-great-smoky-mountains-public--us-smokies-newfound-gap",
+      "Explore Gatlinburg tours"
+    ]
+  ],
+  "singapore-woodlands-causeway": [
+    "Allow time for both checkpoints. Compare last entry times and ticket change rules before booking a same-day visit.",
+    [
+      "klook-singapore-woodlands-causeway",
+      "Explore Singapore activities"
+    ]
+  ],
   "auckland-viaduct-harbour": [
     "Compare airport pickup times with hotel check-in and leave a buffer before a harbour departure.",
     [
@@ -942,6 +954,10 @@ const tripChoices={
     [
       "viator-auckland-harbour-cruise--nz-okahu-bay",
       "Harbour cruise dates"
+    ],
+    [
+      "viator-okahu-rangitoto-day-kayak",
+      "Rangitoto kayak trip"
     ]
   ],
   "new-york-harbor": [
@@ -957,6 +973,10 @@ const tripChoices={
     [
       "viator-liberty-ellis-guided",
       "Liberty and Ellis Island tours"
+    ],
+    [
+      "viator-brooklyn-bridge-dumbo-walk",
+      "Brooklyn Bridge walking tour"
     ]
   ],
   "japan-nozawa-onsen": [
@@ -968,6 +988,10 @@ const tripChoices={
     [
       "trip-com-hotel-5152314",
       "Kiriya Ryokan rates"
+    ],
+    [
+      "viator-nozawa-onsen-winter-day-trip",
+      "Snow monkey and temple trip"
     ]
   ],
   "japan-hakkoda-mountains": [
@@ -979,6 +1003,10 @@ const tripChoices={
     [
       "trip-com-hotel-1678795",
       "Hotel JAL City Aomori rates"
+    ],
+    [
+      "viator-aomori-hakkoda-custom-selected",
+      "Custom Aomori tour options"
     ]
   ],
   "japan-shinchitose2-stv-view": [
@@ -1005,6 +1033,10 @@ const tripChoices={
     [
       "viator-eastern-taiwan-private-tour",
       "Taipei departure dates"
+    ],
+    [
+      "viator-taitung-paddleboard-from-hualien",
+      "Paddleboarding from Hualien"
     ]
   ],
   "levi-ski-resort": [
@@ -1094,6 +1126,9 @@ for(const [id,items] of map){
   const exactPageName=leadSource?title:pageName;
   const heading=aucklandCamera?"Auckland Viaduct Harbour Live Webcam":exactPageName+(leadSource?(imageOnly?" — current image":" live now"):" — place information");
   const travelCopy={
+    "japan-noboribetsu-jigokudani":["Noboribetsu Webcam","Check Jigokudani camera status in Hokkaido, then compare a day trip from Sapporo with a night at an onsen hotel."],
+    "nz-greymouth":["Greymouth Webcam","Check views in Greymouth, New Zealand, and plan a TranzAlpine train journey or a visit to Punakaiki."],
+    "switzerland-bern-casino":["Bern Old Town Webcam","Check Bern’s Old Town camera status, then compare an overnight stay with a guided walk or day trip."],
     "nossob-kgalagadi":["Nossob Webcam","Check the SANParks still from Nossob Rest Camp in Kgalagadi. Compare the image timestamp before looking for wildlife."],
     "finland-himos":["Himos Ski Webcam","Compare Himos slope photographs in Finland. Check the capture time on each view and confirm lift hours before leaving."],
     "antarctica-davis-station":["Davis Station Webcam","See the Australian Antarctic Program’s Davis Station webcam image. Check the local timestamp and compare the latest still with the station time-lapse."],
@@ -1941,7 +1976,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
