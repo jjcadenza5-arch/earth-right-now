@@ -1884,6 +1884,7 @@ const staticUrls=[
   ...localizedDiscoverRows,
   {loc:base+"about.html",lastmod:staticLastmod},
   {loc:base+"contact.html",lastmod:staticLastmod},
+  {loc:base+"partners.html",lastmod:"2026-12-23"},
   {loc:base+"how-ern-works.html",lastmod:staticLastmod},
   {loc:base+"source-policy.html",lastmod:staticLastmod},
   {loc:base+"editorial-principles.html",lastmod:staticLastmod},
