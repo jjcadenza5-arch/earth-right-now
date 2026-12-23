@@ -83,30 +83,36 @@ const decisionGuides=[
   [
     "japan-nozawa-onsen",
     "nozawa-onsen-hotel-or-ryokan",
-    "Nozawa Onsen ski stays – hotel or ryokan?",
-    "Compare Nozawa Grand Hotel and Kiriya Ryokan, plan the bus from Iiyama and decide how many lift days to buy for a winter stay.",
+    "Nozawa Grand Hotel or Kiriya Ryokan?",
+    "Compare Nozawa Onsen ski stays by room type, private baths and bedding. Plan the bus from Iiyama and work out how many ski days fit your trip.",
     "Nozawa Onsen, Nagano, Japan",
-    "Choose your room around the first and last hours of your day. A skier with an early lesson needs a short route to the rental desk. A family arriving late needs a check-in time that works with the last bus.",
+    "For a private outdoor soak after skiing, start with Nozawa Grand Hotel’s B and C rooms. For a tatami room with a separate sleeping area, look at Kiriya Ryokan’s Japanese-Western option. Compare the exact room names before you compare prices.",
     [
+      [
+        "Nozawa Grand Hotel for a private outdoor bath",
+        "Room B pairs low twin beds with a six-mat tatami space. Room C has twin beds and a larger ten-mat space. Both list a private open-air bath. If a booking site shows only “twin room”, confirm the bath in writing before paying the premium.",
+        "https://nozawagrandhotel.com/rooms/en",
+        "Hotel room layouts",
+        "trip-com-nozawa-grand-hotel"
+      ],
+      [
+        "Kiriya Ryokan for a family or mixed bedding",
+        "The Japanese-Western room has a twin bedroom and a tatami side room. Kiriya lists a bathroom for that layout and the Japanese Family room. The Traditional and Standard listings specify a toilet and sink. Ask about bathing arrangements if anyone needs a private shower.",
+        "https://kiriya.jp/eng/accommodation",
+        "Ryokan room facilities",
+        "trip-com-hotel-5152314"
+      ],
+      [
+        "How to compare a two-night stay",
+        "Set the same dates and enter each child’s age. Compare the final total for the whole party after meals and fees. If a dinner plan costs ¥12,000 extra for two people over two nights, that works out to ¥3,000 per person per dinner. If your bus gets you there after dinner service, ask whether you can book the meal for the second evening only.",
+        "",
+        ""
+      ],
       [
         "From Iiyama Station to your door",
         "Match your train arrival with the bus to Nozawa Onsen. Allow time to collect ski bags and find the stop. Ask your host which village stop to use and whether they can collect you. A short walk on a map can feel much longer uphill with luggage in snow.",
         "https://en.nozawaski.com/access/coming-train-bus/",
         "Resort train and bus connections"
-      ],
-      [
-        "When to choose Nozawa Grand Hotel",
-        "If you plan to ski on checkout day, ask whether you can leave luggage, change clothes and collect your bags before the return bus. Compare the total room price for your party including breakfast. Ask when breakfast starts if you have a morning lesson.",
-        "",
-        "",
-        "trip-com-nozawa-grand-hotel"
-      ],
-      [
-        "What to check at Kiriya Ryokan",
-        "If dinner at the inn is part of the trip, confirm your chosen meal plan and the latest arrival for dinner before reserving the train. Check the bedding and bathroom arrangement for the exact room type. Ask about dietary requests before paying a nonrefundable rate.",
-        "",
-        "",
-        "trip-com-hotel-5152314"
       ],
       [
         "Two nights can mean one ski day",
@@ -233,15 +239,15 @@ const decisionGuides=[
         "trip-com-hotel-2565038--nz-okahu-bay"
       ],
       [
-        "Getting from the airport to the waterfront",
-        "Use your hotel address for the transfer quote. Check how many suitcases the vehicle can carry and whether the driver waits if your flight is delayed. For a family arriving late, compare the whole vehicle price with the total cost of separate fares and the final ride to reception.",
-        "",
-        "",
+        "AirportLink or a pickup to the waterfront?",
+        "Take AirportLink to Puhinui Station, then check Auckland Transport for the city train or replacement bus on your arrival date. Include the final walk or ride from the station to your hotel. For a late flight, check the last connection from Puhinui as well as the airport bus. If you miss the last train, compare a pickup from the terminal.",
+        "https://at.govt.nz/bus-train-ferry/bus-services/airport-services/",
+        "AirportLink and rail connections",
         "welcome-pickups-okahu-auckland-transfer"
       ],
       [
         "Compare a private pickup for your group",
-        "Get a second quote for the same flight, destination and number of bags. Include child seats and extra stops in both quotes. If you are heading out on the water, check whether your accommodation can hold bags before check-in.",
+        "Use the hotel address for a door-to-door quote. Include luggage, child seats, waiting time and extra stops. Divide the full vehicle price by your group size and compare that with each passenger’s public transport cost. If a sailing follows your flight, check how much time you need to leave bags at the hotel and reach the pier.",
         "",
         "",
         "kiwitaxi-auckland-airport-private-transfer--nz-okahu-bay"
@@ -1564,6 +1570,7 @@ const japanStops=[
     "kyoto-kifune-shrine"
   ]
 ];
+japanStops.push(["Nozawa Onsen","Ski and stay in a hot spring village","Check the bus from Iiyama before choosing a dinner plan. If a private outdoor bath is important, compare the B and C room descriptions at Nozawa Grand Hotel with the bathroom arrangements at Kiriya Ryokan.","Nozawa Onsen","en.nozawaski.com/access/coming-train-bus/","Train and bus connections","trip-com-nozawa-grand-hotel","japan-nozawa-onsen"]);
 const japanCards=japanStops.map(([name,fit,tip,label,official,action,offerId,key],i)=>{
   const place=placeRows.find(p=>p.id===key);
   const url=base+"places/"+key+"/";
@@ -1789,7 +1796,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const url=base+"discover/"+slug+"/";
   const cards=sections.map(([heading,body,source,label,id],index)=>{
     const offer=offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored);
-    const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(/^Explore /i.test(offer.title)?"":offer.intent==="stay"?"Check rates for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
+    const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(/^Explore /i.test(offer.title)?"":offer.intent==="stay"?"Check rates for ":offer.intent==="transport"?"Check prices for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
     return '<article'+(id==="viator-phuket-public"?' id="island-tours"':tripChoices[key]?' id="choice-'+index+'"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
   }).join("");
   const onward={
@@ -1864,7 +1871,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["nozawa-onsen-hotel-or-ryokan","new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","auckland-harbour-hotels-and-tours","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-21"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
