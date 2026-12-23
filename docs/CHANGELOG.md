@@ -1,3 +1,7 @@
+## 2026-12-23 — Travel sponsorship enquiries
+
+64f2aab9db377294f5bf3694b8f9e18334d82848 passed Pages, Syntax, Operations and 122 tests. Added partners.html with introductory monthly proposal rates of USD 25, 49 and 99, linked from home, Contact, For Places and the media kit. Three mailto templates checked locally against the public contact address. No outreach sent, payments collected, sponsored inventory activated or editorial rankings changed. Include a deployment-triggering change when updating partners.html because an isolated edit did not trigger Pages.
+
 ## 2026-12-23 — Nozawa room comparison and Auckland airport options
 
 ca59aa2557e2e709816add57dfce5782bebff953 passed 122 release tests, Pages, Syntax and Operations. Nozawa compares room categories using hotel sources and appears in the Japan winter guide. Auckland includes AirportLink and Puhinui alongside transfer quotes. Three updated guides returned 200, indexable, no on-page issues. IndexNow accepted all three. Google indexing and revenue changes unconfirmed. Existing link expiry dates preserved.
