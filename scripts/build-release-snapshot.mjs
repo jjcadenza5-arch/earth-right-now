@@ -120,6 +120,7 @@ await cp(new URL("../editorial-principles.html",import.meta.url),new URL("editor
 await cp(new URL("../faq.html",import.meta.url),new URL("faq.html",dist));
 await cp(new URL("../llms.txt",import.meta.url),new URL("llms.txt",dist));
 await cp(new URL("../press.html",import.meta.url),new URL("press.html",dist));
+await cp(new URL("../partners.html",import.meta.url),new URL("partners.html",dist));
 await cp(new URL("../data/public-brand-facts.json",import.meta.url),new URL("data/public-brand-facts.json",dist));
 await cp(new URL("../deploy/_headers",import.meta.url),new URL("_headers",dist));
 await cp(new URL("../deploy/_redirects",import.meta.url),new URL("_redirects",dist));
