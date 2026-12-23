@@ -1,3 +1,7 @@
+## 2026-12-23 — Five trip guides and directory renewal
+
+Feature 4017ae13e553d53b1b8ee54f3333e63c7867a4cf released in e9af8bf8dc7c3c6f4ca46e66ebe1fd0685f9c918 after rechecking five primary local directory listings and shortening summaries to respect the existing 575 KB limit. All 122 smoke tests, Pages and Operations passed. Added 12 eligibility-gated affiliate shortcuts and matching guide jumps for Karon, Noboribetsu, Sapporo, Bern and Greymouth. Preserved the Phuket island-tours fragment. Updated Mendoza meeting-point guidance. Public audit returned 200 and indexable for all six place pages and five guides. The five camera pages gained 1, 3, 3, 2 and 3 external links respectively. Long metadata remains on Noboribetsu, Greymouth and Bern, with a thin-content warning on Mendoza. No conversion uplift verified.
+
 ## 2026-12-23 — Woodlands, Newfound Gap and Wānaka trip planning
 
 c872fdc1a002e6ec358dff42a18e65b311db5178 passed Pages, Syntax, Operations and 122 smoke tests. Added eligibility-gated Klook and Viator shortcuts and guide jumps for Woodlands and Newfound Gap, shortened the Woodlands title, added direction and parking guidance, and expanded the Wānaka guide with coach connection advice. Public audit returned 200 and indexable with no on-page warnings for all three places and three guides. Google indexing and booking outcomes unverified. Search Console baseline Nov 23–Dec 20 (place impressions/clicks) Woodlands 52/0, Newfound Gap 151/0, Wānaka 225/4.
