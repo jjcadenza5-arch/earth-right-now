@@ -8872,5 +8872,40 @@
     "rightsBasis": "External link to the tourism authority broadcast identified on its Jinzun camera page. No embedding or rebroadcast.",
     "freshnessEvidence": "22 December 2026. The official Jinzun page embeds ZdqHgQwvZOw. The authority channel Live tab marks that exact stream LIVE and the watch page showed five watching now. External listing verified only. No decoded frames, capture time or embedded playback proof.",
     "alternateOfSourceId": "taitung-jinzun"
+  },
+  {
+    "id": "auckland-viaduct-provider",
+    "alternateOfSourceId": "auckland-viaduct-harbour",
+    "placeId": "auckland-viaduct-harbour",
+    "title": "Auckland Viaduct Harbour Webcam",
+    "country": "New Zealand",
+    "region": "Auckland",
+    "timeZone": "Pacific/Auckland",
+    "provider": "Auckland Viaduct View",
+    "attribution": "Auckland Viaduct View",
+    "categories": [
+      "Cities & Harbours",
+      "Beautiful Earth",
+      "Interesting Earth"
+    ],
+    "truth": "EXTERNAL_LIVE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://www.youtube.com/watch?v=wVtzYZkjQS8",
+    "officialUrl": "https://www.youtube.com/@aucklandviaduct/streams",
+    "rightsSourceUrl": "https://www.youtube.com/@aucklandviaduct/streams",
+    "checkedAt": "2026-12-23T07:29:53Z",
+    "lastSuccessfulCheck": "2026-12-23T07:29:53Z",
+    "quality": 80,
+    "freshness": 80,
+    "moment": 73,
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "story": "Auckland Viaduct View lists this harbour and Harbour Bridge broadcast as live. Open YouTube to check the view and playback.",
+    "rightsBasis": "Link only to the camera operator’s publicly listed broadcast. No embedding or rebroadcast.",
+    "freshnessEvidence": "23 December 2026. Auckland Viaduct View Live tab marked wVtzYZkjQS8 LIVE and the matching watch page showed 7 watching now and a 27 November start. The older nLCMw_Fh0u0 listing is archived. External listing only, no frames decoded or embedded playback verified."
   }
 ]
