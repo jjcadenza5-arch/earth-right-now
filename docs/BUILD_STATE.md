@@ -1,3 +1,7 @@
+## 2026-12-23 — Woodlands, Newfound Gap and Wānaka trip planning
+
+c872fdc1a002e6ec358dff42a18e65b311db5178 passed Pages, Syntax, Operations and 122 smoke tests. Added eligibility-gated Klook and Viator shortcuts and guide jumps for Woodlands and Newfound Gap, shortened the Woodlands title, added direction and parking guidance, and expanded the Wānaka guide with coach connection advice. Public audit returned 200 and indexable with no on-page warnings for all three places and three guides. Google indexing and booking outcomes unverified. Search Console baseline Nov 23–Dec 20 (place impressions/clicks) Woodlands 52/0, Newfound Gap 151/0, Wānaka 225/4.
+
 ## 2026-12-23 — Travel sponsorship enquiries
 
 64f2aab9db377294f5bf3694b8f9e18334d82848 passed Pages, Syntax, Operations and 122 tests. Added partners.html with introductory monthly proposal rates of USD 25, 49 and 99, linked from home, Contact, For Places and the media kit. Three mailto templates checked locally against the public contact address. No outreach sent, payments collected, sponsored inventory activated or editorial rankings changed. Include a deployment-triggering change when updating partners.html because an isolated edit did not trigger Pages.
