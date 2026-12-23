@@ -1,3 +1,7 @@
+## 2026-12-23 — Nozawa room comparison and Auckland airport options
+
+ca59aa2557e2e709816add57dfce5782bebff953 passed 122 release tests, Pages, Syntax and Operations. Nozawa compares room categories using hotel sources and appears in the Japan winter guide. Auckland includes AirportLink and Puhinui alongside transfer quotes. Three updated guides returned 200, indexable, no on-page issues. IndexNow accepted all three. Google indexing and revenue changes unconfirmed. Existing link expiry dates preserved.
+
 ## 2026-12-23 — Auckland Viaduct provider link and travel guide discovery
 
 b237f9de08d23028908913c5e51ffbe315cfd34d passed Pages, Syntax, Operations and 122 release tests. Confirmed Auckland Viaduct View lists wVtzYZkjQS8 as live. No decoded video, so no embedded proof renewed. Public Viaduct page opened the correct external route on inspection and showed three affiliate shortcuts plus the Auckland guide. Verified Jinzun provider URL, five Japan and three New Zealand country guide links and two onward guides on New Chitose. Welcome Pickups placements retain 27 December expiry. No verified revenue outcome.
