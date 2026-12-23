@@ -1872,7 +1872,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
   ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
-  {loc:japanUrl,lastmod:"2026-12-21"},
+  {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
   {loc:base+"places/",lastmod:latestDate(sources)||staticLastmod},
