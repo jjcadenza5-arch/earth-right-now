@@ -1193,12 +1193,13 @@ for(const [id,items] of map){
   const coverPath="assets/card-photos/"+slug(id)+".jpg";
   const coverUrl=photo?.localCover===true&&fs.existsSync(coverPath)?base+coverPath:"";
   const photoLabel=photo?.photoKind==="satellite"?"Archival satellite image":photo?.photoKind==="aerial"?"Archival aerial photo":"Archival photo";
-  const leadAction=leadSource?.truth==="LIVE_IMAGE"?"See current image":leadSource?"Watch live":scheduledClosedItems.length?"Check live hours":"Explore current ERN windows";
+  const providerListing=leadSource?.truth==="EXTERNAL_LIVE"&&leadSource.playback==="EXTERNAL"&&leadSource.permission==="LINK_ONLY"&&leadSource.sourceLinkHold!==true&&["auckland-viaduct-provider","taitung-jinzun-provider"].includes(leadSource.id)?safe(leadSource.sourceUrl):null;
+  const leadAction=providerListing?"Open broadcast on YouTube":leadSource?.truth==="LIVE_IMAGE"?"See current image":leadSource?"Watch live":scheduledClosedItems.length?"Check live hours":"Explore current ERN windows";
   const externalImageUrl=leadSource?.truth==="LIVE_IMAGE"&&leadSource.playback==="EXTERNAL"&&leadSource.sourceLinkHold!==true
     ?safe(leadSource.sourceUrl||leadSource.officialUrl)
     :null;
-  const leadUrl=externalImageUrl||(leadSource?base+'?q='+encodeURIComponent(title)+'#view='+encodeURIComponent(leadSource.id):scheduledClosedItems.length?"#earth-views":base+'?q='+encodeURIComponent(title));
-  const leadLinkAttributes=externalImageUrl
+  const leadUrl=providerListing||externalImageUrl||(leadSource?base+'?q='+encodeURIComponent(title)+'#view='+encodeURIComponent(leadSource.id):scheduledClosedItems.length?"#earth-views":base+'?q='+encodeURIComponent(title));
+  const leadLinkAttributes=providerListing||externalImageUrl
     ?(leadSource.externalWindowRequired===true?' target="_blank"':'')+' rel="noopener noreferrer"'
     :"";
   const cameraLead='<div class="ern-camera-lead'+(coverUrl?' has-photo':'')+'"><div><p>'+esc(desc)+'</p><a class="ern-cta" href="'+esc(leadUrl)+'"'+leadLinkAttributes+'>'+leadAction+' →</a></div>'
