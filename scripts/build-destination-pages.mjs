@@ -1126,6 +1126,8 @@ for(const [id,items] of map){
   const exactPageName=leadSource?title:pageName;
   const heading=aucklandCamera?"Auckland Viaduct Harbour Live Webcam":exactPageName+(leadSource?(imageOnly?" — current image":" live now"):" — place information");
   const travelCopy={
+    "nz-okahu-bay":["Ōkahu Bay Webcam","Check Auckland’s Ōkahu Bay camera and compare harbour cruises, Rangitoto kayak trips and waterfront stays."],
+    "japan-hakkoda-mountains":["Hakkoda Webcam","Check visibility in the Hakkoda Mountains and compare a mountain onsen stay with a hotel in Aomori."],
     "japan-noboribetsu-jigokudani":["Noboribetsu Webcam","Check Jigokudani camera status in Hokkaido, then compare a day trip from Sapporo with a night at an onsen hotel."],
     "nz-greymouth":["Greymouth Webcam","Check views in Greymouth, New Zealand, and plan a TranzAlpine train journey or a visit to Punakaiki."],
     "switzerland-bern-casino":["Bern Old Town Webcam","Check Bern’s Old Town camera status, then compare an overnight stay with a guided walk or day trip."],
@@ -1141,7 +1143,7 @@ for(const [id,items] of map){
     "mendoza-plaza-independencia":["Mendoza Plaza Independencia","See Plaza Independencia in Mendoza, Argentina. Check the image time and plan where to meet for a city walk or a tour pickup."],
     "panama-canal-cocoli-locks":["Cocolí Locks Webcam – Panama Canal","Check the Panama Canal Authority camera status for Cocolí Locks. Ship movements vary throughout the day, so check the image time before watching."],
     "japan-sapporo-station":["Sapporo Station Webcam","Check the camera status around Sapporo Station in Hokkaido. Confirm train times with the operator before setting out."],
-    "new-york-harbor":["New York Harbor & Skyline Webcam","Check New York Harbor camera availability and compare Manhattan skyline views from the waterfront. Confirm ferry times separately before heading to the pier."],
+    "new-york-harbor":["New York Harbor Webcam","Check the Manhattan skyline from New York Harbor and compare Brooklyn waterfront stays, walking tours and ferry plans."],
     "taitung-jinzun":["Jinzun Coast Webcam – Taitung","Check the official Jinzun camera in eastern Taiwan and compare Taitung city hotels with coastal stays before planning your trip."],
     "rio-copacabana":["Copacabana Beach Webcam – Rio","Check the Copacabana Beach camera status in Rio de Janeiro. Look for haze along the shore and check local beach flags before swimming."]
   }[id];
