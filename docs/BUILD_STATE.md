@@ -1,3 +1,7 @@
+## 2026-12-24 — Search metadata for three destination pages
+
+a3eba508e6baefb42ffa0ecbbcc35acf269a13b7 passed Pages, Syntax and Operations. Shortened titles and descriptions for Ōkahu Bay, Hakkoda and New York Harbor. Public audit returned HTTP 200 for all three and cleared their metadata-length warnings. New York Harbor was indexable with 27 external links. Ōkahu Bay and Hakkoda served status pages with noindex under existing camera eligibility rules. GA4 authorization remains outstanding. No booking or revenue impact measured.
+
 ## 2026-12-23 — Additional bookable activity choices
 
 d52734289de76064331efe3ef2233efbbb1f0c7e passed Pages, Syntax, Operations and all 122 smoke tests. Added five eligibility-gated shortcuts using existing Viator offer IDs and matching guide anchors for Nozawa, Taitung, Ōkahu Bay, Hakkoda and New York Harbor. Exact URLs, data-offer-id tracking, sponsorship disclosures, camera and source eligibility unchanged. Public audit verified one additional external link on each of the five current camera pages; five guides and all eight place pages returned 200 and indexable. Shortened Bern, Greymouth and Noboribetsu metadata; public audit shows no warnings on those three. Auckland, Hakkoda and New York still have metadata-length warnings. GSC Nov 23–Dec 20: 73 clicks, 5,564 impressions; preceding 28 days 134 clicks and 5,211 impressions. GA4 authorization remains absent; no affiliate outcome or earnings confirmed. No partnership emails sent.
