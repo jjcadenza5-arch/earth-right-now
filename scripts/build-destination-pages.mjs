@@ -109,6 +109,12 @@ const decisionGuides=[
         ""
       ],
       [
+        "Arriving late or skiing at Hikage?",
+        "Nozawa Grand Hotel lists check-in from 3 to 6 p.m. If you expect to arrive later, confirm your arrival with the hotel before reserving and ask about dinner. Kiriya is about three minutes on foot from the Yu-Road moving walkway to the Hikage slopes, according to the ryokan. Check whether it is running on your ski dates and ask Kiriya about late arrival and meals.",
+        "https://nozawagrandhotel.com/FAQ/en",
+        "Nozawa Grand Hotel arrival information"
+      ],
+      [
         "From Iiyama Station to your door",
         "Match your train arrival with the bus to Nozawa Onsen. Allow time to collect ski bags and find the stop. Ask your host which village stop to use and whether they can collect you. A short walk on a map can feel much longer uphill with luggage in snow.",
         "https://en.nozawaski.com/access/coming-train-bus/",
@@ -1978,7 +1984,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:slug==="nozawa-onsen-hotel-or-ryokan"?"2026-12-25":slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
