@@ -1,3 +1,7 @@
+## 2026-12-25 — Nozawa hotel arrival and slope access
+
+97021ba40fa9eac687c4ff607fd600557ebead66 passed GitHub Pages and JavaScript Syntax. Operations failed while building and validating its packet. Added a Nozawa hotel comparison section covering late arrival, dinner and access to Hikage via Yu-Road. Reopened five expired local directory sources and refreshed their review dates to restore the Pages release. Affiliate destinations unchanged. No conversion results measured.
+
 ## 2026-12-25 — 12Go Bangkok to Koh Samui pilot
 
 12Go approved ERN and the owner supplied the tracked route link https://12go.asia/en/travel/Bangkok/Koh-Samui/?z=18053728. Checked that it opens the Bangkok to Koh Samui booking results. The final route URL omits the referral parameter after redirect. Attribution has not been checked in the 12Go dashboard. Keep the original tracked URL for placement. Crystal Bay and Lipa Noi both serve noindex status pages, so the camera-linked pilot is pending source verification. No public booking placement added.
