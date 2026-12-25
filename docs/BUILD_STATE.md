@@ -1,3 +1,7 @@
+## 2026-12-25 — 12Go Bangkok to Koh Samui pilot
+
+12Go approved ERN and the owner supplied the tracked route link https://12go.asia/en/travel/Bangkok/Koh-Samui/?z=18053728. Checked that it opens the Bangkok to Koh Samui booking results. The final route URL omits the referral parameter after redirect. Attribution has not been checked in the 12Go dashboard. Keep the original tracked URL for placement. Crystal Bay and Lipa Noi both serve noindex status pages, so the camera-linked pilot is pending source verification. No public booking placement added.
+
 ## 2026-12-24 — Search metadata for three destination pages
 
 a3eba508e6baefb42ffa0ecbbcc35acf269a13b7 passed Pages, Syntax and Operations. Shortened titles and descriptions for Ōkahu Bay, Hakkoda and New York Harbor. Public audit returned HTTP 200 for all three and cleared their metadata-length warnings. New York Harbor was indexable with 27 external links. Ōkahu Bay and Hakkoda served status pages with noindex under existing camera eligibility rules. GA4 authorization remains outstanding. No booking or revenue impact measured.
