@@ -2,7 +2,7 @@
 
 Matched the owner’s 15 playback observations to the exact provider and player URLs in review batch 259240bc5a2e7ed1. Renewed 14 cameras in the catalog and playback ledger using the original observation times. The Nishiki Market observation was at 05:37 JST, outside the provider’s 11:00–18:00 JST live window. It needs an in-hours check.
 
-Checked the Crystal Bay Beach Resort, Crystal Bay Yacht Club and Lipa Noi cameras. Both Crystal Bay players stalled before decoding video. The Lipa Noi player reported a media error during the check. The 12Go placement still requires a verified Koh Samui camera. The hotel shortcuts and Bangkok–Koh Samui planning guide are in the Pages release candidate.
+Checked the Crystal Bay Beach Resort, Crystal Bay Yacht Club and Lipa Noi cameras. Both Crystal Bay players stalled before decoding video. The Lipa Noi player reported a media error during the check. The 12Go placement still requires a verified Koh Samui camera. GitHub Pages published 3856f7a3693ad560eecb09bcf5a0a8eb95e27bfb. All 122 release smoke tests and the Operations check passed. Verified the 14 playback updates, the Discover hotel filter, the direct Taitung hotel shortcut, and the Bangkok–Koh Samui guide in the public sitemap.
 
 ## 2026-12-26 — Hotel booking navigation and Koh Samui trip planning
 
