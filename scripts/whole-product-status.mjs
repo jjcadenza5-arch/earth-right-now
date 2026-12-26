@@ -1,3 +1,5 @@
+import {readSearchSupplemental} from "./read-search-supplemental.mjs";
+import {embedPlaybackProofCurrent} from "../src/playback-proof.js";
 import {currentSource} from "../src/discovery-eligibility.js";
 import {embedPlaybackCurrent} from "../src/embed-playback-current.js";
 import {currentTravelOffer} from "../src/travel-offer-verification.js";
@@ -31,7 +33,10 @@ const product={
 const guideActivationReady=Object.entries(GUIDE_AI_CAPABILITIES).filter(([k])=>k!=="deterministicFallback").every(([,v])=>v===true);
 const currentPartners=partners.filter(p=>activeAffiliatePartner(p));
 const currentOffers=offers.filter(o=>currentTravelOffer(o)&&(!o.partnerId||currentPartners.some(p=>p.id===o.partnerId)));
-const currentPlaceIds=new Set(sources.filter(s=>currentSource(s)).map(s=>String(s.placeId||s.id)));
+const commercialSources=[...sources,...readSearchSupplemental()];
+const currentPlaceIds=new Set(commercialSources
+ .filter(s=>currentSource(s)&&embedPlaybackProofCurrent(s))
+ .map(s=>String(s.placeId||s.id)));
 const publicEligibleOffers=currentOffers.filter(o=>currentPlaceIds.has(String(o.placeId||"")));
 const connectedChannels=(distribution.channels||[]).filter(x=>x.state==="CONNECTED").map(x=>x.id);
 const analyticsActive=/enabled\s*:\s*true/.test(analytics)&&!/provider\s*:\s*["']NONE["']/.test(analytics);
