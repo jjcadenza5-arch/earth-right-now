@@ -12,8 +12,8 @@
     "country": "Switzerland",
     "intent": "stay",
     "url": "https://www.arvenbuel.ch/de/",
-    "evidence": "25Nov2026 exact official hotel/restaurant page HTTP200 and visible text reviewed. Arvenbüel above Walensee, Amden, with rooms/contact links. November/December restaurant hours remain weather-dependent; provider asks visitors to phone for exact opening and lists unrestricted service resuming19Dec2026. No reservation-link/booking flow, room availability, live opening or affiliate relationship verified. Previous25Oct reservation-link404 observation is historical and was not re-tested today. Research-only and public activation false.",
-    "verifiedAt": "2026-11-25T03:11:27.187184+00:00",
+    "evidence": "26 Dec 2026: reviewed the official Hotel Restaurant Arvenbüel page. It identifies the hotel above Walensee and lists its Amden address, room-reservation link and restaurant. No selected-date availability, operating hours, booking transaction or affiliate relationship verified.",
+    "verifiedAt": "2026-12-26T20:16:21.087Z",
     "reviewSourceUrl": "https://www.arvenbuel.ch/de/"
   },
   {
@@ -29,8 +29,8 @@
     "country": "Switzerland",
     "intent": "tickets",
     "url": "https://www.gornergrat.ch/en/products/ticket",
-    "evidence": "25Nov2026 exact official Gornergrat ticket product page HTTP200 and visible description reviewed. Full return route and individual train sections are offered; route-dependent fare comparison and booking interface present. No fare, selected-date availability, current train operation, account transaction or affiliate attribution independently verified. Research-only, affiliate status NOT_REVIEWED and public activation false.",
-    "verifiedAt": "2026-11-25T03:11:28.285386+00:00",
+    "evidence": "26 Dec 2026: reviewed the official ticket page, which describes the Zermatt–Gornergrat return ticket and separately bookable sections. No selected-date availability, train operation, purchase or affiliate relationship verified.",
+    "verifiedAt": "2026-12-26T20:16:21.087Z",
     "reviewSourceUrl": "https://www.gornergrat.ch/en/products/ticket"
   }
 ]
