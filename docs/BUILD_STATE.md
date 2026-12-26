@@ -1,3 +1,11 @@
+## 2026-12-26 — Hotel booking navigation and Koh Samui trip planning
+
+Candidate 862830c6696505c122caccb4c87f53368d261d63 passes all 122 release smoke tests, JavaScript Syntax, and Operations. GitHub Pages run 52004272210 stopped at the featured-curation preflight. The dated owner playback confirmations have expired. The preflight needs five current in-site live-video confirmations with the existing provider and country diversity checks. No changes from this candidate reached the public site.
+
+Discover links to the existing Places filter for current destinations with hotel offers. Eligible hotel buttons at the top of destination guides now open the original tracked provider URL. Other shortcuts still jump to guide sections. The Taitung guide adds property-specific arrival and breakfast checks. A new Bangkok–Koh Samui guide compares combined bus and ferry tickets, mainland connections and direct flights. The owner-supplied 12Go link is retained for the pilot. Crystal Bay's first-party player loaded without decoded frames, so no affiliate placement was activated or camera proof renewed.
+
+Reviewed 24 exact Viator product listings or selected results with tracking parameters omitted, preserving all original tracked URLs. Rechecked the Hotel Arvenbüel and Gornergrat official research entries. The commercial status report now considers both supplemental and core sources under the normal playback requirements. No booking, attribution, or revenue outcome was verified.
+
 ## 2026-12-25 — Nozawa hotel arrival and slope access
 
 97021ba40fa9eac687c4ff607fd600557ebead66 passed GitHub Pages and JavaScript Syntax. Operations failed while building and validating its packet. Added a Nozawa hotel comparison section covering late arrival, dinner and access to Hikage via Yu-Road. Reopened five expired local directory sources and refreshed their review dates to restore the Pages release. Affiliate destinations unchanged. No conversion results measured.
