@@ -202,7 +202,7 @@ const decisionGuides=[
       ],
       [
         "A night at Moonlit Seaview Homestay",
-        "Ask which room faces the ocean and where you can pick up breakfast if you leave early. Compare the full cost of a coastal stay, including transfers and dinner, with two separate journeys from Taitung city. Confirm parking if you plan to drive.",
+        "Moonlit Seaview is in Jinzun, in Donghe Township. Trip.com lists check-in from 3 p.m., checkout by 11 a.m. and no breakfast. If you have an early surf lesson, plan breakfast the night before. Confirm late arrival and the room’s view before you pay, then compare the full stay cost with a city hotel plus return rides.",
         "",
         "",
         "trip-com-hotel-19832601"
@@ -851,6 +851,44 @@ const decisionGuides=[
         "viator-levi-snowshoe-reindeer"
       ]
     ]
+  ],
+  [
+    "thailand-koh-samui-crystal-bay",
+    "bangkok-to-koh-samui",
+    "Bangkok to Koh Samui by bus, ferry or flight",
+    "Compare a Bangkok to Koh Samui bus and ferry ticket, a sleeper train via Surat Thani, and a direct flight. Check the arrival pier before booking your hotel.",
+    "Bangkok and Koh Samui, Thailand",
+    "Start with the time your hotel can receive you. Work back from its address to the island pier or airport, then choose the Bangkok departure that leaves room for that final ride. An overnight bus can save a hotel night, but an early ferry arrival may leave you with bags before check-in.",
+    [
+      [
+        "When does a through bus and ferry ticket make sense?",
+        "A combined ticket simplifies the handoff from road to ferry. Check the exact Bangkok boarding point, which transfers are included and where the ticket ends on Samui. If two listings both say “Koh Samui,” compare the arrival pier and any hotel drop-off before comparing the price.",
+        "https://www.visitsamui.org/how-to-get-there",
+        "Samui transport overview"
+      ],
+      [
+        "Taking the sleeper train via Surat Thani",
+        "Check that the onward ticket starts at Surat Thani railway station and includes the ride to the pier as well as the ferry. If you are booking train and ferry legs separately, leave room for a late train and know which later sailing you could take.",
+        "https://www.visitsamui.org/how-to-get-there",
+        "See the train and ferry connection"
+      ],
+      [
+        "Flying to the island or the mainland?",
+        "A ticket to Koh Samui airport (USM) lands on the island. A ticket to Surat Thani (URT) still leaves a transfer and ferry. Compare both using the total time and cost to your hotel. If you land on the mainland late in the day, check whether there is still an onward connection on your date.",
+        "https://www.visitsamui.org/how-to-get-there",
+        "Compare airport and ferry arrivals"
+      ],
+      [
+        "Check the pier against your hotel address",
+        "Seatran lists Nathon for its Samui crossing from Donsak. Other tickets may use different piers. Give your hotel the pier name and arrival time when arranging pickup. For a stay at Silver Beach, plot the drive to your property before choosing the arrival port.",
+        "https://seatranferry.com/booking/trip_list",
+        "Check Seatran’s route"
+      ],
+      [
+        "Plan for early arrivals and the return trip",
+        "For an overnight journey, ask the hotel about storing bags before the room is ready. Save the check-in deadline for the return ferry and give yourself time to reach the correct pier. If you are catching a separate flight in Bangkok, leave a buffer between tickets."
+      ]
+    ]
   ]
 ];
 // Editorial shortcuts reuse only the current, place-specific offers already cleared for this page.
@@ -1075,12 +1113,13 @@ function tripShortcuts(key,offers,sections){
     if(!offer)return "";
     if(sections){
       const index=sections.findIndex(row=>row[4]===id);
-      return index<0?"":'<a href="#'+(id==="viator-phuket-public"?"island-tours":"choice-"+index)+'">'+esc(label)+'</a>';
+      if(index<0)return "";
+      if(offer.intent!=="stay")return '<a href="#'+(id==="viator-phuket-public"?"island-tours":"choice-"+index)+'">'+esc(label)+'</a>';
     }
     return '<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+esc(label)+' · '+esc(offer.provider)+' ↗</a>';
   }).filter(Boolean);
   if(!links.length)return "";
-  if(sections)return '<nav aria-label="Jump to booking details">'+links.join("")+'</nav><p>'+esc(tip)+'</p>';
+  if(sections)return '<nav aria-label="Hotel rates and trip options">'+links.join("")+'</nav><p>'+esc(tip)+'</p>';
   return '<aside class="ern-trip" aria-label="Check rates and dates"><strong>Check rates and dates</strong><p>'+esc(tip)+'</p><p class="ern-note">Affiliate links · ERN may earn a commission if you book.</p><div>'+links.join("")+'</div></aside>';
 }
 function guideLink(key){
@@ -1089,7 +1128,8 @@ function guideLink(key){
     "nz-grey-lynn-skyline":"nz-okahu-bay",
     "japan-akaigawa-stv-view":"japan-shinchitose2-stv-view",
     "japan-ohdori4-stv-view":"japan-sapporo-station",
-    "japan-okurayama-stadium":"japan-sapporo-station"
+    "japan-okurayama-stadium":"japan-sapporo-station",
+    "thailand-koh-samui-lipa-noi-mandarin":"thailand-koh-samui-crystal-bay"
   };
   const guide=decisionGuides.find(row=>row[0]===(nearby[key]||key));
   return guide?'<p><a href="/discover/'+guide[1]+'/">'+esc(guide[2])+' →</a></p>':"";
@@ -1936,8 +1976,8 @@ const tripCards=tripIdeas.map(([key,name,theme,tip,...ids])=>{
     '<a href="'+esc(safeHttpUrl(o.url))+'" target="_blank" rel="sponsored noopener noreferrer" data-offer-id="'+esc(o.id)+'">'+esc(o.title)+' · '+esc(o.provider)+' ↗</a>').join("");
   return '<li><small>'+esc(theme)+'</small><h3><a href="'+base+'places/'+encodeURIComponent(key)+'/">'+esc(name)+' →</a></h3><p>'+esc(tip)+'</p>'+guideLink(key)+ (links?'<div class="trip-links">'+links+'</div>':'')+'</li>';
 }).join("");
-const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><nav aria-label="Compare stays and transfers"><a href="/discover/nozawa-onsen-hotel-or-ryokan/">Nozawa Onsen ski accommodation</a> · <a href="/discover/new-chitose-to-niseko-or-kiroro/">New Chitose ski transfers</a> · <a href="/discover/taitung-jinzun-where-to-stay/">Taitung hotels and Jinzun homestays</a></nav><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
-const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}#year-round{margin-top:3rem}#year-round h3{margin:.25rem 0}.trip-links a{display:block;padding:.65rem 0;border-top:1px solid #41605e;font-size:.94rem}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p><a href="#year-round">Explore year-round trip ideas ↓</a></p><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+tripSection+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
+const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><nav aria-label="Compare stays and transfers"><a href="/discover/nozawa-onsen-hotel-or-ryokan/">Nozawa Onsen ski accommodation</a> · <a href="/discover/new-chitose-to-niseko-or-kiroro/">New Chitose ski transfers</a> · <a href="/discover/taitung-jinzun-where-to-stay/">Taitung hotels and Jinzun homestays</a> · <a href="/discover/bangkok-to-koh-samui/">Bangkok to Koh Samui by bus and ferry</a></nav><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
+const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}#year-round{margin-top:3rem}#year-round h3{margin:.25rem 0}.trip-links a{display:block;padding:.65rem 0;border-top:1px solid #41605e;font-size:.94rem}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p><a href="/places/?availability=current&amp;resources=stays">Find places with hotel rates →</a> · <a href="#year-round">Explore year-round trip ideas ↓</a></p><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+tripSection+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
 fs.writeFileSync("discover/index.html",discoverIndexHtml);
 
 const localizedDiscoverRows=[];
@@ -1984,7 +2024,7 @@ fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:slug==="nozawa-onsen-hotel-or-ryokan"?"2026-12-25":slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["bangkok-to-koh-samui","taitung-jinzun-where-to-stay"].includes(slug)?"2026-12-26":slug==="nozawa-onsen-hotel-or-ryokan"?"2026-12-25":slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},
