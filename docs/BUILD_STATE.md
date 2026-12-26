@@ -1,3 +1,9 @@
+## 2026-12-26 — Watch Earth playback renewal
+
+Matched the owner’s 15 playback observations to the exact provider and player URLs in review batch 259240bc5a2e7ed1. Renewed 14 cameras in the catalog and playback ledger using the original observation times. The Nishiki Market observation was at 05:37 JST, outside the provider’s 11:00–18:00 JST live window. It needs an in-hours check.
+
+Checked the Crystal Bay Beach Resort, Crystal Bay Yacht Club and Lipa Noi cameras. Both Crystal Bay players stalled before decoding video. The Lipa Noi player reported a media error during the check. The 12Go placement still requires a verified Koh Samui camera. The hotel shortcuts and Bangkok–Koh Samui planning guide are in the Pages release candidate.
+
 ## 2026-12-26 — Hotel booking navigation and Koh Samui trip planning
 
 Candidate 862830c6696505c122caccb4c87f53368d261d63 passes all 122 release smoke tests, JavaScript Syntax, and Operations. GitHub Pages run 52004272210 stopped at the featured-curation preflight. The dated owner playback confirmations have expired. The preflight needs five current in-site live-video confirmations with the existing provider and country diversity checks. No changes from this candidate reached the public site.
