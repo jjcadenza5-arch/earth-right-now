@@ -4225,10 +4225,12 @@
     "url": "https://www.viator.com/tours/Tongariro-National-Park/Mt-Ruapehu-Whakapapa-Sky-Waka-Gondola-return-trip/d33378-41075P14?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-08T01:06:30Z",
-    "expiresAt": "2026-12-27T01:06:30Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "manualOpenVerified": false,
-    "evidence": "Current 2026 Viator inventory was rechecked at the recorded verification time: the Sky Waka gondola experience is specifically at Mt Ruapehu / Whakapapa in Tongariro National Park. The tracked URL reuses ERN's owner-verified Viator identity P00322254 / mcid 42383. This is optional downstream planning utility and cannot influence Earth ranking."
+    "evidence": "Current 2026 Viator inventory was rechecked at the recorded verification time: the Sky Waka gondola experience is specifically at Mt Ruapehu / Whakapapa in Tongariro National Park. The tracked URL reuses ERN's owner-verified Viator identity P00322254 / mcid 42383. This is optional downstream planning utility and cannot influence Earth ranking.",
+    "verificationEvidenceUrl": "https://www.viator.com/tours/Tongariro-National-Park/Mt-Ruapehu-Whakapapa-Sky-Waka-Gondola-return-trip/d33378-41075P14",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (41075P14) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-denpasar-city-temples-public",
@@ -4243,10 +4245,12 @@
     "url": "https://www.viator.com/tours/Seminyak/Denpasar-City-and-Tanah-Lot-Temple-Tour/d34198-71852P16?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-08T01:58:00Z",
-    "expiresAt": "2026-12-27T01:58:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "manualOpenVerified": false,
-    "evidence": "Current 2026 Viator inventory rechecked for Denpasar city highlights. Tracked URL reuses ERN's verified Viator identity; exact URL manualOpenVerified=false. Downstream planning only."
+    "evidence": "Current 2026 Viator inventory rechecked for Denpasar city highlights. Tracked URL reuses ERN's verified Viator identity; exact URL manualOpenVerified=false. Downstream planning only.",
+    "verificationEvidenceUrl": "https://www.viator.com/tours/Seminyak/Denpasar-City-and-Tanah-Lot-Temple-Tour/d34198-71852P16",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (71852P16) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-kilauea-volcanoes-national-park-public",
@@ -15878,13 +15882,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-12T13:01:14Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-12T13:01:14Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 7926P6. Provider listing title: Self-Guided Biking Wine Tour (full day) in the Marlborough Region.."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 7926P6. Provider listing title: Self-Guided Biking Wine Tour (full day) in the Marlborough Region..",
+    "verificationEvidenceUrl": "https://www.viator.com/Blenheim/d22286-ttd/p-7926P6",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (7926P6) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-keelung-market-food",
@@ -16665,13 +16671,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2510P68. Provider listing title: Day trip to Glacier 3000 - high Level experience- from Montreux."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2510P68. Provider listing title: Day trip to Glacier 3000 - high Level experience- from Montreux.",
+    "verificationEvidenceUrl": "https://www.viator.com/Montreux/d5012-ttd/p-2510P68",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (2510P68) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-omaka-two-exhibitions",
@@ -16686,13 +16694,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 16787P3. Provider listing title: Skip the Line:WWI & WWII Combo Exhibitions at the Omaka Aviation Heritage Centre."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 16787P3. Provider listing title: Skip the Line:WWI & WWII Combo Exhibitions at the Omaka Aviation Heritage Centre.",
+    "verificationEvidenceUrl": "https://www.viator.com/Blenheim/d22286-ttd/p-16787P3",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (16787P3) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-bern-gruyeres-small-group",
@@ -16773,13 +16783,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T00:54:44Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T00:54:44Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2950P102. Provider listing title: Bay of Islands Shore Excursion: Russell and Waitangi Treaty Grounds."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2950P102. Provider listing title: Bay of Islands Shore Excursion: Russell and Waitangi Treaty Grounds.",
+    "verificationEvidenceUrl": "https://www.viator.com/Paihia/d59191-ttd/p-2950P102",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (2950P102) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-bay-islands-hole-rock",
@@ -16926,13 +16938,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 466651P7. Provider listing title: Mt. Hay Farm Experience Genuine Country Farming(Carbon Positive)."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 466651P7. Provider listing title: Mt. Hay Farm Experience Genuine Country Farming(Carbon Positive).",
+    "verificationEvidenceUrl": "https://www.viator.com/Lake-Tekapo/d51201-ttd/p-466651P7",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (466651P7) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-kyoto-fushimi-canal-sake",
@@ -16969,13 +16983,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5163_SAKE. Provider listing title: Fushimi Inari and Sake Tasting Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5163_SAKE. Provider listing title: Fushimi Inari and Sake Tasting Tour.",
+    "verificationEvidenceUrl": "https://www.viator.com/Kyoto/d332-ttd/p-5163_SAKE",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (5163_SAKE) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-brooklyn-waterfront-cycle",
@@ -17056,13 +17072,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 263055P2. Provider listing title: 3 Hours Snowmobiling under the Night Sky with Tokka Safaris."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 263055P2. Provider listing title: 3 Hours Snowmobiling under the Night Sky with Tokka Safaris.",
+    "verificationEvidenceUrl": "https://www.viator.com/Levi/d50499-ttd/p-263055P2",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (263055P2) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-levi-northern-lights-bbq",
@@ -17253,13 +17271,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 90714P11. Provider listing title: Winter in Hokkaido! Visit Asahiyama Zoo, the Frozen Ice Sea and Sunset Cruise."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 90714P11. Provider listing title: Winter in Hokkaido! Visit Asahiyama Zoo, the Frozen Ice Sea and Sunset Cruise.",
+    "verificationEvidenceUrl": "https://www.viator.com/Sapporo/d5559-ttd/p-90714P11",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (90714P11) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-bay-islands-tall-ship",
@@ -17318,13 +17338,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 38389P2. Provider listing title: 4-Hour Discover Hawkes Bay /Napier Art Deco, Sightseeing Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 38389P2. Provider listing title: 4-Hour Discover Hawkes Bay /Napier Art Deco, Sightseeing Tour.",
+    "verificationEvidenceUrl": "https://www.viator.com/Napier/d4760-ttd/p-38389P2",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (38389P2) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-yellowstone-lamar-wildlife",
@@ -17339,13 +17361,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:17:58Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:17:58Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 23667P10. Provider listing title: Upper Loop Tour and Lamar Valley from West Yellowstone with Lunch."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 23667P10. Provider listing title: Upper Loop Tour and Lamar Valley from West Yellowstone with Lunch.",
+    "verificationEvidenceUrl": "https://www.viator.com/West-Yellowstone/d50636-ttd/p-23667P10",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (23667P10) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-brooklyn-heights-small-food",
@@ -17360,13 +17384,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:44:01Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:44:01Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5403LOCAL. Provider listing title: Brooklyn Bridge & DUMBO Food Tour: Local Eats & Iconic Views."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 5403LOCAL. Provider listing title: Brooklyn Bridge & DUMBO Food Tour: Local Eats & Iconic Views.",
+    "verificationEvidenceUrl": "https://www.viator.com/Brooklyn/d22371-ttd/p-5403LOCAL",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (5403LOCAL) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-la-palma-las-palomas-lava",
@@ -17403,13 +17429,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T08:44:01Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T08:44:01Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 19620P1. Provider listing title: Iconic Shore Excursion: Dunedin City Highlights Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 19620P1. Provider listing title: Iconic Shore Excursion: Dunedin City Highlights Tour.",
+    "verificationEvidenceUrl": "https://www.viator.com/Port-Chalmers/d50278-ttd/p-19620P1",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (19620P1) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-tongariro-vehicle-shuttle",
@@ -17512,13 +17540,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 8283P253. Provider listing title: Beatus Caves, Lake Thun Cruise & Thun City Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 8283P253. Provider listing title: Beatus Caves, Lake Thun Cruise & Thun City Tour.",
+    "verificationEvidenceUrl": "https://www.viator.com/Interlaken/d5011-ttd/p-8283P253",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (8283P253) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-faulensee-spiez-thun-private",
@@ -17533,13 +17563,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 418838P2. Provider listing title: Lake View CLOY Hangbridge Sigriswil City Thun Castle Spiez Privat."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 418838P2. Provider listing title: Lake View CLOY Hangbridge Sigriswil City Thun Castle Spiez Privat.",
+    "verificationEvidenceUrl": "https://www.viator.com/Interlaken/d5011-ttd/p-418838P2",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (418838P2) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-untersberg-private-wwii",
@@ -17620,13 +17652,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2950PRTDUDCLT71CS. Provider listing title: Dunedin Shore Excursion: Taieri Gorge Railway & City Sightseeing."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 2950PRTDUDCLT71CS. Provider listing title: Dunedin Shore Excursion: Taieri Gorge Railway & City Sightseeing.",
+    "verificationEvidenceUrl": "https://www.viator.com/Dunedin-and-The-Otago-Peninsula/d758-ttd/p-2950PRTDUDCLT71CS",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (2950PRTDUDCLT71CS) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-tekapo-aoraki-glacier-flight",
@@ -17663,13 +17697,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 72030P3. Provider listing title: Marlborough Afternoon Wine Tour & Vineyard Experience."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 72030P3. Provider listing title: Marlborough Afternoon Wine Tour & Vineyard Experience.",
+    "verificationEvidenceUrl": "https://www.viator.com/Blenheim/d22286-ttd/p-72030P3",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (72030P3) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-otaru-yoichi-licensed--japan-sapporo-station",
@@ -17750,13 +17786,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-13T14:01:50Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-13T14:01:50Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 275106P4. Provider listing title: Mount Pico Guided Climb – Summit Portugal’s Highest Peak."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 275106P4. Provider listing title: Mount Pico Guided Climb – Summit Portugal’s Highest Peak.",
+    "verificationEvidenceUrl": "https://www.viator.com/Pico/d50346-ttd/p-275106P4",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (275106P4) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-omaka-morning-wine",
@@ -17815,13 +17853,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 18043P2. Provider listing title: Bay of islands Waterfall Cruise Kayaking Tour."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 18043P2. Provider listing title: Bay of islands Waterfall Cruise Kayaking Tour.",
+    "verificationEvidenceUrl": "https://www.viator.com/Bay-of-Islands/d755-ttd/p-18043P2",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (18043P2) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-sirmione-mini-cruise",
@@ -17836,13 +17876,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 38773P5. Provider listing title: Lake Garda Mini Cruise: Sirmione Peninsula."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 38773P5. Provider listing title: Lake Garda Mini Cruise: Sirmione Peninsula.",
+    "verificationEvidenceUrl": "https://www.viator.com/Lake-Garda/d27338-ttd/p-38773P5",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (38773P5) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-pico-whale-halfday",
@@ -17857,13 +17899,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 14373P10. Provider listing title: Whale and dolphin watching in Pico Island - half day."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 14373P10. Provider listing title: Whale and dolphin watching in Pico Island - half day.",
+    "verificationEvidenceUrl": "https://www.viator.com/Pico/d50346-ttd/p-14373P10",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (14373P10) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-bern-gruyeres-local",
@@ -17900,13 +17944,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 66975P4. Provider listing title: Kawiti Glow Worm Cave Tour & Opua Forest Walk."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 66975P4. Provider listing title: Kawiti Glow Worm Cave Tour & Opua Forest Walk.",
+    "verificationEvidenceUrl": "https://www.viator.com/Bay-of-Islands/d755-ttd/p-66975P4",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (66975P4) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-yellowstone-private-lower-loop",
@@ -17921,13 +17967,15 @@
     "sponsored": false,
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-12-14T13:27:12Z",
-    "expiresAt": "2026-12-26T13:17:00Z",
+    "verifiedAt": "2026-12-26T20:24:09.722Z",
+    "expiresAt": "2027-01-09T20:24:09.722Z",
     "commissionClaimed": false,
     "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
     "placementReviewedAt": "2026-12-14T13:27:12Z",
     "manualOpenVerified": false,
-    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 35441P23. Provider listing title: Yellowstone National Park - PRIVATE Full-Day Lower Loop Tour from W. Yellowstone."
+    "evidence": "Tracked HTTP 200 retained ERN’s parameters and exact product 35441P23. Provider listing title: Yellowstone National Park - PRIVATE Full-Day Lower Loop Tour from W. Yellowstone.",
+    "verificationEvidenceUrl": "https://www.viator.com/West-Yellowstone/d50636-ttd/p-35441P23",
+    "verificationNote": "2026-12-26 UTC: opened the matching Viator product or selected result (35441P23) in a browser with tracking parameters omitted. Original tracked URL and placement preserved. No date-specific inventory, booking or attribution tested."
   },
   {
     "id": "viator-tongariro-self-guided-shuttle",
