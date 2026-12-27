@@ -1,6 +1,6 @@
 ## 2026-12-27 — Kyoto and Nozawa hotel booking guides
 
-Added a Kyoto hotel comparison for Fushimi Inari and a Tokyo-to-Nozawa travel guide. Rechecked five existing Trip.com listings and reused their tracked links. Linked both guides from Discover, their camera pages, the sitemap and llms.txt. The guides are in the Pages release candidate.
+Added a Kyoto hotel comparison for Fushimi Inari and a Tokyo-to-Nozawa travel guide. Rechecked five existing Trip.com listings and reused their tracked links. Linked both guides from Discover, their camera pages, the sitemap and llms.txt. GitHub Pages published 6aac6e08046240e65169c1b691e02c00e34e927a. All 122 release smoke tests, the syntax check and Operations passed. Verified both guide URLs, five disclosed hotel links, the destination cross-links and the sitemap on earthrightnow.app.
 
 Rechecked the original Welcome Pickups links for Auckland, Bangkok and Rome. The three destinations returned the matching provider pages with tracking fields. Renewed five existing placements through the active partner’s review date.
 
