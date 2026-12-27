@@ -1,6 +1,6 @@
 ## 2026-12-27 — Direct hotel rates from the Places directory
 
-The Places stay filter now opens the named hotel's tracked provider rates directly when the existing source and offer checks allow it. Each result still links to the destination and its planning details. The filter shows a commission disclosure when direct rates appear. The existing booking-link event records visitor opens, and the directory defers loading its attribution data until a visitor chooses a rate link. The update is in the Pages release candidate.
+The Places stay filter now opens the named hotel's tracked provider rates directly when the existing source and offer checks allow it. Each result still links to the destination and its planning details. The filter shows a commission disclosure when direct rates appear. The existing booking-link event records visitor opens, and the directory defers loading its attribution data until a visitor chooses a rate link. GitHub Pages published 7d4d0b0dff68d52858e23d163c4d74adde36bfc4. All 122 release smoke tests, the syntax check and Operations passed. Verified 15 disclosed hotel links against the original tracked URLs. The live Nozawa result switches between the destination details and the direct Trip.com rate link with the stay filter.
 
 ## 2026-12-27 — Ylläs stays and Levi husky outings
 
