@@ -1,6 +1,6 @@
 ## 2026-12-27 — Affiliate partner research and booking guide discovery
 
-Added Japan Experience and Headout as application-required research candidates. Activation requires approved account evidence and exact tracked links. Discover links directly to the Ylläs, Levi and Queenstown Airport to Wānaka guides from its trip-planning section. The homepage labels the existing stays filter as a hotel-rate comparison. Release verification is pending.
+Added Japan Experience and Headout as application-required research candidates. Activation requires approved account evidence and exact tracked links. Discover links directly to the Ylläs, Levi and Queenstown Airport to Wānaka guides from its trip-planning section. The homepage labels the existing stays filter as a hotel-rate comparison. Published 27dee0c87beb1b85b9a72ab6404ad559ad4f71c2. The syntax and Operations checks passed. Verified the homepage and all three Discover navigation links on the public release. The three guides expose 15 tracked booking placements. Click and commission outcomes remain unverified.
 
 ## 2026-12-27 — Hotel searches in ERN Guide
 
