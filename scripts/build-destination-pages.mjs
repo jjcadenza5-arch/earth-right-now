@@ -2256,15 +2256,20 @@ const tripIdeas=[
 ];
 const drivePilotGuides=new Set(["bangkok-to-koh-samui","where-to-stay-in-kyoto-for-fushimi-inari"]);
 const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-(function () {
-  var script = document.createElement("script");
-  script.async = 1;
-  script.setAttribute("data-cmp-ab","2");
-  script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
-  document.head.appendChild(script);
-})();
+document.addEventListener("DOMContentLoaded", function () {
+  var button = document.getElementById("enable-travelpayouts-offers");
+  if (!button) return;
+  button.addEventListener("click", function () {
+    var script = document.createElement("script");
+    script.async = 1;
+    script.setAttribute("data-cmp-ab","2");
+    script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
+    document.head.appendChild(script);
+    button.disabled = true;
+  }, { once: true });
+});
 </script>`;
-const drivePilotDisclosure='<p><small>This guide uses Travelpayouts Drive to show booking offers. Travelpayouts may use browsing data to select offers and track referrals. <a href="https://www.travelpayouts.com/privacy">Travelpayouts privacy information</a>.</small></p>';
+const drivePilotDisclosure='<p><small><button id="enable-travelpayouts-offers" type="button">Show booking offers</button> Travelpayouts Drive uses cookies and browsing data to select offers and track referrals. ERN may earn a commission. <a href="https://support.travelpayouts.com/hc/en-us/articles/42058019787794-Travelpayouts-Tools-Privacy-Policy">Travelpayouts privacy information</a>.</small></p>';
 for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const place=placeRows.find(row=>row.id===key);
   if(!place)continue;
