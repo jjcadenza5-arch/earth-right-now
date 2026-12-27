@@ -19,6 +19,13 @@ assert.equal(TP.offerFor(offers,{...source,truth:"REFERENCE"},"transport",[partn
 assert.equal(TP.offerFor(offers,source,"transport",[{...partner,enabled:false}],now),null);
 assert.deepEqual(TP.guideOffers(offers,source,[partner],now).map(x=>x.id),["a","b"]);
 assert.equal(TP.disclosure({...base,affiliate:true}),"Affiliate link");
+globalThis.document={createElement:()=>({dataset:{}})};
+const booking=TP.guideLink({...base,affiliate:true,url:"https://example.test/stay?ref=ern"});
+assert.equal(booking.dataset.offerId,base.id);
+assert.equal(booking.href,"https://example.test/stay?ref=ern");
+assert.match(booking.rel,/\bsponsored\b/);
+assert.match(booking.textContent,/Affiliate link/);
+delete globalThis.document;
 console.log("Travel planning client keeps offer, active-partner, source-currentness and disclosure boundaries");
 
 // Exercise the viewer's actual dining selector against geographic false positives.
