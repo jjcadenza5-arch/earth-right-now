@@ -1,3 +1,9 @@
+## 2026-12-27 — Kyoto and Nozawa hotel booking guides
+
+Added a Kyoto hotel comparison for Fushimi Inari and a Tokyo-to-Nozawa travel guide. Rechecked five existing Trip.com listings and reused their tracked links. Linked both guides from Discover, their camera pages, the sitemap and llms.txt. The guides are in the Pages release candidate.
+
+Rechecked the original Welcome Pickups links for Auckland, Bangkok and Rome. The three destinations returned the matching provider pages with tracking fields. Renewed five existing placements through the active partner’s review date.
+
 ## 2026-12-27 — Affiliate booking options for current destinations
 
 Added seven affiliate placements across five destinations. Wānaka has a Ruby Island cruise. Mount Aso has a private day trip from Kumamoto and the verified Airalo Japan eSIM link. Karon has an airport transfer and a half-day Phuket sightseeing tour. Mendoza has a Luján de Cuyo winery tour. Verbier has a Geneva Airport transfer.

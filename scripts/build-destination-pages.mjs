@@ -121,6 +121,12 @@ const decisionGuides=[
         "Resort train and bus connections"
       ],
       [
+        "Starting in Tokyo",
+        "Pick a train that stops at Iiyama and check the onward bus before settling on your hotel arrival time. Work back from dinner or check-in if you are arriving in the evening.",
+        "/discover/tokyo-to-nozawa-onsen-train-bus/",
+        "Plan the Tokyo to Nozawa journey"
+      ],
+      [
         "Two nights can mean one ski day",
         "For an evening arrival and a midday departure, price one full day first. Compare the extra cost of another lift session with the usable time after collecting gear, changing and returning rentals. Check the dates covered by each ticket.",
         "https://en.nozawaski.com/the-mountain/lift-ticket/ticket-prices/",
@@ -132,6 +138,97 @@ const decisionGuides=[
         "",
         "",
         "viator-nozawa-onsen-winter-day-trip"
+      ]
+    ]
+  ],
+  [
+    "japan-nozawa-onsen",
+    "tokyo-to-nozawa-onsen-train-bus",
+    "Tokyo to Nozawa Onsen by train and bus",
+    "Take the Hokuriku Shinkansen to Iiyama and the Nozawa Onsen Liner into the village. Plan the bus connection, luggage and hotel arrival.",
+    "Nozawa Onsen, Nagano, Japan",
+    "Book around the time your accommodation can receive you. The Shinkansen takes you to Iiyama. From there, check the bus to Nozawa Onsen and the walk from your village stop before selecting your train.",
+    [
+      [
+        "Choose a train that stops at Iiyama",
+        "Search for Tokyo to Iiyama on the Hokuriku Shinkansen for your actual travel date. Check the stops before reserving, and include time to get to the platform at Tokyo Station. If you have ski equipment, check the rail operator’s luggage rules when choosing seats.",
+        "https://www.jreast.co.jp/jrewcc/en_nozawa/",
+        "JR East route and train information"
+      ],
+      [
+        "Match the train with the Nozawa Onsen Liner",
+        "Use the Iiyama-to-Nozawa direction in the operator’s timetable. Confirm which stop your accommodation recommends. Chuo Terminal is the village terminus for the Liner, and some properties are easier to reach from an earlier stop. Leave time to find the bus after getting off the train.",
+        "https://nozawaonsen.info/en/nozawa-onsen-liner/",
+        "Nozawa Onsen Liner timetable"
+      ],
+      [
+        "Plan a late connection",
+        "Check the last bus and the hotel’s check-in and dinner times before paying for the train. If the timing is tight, confirm a taxi or pickup in advance. Give the driver the exact address, your passenger count and the size of any ski bags.",
+        "https://en.nozawaski.com/access/coming-train-bus/",
+        "Resort train and bus connections"
+      ],
+      [
+        "Arriving at Nozawa Grand Hotel",
+        "The hotel lists a walk from Chuo Terminal for Liner passengers and a Nagaden local bus that stops at the hotel. Compare both connections for your arrival date. If you are carrying equipment or expect to arrive late, ask reception which stop and route they recommend.",
+        "https://nozawagrandhotel.com/FAQ/en",
+        "Nozawa Grand Hotel arrival details",
+        "trip-com-nozawa-grand-hotel"
+      ],
+      [
+        "Arriving at Kiriya Ryokan",
+        "Ask Kiriya which bus stop is easiest with your bags and whether you can leave luggage before check-in. If you are considering a dinner plan, confirm the time you need to be at the ryokan. For an early departure the next day, arrange gear collection separately.",
+        "https://kiriya.jp/eng/",
+        "Kiriya Ryokan information",
+        "trip-com-hotel-5152314"
+      ],
+      [
+        "Work backwards from your return train",
+        "Find a bus in the village-to-Iiyama direction that leaves enough time to reach the train platform. If you start the day on the slopes, include time to return rentals and collect luggage. Compare the two properties’ room layouts and meal options before you reserve.",
+        "/discover/nozawa-onsen-hotel-or-ryokan/",
+        "Compare the hotel and ryokan"
+      ]
+    ]
+  ],
+  [
+    "kyoto-fushimi-inari",
+    "where-to-stay-in-kyoto-for-fushimi-inari",
+    "Where to stay in Kyoto for Fushimi Inari",
+    "Compare hotels in Jujo, Sanjo and Kiyomizu-Gojo for Fushimi Inari. Choose a base by the route to the shrine and the rest of your Kyoto plans.",
+    "Kyoto, Japan",
+    "Choose your hotel around the first and last trips you will make each day. Jujo suits travellers who want to use Kyoto Station. Sanjo makes it easy to combine the shrine with central Kyoto. Kiyomizu-Gojo lets you spend more time in eastern Kyoto and still use the Keihan line.",
+    [
+      [
+        "Jujo for connections through Kyoto Station",
+        "Ariston Hotel Kyoto Jujo gives directions via Jujo on the Karasuma subway line. For a shrine visit via Kyoto Station, check the subway and then take a JR Nara Line local to Inari. Allow time for the transfer if this is your first morning or you will be travelling with bags.",
+        "https://www.ariston.jp/kyoto/en/access/",
+        "Ariston hotel directions",
+        "trip-com-hotel-14183577"
+      ],
+      [
+        "Sanjo for an evening in central Kyoto",
+        "Hotel Resol Kyoto Kawaramachi Sanjo lists access from Keihan Sanjo Station. This base works well if you want dinner around Kawaramachi and a separate morning at the shrine. On the Keihan line, choose a train that stops at Fushimi-inari and save the hotel’s exit directions for the return.",
+        "https://en.www.resol-hotel.jp/kyoto-k/access/",
+        "Hotel Resol directions",
+        "trip-com-hotel-15790719--kyoto-fushimi-inari"
+      ],
+      [
+        "Kiyomizu-Gojo for eastern Kyoto",
+        "NOHGA HOTEL KIYOMIZU KYOTO gives a route from Keihan Kiyomizu-Gojo Station. Choose this area if your other plans include Kiyomizu-dera and the Higashiyama lanes. Check the last part of the walk to your hotel with luggage, then use the Keihan line for your separate shrine visit.",
+        "https://www.nohgahotel.com/kiyomizu/en/access/",
+        "NOHGA hotel directions",
+        "trip-com-hotel-80954893--kyoto-fushimi-inari"
+      ],
+      [
+        "Save the right shrine station",
+        "Fushimi Inari Taisha lists two rail approaches. JR Inari is beside the shrine entrance. Keihan Fushimi-inari is a short walk away. Save the name of the station you will use and check the return route before setting out, especially if you plan to come back in the evening.",
+        "https://inari.jp/en/access/",
+        "Official shrine access"
+      ],
+      [
+        "Put your bags down before the first outing",
+        "If you arrive before your room is ready, ask whether your hotel can store luggage. Compare the time to drop bags at reception with using a station locker. When booking, use matching dates and room occupancy and check the final total, cancellation terms and last check-in time.",
+        "https://kyoto.travel/en/getting-around/comfortable-access-to-fushimi-fushimi-inari-taisha-shrine/",
+        "Kyoto’s rail and luggage guidance"
       ]
     ]
   ],
@@ -910,6 +1007,21 @@ const decisionGuides=[
 ];
 // Editorial shortcuts reuse only the current, place-specific offers already cleared for this page.
 const tripChoices={
+  "kyoto-fushimi-inari": [
+    "Compare the hotel-to-shrine route and check-in hours before choosing your Kyoto base.",
+    [
+      "trip-com-hotel-14183577",
+      "Ariston Hotel Kyoto Jujo rates"
+    ],
+    [
+      "trip-com-hotel-15790719--kyoto-fushimi-inari",
+      "Hotel Resol Kawaramachi Sanjo rates"
+    ],
+    [
+      "trip-com-hotel-80954893--kyoto-fushimi-inari",
+      "NOHGA Hotel Kiyomizu Kyoto rates"
+    ]
+  ],
   "thailand-phuket-karon": [
     "Confirm the meeting point at the airport and whether your Karon hotel is covered for pickup or drop-off.",
     [
@@ -1158,10 +1270,13 @@ function guideLink(key){
     "japan-akaigawa-stv-view":"japan-shinchitose2-stv-view",
     "japan-ohdori4-stv-view":"japan-sapporo-station",
     "japan-okurayama-stadium":"japan-sapporo-station",
+    "kyoto-hanamikoji":"kyoto-fushimi-inari",
+    "kyoto-kiyomizuzaka":"kyoto-fushimi-inari",
     "thailand-koh-samui-lipa-noi-mandarin":"thailand-koh-samui-crystal-bay"
   };
-  const guide=decisionGuides.find(row=>row[0]===(nearby[key]||key));
-  return guide?'<p><a href="/discover/'+guide[1]+'/">'+esc(guide[2])+' →</a></p>':"";
+  const place=nearby[key]||key;
+  return decisionGuides.filter(([placeId])=>placeId===place)
+    .map(([,slug,title])=>'<p><a href="/discover/'+slug+'/">'+esc(title)+' →</a></p>').join("");
 }
 const placeRows=[];
 const urls=[];
@@ -2005,7 +2120,7 @@ const tripCards=tripIdeas.map(([key,name,theme,tip,...ids])=>{
     '<a href="'+esc(safeHttpUrl(o.url))+'" target="_blank" rel="sponsored noopener noreferrer" data-offer-id="'+esc(o.id)+'">'+esc(o.title)+' · '+esc(o.provider)+' ↗</a>').join("");
   return '<li><small>'+esc(theme)+'</small><h3><a href="'+base+'places/'+encodeURIComponent(key)+'/">'+esc(name)+' →</a></h3><p>'+esc(tip)+'</p>'+guideLink(key)+ (links?'<div class="trip-links">'+links+'</div>':'')+'</li>';
 }).join("");
-const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><nav aria-label="Compare stays and transfers"><a href="/discover/nozawa-onsen-hotel-or-ryokan/">Nozawa Onsen ski accommodation</a> · <a href="/discover/new-chitose-to-niseko-or-kiroro/">New Chitose ski transfers</a> · <a href="/discover/taitung-jinzun-where-to-stay/">Taitung hotels and Jinzun homestays</a> · <a href="/discover/bangkok-to-koh-samui/">Bangkok to Koh Samui by bus and ferry</a></nav><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
+const tripSection='<section id="year-round" aria-labelledby="trip-title"><h2 id="trip-title">Year-round trip ideas</h2><nav aria-label="Compare stays and transfers"><a href="/discover/nozawa-onsen-hotel-or-ryokan/">Nozawa Onsen ski accommodation</a> · <a href="/discover/tokyo-to-nozawa-onsen-train-bus/">Tokyo to Nozawa Onsen</a> · <a href="/discover/where-to-stay-in-kyoto-for-fushimi-inari/">Kyoto hotels for Fushimi Inari</a> · <a href="/discover/new-chitose-to-niseko-or-kiroro/">New Chitose ski transfers</a> · <a href="/discover/taitung-jinzun-where-to-stay/">Taitung hotels and Jinzun homestays</a> · <a href="/discover/bangkok-to-koh-samui/">Bangkok to Koh Samui by bus and ferry</a></nav><p>Choose a destination to check its camera status. Confirm schedules and seasonal availability with the provider.</p><p><small>Hotel, transport and activity links below are affiliate links. Earth Right Now may earn a commission on eligible bookings.</small></p><ul class="grid">'+tripCards+'</ul></section>';
 const discoverIndexHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover Earth Right Now</title><meta name="description" content="Browse truthful current Earth views by place type and mood."><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+base+'discover/">'+feedAlternate+''+discoveryAlternates("")+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Discover Earth Right Now"><meta property="og:description" content="Browse truthful current Earth views by place type and mood."><meta property="og:type" content="website"><meta property="og:url" content="'+base+'discover/"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(discoverIndexData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}#year-round{margin-top:3rem}#year-round h3{margin:.25rem 0}.trip-links a{display:block;padding:.65rem 0;border-top:1px solid #41605e;font-size:.94rem}.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a></p>'+languageNav("en")+'<h1>Discover Earth Right Now</h1><p><a href="/places/?availability=current&amp;resources=stays">Find places with hotel rates →</a> · <a href="#year-round">Explore year-round trip ideas ↓</a></p><p class="intro">Choose a type of place or mood, then move into current ERN destination pages. Categories are editorial discovery paths; they never change source truth or paid ranking.</p><ul class="grid">'+discoverIndexItems+'</ul>'+winterNav()+tripSection+'<p><a href="'+base+'places/">Browse all places →</a></p></main>'+analyticsScript+'</body></html>';
 fs.writeFileSync("discover/index.html",discoverIndexHtml);
 
@@ -2051,9 +2166,16 @@ const recentUpdatesData={"@context":"https://schema.org","@graph":[
 const recentUpdatesHtml='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recently Updated Places | Earth Right Now</title><meta name="description" content="'+esc(recentUpdatesDescription)+'"><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+recentUpdatesUrl+'">'+feedAlternate+'<link rel="icon" href="'+base+'assets/ern-icon-512.png" type="image/png" sizes="512x512"><meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="Recently Updated Places | Earth Right Now"><meta property="og:description" content="'+esc(recentUpdatesDescription)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+recentUpdatesUrl+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(recentUpdatesData).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:760px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}</style></head><body><main><p><a href="'+base+'">← Earth Right Now</a> · <a href="'+base+'places/">All places</a></p><h1>Recently updated on Earth Right Now</h1><p class="intro">'+esc(recentUpdatesDescription)+'</p><ul class="grid">'+recentUpdatesItems+'</ul><p><a href="'+base+'updates.xml">Follow the machine-readable updates feed →</a></p></main>'+analyticsScript+'</body></html>';
 fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
+const guidesUpdatedDecember27=new Set([
+  "nozawa-onsen-hotel-or-ryokan",
+  "tokyo-to-nozawa-onsen-train-bus",
+  "where-to-stay-in-kyoto-for-fushimi-inari",
+  "wanaka-roys-peak-or-mou-waho",
+  "phuket-airport-to-karon-beach"
+]);
 const staticUrls=[
   ...winterRoutes.slice(0,2).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:"2026-12-21"})),
-  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:["bangkok-to-koh-samui","taitung-jinzun-where-to-stay"].includes(slug)?"2026-12-26":slug==="nozawa-onsen-hotel-or-ryokan"?"2026-12-25":slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
+  ...decisionGuides.filter(([key])=>placeRows.some(row=>row.id===key)).map(([,slug])=>({loc:base+"discover/"+slug+"/",lastmod:guidesUpdatedDecember27.has(slug)?"2026-12-27":["bangkok-to-koh-samui","taitung-jinzun-where-to-stay"].includes(slug)?"2026-12-26":slug==="nozawa-onsen-hotel-or-ryokan"?"2026-12-25":slug==="wanaka-roys-peak-or-mou-waho"?"2026-12-24":["taitung-jinzun-where-to-stay","hakkoda-where-to-stay","brooklyn-waterfront-where-to-stay","phuket-airport-to-karon-beach","noboribetsu-day-trip-or-overnight","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine","wanaka-roys-peak-or-mou-waho","gatlinburg-to-newfound-gap","woodlands-causeway-to-singapore","nozawa-onsen-hotel-or-ryokan","auckland-harbour-hotels-and-tours"].includes(slug)?"2026-12-23":["new-chitose-to-niseko-or-kiroro","taitung-jinzun-where-to-stay","hakkoda-where-to-stay","gatlinburg-to-newfound-gap","where-to-stay-in-levi-without-a-car","bangkok-airport-to-sukhumvit","phuket-airport-to-karon-beach","woodlands-causeway-to-singapore","victoria-harbour-ferry-or-cruise","noboribetsu-day-trip-or-overnight","brooklyn-waterfront-where-to-stay","new-chitose-airport-to-sapporo","bern-old-town-day-trip-or-overnight","greymouth-to-christchurch-tranzalpine"].includes(slug)?"2026-12-22":"2026-12-21"})),
   {loc:japanUrl,lastmod:"2026-12-23"},
   {loc:skiUrl,lastmod:"2026-12-21"},
   {loc:base,lastmod:staticLastmod},

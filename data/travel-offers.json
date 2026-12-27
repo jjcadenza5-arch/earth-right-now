@@ -108,9 +108,10 @@
     "url": "https://tpo.mx/VxEEARBO",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T13:58:00Z",
-    "expiresAt": "2026-12-27T13:58:00Z",
-    "evidence": "Human generated a destination-specific Welcome Pickups Auckland airport-to-city link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland transfer page correctly."
+    "verifiedAt": "2026-12-27T09:42:21.883Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Human generated a destination-specific Welcome Pickups Auckland airport-to-city link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland transfer page correctly.",
+    "verificationNote": "27 Dec 2026: Original tracked link resolved to Welcome Pickups /auckland/airport-to-city/ with attribution query fields. The provider route returned HTTP 200."
   },
   {
     "id": "trip-com-hotel-7618961",
@@ -468,9 +469,10 @@
     "url": "https://tpo.mx/IT0dZFMS",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:25:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the Travelpayouts/Welcome Pickups Bangkok link on 2026-10-02. Screenshot confirmed the Bangkok transfer booking page loaded correctly with Travelpayouts tracking parameters retained."
+    "verifiedAt": "2026-12-27T09:44:45.000Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated and opened the Travelpayouts/Welcome Pickups Bangkok link on 2026-10-02. Screenshot confirmed the Bangkok transfer booking page loaded correctly with Travelpayouts tracking parameters retained.",
+    "verificationNote": "27 Dec 2026: Original tracked link resolved to Welcome Pickups /bangkok/ with attribution query fields. The provider route returned HTTP 200."
   },
   {
     "id": "welcome-pickups-rome-transfer",
@@ -485,9 +487,10 @@
     "url": "https://tpo.mx/nXA1do8a",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:18:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner generated and opened the Travelpayouts/Welcome Pickups Rome link on 2026-10-02 and confirmed it resolves to a useful Rome transfer page."
+    "verifiedAt": "2026-12-27T09:44:44.911Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
+    "evidence": "Owner generated and opened the Travelpayouts/Welcome Pickups Rome link on 2026-10-02 and confirmed it resolves to a useful Rome transfer page.",
+    "verificationNote": "27 Dec 2026: Original tracked link resolved to Welcome Pickups /rome/ with attribution query fields. The provider route returned HTTP 200."
   },
   {
     "id": "klook-seoul-gwanghwamun-plaza",
@@ -4611,10 +4614,11 @@
     "url": "https://tpo.mx/VxEEARBO",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T13:58:00Z",
-    "expiresAt": "2026-12-27T13:58:00Z",
+    "verifiedAt": "2026-12-27T09:42:21.883Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
     "evidence": "Same exact owner-generated, owner-verified Welcome Pickups Auckland airport-to-city URL manually mapped to Okahu Bay/Auckland. Preserves28Sep13:58Z owner verification and27Dec13:58Z expiry. Current primary Auckland service page and quote-help instructions reviewed: exact pickup/dropoff, time, passenger/luggage details control the quote. This is an Auckland transfer-planning option, not guaranteed Okahu Bay/camera-site pickup, fixed fare, included transfer, availability or commission. One bounded GET on existing short link returned403 in this environment; no bot/outage or successful new redirect/attribution inferred, no retry/bypass, original current owner evidence not renewed.",
-    "placementReviewedAt": "2026-10-30T05:30:27Z"
+    "placementReviewedAt": "2026-10-30T05:30:27Z",
+    "verificationNote": "27 Dec 2026: Original tracked link resolved to Welcome Pickups /auckland/airport-to-city/ with attribution query fields. The provider route returned HTTP 200."
   },
   {
     "id": "viator-sapporo-odori-activities",
@@ -9936,10 +9940,11 @@
     "url": "https://tpo.mx/VxEEARBO",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-09-28T13:58:00Z",
-    "expiresAt": "2026-12-27T13:58:00Z",
+    "verifiedAt": "2026-12-27T09:42:21.883Z",
+    "expiresAt": "2027-03-19T16:25:00.000Z",
     "evidence": "Human generated a destination-specific Welcome Pickups Auckland airport-to-city link through the verified Travelpayouts ERN Project and confirmed it opens the Auckland transfer page correctly.",
-    "placementReviewedAt": "2026-12-05T23:20:38Z"
+    "placementReviewedAt": "2026-12-05T23:20:38Z",
+    "verificationNote": "27 Dec 2026: Original tracked link resolved to Welcome Pickups /auckland/airport-to-city/ with attribution query fields. The provider route returned HTTP 200."
   },
   {
     "id": "viator-auckland-activities-pilot--nz-okahu-bay",
