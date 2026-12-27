@@ -963,6 +963,71 @@ const decisionGuides=[
         "",
         "",
         "viator-levi-snowshoe-reindeer"
+      ],
+      [
+        "Try driving a husky sled",
+        "The 5 km outing gives participants a chance to drive after instruction. Confirm who is allowed to drive, how the operator pairs passengers and drivers, and where the group meets on your date. Allow time to get back to the village after the ride.",
+        "https://www.levi.fi/en/news-and-stories/what-to-do-in-levi-in-winter-best-activities-in-levi-finland/",
+        "See winter activities in Levi",
+        "viator-levi-husky-self-drive-five-km"
+      ],
+      [
+        "Choose the length of a husky farm visit",
+        "Compare the 2 km and 5 km ride options with the farm visit included. Check the ride length on your selected ticket, time outdoors, any minimum age, and whether pickup is offered at your hotel or at a shared stop.",
+        "",
+        "",
+        "viator-levi-husky-farm-ride"
+      ]
+    ]
+  ],
+  [
+    "finland-yllas",
+    "where-to-stay-in-yllas",
+    "Where to stay in Ylläs without a car",
+    "Compare three Ylläs hotels, the Ylläsjärvi gondola and Äkäslompolo village. Check the ski bus and winter tour meeting points before booking.",
+    "Ylläs, Finnish Lapland",
+    "Choose Ylläsjärvi for easy access to the south gondola or Äkäslompolo for a village base on the north side. Compare the route from your hotel to your first lift, trail or tour meeting point. The villages sit on different sides of the fell.",
+    [
+      [
+        "Stay by the south gondola",
+        "Lapland Hotels Saaga is on the Ylläsjärvi side by the ski area. Compare hotel rooms and apartments by their location and check where you pick up rentals. If your group will spend evenings in the village, check the last bus back to your building.",
+        "https://yllas.fi/en/accommodation/lapland-hotels-saaga/",
+        "See the Saaga location",
+        "trip-com-hotel-5931460"
+      ],
+      [
+        "Base yourself in Äkäslompolo",
+        "Lapland Hotels Äkäshotelli is a village option on the north side. Map the walk between your room, dinner and the bus before you choose a room or apartment. If you want to start at the south gondola, allow time for the ride around the fell.",
+        "https://yllas.fi/en/accommodation/lapland-hotels-akashotelli/",
+        "See the Äkäshotelli location",
+        "trip-com-hotel-4424839"
+      ],
+      [
+        "Compare another north-side stay",
+        "Lapland Hotels Ylläskaltio is also in Äkäslompolo. Compare the actual room layout and meals with Äkäshotelli for the same dates. Find the nearest winter bus stop and check the walk with ski gear before choosing.",
+        "https://yllas.fi/en/accommodation/lapland-hotels-yllaskaltio/",
+        "See the Ylläskaltio location",
+        "trip-com-hotel-2150123"
+      ],
+      [
+        "Plan your arrival and ski bus",
+        "Look up the connection from Kittilä Airport or Kolari station for your arrival day. Search by your hotel’s village name. Check the winter Ski Bus schedule separately if you want to ski on both sides and confirm a return trip before setting out.",
+        "https://yllas.fi/en/info/getting-around-in-yllas/",
+        "Check transport between the villages"
+      ],
+      [
+        "Snowshoe from Äkäslompolo",
+        "For a guided trip to Kesänki Fell, confirm where to meet in Äkäslompolo and which equipment is included. If you stay on the south side, check travel time to the meeting point and the ride back after the walk.",
+        "https://yllas.fi/en/experience/snowshoeing-adventure-to-kesanki-fell/",
+        "See the Kesänki route",
+        "viator-yllas-kesanki-snowshoe"
+      ],
+      [
+        "Leave time for an aurora evening",
+        "Compare the pickup area and return time before booking a photography outing. Ask about the policy for cloudy nights and whether the guide lends a tripod or warm clothing. A sighting depends on the sky and aurora activity.",
+        "https://yllas.fi/en/activity/northern-lights/",
+        "Read the local aurora guide",
+        "viator-yllas-northern-lights"
       ]
     ]
   ],
@@ -1221,7 +1286,7 @@ const tripChoices={
     ]
   ],
   "levi-ski-resort": [
-    "Compare the total for your group, including breakfast and ski storage, for the same dates.",
+    "Compare rooms for the same dates. For a sled outing, check its meeting point before you book.",
     [
       "trip-com-hotel-2145630",
       "Hotel Hullu Poro rates"
@@ -1233,6 +1298,29 @@ const tripChoices={
     [
       "trip-com-hotel-2156632",
       "Break Sokos Hotel rates"
+    ],
+    [
+      "viator-levi-husky-self-drive-five-km",
+      "Self-drive husky sled dates"
+    ]
+  ],
+  "finland-yllas": [
+    "Choose a hotel by the side of the fell you plan to use most. Check the ski bus if your hotel and tour meet in different villages.",
+    [
+      "trip-com-hotel-5931460",
+      "Saaga rates in Ylläsjärvi"
+    ],
+    [
+      "trip-com-hotel-4424839",
+      "Äkäshotelli rates in Äkäslompolo"
+    ],
+    [
+      "trip-com-hotel-2150123",
+      "Ylläskaltio rates in Äkäslompolo"
+    ],
+    [
+      "viator-yllas-kesanki-snowshoe",
+      "Kesänki snowshoe dates"
     ]
   ],
   "wanaka-roys-peak-town-view": [
@@ -2044,7 +2132,16 @@ const tripIdeas=[
     "Levi, Finland",
     "A village base",
     "For a trip without a car, compare the walk from your hotel to the village centre with the pickup point for your outing. Check which activities run on your dates.",
-    "trip-com-hotel-2164910"
+    "trip-com-hotel-2164910",
+    "viator-levi-husky-self-drive-five-km"
+  ],
+  [
+    "finland-yllas",
+    "Ylläs, Finland",
+    "Choose your side of the fell",
+    "Compare a gondola-side hotel in Ylläsjärvi with a village stay in Äkäslompolo. Use the winter bus timetable to work out whether you can reach your first lift or trail.",
+    "trip-com-hotel-5931460",
+    "viator-yllas-kesanki-snowshoe"
   ],
   [
     "taiwan-yehliu",
@@ -2102,6 +2199,8 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
     "japan-noboribetsu-jigokudani":["japan-sapporo-station","japan-shinchitose2-stv-view"],
     "japan-nozawa-onsen":["japan-hakkoda-mountains"],
     "japan-hakkoda-mountains":["japan-nozawa-onsen"],
+    "levi-ski-resort":["finland-yllas"],
+    "finland-yllas":["levi-ski-resort"],
     "bangkok-sukhumvit-road":["thailand-phuket-karon"],
     "thailand-phuket-karon":["bangkok-sukhumvit-road"]
   }[key]||[];
@@ -2167,6 +2266,8 @@ const recentUpdatesHtml='<!doctype html><html lang="en"><head><meta charset="utf
 fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const guidesUpdatedDecember27=new Set([
+  "where-to-stay-in-yllas",
+  "where-to-stay-in-levi-without-a-car",
   "nozawa-onsen-hotel-or-ryokan",
   "tokyo-to-nozawa-onsen-train-bus",
   "where-to-stay-in-kyoto-for-fushimi-inari",

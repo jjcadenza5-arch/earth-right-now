@@ -1,3 +1,9 @@
+## 2026-12-27 — Ylläs stays and Levi husky outings
+
+Added a car-free Ylläs guide comparing three hotels, the two villages, ski buses and winter activities. Rechecked the three Trip.com listings and two Viator listings and reused their original tracked links. Added two exact Viator husky outings in Levi and connected both guides from their camera pages and Discover.
+
+Renewed provider image evidence for Ylläs North, Himos and Muju. The Panama Canal mirror returned older or missing images. The canal tours remain pending current camera verification. The winter guide changes are in the Pages release candidate.
+
 ## 2026-12-27 — Kyoto and Nozawa hotel booking guides
 
 Added a Kyoto hotel comparison for Fushimi Inari and a Tokyo-to-Nozawa travel guide. Rechecked five existing Trip.com listings and reused their tracked links. Linked both guides from Discover, their camera pages, the sitemap and llms.txt. GitHub Pages published 6aac6e08046240e65169c1b691e02c00e34e927a. All 122 release smoke tests, the syntax check and Operations passed. Verified both guide URLs, five disclosed hotel links, the destination cross-links and the sitemap on earthrightnow.app.
