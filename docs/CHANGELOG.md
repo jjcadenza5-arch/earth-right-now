@@ -2,7 +2,7 @@
 
 Added seven affiliate placements across five destinations. Wānaka has a Ruby Island cruise. Mount Aso has a private day trip from Kumamoto and the verified Airalo Japan eSIM link. Karon has an airport transfer and a half-day Phuket sightseeing tour. Mendoza has a Luján de Cuyo winery tour. Verbier has a Geneva Airport transfer.
 
-Verified the underlying provider listings. Rechecked dated or advancing webcam stills for Wānaka, Mount Aso, Mendoza and Nozawa Onsen. The Nozawa camera renewal restores the existing hotel offers. The Karon and Wānaka guides surface the new trip choices. The Pages release candidate includes these changes.
+Verified the underlying provider listings. Rechecked dated or advancing webcam stills for Wānaka, Mount Aso, Mendoza and Nozawa Onsen. The Nozawa camera renewal restores the existing hotel offers. The Karon and Wānaka guides surface the new trip choices. GitHub Pages published c89b7ff79ed4236f1f22e96e525e0c792e12faee. All 122 release smoke tests, the syntax check and Operations passed. Verified all seven affiliate links and their disclosures on the public pages. Verified both Nozawa rate links and the destination URLs in the sitemap.
 
 ## 2026-12-26 — Watch Earth playback renewal
 
