@@ -1,3 +1,7 @@
+## 2026-12-27 — Direct hotel rates from the Places directory
+
+The Places stay filter now opens the named hotel's tracked provider rates directly when the existing source and offer checks allow it. Each result still links to the destination and its planning details. The filter shows a commission disclosure when direct rates appear. The existing booking-link event records visitor opens, and the directory defers loading its attribution data until a visitor chooses a rate link. The update is in the Pages release candidate.
+
 ## 2026-12-27 — Ylläs stays and Levi husky outings
 
 Added a car-free Ylläs guide comparing three hotels, the two villages, ski buses and winter activities. Rechecked the three Trip.com listings and two Viator listings and reused their original tracked links. Added two exact Viator husky outings in Levi and connected both guides from their camera pages and Discover.

@@ -5,6 +5,8 @@ export function placeDirectoryRuntime(){
   // Fold Latin accents only: Thai and other scripts retain meaningful marks.
   const fold=value=>String(value||"").normalize("NFC").toLowerCase().split(/(\s+)/).map(token=>/[a-zÀ-ž]/i.test(token)?token.normalize("NFD").replace(/[\u0300-\u036f]/g,"").normalize("NFC"):token).join("");
   const resources=document.getElementById("placeResources");
+  const grid=document.getElementById("placeGrid");
+  const hotelDisclosure=document.getElementById("placeHotelDisclosure");
   const rows=[...document.querySelectorAll("#placeGrid>li")].map(row=>({row,text:fold(row.dataset.search)}));
   const run=()=>{
     const q=input.value.trim(),tokens=fold(q).split(/\s+/).filter(Boolean),mode=availability.value,resourceMode=resources?.value||"all";
@@ -20,6 +22,8 @@ export function placeDirectoryRuntime(){
       if(ok){shown++;if(state==="current")current++;else if(state==="scheduled")scheduled++;else reference++;}
     }
     status.textContent=shown+" matching place"+(shown===1?"":"s")+" · "+current+" current · "+scheduled+" outside published live hours · "+reference+" awaiting recheck or recovery";
+    if(grid)grid.dataset.resources=resourceMode;
+    if(hotelDisclosure)hotelDisclosure.hidden=resourceMode!=="stays"||!grid?.querySelector("li:not([hidden]) .place-hotel-rate");
     if(empty)empty.hidden=shown!==0;
     if(more)more.href="https://earthrightnow.app/?q="+encodeURIComponent(q);
   };

@@ -17,7 +17,7 @@ async function attributable(offer){
   return sourceList.some(source=>String(source?.placeId||source?.id||"")===String(offer?.placeId||"")&&sourceEligible(source));
 }
 // Load eligibility evidence while the visitor reads the destination page.
-if(typeof globalThis.ERN_TELEMETRY==="function"&&document.querySelector("a[data-offer-id]")){
+if(typeof globalThis.ERN_TELEMETRY==="function"&&document.querySelector("a[data-offer-id]:not([data-lazy-offer])")){
   void offers();
   void partners();
   void sources();

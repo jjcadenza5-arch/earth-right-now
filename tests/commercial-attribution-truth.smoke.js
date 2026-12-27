@@ -28,14 +28,19 @@ const records={
   "/data/search-supplemental.json":[{id:"working-camera",placeId:"place",health:"HEALTHY",truth:"LIVE_VIDEO"}],
 };
 const sent=[];
+const fetched=[];
 const handlers=new Map();
 globalThis.document={
-  querySelector:()=>({}),
+  querySelector:selector=>selector==="a[data-offer-id]"?{}:null,
   addEventListener:(name,listener)=>handlers.set(name,listener),
 };
-globalThis.fetch=async url=>({ok:true,json:async()=>records[url]||[]});
+globalThis.fetch=async url=>{
+  fetched.push(url);
+  return {ok:true,json:async()=>records[url]||[]};
+};
 globalThis.ERN_TELEMETRY=payload=>sent.push(payload);
 await import("../src/commercial-attribution-runtime.js");
+assert.deepEqual(fetched,[],"a lazy hotel link alone must not load the registry on page entry");
 const click=(type,button,id)=>handlers.get(type)({type,button,target:{closest:()=>({dataset:{offerId:id}})}});
 await click("click",0,"tour");
 await click("auxclick",1,"tour");

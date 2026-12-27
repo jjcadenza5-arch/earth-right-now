@@ -86,6 +86,10 @@ try{
   const inputs={'sources.json':[current,stale,lake,externalImage,externalVideo,verifiedVideo,playbackHold,meadow,coast],'source-security-holds.json':[held],'search-supplemental-2.json':[refreshedImage],'search-supplemental.json':[],'place-search-aliases.json':{places:{}},'travel-offers.json':[],'affiliate-partners.json':[],'destination-photo-rights-candidates.json':JSON.parse(readFileSync(new URL('../data/destination-photo-rights-candidates.json',import.meta.url),'utf8')),'local-directory.json':[], 'local-directory-supplemental.json':[row('Supplemental visitor help'),...Array.from({length:5},(_,i)=>row('Venue '+i)),row('Official arrival help',{type:'visitor information',externalWindowRequired:true}),row('Expired arrival help',{type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'}),row('Expired local help',{verifiedAt:'2025-01-01T00:00:00Z'}),row('Paid local help',{paidPlacement:true}),row('Affiliate local help',{affiliate:true}),row('Unapproved local help',{status:'PENDING'}),row('Wrong destination help',{placeId:'elsewhere'}),row('Held source local help',{placeId:'fixture-playback-hold'}),row('Held expired local help',{placeId:'fixture-playback-hold',verifiedAt:'2025-01-01T00:00:00Z'}),row('Held paid local help',{placeId:'fixture-playback-hold',paidPlacement:true}),row('Held affiliate local help',{placeId:'fixture-playback-hold',affiliate:true}),row('Stale source local help',{placeId:'fixture-stale'}),row('Stale source arrival help',{placeId:'fixture-stale',type:'visitor information'}),row('Expired stale arrival help',{placeId:'fixture-stale',type:'visitor information',verifiedAt:'2025-01-01T00:00:00Z'})]};
   const reviewedOffer={id:"fixture-tour",placeId:externalVideo.placeId,intent:"activities",title:"Walk the waterfront",provider:"Fixture Tours",url:"https://tours.example.test/waterfront",destinationScope:"Meet at the harbour & check the <route>.",verified:true,verifiedAt:"2026-10-09T05:00:00Z"};
   inputs["travel-offers.json"]=[reviewedOffer,{...reviewedOffer,id:"fixture-coast-tour",placeId:coast.placeId,intent:"stay",title:"Fixture Inn & Spa"},{...reviewedOffer,id:"fixture-expired",expiresAt:"2026-10-10T04:00:00Z"},{...reviewedOffer,id:"fixture-stale-placement",placeId:stale.placeId},{...reviewedOffer,id:"fixture-unsafe",url:"javascript:alert(1)"}];
+  const hotelPartner={id:"fixture-stays",name:"Fixture Stays",intent:"stay",baseUrl:"https://stays.example.test/",affiliate:true,enabled:true,verifiedAt:reviewedOffer.verifiedAt,expiresAt:"2026-11-01T00:00:00Z"};
+  const hotel={...reviewedOffer,id:"fixture-ridge-stay",placeId:externalImage.placeId,intent:"stay",title:"Fixture Ridge Lodge",provider:hotelPartner.name,url:"https://stays.example.test/ridge?ref=ern",affiliate:true,partnerId:hotelPartner.id,expiresAt:hotelPartner.expiresAt};
+  inputs["affiliate-partners.json"].push(hotelPartner);
+  inputs["travel-offers.json"].push(hotel,{...hotel,id:"fixture-stale-hotel",placeId:stale.placeId},{...hotel,id:"fixture-expired-hotel",placeId:externalVideo.placeId,expiresAt:"2026-10-10T04:00:00Z"});
   inputs['destination-viewing-guidance.json']={places:{'fixture-stale':['Reference guidance <script>must remain text</script>']}};
   for(const [name,value]of Object.entries(inputs))writeFileSync(join(fixture,'data',name),JSON.stringify(value));
   const builderPath=fileURLToPath(new URL('../scripts/build-destination-pages.mjs',import.meta.url));
@@ -145,6 +149,10 @@ try{
   const waterHtml=readFileSync(join(fixture,'discover','beaches-water','index.html'),'utf8');
   assert.ok(!waterHtml.includes('places/fixture-meadow/'),'a clipped seasonal preview must not classify an inland meadow as water');
   assert.ok(directoryHtml.includes('places/fixture-late-coast/#where-to-stay">Where to stay: Fixture Inn &amp; Spa</a>'));
+  assert.ok(directoryHtml.includes('class="place-hotel-details" href="https://earthrightnow.app/places/'+externalImage.placeId+'/#where-to-stay"'));
+  assert.ok(directoryHtml.includes('class="place-hotel-rate" href="https://stays.example.test/ridge?ref=ern" data-offer-id="fixture-ridge-stay" data-lazy-offer target="_blank" rel="sponsored noopener noreferrer">Check rates at Fixture Ridge Lodge on Fixture Stays'));
+  assert.doesNotMatch(directoryHtml,/data-offer-id="fixture-(?:coast-tour|stale-hotel|expired-hotel)"/);
+  assert.ok(directoryHtml.includes('id="placeHotelDisclosure" class="intro" hidden>ERN may earn a commission'));
   assert.ok(readFileSync(join(fixture,'places','fixture-late-coast','index.html'),'utf8').includes('id="where-to-stay"'));
   assert.ok(!directoryHtml.includes('places/'+externalVideo.placeId+'/#where-to-stay'));
   assert.match(directoryHtml,/data-search="[^"]*fixture inn &amp; spa[^"]*"/);
@@ -245,9 +253,11 @@ function resourceDirectory(search=''){
     {dataset:{search:'Reference island',viewState:'reference',guideCount:'0',localCount:'0'}},
     {dataset:{search:'Current square Fixture Inn & Spa',hasPlanning:'true',hasStay:'true',viewState:'current',videoCount:'0',imageCount:'1',guideCount:'0',localCount:'0'}}
   ];
-  const elements={placeFilter:input,placeAvailability:availability,placeResources:resources,placeFilterStatus:status,placeFilterEmpty:empty,placeSearchMore:more};
+  const grid={dataset:{},querySelector:selector=>selector==="li:not([hidden]) .place-hotel-rate"&&!rows[3].hidden?{}:null};
+  const hotelDisclosure={hidden:true};
+  const elements={placeFilter:input,placeAvailability:availability,placeResources:resources,placeFilterStatus:status,placeFilterEmpty:empty,placeSearchMore:more,placeGrid:grid,placeHotelDisclosure:hotelDisclosure};
   runInNewContext('('+placeDirectoryRuntime.toString()+')()',{URLSearchParams,location:{search},document:{getElementById:id=>elements[id],querySelectorAll:()=>rows}});
-  return {input,availability,resources,status,empty,more,rows,callbacks};
+  return {input,availability,resources,status,empty,more,rows,callbacks,grid,hotelDisclosure};
 }
 const resourceSearch=resourceDirectory('?q=Center%20Dunkerbeck&resources=local&availability=verified');
 assert.deepEqual(resourceSearch.rows.map(r=>r.hidden),[false,true,true,true],'business name search composes with current/source and resource filters');
@@ -263,6 +273,13 @@ const planningSearch=resourceDirectory('?resources=planning&availability=current
 assert.deepEqual(planningSearch.rows.map(r=>r.hidden),[true,true,true,false]);
 const staysSearch=resourceDirectory('?q=Spa%20Inn&resources=stays&availability=current');
 assert.deepEqual(staysSearch.rows.map(r=>r.hidden),[true,true,true,false]);
+assert.equal(staysSearch.grid.dataset.resources,"stays");
+assert.equal(staysSearch.hotelDisclosure.hidden,false);
+staysSearch.input.value="No match";staysSearch.callbacks['query:input']();
+assert.equal(staysSearch.hotelDisclosure.hidden,true);
+staysSearch.input.value="";staysSearch.resources.value="all";staysSearch.callbacks['resources:change']();
+assert.equal(staysSearch.grid.dataset.resources,"all");
+assert.equal(staysSearch.hotelDisclosure.hidden,true);
 const unknownResource=resourceDirectory('?resources=unsupported&availability=unsupported');
 assert.equal(unknownResource.resources.value,'all');assert.equal(unknownResource.availability.value,'all');
 assert.ok(unknownResource.rows.every(r=>!r.hidden),'unsupported query filters keep safe default directory state');
