@@ -1,3 +1,7 @@
+## 2026-12-27 — Affiliate partner research and booking guide discovery
+
+Added Japan Experience and Headout as application-required research candidates. Activation requires approved account evidence and exact tracked links. Discover links directly to the Ylläs, Levi and Queenstown Airport to Wānaka guides from its trip-planning section. The homepage labels the existing stays filter as a hotel-rate comparison. Release verification is pending.
+
 ## 2026-12-27 — Hotel searches in ERN Guide
 
 Destination-specific hotel requests now link to the Places stay filter with the destination filled in. Searches for a named local business and requests to submit a place keep their normal routes. Verified provider links shown within Guide use the existing outbound booking-link event. GitHub Pages published 1ebf0e09a62476047f14c46aa37a0e9df0076bcd. All 122 release smoke tests, the syntax check and Operations passed. The live Guide hotel search for Nozawa Onsen opened the filtered stays directory with the Trip.com rate link and affiliate disclosure.

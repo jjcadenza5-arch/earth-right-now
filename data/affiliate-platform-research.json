@@ -1612,5 +1612,55 @@
     "driveAutomationAllowed": false,
     "operatorEvidence": "Owner screenshot 2026-10-03 confirms KKday via Travelpayouts exposes Generate links inside the Earthrightnow Travelpayouts project. Public ERN placement remains disabled until an exact tracked link is generated and verified manually.",
     "stateModel": "LINK_GENERATION_AVAILABLE_FAIL_CLOSED"
+  },
+  {
+    "id": "japan-experience",
+    "name": "Japan Experience Affiliate Program",
+    "intents": [
+      "transport",
+      "activities"
+    ],
+    "programUrl": "https://www.japan-experience.com/affiliate-program",
+    "termsUrl": "https://help.japan-experience.com/hc/en-gb/articles/15950114387730-How-to-become-an-Affiliate-Affiliate-Program",
+    "programStatus": "AVAILABLE_APPLICATION_REQUIRED",
+    "applicationRequired": true,
+    "networkOrAccount": "Direct affiliate program",
+    "commissionEvidence": "Official program offers tracked sales for Japan rail passes and other travel products.",
+    "termsReviewedAt": "2026-12-27",
+    "relationshipActive": false,
+    "credentialsConfigured": false,
+    "publicActivationAllowed": false,
+    "trackedLinksAllowed": false,
+    "paidRankingAllowed": false,
+    "manualToolsOnly": true,
+    "automaticPlacementAllowed": false,
+    "automaticLinkRewritingAllowed": false,
+    "rankingAffectedByCommission": false,
+    "activationStrategy": "Seek publisher approval and an exact tracked product for a rail leg in the Kyoto or Nozawa travel guides."
+  },
+  {
+    "id": "headout",
+    "name": "Headout Affiliate Program",
+    "intents": [
+      "tickets",
+      "activities"
+    ],
+    "programUrl": "https://partner.headout.com/affiliate/",
+    "termsUrl": "https://partner.headout.com/affiliate/terms/",
+    "programStatus": "AVAILABLE_APPLICATION_REQUIRED",
+    "applicationRequired": true,
+    "networkOrAccount": "Direct affiliate program",
+    "commissionEvidence": "Official affiliate materials offer commissions on eligible bookings.",
+    "termsReviewedAt": "2026-12-27",
+    "relationshipActive": false,
+    "credentialsConfigured": false,
+    "publicActivationAllowed": false,
+    "trackedLinksAllowed": false,
+    "paidRankingAllowed": false,
+    "manualToolsOnly": true,
+    "automaticPlacementAllowed": false,
+    "automaticLinkRewritingAllowed": false,
+    "rankingAffectedByCommission": false,
+    "activationStrategy": "Seek publisher approval and an exact tracked attraction ticket that adds a useful choice to an existing city guide."
   }
 ]
