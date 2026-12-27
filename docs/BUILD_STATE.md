@@ -1,3 +1,7 @@
+## Travelpayouts Drive pilot on ten guides
+
+Published c6cd90e3bc1e77ee9bb3535f6549734b2f702217. Pages, Syntax and Operations passed. Verified that all ten eligible public guides expose the opt-in loader and have no ERN affiliate links, and that the homepage, Discover, Wānaka outings and Ylläs stay guides omit the loader. The booking button on the New Chitose guide returned a successful vendor script load in a live browser. No offer appeared in that check. Travelpayouts project activation, impressions, clicks, bookings and commissions remain unverified. The pilot also reports loading errors and allows the visitor to retry.
+
 ## Travelpayouts Drive pilot
 
 Published e8d4b09146aecb1a312f1f77ded58078378c7df7 after Syntax, Operations and Pages passed. The owner approved a small pilot using the earthrightnow.app project snippet. Drive is available on the Bangkok–Koh Samui and Kyoto–Fushimi Inari guides only when the rendered guide contains no existing sponsored booking links. The third-party loader is inserted after the visitor chooses Show booking offers beside the cookies and referral disclosure. Verified both production pages, the absence of the script on the homepage, Discover and the Wānaka guide, and the Bangkok button inserting the loader. Offer display, dashboard activation, referral attribution and commissions are unverified. The scoped pilot is the only exception to the manual affiliate placement policy.
