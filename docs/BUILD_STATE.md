@@ -1,3 +1,7 @@
+## Travelpayouts Drive pilot
+
+Published e8d4b09146aecb1a312f1f77ded58078378c7df7 after Syntax, Operations and Pages passed. The owner approved a small pilot using the earthrightnow.app project snippet. Drive is available on the Bangkok–Koh Samui and Kyoto–Fushimi Inari guides only when the rendered guide contains no existing sponsored booking links. The third-party loader is inserted after the visitor chooses Show booking offers beside the cookies and referral disclosure. Verified both production pages, the absence of the script on the homepage, Discover and the Wānaka guide, and the Bangkok button inserting the loader. Offer display, dashboard activation, referral attribution and commissions are unverified. The scoped pilot is the only exception to the manual affiliate placement policy.
+
 ## 2026-12-27 — Wānaka guide discovery and two affiliate placements
 
 Pages, Syntax and Operations passed for e1b6e4d23d3e2253994343358fab5c892ff6d4c8. Discover now links to the Wānaka hiking and island boat guide in Year-round trip ideas. Added eligible-only Radical Storage and WeGoTrip placements to the Kyoto and Brooklyn guides. Their guide text is public. The two offer links are held because the respective destination views currently await recheck. IndexNow accepted three updated URLs. Search Console recorded five organic clicks on the Wānaka camera page for Nov 27–Dec 24. Click and commission effects are unverified.
