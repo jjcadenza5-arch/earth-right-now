@@ -2254,6 +2254,17 @@ const tripIdeas=[
     "viator-victoria-harbour-evening-cruise-selected"
   ]
 ];
+const drivePilotGuides=new Set(["bangkok-to-koh-samui","where-to-stay-in-kyoto-for-fushimi-inari"]);
+const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+(function () {
+  var script = document.createElement("script");
+  script.async = 1;
+  script.setAttribute("data-cmp-ab","2");
+  script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
+  document.head.appendChild(script);
+})();
+</script>`;
+const drivePilotDisclosure='<p><small>This guide uses Travelpayouts Drive to show booking offers. Travelpayouts may use browsing data to select offers and track referrals. <a href="https://www.travelpayouts.com/privacy">Travelpayouts privacy information</a>.</small></p>';
 for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const place=placeRows.find(row=>row.id===key);
   if(!place)continue;
@@ -2264,6 +2275,8 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
     const partner=offer?'<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+(/^Explore /i.test(offer.title)?"":offer.intent==="stay"?"Check rates for ":offer.intent==="transport"?"Check prices for ":"Check dates for ")+esc(offer.title)+' · '+esc(offer.provider)+' ↗</a>':"";
     return '<article'+(id==="viator-phuket-public"?' id="island-tours"':tripChoices[key]?' id="choice-'+index+'"':'')+'><h2>'+esc(heading)+'</h2><p>'+esc(body)+'</p><div>'+(source?'<a href="'+esc(source)+'">'+esc(label)+'</a>':"")+partner+'</div></article>';
   }).join("");
+  const shortcuts=tripShortcuts(key,offers,sections);
+  const drivePilot=drivePilotGuides.has(slug)&&![cards,shortcuts].some(html=>html.includes('rel="sponsored'));
   const onward={
     "japan-shinchitose2-stv-view":["japan-sapporo-station","japan-noboribetsu-jigokudani"],
     "japan-sapporo-station":["japan-shinchitose2-stv-view","japan-noboribetsu-jigokudani"],
@@ -2278,7 +2291,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const relatedTrips=onward.filter(id=>placeRows.some(row=>row.id===id)).map(guideLink).join("");
   const shortTitle=slug==="wanaka-roys-peak-or-mou-waho"?"Wānaka: Roys Peak or Mou Waho Island?":title;
   const trail={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Earth Right Now",base],["Year-round trip ideas",base+"discover/#year-round"],[title,url]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))};
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p>'+tripShortcuts(key,offers,sections)+'<section>'+cards+'</section><footer>'+relatedTrips+'<a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style>'+(drivePilot?drivePilotScript:'')+'</head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p>'+(drivePilot?drivePilotDisclosure:'')+shortcuts+'<section>'+cards+'</section><footer>'+relatedTrips+'<a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
   fs.mkdirSync("discover/"+slug,{recursive:true});
   fs.writeFileSync("discover/"+slug+"/index.html",html);
 }
