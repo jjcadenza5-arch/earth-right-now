@@ -438,7 +438,10 @@ const decisionGuides=[
       ],
       [
         "Landing late",
-        "Compare the last bus with when you expect to leave baggage claim. If the connection looks tight, price a car for your entire party and confirm late check-in with reception."
+        "Compare the last bus with when you expect to leave baggage claim. For a private ride, confirm your Karon hotel is in the drop-off area and check luggage space and the airport meeting point.",
+        "",
+        "",
+        "viator-phuket-airport-to-karon"
       ],
       [
         "Before reserving an island tour",
@@ -446,6 +449,13 @@ const decisionGuides=[
         "",
         "",
         "viator-phuket-public"
+      ],
+      [
+        "A half day away from the beach",
+        "Compare a trip to Karon Viewpoint, Wat Chalong and Phuket Old Town. Check whether your Karon accommodation is inside the pickup area and how much time the itinerary leaves in Old Town.",
+        "",
+        "",
+        "viator-phuket-karon-old-town-half-day"
       ],
       [
         "Is a beachfront room worth it?",
@@ -792,6 +802,13 @@ const decisionGuides=[
       [
         "What if the summit is in cloud?",
         "Check the time on the Roys Peak image. Low cloud can hide the view while the waterfront stays clear. Before switching to a boat trip, confirm the sailing with the operator. If both options are uncertain, keep the morning free for a lakeside walk in town."
+      ],
+      [
+        "A shorter trip to Ruby Island",
+        "If you have about an hour for a cruise and a short island walk, check the Ruby Island departure from Wānaka. Check walking surfaces and boarding with the operator if anyone in your group needs step-free access.",
+        "",
+        "",
+        "viator-wanaka-ruby-island-cruise"
       ]
     ]
   ],
@@ -894,7 +911,15 @@ const decisionGuides=[
 // Editorial shortcuts reuse only the current, place-specific offers already cleared for this page.
 const tripChoices={
   "thailand-phuket-karon": [
-    "Check whether your tour picks up at your Karon hotel or requires a separate ride to the pier.",
+    "Confirm the meeting point at the airport and whether your Karon hotel is covered for pickup or drop-off.",
+    [
+      "viator-phuket-airport-to-karon",
+      "Private airport ride to Karon"
+    ],
+    [
+      "viator-phuket-karon-old-town-half-day",
+      "Half-day Phuket city tour"
+    ],
     [
       "viator-phuket-public",
       "Explore Phuket tours"
@@ -1099,10 +1124,14 @@ const tripChoices={
     ]
   ],
   "wanaka-roys-peak-town-view": [
-    "Check the return sailing and weather cancellation policy before setting aside a day for Mou Waho Island.",
+    "Compare time ashore on Mou Waho with the shorter Ruby Island cruise. Before either outing, check the return time and weather cancellation policy.",
     [
       "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view",
       "Mou Waho water taxi dates"
+    ],
+    [
+      "viator-wanaka-ruby-island-cruise",
+      "Ruby Island cruise dates"
     ]
   ]
 };

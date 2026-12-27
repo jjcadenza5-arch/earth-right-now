@@ -753,8 +753,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=50301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=50301",
     "attribution": "Japan Meteorological Agency (JMA) — Mount Aso — Kusasenri View",
-    "checkedAt": "2026-12-22T13:30:45Z",
-    "lastSuccessfulCheck": "2026-12-22T13:30:45Z",
+    "checkedAt": "2026-12-27T00:53:56Z",
+    "lastSuccessfulCheck": "2026-12-27T00:53:56Z",
     "quality": 75,
     "freshness": 95,
     "moment": 70,
@@ -765,7 +765,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "JMA Kusasenri latest image 31/31 decoded at 640px, control dated 22 Dec 2026 22:22 local. Refreshed image only. Consult official notices for access."
+    "freshnessEvidence": "The JMA Mount Aso page published two successive 640×360 camera images. The later frame showed 27 December 2026 at 09:37:53 JST on the image."
   },
   {
     "id": "japan-mount-unzen-jma-current",
@@ -8528,8 +8528,8 @@
     "sourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "officialUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
     "rightsSourceUrl": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
-    "checkedAt": "2026-12-22T16:51:10Z",
-    "lastSuccessfulCheck": "2026-12-22T16:51:10Z",
+    "checkedAt": "2026-12-27T00:59:45.429Z",
+    "lastSuccessfulCheck": "2026-12-27T00:59:45.429Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -8539,7 +8539,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official English resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Official resort livecams page linked both 1280px JPEGs. On 22 December 2026 the browser reported Yamabiko D modification advancing from 23:49:20 to 23:50:20 and Paradise from 23:49:07 to 23:51:07 (browser local). File updates only, no capture clock or summit claim."
+    "freshnessEvidence": "The official English live-cam page linked the Yamabiko D and Paradise 1280×720 JPEGs. Both changed between checks with HTTP modification times of 09:59:18 and 09:59:04 JST on 27 December 2026."
   },
   {
     "id": "swiss-engstligenalp-current",

@@ -1,3 +1,9 @@
+## 2026-12-27 — Affiliate booking options for current destinations
+
+Added seven affiliate placements across five destinations. Wānaka has a Ruby Island cruise. Mount Aso has a private day trip from Kumamoto and the verified Airalo Japan eSIM link. Karon has an airport transfer and a half-day Phuket sightseeing tour. Mendoza has a Luján de Cuyo winery tour. Verbier has a Geneva Airport transfer.
+
+Verified the underlying provider listings. Rechecked dated or advancing webcam stills for Wānaka, Mount Aso, Mendoza and Nozawa Onsen. The Nozawa camera renewal restores the existing hotel offers. The Karon and Wānaka guides surface the new trip choices. The Pages release candidate includes these changes.
+
 ## 2026-12-26 — Watch Earth playback renewal
 
 Matched the owner’s 15 playback observations to the exact provider and player URLs in review batch 259240bc5a2e7ed1. Renewed 14 cameras in the catalog and playback ledger using the original observation times. The Nishiki Market observation was at 05:37 JST, outside the provider’s 11:00–18:00 JST live window. It needs an in-hours check.
