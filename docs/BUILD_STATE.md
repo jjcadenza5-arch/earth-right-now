@@ -1,6 +1,6 @@
 ## 2026-12-27 — Hotel searches in ERN Guide
 
-Destination-specific hotel requests now link to the Places stay filter with the destination filled in. Searches for a named local business and requests to submit a place keep their normal routes. Verified provider links shown within Guide use the existing outbound booking-link event. The release candidate is ready for live verification.
+Destination-specific hotel requests now link to the Places stay filter with the destination filled in. Searches for a named local business and requests to submit a place keep their normal routes. Verified provider links shown within Guide use the existing outbound booking-link event. GitHub Pages published 1ebf0e09a62476047f14c46aa37a0e9df0076bcd. All 122 release smoke tests, the syntax check and Operations passed. The live Guide hotel search for Nozawa Onsen opened the filtered stays directory with the Trip.com rate link and affiliate disclosure.
 
 ## 2026-12-27 — Queenstown Airport to Wānaka booking guide
 
