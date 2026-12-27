@@ -2254,22 +2254,43 @@ const tripIdeas=[
     "viator-victoria-harbour-evening-cruise-selected"
   ]
 ];
-const drivePilotGuides=new Set(["bangkok-to-koh-samui","where-to-stay-in-kyoto-for-fushimi-inari"]);
+const drivePilotGuides=new Set([
+  "bangkok-to-koh-samui",
+  "where-to-stay-in-kyoto-for-fushimi-inari",
+  "new-chitose-to-niseko-or-kiroro",
+  "auckland-harbour-hotels-and-tours",
+  "bangkok-airport-to-sukhumvit",
+  "victoria-harbour-ferry-or-cruise",
+  "brooklyn-waterfront-where-to-stay",
+  "bern-old-town-day-trip-or-overnight",
+  "greymouth-to-christchurch-tranzalpine",
+  "where-to-stay-in-levi-without-a-car"
+]);
 const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
 document.addEventListener("DOMContentLoaded", function () {
   var button = document.getElementById("enable-travelpayouts-offers");
-  if (!button) return;
+  var status = document.getElementById("travelpayouts-offers-status");
+  if (!button || !status) return;
   button.addEventListener("click", function () {
+    button.disabled = true;
+    status.textContent = "Loading booking offers…";
     var script = document.createElement("script");
     script.async = 1;
     script.setAttribute("data-cmp-ab","2");
     script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
+    script.addEventListener("load", function () {
+      status.textContent = "Booking tool loaded. Available offers may appear on this page.";
+    }, { once: true });
+    script.addEventListener("error", function () {
+      status.textContent = "Booking tool unavailable. Try again.";
+      script.remove();
+      button.disabled = false;
+    }, { once: true });
     document.head.appendChild(script);
-    button.disabled = true;
-  }, { once: true });
+  });
 });
 </script>`;
-const drivePilotDisclosure='<p><small><button id="enable-travelpayouts-offers" type="button">Show booking offers</button> Travelpayouts Drive uses cookies and browsing data to select offers and track referrals. ERN may earn a commission. <a href="https://support.travelpayouts.com/hc/en-us/articles/42058019787794-Travelpayouts-Tools-Privacy-Policy">Travelpayouts privacy information</a>.</small></p>';
+const drivePilotDisclosure='<p><small><button id="enable-travelpayouts-offers" type="button">Show booking offers</button> <span id="travelpayouts-offers-status" role="status"></span> Travelpayouts Drive uses cookies and browsing data to select offers and track referrals. ERN may earn a commission. <a href="https://support.travelpayouts.com/hc/en-us/articles/42058019787794-Travelpayouts-Tools-Privacy-Policy">Travelpayouts privacy information</a>.</small></p>';
 for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const place=placeRows.find(row=>row.id===key);
   if(!place)continue;
