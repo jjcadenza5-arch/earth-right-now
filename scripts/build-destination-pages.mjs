@@ -906,6 +906,55 @@ const decisionGuides=[
         "",
         "",
         "viator-wanaka-ruby-island-cruise"
+      ],
+      [
+        "Arriving through Queenstown Airport?",
+        "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
+        "/discover/queenstown-airport-to-wanaka/",
+        "Plan your transfer to Wānaka"
+      ]
+    ]
+  ],
+  [
+    "wanaka-roys-peak-town-view",
+    "queenstown-airport-to-wanaka",
+    "Queenstown Airport to Wānaka",
+    "Compare the Queenstown Airport shuttle, a coach from town and a private transfer to Wānaka. Check pickup points, luggage and the return trip.",
+    "Wānaka, New Zealand",
+    "Start with SkyDrive if its departure suits your flight and your accommodation is near a Wānaka stop. For door-to-door service, compare a private transfer for your group. Allow time to collect your bags before the scheduled pickup.",
+    [
+      [
+        "Take the shuttle from the terminal",
+        "SkyDrive picks up outside Queenstown Airport on Sir Henry Wigley Drive. It lists two stops in Wānaka, at the lakefront on Ardmore Street and the Medical Centre. Select your exact stop and check the walk to your accommodation before booking. Add sports equipment or extra bags when you reserve.",
+        "https://www.skydrive.co.nz/queenstown/",
+        "Check airport shuttle departures"
+      ],
+      [
+        "Arrange a private pickup at the airport",
+        "This option starts at Queenstown Airport and takes you to your Wānaka address. Compare the full cost for your group with the combined shuttle fares. Confirm the meeting point, flight-delay policy and space for your bags or skis.",
+        "",
+        "",
+        "viator-queenstown-airport-to-wanaka"
+      ],
+      [
+        "Catch the coach from central Queenstown",
+        "If you are spending time in Queenstown first, InterCity lists a town departure from Athol Street and a Wānaka arrival at the lakefront Log Cabin. Check your booked pickup stop and make a separate plan to reach it from the terminal if you are coming straight from a flight.",
+        "https://www.intercity.co.nz/south-island-buses/bus-queenstown-to-wanaka",
+        "Check the coach from Queenstown"
+      ],
+      [
+        "Book the return to Queenstown Airport",
+        "For an early flight, work backwards from your airline’s check-in time. This return transfer picks up at your Wānaka accommodation. Confirm the airport drop-off, pickup time and whether your luggage fits the vehicle you selected.",
+        "",
+        "",
+        "viator-wanaka-to-queenstown-airport"
+      ],
+      [
+        "Choose an outing after you arrive",
+        "The guided 4WD trip starts at the Wānaka visitor centre and returns to the same spot. Confirm the meeting point, boarding and cancellation terms when you choose a time. For a lake day, compare the Roys Peak walk and Mou Waho water taxi before fitting either into your onward travel.",
+        "/discover/wanaka-roys-peak-or-mou-waho/",
+        "Compare the hike and island trip",
+        "viator-wanaka-highlights-farm-4wd"
       ]
     ]
   ],
@@ -1324,7 +1373,7 @@ const tripChoices={
     ]
   ],
   "wanaka-roys-peak-town-view": [
-    "Compare time ashore on Mou Waho with the shorter Ruby Island cruise. Before either outing, check the return time and weather cancellation policy.",
+    "Check where your transfer or boat leaves from, how much luggage you can bring and when you will get back.",
     [
       "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view",
       "Mou Waho water taxi dates"
@@ -1332,6 +1381,14 @@ const tripChoices={
     [
       "viator-wanaka-ruby-island-cruise",
       "Ruby Island cruise dates"
+    ],
+    [
+      "viator-queenstown-airport-to-wanaka",
+      "Queenstown Airport to Wānaka"
+    ],
+    [
+      "viator-wanaka-to-queenstown-airport",
+      "Wānaka to Queenstown Airport"
     ]
   ]
 };
@@ -2128,8 +2185,9 @@ const tripIdeas=[
   [
     "wanaka-roys-peak-town-view",
     "Wānaka, New Zealand",
-    "Lake trip from town",
-    "The Roys Peak camera looks down on town. For a day on the lake, confirm the boat departure point in Wānaka and the return time from Mou Waho before planning a walk on the island.",
+    "From the airport to the lake",
+    "Compare pickups from Queenstown Airport and check which Wānaka stop is closest to your accommodation. Use the Roys Peak view and the sailing schedule when choosing a lake outing.",
+    "viator-queenstown-airport-to-wanaka",
     "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view"
   ],
   [
@@ -2210,7 +2268,7 @@ for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
     "thailand-phuket-karon":["bangkok-sukhumvit-road"]
   }[key]||[];
   const relatedTrips=onward.filter(id=>placeRows.some(row=>row.id===id)).map(guideLink).join("");
-  const shortTitle=key==="wanaka-roys-peak-town-view"?"Wānaka: Roys Peak or Mou Waho Island?":title;
+  const shortTitle=slug==="wanaka-roys-peak-or-mou-waho"?"Wānaka: Roys Peak or Mou Waho Island?":title;
   const trail={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Earth Right Now",base],["Year-round trip ideas",base+"discover/#year-round"],[title,url]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))};
   const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(shortTitle)+' | Earth Right Now</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+url+'"><meta name="robots" content="index,follow"><script type="application/ld+json">'+JSON.stringify(trail).replace(/</g,"\\u003c")+'</script><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta property="og:type" content="article"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><style>'+winterCss+'</style></head><body><main><nav><a href="/">Earth Right Now</a><a href="/discover/#year-round">Year-round trip ideas</a></nav><header>'+esc(region)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p></header><a href="/places/'+key+'/">Check the camera status in '+esc(region)+' →</a><p><small>Earth Right Now may earn a commission on eligible bookings through affiliate links. Check prices and availability with the provider.</small></p>'+tripShortcuts(key,offers,sections)+'<section>'+cards+'</section><footer>'+relatedTrips+'<a href="/discover/#year-round">Compare other destinations →</a></footer></main>'+analyticsScript+'</body></html>';
   fs.mkdirSync("discover/"+slug,{recursive:true});
@@ -2271,6 +2329,7 @@ const recentUpdatesHtml='<!doctype html><html lang="en"><head><meta charset="utf
 fs.writeFileSync("updates/index.html",recentUpdatesHtml);
 
 const guidesUpdatedDecember27=new Set([
+  "queenstown-airport-to-wanaka",
   "where-to-stay-in-yllas",
   "where-to-stay-in-levi-without-a-car",
   "nozawa-onsen-hotel-or-ryokan",

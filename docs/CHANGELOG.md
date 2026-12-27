@@ -1,3 +1,7 @@
+## 2026-12-27 — Queenstown Airport to Wānaka booking guide
+
+Added a guide comparing terminal shuttle stops, a coach from central Queenstown and private transfers in both directions. The Wānaka camera, the Roys Peak and Mou Waho guide, Discover and the sitemap link to it. Added three exact Viator placements for the arrival transfer, the return transfer and a 4WD outing from the Wānaka visitor centre. The public product pages matched all three listings. The release candidate is ready for live verification.
+
 ## 2026-12-27 — Direct hotel rates from the Places directory
 
 The Places stay filter now opens the named hotel's tracked provider rates directly when the existing source and offer checks allow it. Each result still links to the destination and its planning details. The filter shows a commission disclosure when direct rates appear. The existing booking-link event records visitor opens, and the directory defers loading its attribution data until a visitor chooses a rate link. GitHub Pages published 7d4d0b0dff68d52858e23d163c4d74adde36bfc4. All 122 release smoke tests, the syntax check and Operations passed. Verified 15 disclosed hotel links against the original tracked URLs. The live Nozawa result switches between the destination details and the direct Trip.com rate link with the stay filter.
