@@ -1,3 +1,7 @@
+## Trip guides grouped by destination in Discover
+
+Published d9ea2fdd374cbe7a6f95f47ca0e0a043934d9c99. The owner reported that Travelpayouts confirmed Drive is working. Discover now groups 16 travel guides by destination, adding six direct links and surfacing all ten Drive pilot guides. Each link is built from the existing guide catalog. Verified all 16 destinations in the public navigation and IndexNow accepted Discover for recrawling. Visitor clicks and affiliate commissions remain unverified.
+
 ## Travelpayouts Drive pilot on ten guides
 
 Published c6cd90e3bc1e77ee9bb3535f6549734b2f702217. Pages, Syntax and Operations passed. Verified that all ten eligible public guides expose the opt-in loader and have no ERN affiliate links, and that the homepage, Discover, Wānaka outings and Ylläs stay guides omit the loader. The booking button on the New Chitose guide returned a successful vendor script load in a live browser. No offer appeared in that check. Travelpayouts project activation, impressions, clicks, bookings and commissions remain unverified. The pilot also reports loading errors and allows the visitor to retry.
