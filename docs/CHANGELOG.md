@@ -1,3 +1,7 @@
+## Four additional EconomyBookings rental links
+
+Published 888f2b2f03e1d487c9f1e7061ee35d062d5bde30. Verified all four owner-generated links in Chrome and registered Auckland city rentals, Christchurch Airport rentals for Akaroa trips, Hertz Dunedin, and New Chitose Airport rentals. Auckland is live on Discover and Viaduct Harbour. Akaroa, Dunedin and New Chitose remain gated by current source evidence. The destination scopes distinguish city listings, airport pickup and the Akaroa onward drive. Pages, Syntax and Operations passed. Bookings and commissions remain unverified.
+
 ## EconomyBookings at Queenstown Airport
 
 Published c042bc4eb88c41df0160fc0fbbbc4ff85e89d19e. The owner generated the EconomyBookings link through Travelpayouts. Verified the supplier page in Chrome with Queenstown Airport selected. The Wānaka airport guide now has a rental shortcut and a self-drive section. Verified the original tracked link in both placements and the affiliate disclosure in production. No attribution or commission outcome measured.
