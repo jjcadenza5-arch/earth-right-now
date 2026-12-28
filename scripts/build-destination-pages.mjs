@@ -2083,7 +2083,9 @@ for(const def of discoverDefinitions){
     {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Earth Right Now","item":base},{"@type":"ListItem","position":2,"name":"Discover","item":base+"discover/"},{"@type":"ListItem","position":3,"name":def.title,"item":url}]}
   ]};
   const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(def.title)+' — Earth Right Now</title><meta name="description" content="'+esc(def.description)+'"><meta name="robots" content="index,follow"><meta name="googlebot" content="max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="'+url+'">'+feedAlternate+''+discoveryAlternates(def.id)+'<meta property="og:site_name" content="Earth Right Now"><meta property="og:title" content="'+esc(def.title)+' — Earth Right Now"><meta property="og:description" content="'+esc(def.description)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+url+'"><meta property="og:image" content="'+base+'assets/ern-social-card.png"><script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script><style>:root{color-scheme:dark}body{margin:0;background:#062f2b;color:#f2f8f6;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1000px;margin:auto;padding:56px 24px 88px}a{color:#b5e2d7}h1{font:500 clamp(2.8rem,7vw,5rem)/1 Georgia,serif;margin:.25em 0}.intro{max-width:720px;color:#c9dad5}.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.grid li{border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;background:rgba(255,255,255,.04)}.grid strong,.grid span,.grid small{display:block}.grid span{color:#a9c7bf;margin:.25rem 0}.grid small{color:#c9dad5}.ern-breadcrumb{display:flex;gap:.55rem;flex-wrap:wrap}.discover-nav,.language-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}.discover-nav a,.language-nav a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5rem .75rem;text-decoration:none}.language-nav a[aria-current="page"]{background:#fff;color:#123b34}.collection-share{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#f2f8f6;border-radius:999px;padding:.65rem .9rem;font:inherit;cursor:pointer}</style></head><body><main><nav class="ern-breadcrumb" aria-label="Breadcrumb"><a href="'+base+'">Earth Right Now</a><span>›</span><a href="'+base+'discover/">Discover</a><span>›</span><span aria-current="page">'+esc(def.title)+'</span></nav>'+languageNav("en",def.id)+'<h1>'+esc(def.title)+'</h1><p class="intro">'+esc(def.description)+' ERN only lists destinations whose current/scheduled truth passes the same fail-closed discovery rules used elsewhere.</p>'+(def.id==="mountains-snow"?winterNav():"")+'<nav class="discover-nav" aria-label="Explore categories">'+discoverDefinitions.filter(x=>x.id!==def.id).map(x=>'<a href="'+base+'discover/'+x.id+'/">'+esc(x.title)+'</a>').join("")+'</nav><p><button class="collection-share" type="button">Share this collection</button></p><ul class="grid">'+items+'</ul>'+collectionShareScript('Copied','Explore this Earth Right Now collection.')+'</main>'+analyticsScript+'</body></html>';
-  const dir="discover/"+def.id;fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+"/index.html",html);
+  const drivePilot=drivePilotCollections.has(def.id)&&!/data-offer-id=|rel="sponsored/.test(html);
+  const page=drivePilot?html.replace("</head>",drivePilotScript+"</head>").replace('<ul class="grid">',drivePilotDisclosure+'<ul class="grid">'):html;
+  const dir="discover/"+def.id;fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+"/index.html",page);
   discoverRows.push({id:def.id,title:def.title,description:def.description,count:rows.length,url,lastmod:latestDate(rows)||latestDate(sources)||staticLastmod});
 }
 const discoverIndexData={"@context":"https://schema.org","@graph":[
@@ -2298,8 +2300,14 @@ const drivePilotGuides=new Set([
   "brooklyn-waterfront-where-to-stay",
   "bern-old-town-day-trip-or-overnight",
   "greymouth-to-christchurch-tranzalpine",
-  "where-to-stay-in-levi-without-a-car"
+  "where-to-stay-in-levi-without-a-car",
+  "hakkoda-where-to-stay",
+  "gatlinburg-to-newfound-gap",
+  "woodlands-causeway-to-singapore",
+  "noboribetsu-day-trip-or-overnight",
+  "new-chitose-airport-to-sapporo"
 ]);
+const drivePilotCollections=new Set(["islands-coastal-escapes","harbours-waterfronts","lakes-waterfalls-fjords","mountains-snow","cities-streets"]);
 const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
 document.addEventListener("DOMContentLoaded", function () {
   var button = document.getElementById("enable-travelpayouts-offers");
