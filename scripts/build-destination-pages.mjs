@@ -959,6 +959,13 @@ const decisionGuides=[
         "viator-queenstown-airport-to-wanaka"
       ],
       [
+        "Rent a car at Queenstown Airport",
+        "For a self-drive trip, check the airport pickup instructions before booking. Compare the full rental price, cover and deposit, then confirm luggage space and where you will return the car.",
+        "",
+        "",
+        "economybookings-queenstown-airport-car-rental"
+      ],
+      [
         "Catch the coach from central Queenstown",
         "If you are spending time in Queenstown first, InterCity lists a town departure from Athol Street and a Wānaka arrival at the lakefront Log Cabin. Check your booked pickup stop and make a separate plan to reach it from the terminal if you are coming straight from a flight.",
         "https://www.intercity.co.nz/south-island-buses/bus-queenstown-to-wanaka",
@@ -1421,6 +1428,10 @@ const tripChoices={
     [
       "viator-queenstown-airport-to-wanaka",
       "Queenstown Airport to Wānaka"
+    ],
+    [
+      "economybookings-queenstown-airport-car-rental",
+      "Queenstown Airport car rental"
     ],
     [
       "viator-wanaka-to-queenstown-airport",
