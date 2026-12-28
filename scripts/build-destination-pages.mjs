@@ -493,6 +493,13 @@ const decisionGuides=[
         "welcome-pickups-bangkok-transfer"
       ],
       [
+        "Rent a car at Suvarnabhumi Airport",
+        "If you are driving beyond Bangkok, compare pickup at Suvarnabhumi with collecting a car after your city stay. Check parking and toll arrangements.",
+        "",
+        "",
+        "economybookings-bangkok-suvarnabhumi-car-rental"
+      ],
+      [
         "Keep the first evening flexible",
         "A view of Sukhumvit shows one stretch of road. Before paying for a timed tour, check whether it picks up at your hotel or starts across town. Save a fixed departure for the next morning.",
         "",
@@ -547,6 +554,13 @@ const decisionGuides=[
         "",
         "",
         "viator-phuket-airport-to-karon"
+      ],
+      [
+        "Rent a car at Phuket Airport",
+        "For a self-drive stay, check pickup instructions and parking at your Karon accommodation. Compare the full rental cost with a shuttle or transfer.",
+        "",
+        "",
+        "economybookings-phuket-airport-car-rental"
       ],
       [
         "Before reserving an island tour",
