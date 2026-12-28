@@ -1,3 +1,7 @@
+## Wānaka hotel links in outings and Discover
+
+Published d1c2e8d15523dd2ff30f1f55e61019a0bdf6e91b. Edgewater Hotel and Wanaka Hotel now appear on the Wānaka outings guide and Discover card. Both pages use the existing Trip.com tracked URLs and offer eligibility checks. Verified both links and affiliate disclosures in production. Pages, Syntax and Operations passed. Search Console did not return a fresh report for this turn. Booking and commission outcomes are unverified.
+
 ## Travelpayouts Drive pilot on 20 pages
 
 Published 481796ecb7bf5153d8360c0785850e46f46b6db6. Added opt-in Drive to five decision guides and five English Discover collections. The new pages are hakkoda-where-to-stay, gatlinburg-to-newfound-gap, woodlands-causeway-to-singapore, noboribetsu-day-trip-or-overnight, new-chitose-airport-to-sapporo, islands-coastal-escapes, harbours-waterfronts, lakes-waterfalls-fjords, mountains-snow, cities-streets. All 20 pilot pages were verified in production with the opt-in button and no ERN affiliate links. The homepage, Discover index, Wānaka transfer guide and Ylläs stay guide were also checked for script exclusion. GitHub Pages, Syntax and Operations passed. Offer impressions, clicks and commissions from the expansion are unverified.
