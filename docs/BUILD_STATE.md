@@ -1,3 +1,7 @@
+## Wānaka Trip.com hotels
+
+Published d077845ac7b498bd0c83e24a3fffd607c61d2b40 after reconciling the commercial inventory counts. Added the owner-generated Trip.com links for Edgewater Hotel and Wanaka Hotel. Checked both underlying provider listings and verified both exact tracked URLs and the affiliate disclosures on the live airport guide, Wānaka destination page and Places stay results. The offers use the existing Trip.com partner expiry. Booking and attribution remain unverified.
+
 ## Auckland Trip.com rate link in Discover
 
 Published 51e24bf38a76506edc31ba9f743bd507e62fdfd1. Discover now includes the verified Trip.com rate link for The Sebel Auckland Viaduct Harbour. Confirmed the original affiliate URL and disclosure on the public page. Pages, Syntax and Operations passed. ERN has no verified Trip.com hotel links for Wānaka. Edgewater Hotel and Wanaka Hotel are candidates awaiting generated links.
