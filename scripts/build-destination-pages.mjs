@@ -2072,6 +2072,13 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "auckland-viaduct-harbour",
+    "Auckland Viaduct Harbour, New Zealand",
+    "Stay near the waterfront",
+    "Compare a room at The Sebel with your plans for the harbour. Check the exact boarding pier for any cruise and leave enough time to walk from the hotel.",
+    "trip-com-hotel-2565038"
+  ],
+  [
     "nz-okahu-bay",
     "Auckland, New Zealand",
     "Harbour stay and city transfers",
