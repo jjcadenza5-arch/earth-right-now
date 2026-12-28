@@ -2032,8 +2032,9 @@ const japanCards=japanStops.map(([name,fit,tip,label,official,action,offerId,key
   const place=placeRows.find(p=>p.id===key);
   const url=base+"places/"+key+"/";
   const offers=place?.current&&place.hasPlanning?offerForPlace(key):[];
-  const pick=offers.find(o=>o.id===offerId&&o.affiliate&&!o.sponsored);
-  const direct=pick?'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+(pick.intent==="stay"?" · Check rates on ":" · ")+esc(pick.provider)+' ↗</a>':"";
+  const bookingIds=key==="japan-nozawa-onsen"?[offerId,"trip-com-hotel-5152314"]:[offerId];
+  const picks=bookingIds.map(id=>offers.find(o=>o.id===id&&o.affiliate&&!o.sponsored)).filter(Boolean);
+  const direct=picks.map(pick=>'<a class="booking" href="'+esc(safeHttpUrl(pick.url))+'" data-offer-id="'+esc(pick.id)+'" rel="sponsored noopener noreferrer" target="_blank">'+esc(pick.title)+(pick.intent==="stay"?" · Check rates on ":" · ")+esc(pick.provider)+' ↗</a>').join("");
   const camera=place?.current?'<a href="'+url+'">'+esc(label)+' camera</a>':"";
   const more=offers.length?'<a href="'+url+'#planning-links">'+esc(label)+' travel options ('+offers.length+')</a>':"";
   const extra=i===1?'<a href="https://www.niseko.ne.jp/en/livecamera/">Niseko webcams ↗</a>':i===0?'<a href="https://www.kiroro.co.jp/livecamera/">Slope cameras ↗</a>':"";
@@ -2214,6 +2215,8 @@ const tripIdeas=[
     "Choose your side of the fell",
     "Compare a gondola-side hotel in Ylläsjärvi with a village stay in Äkäslompolo. Use the winter bus timetable to work out whether you can reach your first lift or trail.",
     "trip-com-hotel-5931460",
+    "trip-com-hotel-4424839",
+    "trip-com-hotel-2150123",
     "viator-yllas-kesanki-snowshoe"
   ],
   [
