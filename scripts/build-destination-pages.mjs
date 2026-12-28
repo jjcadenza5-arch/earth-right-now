@@ -920,6 +920,20 @@ const decisionGuides=[
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
         "Plan your transfer to Wānaka"
+      ],
+      [
+        "Stay by the lake",
+        "Consider Edgewater Hotel if you want to spend time on the lakefront. Check the distance to the marina if you are booking a morning boat trip.",
+        "",
+        "",
+        "trip-com-hotel-2198195"
+      ],
+      [
+        "Stay in central Wānaka",
+        "Compare Wanaka Hotel if you want to be close to shops and dinner. Arrange your ride to the Roys Peak trailhead separately.",
+        "",
+        "",
+        "trip-com-hotel-742932"
       ]
     ]
   ],
@@ -2256,7 +2270,9 @@ const tripIdeas=[
     "From the airport to the lake",
     "Compare pickups from Queenstown Airport and check which Wānaka stop is closest to your accommodation. Use the Roys Peak view and the sailing schedule when choosing a lake outing.",
     "viator-queenstown-airport-to-wanaka",
-    "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view"
+    "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view",
+    "trip-com-hotel-2198195",
+    "trip-com-hotel-742932"
   ],
   [
     "levi-ski-resort",
