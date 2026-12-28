@@ -1,3 +1,7 @@
+## Auckland Trip.com rate link in Discover
+
+Published 51e24bf38a76506edc31ba9f743bd507e62fdfd1. Discover now includes the verified Trip.com rate link for The Sebel Auckland Viaduct Harbour. Confirmed the original affiliate URL and disclosure on the public page. Pages, Syntax and Operations passed. ERN has no verified Trip.com hotel links for Wānaka. Edgewater Hotel and Wanaka Hotel are candidates awaiting generated links.
+
 ## Trip.com hotel links in winter discovery guides
 
 Published 2db04fb87778863a5ada0a6edc02add4e38aa3c1. Winter in Japan now includes Kiriya Ryokan alongside Nozawa Grand Hotel. The Ylläs card on Discover includes Lapland Hotels Äkäshotelli and Lapland Hotels Ylläskaltio alongside Saaga. Verified all three added placements on the public pages with exact existing tracked URLs and affiliate disclosure. The existing source, offer and partner eligibility checks apply. No new property links were generated.
