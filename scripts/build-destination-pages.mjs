@@ -281,6 +281,13 @@ const decisionGuides=[
         "",
         "",
         "trip-com-car-rental-new-chitose-airport"
+      ],
+      [
+        "Check a second rental provider",
+        "Use your arrival terminal and rental dates to compare the final total. Check whether winter tyres and space for ski bags are included.",
+        "",
+        "",
+        "economybookings-new-chitose-airport-car-rental"
       ]
     ]
   ],
@@ -2151,7 +2158,8 @@ const tripIdeas=[
     "Auckland Viaduct Harbour, New Zealand",
     "Stay near the waterfront",
     "Compare a room at The Sebel with your plans for the harbour. Check the exact boarding pier for any cruise and leave enough time to walk from the hotel.",
-    "trip-com-hotel-2565038"
+    "trip-com-hotel-2565038",
+    "economybookings-auckland-car-rental"
   ],
   [
     "nz-okahu-bay",
