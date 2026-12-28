@@ -1,3 +1,7 @@
+## Trip.com hotel links in winter discovery guides
+
+Published 2db04fb87778863a5ada0a6edc02add4e38aa3c1. Winter in Japan now includes Kiriya Ryokan alongside Nozawa Grand Hotel. The Ylläs card on Discover includes Lapland Hotels Äkäshotelli and Lapland Hotels Ylläskaltio alongside Saaga. Verified all three added placements on the public pages with exact existing tracked URLs and affiliate disclosure. The existing source, offer and partner eligibility checks apply. No new property links were generated.
+
 ## 2026-12-28 — More Trip.com rate links in Places
 
 Published d54fa8956ab58d992eb644d5639f63172b53a821. The Places stays filter now offers up to three direct rates per destination using the existing verified inventory and source and partner checks. The original eligible rate remains first, followed by eligible Trip.com options. Verified Kiriya Ryokan, Lapland Hotels Äkäshotelli and Lapland Hotels Ylläskaltio on the live page with original tracked URLs, sponsored attributes, click tracking hooks and the affiliate disclosure. No new property tracking URLs were generated. Booking and earnings outcomes remain unverified.
