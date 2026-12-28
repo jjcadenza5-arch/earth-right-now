@@ -1408,7 +1408,7 @@ function tripShortcuts(key,offers,sections){
     if(sections){
       const index=sections.findIndex(row=>row[4]===id);
       if(index<0)return "";
-      if(offer.intent!=="stay")return '<a href="#'+(id==="viator-phuket-public"?"island-tours":"choice-"+index)+'">'+esc(label)+'</a>';
+      if(offer.intent!=="stay"&&key!=="wanaka-roys-peak-town-view")return '<a href="#'+(id==="viator-phuket-public"?"island-tours":"choice-"+index)+'">'+esc(label)+'</a>';
     }
     return '<a href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(id)+'" target="_blank" rel="sponsored noopener noreferrer">'+esc(label)+' · '+esc(offer.provider)+' ↗</a>';
   }).filter(Boolean);
