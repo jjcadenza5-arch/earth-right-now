@@ -1,3 +1,7 @@
+## 2026-12-28 — More Trip.com rate links in Places
+
+Published d54fa8956ab58d992eb644d5639f63172b53a821. The Places stays filter now offers up to three direct rates per destination using the existing verified inventory and source and partner checks. The original eligible rate remains first, followed by eligible Trip.com options. Verified Kiriya Ryokan, Lapland Hotels Äkäshotelli and Lapland Hotels Ylläskaltio on the live page with original tracked URLs, sponsored attributes, click tracking hooks and the affiliate disclosure. No new property tracking URLs were generated. Booking and earnings outcomes remain unverified.
+
 ## 2026-12-28 — Direct Wānaka booking shortcuts
 
 Published 38f9c5b4fbe1061203718f145b3bc31ed3b62278. Prominent shortcuts on the Wānaka outings and Queenstown Airport transfer guides open the existing verified Viator links directly. Verified all four links in production with tracking IDs and sponsored link attributes. IndexNow accepted both guides for recrawling. Search Console recorded four search clicks from 194 impressions on the Wānaka camera page for Nov 28–Dec 25. New outbound clicks and earnings are unverified.
