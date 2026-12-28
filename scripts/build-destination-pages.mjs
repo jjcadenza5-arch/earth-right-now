@@ -1673,7 +1673,7 @@ for(const [id,items] of map){
   fs.writeFileSync(dir+"/index.html",html);
 
   if(indexable)urls.push({loc:url,lastmod});
-  placeRows.push({id,title,destinationName,aliases,city,state,country:preferred.country||"",region:preferred.region||"",story:desc,sourceStory:preferred.story||"",lastmod,videoCount:currentItems.filter(s=>s.truth==="LIVE_VIDEO"||s.truth==="EXTERNAL_LIVE").length,imageCount:currentItems.filter(s=>s.truth==="LIVE_IMAGE").length,current:currentItems.length>0,scheduled:scheduledClosedItems.length>0,indexable,hasPlanning:offers.length>0,planningShortcuts,planningIntents:[...new Set(offers.map(o=>o.intent))],planningSearchTerms:offers.flatMap(o=>[o.title,o.destinationScope,o.intent].filter(Boolean)),stayOffer,visitorNames:visitorInfo.map(x=>x.name),localNames:venues.slice(0,4).map(x=>x.name),categories:[...(preferred.categories||[])]});
+  placeRows.push({id,title,destinationName,aliases,city,state,country:preferred.country||"",region:preferred.region||"",story:desc,sourceStory:preferred.story||"",lastmod,videoCount:currentItems.filter(s=>s.truth==="LIVE_VIDEO"||s.truth==="EXTERNAL_LIVE").length,imageCount:currentItems.filter(s=>s.truth==="LIVE_IMAGE").length,current:currentItems.length>0,scheduled:scheduledClosedItems.length>0,indexable,hasPlanning:offers.length>0,planningShortcuts,planningIntents:[...new Set(offers.map(o=>o.intent))],planningSearchTerms:offers.flatMap(o=>[o.title,o.destinationScope,o.intent].filter(Boolean)),stayOffers:offers.filter(o=>o.intent==="stay"),visitorNames:visitorInfo.map(x=>x.name),localNames:venues.slice(0,4).map(x=>x.name),categories:[...(preferred.categories||[])]});
 }
 
 placeRows.sort((a,b)=>Number(b.indexable)-Number(a.indexable)||a.country.localeCompare(b.country)||a.title.localeCompare(b.title));
@@ -1690,17 +1690,19 @@ const tripPlanningLink=(place,locale="en")=>place.hasPlanning
 const directoryItems=placeRows.map(p=>{
   const placeUrl=base+'places/'+encodeURIComponent(p.id)+'/';
   const guideCount=p.visitorNames.length,localCount=p.localNames.length;
-  const stay=p.stayOffer;
+  const [stay,...otherStays]=p.stayOffers;
   const stayName=stay?(stay.title||"Plan with "+(stay.provider||"Travel provider")):"";
   const directStay=stay?.affiliate===true&&stay.sponsored!==true;
   const stayInfo=stayName?'<a'+(directStay?' class="place-hotel-details"':"")+' href="'+placeUrl+'#where-to-stay">Where to stay: '+esc(stayName)+'</a>':"";
-  const stayRates=directStay?'<a class="place-hotel-rate" href="'+esc(safeHttpUrl(stay.url))+'" data-offer-id="'+esc(stay.id)+'" data-lazy-offer target="_blank" rel="sponsored noopener noreferrer">Check rates at '+esc(stayName)+' on '+esc(stay.provider)+' ↗</a>':"";
+  const rateOffers=[...(directStay?[stay]:[]),...otherStays.filter(offer=>offer.partnerId==="trip-com"&&offer.affiliate===true&&offer.sponsored!==true)].slice(0,3);
+  const stayRates=rateOffers.map(offer=>'<a class="place-hotel-rate" href="'+esc(safeHttpUrl(offer.url))+'" data-offer-id="'+esc(offer.id)+'" data-lazy-offer target="_blank" rel="sponsored noopener noreferrer">Check rates at '+esc(offer.title||"the hotel")+' on '+esc(offer.provider)+' ↗</a>').join(" · ");
   const resources=[
     guideCount?'<a href="'+placeUrl+'#before-you-go">Before you go ('+guideCount+')</a>':"",
     localCount?'<a href="'+placeUrl+'#local-places">Local places ('+localCount+')</a>':"",
     tripPlanningLink(p),
     ...[...p.planningShortcuts].map(([category,label])=>'<a href="'+placeUrl+'#plan-'+category+'">'+label+'</a>'),
-    stayInfo+stayRates,
+    stayInfo,
+    stayRates,
   ].filter(Boolean).join(" · ");
   const names=[...p.visitorNames,...p.localNames,stayName];
   return '<li data-view-state="'+(p.current?'current':p.scheduled?'scheduled':'reference')+'" data-video-count="'+p.videoCount+'" data-image-count="'+p.imageCount+'" data-has-planning="'+p.hasPlanning+'" data-has-stay="'+Boolean(stayName)+'" data-planning-intents="'+esc(p.planningIntents.join(" "))+'" data-guide-count="'+guideCount+'" data-local-count="'+localCount+'" data-search="'+esc([p.title,p.destinationName,p.city,p.state,p.region,p.country,...(p.aliases||[]),p.story,...names,...p.planningSearchTerms].filter(Boolean).join(" ").toLowerCase())+'"><a href="'+placeUrl+'"><strong>'+esc(p.title)+'</strong></a><span>'+esc([p.region,p.country].filter(Boolean).join(", "))+'</span><small>'+(p.current?'Current verified view available · ':p.scheduled?'Verified source, outside published live hours · ':'Awaiting ERN recheck or recovery · ')+esc(p.story)+'</small>'+(resources?'<p class="place-resources">'+resources+'</p>'+(names.length?'<small>Reviewed resources: '+esc(names.join(' · '))+'</small>':''):'')+'</li>';
