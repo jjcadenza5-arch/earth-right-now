@@ -19017,5 +19017,27 @@
     "placementReviewedAt": "2026-12-28T13:28:33Z",
     "manualOpenVerified": false,
     "evidence": "Owner supplied the exact tracked URL. The matching untracked Trip.com property page returned HTTP 200. Availability and commission attribution are unverified."
+  },
+  {
+    "id": "economybookings-queenstown-airport-car-rental",
+    "placeId": "wanaka-roys-peak-town-view",
+    "title": "Queenstown Airport car rental",
+    "destinationScope": "EconomyBookings supplier page for Queenstown Car Rental at Queenstown Airport (ZQN). Check pickup instructions, deposit, cover and luggage space.",
+    "url": "https://economybookings.tpo.mx/vyu9g6bQ",
+    "provider": "EconomyBookings",
+    "partnerId": "economybookings",
+    "intent": "transport",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-28T16:46:52Z",
+    "expiresAt": "2027-03-28T16:46:52.000Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "verificationEvidenceUrl": "https://www.economybookings.com/en/suppliers/queenstown-car-rental/zqn",
+    "placementReviewedAt": "2026-12-28T16:46:52Z",
+    "manualOpenVerified": true,
+    "evidence": "Owner supplied exact Travelpayouts link after generating it for the Earthrightnow project. Browser resolved to the intended EconomyBookings airport supplier booking page with Travelpayouts attribution tag and Queenstown Airport preselected. Booking and commission attribution unverified."
   }
 ]
