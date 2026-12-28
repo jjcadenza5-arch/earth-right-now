@@ -1,3 +1,7 @@
+## EconomyBookings at Queenstown Airport
+
+Published c042bc4eb88c41df0160fc0fbbbc4ff85e89d19e. The owner generated the EconomyBookings link through Travelpayouts. Verified the supplier page in Chrome with Queenstown Airport selected. The Wānaka airport guide now has a rental shortcut and a self-drive section. Verified the original tracked link in both placements and the affiliate disclosure in production. No attribution or commission outcome measured.
+
 ## Wānaka hotel links in outings and Discover
 
 Published d1c2e8d15523dd2ff30f1f55e61019a0bdf6e91b. Edgewater Hotel and Wanaka Hotel now appear on the Wānaka outings guide and Discover card. Both pages use the existing Trip.com tracked URLs and offer eligibility checks. Verified both links and affiliate disclosures in production. Pages, Syntax and Operations passed. Search Console did not return a fresh report for this turn. Booking and commission outcomes are unverified.
