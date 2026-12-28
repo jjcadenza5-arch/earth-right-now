@@ -1,3 +1,7 @@
+## 2026-12-28 — Direct Wānaka booking shortcuts
+
+Published 38f9c5b4fbe1061203718f145b3bc31ed3b62278. Prominent shortcuts on the Wānaka outings and Queenstown Airport transfer guides open the existing verified Viator links directly. Verified all four links in production with tracking IDs and sponsored link attributes. IndexNow accepted both guides for recrawling. Search Console recorded four search clicks from 194 impressions on the Wānaka camera page for Nov 28–Dec 25. New outbound clicks and earnings are unverified.
+
 ## Trip guides grouped by destination in Discover
 
 Published d9ea2fdd374cbe7a6f95f47ca0e0a043934d9c99. The owner reported that Travelpayouts confirmed Drive is working. Discover now groups 16 travel guides by destination, adding six direct links and surfacing all ten Drive pilot guides. Each link is built from the existing guide catalog. Verified all 16 destinations in the public navigation and IndexNow accepted Discover for recrawling. Visitor clicks and affiliate commissions remain unverified.
