@@ -1,3 +1,7 @@
+## Six more EconomyBookings airport rental links
+
+Published 1eec6a872229f70d100118577456f9f788b2ba7b. Verified the owner-generated Bangkok Suvarnabhumi, Phuket, Taipei Taoyuan, Geneva, Zürich and Keflavík links in Chrome and added them to the offer catalog. Phuket is live on the Karon destination page and airport guide. The other five await fresh destination source evidence under the existing public placement checks. Pages, Syntax and Operations passed. Commission attribution remains unverified.
+
 ## Four additional EconomyBookings rental links
 
 Published 888f2b2f03e1d487c9f1e7061ee35d062d5bde30. Verified all four owner-generated links in Chrome and registered Auckland city rentals, Christchurch Airport rentals for Akaroa trips, Hertz Dunedin, and New Chitose Airport rentals. Auckland is live on Discover and Viaduct Harbour. Akaroa, Dunedin and New Chitose remain gated by current source evidence. The destination scopes distinguish city listings, airport pickup and the Akaroa onward drive. Pages, Syntax and Operations passed. Bookings and commissions remain unverified.
