@@ -2073,6 +2073,32 @@ fs.mkdirSync("discover/skiing-in-switzerland",{recursive:true});
 fs.writeFileSync("discover/skiing-in-switzerland/index.html",skiHtml);
 
 const discoverRows=[];
+const drivePilotCollections=new Set(["islands-coastal-escapes","harbours-waterfronts","lakes-waterfalls-fjords","mountains-snow","cities-streets"]);
+const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+document.addEventListener("DOMContentLoaded", function () {
+  var button = document.getElementById("enable-travelpayouts-offers");
+  var status = document.getElementById("travelpayouts-offers-status");
+  if (!button || !status) return;
+  button.addEventListener("click", function () {
+    button.disabled = true;
+    status.textContent = "Loading booking offers…";
+    var script = document.createElement("script");
+    script.async = 1;
+    script.setAttribute("data-cmp-ab","2");
+    script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
+    script.addEventListener("load", function () {
+      status.textContent = "Booking tool loaded. Available offers may appear on this page.";
+    }, { once: true });
+    script.addEventListener("error", function () {
+      status.textContent = "Booking tool unavailable. Try again.";
+      script.remove();
+      button.disabled = false;
+    }, { once: true });
+    document.head.appendChild(script);
+  });
+});
+</script>`;
+const drivePilotDisclosure='<p><small><button id="enable-travelpayouts-offers" type="button">Show booking offers</button> <span id="travelpayouts-offers-status" role="status"></span> Travelpayouts Drive uses cookies and browsing data to select offers and track referrals. ERN may earn a commission. <a href="https://support.travelpayouts.com/hc/en-us/articles/42058019787794-Travelpayouts-Tools-Privacy-Policy">Travelpayouts privacy information</a>.</small></p>';
 for(const def of discoverDefinitions){
   const rows=editorialCollectionRows(structuredRows,def).sort((a,b)=>Number(b.current)-Number(a.current)||a.country.localeCompare(b.country)||a.title.localeCompare(b.title));
   const url=base+"discover/"+def.id+"/";
@@ -2307,32 +2333,6 @@ const drivePilotGuides=new Set([
   "noboribetsu-day-trip-or-overnight",
   "new-chitose-airport-to-sapporo"
 ]);
-const drivePilotCollections=new Set(["islands-coastal-escapes","harbours-waterfronts","lakes-waterfalls-fjords","mountains-snow","cities-streets"]);
-const drivePilotScript=`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-document.addEventListener("DOMContentLoaded", function () {
-  var button = document.getElementById("enable-travelpayouts-offers");
-  var status = document.getElementById("travelpayouts-offers-status");
-  if (!button || !status) return;
-  button.addEventListener("click", function () {
-    button.disabled = true;
-    status.textContent = "Loading booking offers…";
-    var script = document.createElement("script");
-    script.async = 1;
-    script.setAttribute("data-cmp-ab","2");
-    script.src = 'https://emrldtp.com/NTc4OTE3.js?t=578917';
-    script.addEventListener("load", function () {
-      status.textContent = "Booking tool loaded. Available offers may appear on this page.";
-    }, { once: true });
-    script.addEventListener("error", function () {
-      status.textContent = "Booking tool unavailable. Try again.";
-      script.remove();
-      button.disabled = false;
-    }, { once: true });
-    document.head.appendChild(script);
-  });
-});
-</script>`;
-const drivePilotDisclosure='<p><small><button id="enable-travelpayouts-offers" type="button">Show booking offers</button> <span id="travelpayouts-offers-status" role="status"></span> Travelpayouts Drive uses cookies and browsing data to select offers and track referrals. ERN may earn a commission. <a href="https://support.travelpayouts.com/hc/en-us/articles/42058019787794-Travelpayouts-Tools-Privacy-Policy">Travelpayouts privacy information</a>.</small></p>';
 for(const [key,slug,title,description,region,intro,sections] of decisionGuides){
   const place=placeRows.find(row=>row.id===key);
   if(!place)continue;
