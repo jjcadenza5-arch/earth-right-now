@@ -1,3 +1,7 @@
+## Travelpayouts Drive pilot on 20 pages
+
+Published 481796ecb7bf5153d8360c0785850e46f46b6db6. Added opt-in Drive to five decision guides and five English Discover collections. The new pages are hakkoda-where-to-stay, gatlinburg-to-newfound-gap, woodlands-causeway-to-singapore, noboribetsu-day-trip-or-overnight, new-chitose-airport-to-sapporo, islands-coastal-escapes, harbours-waterfronts, lakes-waterfalls-fjords, mountains-snow, cities-streets. All 20 pilot pages were verified in production with the opt-in button and no ERN affiliate links. The homepage, Discover index, Wānaka transfer guide and Ylläs stay guide were also checked for script exclusion. GitHub Pages, Syntax and Operations passed. Offer impressions, clicks and commissions from the expansion are unverified.
+
 ## Wānaka Trip.com hotels
 
 Published d077845ac7b498bd0c83e24a3fffd607c61d2b40 after reconciling the commercial inventory counts. Added the owner-generated Trip.com links for Edgewater Hotel and Wanaka Hotel. Checked both underlying provider listings and verified both exact tracked URLs and the affiliate disclosures on the live airport guide, Wānaka destination page and Places stay results. The offers use the existing Trip.com partner expiry. Booking and attribution remain unverified.
