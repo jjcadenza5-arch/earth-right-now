@@ -152,5 +152,16 @@
     "enabled": true,
     "verifiedAt": "2026-12-20T15:20:56.607Z",
     "expiresAt": "2027-03-20T15:20:56.607Z"
+  },
+  {
+    "id": "economybookings",
+    "name": "EconomyBookings via Travelpayouts",
+    "intent": "transport",
+    "baseUrl": "https://www.economybookings.com/",
+    "affiliate": true,
+    "sponsored": false,
+    "enabled": true,
+    "verifiedAt": "2026-12-28T16:46:52Z",
+    "expiresAt": "2027-03-28T16:46:52.000Z"
   }
 ]
