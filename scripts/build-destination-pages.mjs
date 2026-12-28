@@ -963,6 +963,20 @@ const decisionGuides=[
         "/discover/wanaka-roys-peak-or-mou-waho/",
         "Compare the hike and island trip",
         "viator-wanaka-highlights-farm-4wd"
+      ],
+      [
+        "Stay by the lake or in town?",
+        "Compare Edgewater Hotel if you want a lakefront stay and check whether you need a ride from the shuttle stop. For an evening in town, compare the walk from Wanaka Hotel to dinner and your next departure.",
+        "",
+        "",
+        "trip-com-hotel-2198195"
+      ],
+      [
+        "A central base on Ardmore Street",
+        "If you choose Wanaka Hotel, match the hotel address against your exact shuttle stop. Check after-hours arrival and where you can leave your bags.",
+        "",
+        "",
+        "trip-com-hotel-742932"
       ]
     ]
   ],
@@ -1397,6 +1411,14 @@ const tripChoices={
     [
       "viator-wanaka-to-queenstown-airport",
       "Wānaka to Queenstown Airport"
+    ],
+    [
+      "trip-com-hotel-2198195",
+      "Edgewater Hotel rates"
+    ],
+    [
+      "trip-com-hotel-742932",
+      "Wanaka Hotel rates"
     ]
   ]
 };
