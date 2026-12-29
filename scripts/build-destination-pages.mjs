@@ -2279,7 +2279,8 @@ const tripIdeas=[
     "Karon, Phuket, Thailand",
     "Phuket airport to Karon Beach",
     "Choose the Smart Bus if the Karon stop leaves you with an easy walk. A hotel above the beach can make a door-to-door ride worth the extra cost.",
-    "viator-phuket-public"
+    "viator-phuket-public",
+    "economybookings-phuket-airport-car-rental"
   ],
   [
     "singapore-woodlands-causeway",
@@ -2303,6 +2304,7 @@ const tripIdeas=[
     "From the airport to the lake",
     "Compare pickups from Queenstown Airport and check which Wānaka stop is closest to your accommodation. Use the Roys Peak view and the sailing schedule when choosing a lake outing.",
     "viator-queenstown-airport-to-wanaka",
+    "economybookings-queenstown-airport-car-rental",
     "viator-wanaka-mou-waho-water-taxi--wanaka-roys-peak-town-view",
     "trip-com-hotel-2198195",
     "trip-com-hotel-742932"
