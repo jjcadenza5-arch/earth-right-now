@@ -1,3 +1,7 @@
+## Wānaka outings rental shortcut
+
+Published ada15154400a7835b24ec532f3acf8df8d70f7b2. Added the existing EconomyBookings Queenstown Airport rental to the Wānaka outings guide with a shortcut and a section comparing self-drive costs with the shuttle and local rides. Verified both placements and the affiliate disclosure on the public guide. Booking and commission outcomes remain unverified.
+
 ## 2026-12-29 — Rental links on Discover
 
 Published 51fdcc89c575811fdb800d382185215fbe006b2b. Reused the verified EconomyBookings offers on the Wānaka and Karon Discover cards. Verified Queenstown Airport rental live on Discover. Karon has reverted to a status page and its rental link is held until current source evidence returns. Pages, Syntax and Operations passed. Commission attribution is unverified.
