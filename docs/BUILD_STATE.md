@@ -1,3 +1,7 @@
+## 2026-12-29 — Rental links on Discover
+
+Published 51fdcc89c575811fdb800d382185215fbe006b2b. Reused the verified EconomyBookings offers on the Wānaka and Karon Discover cards. Verified Queenstown Airport rental live on Discover. Karon has reverted to a status page and its rental link is held until current source evidence returns. Pages, Syntax and Operations passed. Commission attribution is unverified.
+
 ## Six more EconomyBookings airport rental links
 
 Published 1eec6a872229f70d100118577456f9f788b2ba7b. Verified the owner-generated Bangkok Suvarnabhumi, Phuket, Taipei Taoyuan, Geneva, Zürich and Keflavík links in Chrome and added them to the offer catalog. Phuket is live on the Karon destination page and airport guide. The other five await fresh destination source evidence under the existing public placement checks. Pages, Syntax and Operations passed. Commission attribution remains unverified.
