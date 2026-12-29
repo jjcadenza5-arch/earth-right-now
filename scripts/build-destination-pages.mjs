@@ -943,6 +943,13 @@ const decisionGuides=[
         "Plan your transfer to Wānaka"
       ],
       [
+        "Driving to the walks and the marina",
+        "Compare a rental from Queenstown Airport if you want to reach Roys Peak trailhead and explore beyond town. For Mou Waho, check the operator’s meeting point and allow time to park before your sailing. Compare the total rental cost with the airport shuttle and separate rides.",
+        "",
+        "",
+        "economybookings-queenstown-airport-car-rental"
+      ],
+      [
         "Stay by the lake",
         "Consider Edgewater Hotel if you want to spend time on the lakefront. Check the distance to the marina if you are booking a morning boat trip.",
         "",
