@@ -7967,8 +7967,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/dh1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-20T19:58:55.742Z",
-    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
+    "checkedAt": "2026-12-30T12:24:21Z",
+    "lastSuccessfulCheck": "2026-12-30T12:24:21Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7979,7 +7979,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:05 UTC. City buildings, water and hills under broken cloud."
+    "freshnessEvidence": "The AOPA NZ camera returned a 1920×1080 JPEG with an illuminated city view. HTTP Last-Modified was 30 December 2026 12:20:04 UTC and the visible camera clock read 31 December 2026 00:19:22."
   },
   {
     "id": "nz-haast-aopa-current",
