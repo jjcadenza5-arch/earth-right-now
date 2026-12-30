@@ -2228,6 +2228,15 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "reykjavik",
+    "Reykjavík, Iceland",
+    "Old Harbour cruise and city stay",
+    "Check the marine forecast before choosing a sailing. If you are flying in, compare airport rental pickup hours and the drive to your hotel.",
+    "viator-reykjavik-old-harbour-whale-watching",
+    "trip-com-hotel-2564571",
+    "economybookings-keflavik-airport-car-rental"
+  ],
+  [
     "nz-dunedin-city",
     "Dunedin, New Zealand",
     "Historic city on foot",
@@ -2319,7 +2328,8 @@ const tripIdeas=[
     "Check your return time from Mount John before choosing accommodation. If cloud threatens, compare the indoor astronomy experience and the outdoor cancellation terms.",
     "trip-com-hotel-747036",
     "viator-tekapo-mount-john-observatory-selected",
-    "viator-tekapo-indoor-dark-sky"
+    "viator-tekapo-indoor-dark-sky",
+    "viator-tekapo-mt-cook-return-shuttle"
   ],
   [
     "davos-jakobshorn",
