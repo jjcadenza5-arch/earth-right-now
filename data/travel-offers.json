@@ -19326,3 +19326,4 @@
     "manualOpenVerified": false,
     "evidence": "The exact untracked Viator product page returned HTTP 200 and matched the selected activity. The tracked URL uses ERN's existing direct Viator affiliate parameters. Booking and attribution remain unverified."
   }
+]
