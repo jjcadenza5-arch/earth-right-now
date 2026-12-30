@@ -9171,8 +9171,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://nozawaski.com/winter/course/livecam_map/",
     "attribution": "Nozawa Onsen Snow Resort",
-    "checkedAt": "2026-12-27T00:59:46.593Z",
-    "lastSuccessfulCheck": "2026-12-27T00:59:46.593Z",
+    "checkedAt": "2026-12-30T18:19:00Z",
+    "lastSuccessfulCheck": "2026-12-30T18:19:00Z",
     "quality": 96,
     "freshness": 96,
     "moment": 96,
@@ -9180,7 +9180,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Nozawa Onsen Snow Resort live-camera map; ERN links externally.",
-    "freshnessEvidence": "Both official resort pages loaded. Linked Yamabiko D and Paradise 1280×720 JPEGs changed between checks. HTTP modification times advanced to 09:59:18 and 09:59:04 JST on 27 December 2026.",
+    "freshnessEvidence": "Official resort map linked the decoded Yamabiko D and Paradise 1280×720 stills, modified 31 December 2026 at 03:18:16 and 03:18:02 JST. Snow and slope outlines visible overnight.",
     "searchSupplemental": true
   },
   {
