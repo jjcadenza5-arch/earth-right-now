@@ -7571,8 +7571,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/omaka1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-20T19:58:55.742Z",
-    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
+    "checkedAt": "2026-12-30T18:28:10Z",
+    "lastSuccessfulCheck": "2026-12-30T18:28:10Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7583,7 +7583,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:02 UTC. Fields and tree lines across the plains with hills beyond."
+    "freshnessEvidence": "Reviewed the AOPA Omaka 1920×1080 JPEG. HTTP Last-Modified 30 Dec 2026 18:25:02 UTC. Fields and distant hills visible."
   },
   {
     "id": "germany-wendelstein-current",
@@ -8066,8 +8066,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/ianaxford.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-12-21T05:36:28.958Z",
-    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
+    "checkedAt": "2026-12-30T18:28:10Z",
+    "lastSuccessfulCheck": "2026-12-30T18:28:10Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8078,7 +8078,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 18:29 NZDT. Ian Axford Memorial Webcam, Napier rooftops and curving shoreline."
+    "freshnessEvidence": "Reviewed the Ian Axford Memorial camera's 1280×720 JPEG. HTTP Last-Modified 30 Dec 2026 18:15:01 UTC. Rooftops and shoreline visible."
   },
   {
     "id": "nz-hastings-current",
