@@ -1,3 +1,7 @@
+## Holiday Club Himos Apartments affiliate placement
+
+Published 1cafdf27b5fcc8ebde904039b9e786b0eeab9888. Added the owner-supplied Trip.com URL for Holiday Club Himos Apartments as the first Himos hotel placement. Verified the original tracked URL and affiliate disclosure on the Himos camera page and the Places stays results. The primary Trip.com listing matched the property. A terminal request reached a verification interstitial, so independent click-through and attribution remain unverified. Pages passed.
+
 ## Wānaka camera renewal and Stevensons Island cruise
 
 Published 114099e3534637106f22befac3d453652a1dbe7d. Reverified the Roys Peak still image through Lake Wānaka Tourism. Added a direct Viator placement for the Stevensons Island cruise and guided walk. The cruise and restored Trip.com hotel and EconomyBookings rental links were verified on the Wānaka destination page and outings guide with their affiliate disclosures. Pages, Syntax and Operations passed. Booking and commission results remain unverified.
