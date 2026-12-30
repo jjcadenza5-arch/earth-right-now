@@ -19347,5 +19347,27 @@
     "placementReviewedAt": "2026-12-30T09:10:30Z",
     "manualOpenVerified": false,
     "evidence": "The exact Viator product listing returned HTTP 200 and matched the named Wānaka cruise and walk. ERN’s existing direct Viator link parameters are used."
+  },
+  {
+    "id": "trip-com-hotel-5241031",
+    "placeId": "finland-himos",
+    "title": "Holiday Club Himos Apartments",
+    "destinationScope": "Apartment stay in the Himos resort area of Jämsä. Check the exact apartment address, lift access and check-in instructions.",
+    "provider": "Trip.com",
+    "partnerId": "trip-com",
+    "intent": "stay",
+    "url": "https://us.trip.com/hotels/jamsa-hotel-detail-5241031/holiday-club-himos-apartments/?Allianceid=11607184&SID=337680561&trip_sub1=&trip_sub3=D22923889",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-30T09:39:24.738Z",
+    "expiresAt": "2027-01-03T09:45:54Z",
+    "commissionClaimed": false,
+    "verificationMethod": "OWNER_GENERATED_TRACKED_LINK_PLUS_PRIMARY_PAGE_HTTP_REVIEW",
+    "verificationEvidenceUrl": "https://us.trip.com/hotels/jamsa-hotel-detail-5241031/holiday-club-himos-apartments/",
+    "placementReviewedAt": "2026-12-30T09:39:24.738Z",
+    "manualOpenVerified": false,
+    "evidence": "The owner supplied the exact tracked URL. Trip.com's retrieved primary listing matched Holiday Club Himos Apartments and property ID 5241031. A live terminal request showed a verification interstitial. Booking and attribution remain unverified."
   }
 ]
