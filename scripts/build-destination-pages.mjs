@@ -2228,6 +2228,22 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "mendoza-plaza-independencia",
+    "Mendoza, Argentina",
+    "City sights and a winery outing",
+    "Start around Plaza Independencia and set aside another part of your visit for Luján de Cuyo. Confirm the pickup point separately for each outing.",
+    "viator-mendoza-plaza-independencia-city-tour",
+    "viator-mendoza-lujan-de-cuyo-winery-tour"
+  ],
+  [
+    "japan-mount-aso",
+    "Mount Aso, Kyushu, Japan",
+    "Kusasenri from Fukuoka or Kumamoto",
+    "Choose the trip that starts where you are staying. Ask the operator about the day’s itinerary and check official access information before travelling.",
+    "viator-fukuoka-aso-kusasenri-day-trip",
+    "viator-kumamoto-aso-takachiho-private-day-trip"
+  ],
+  [
     "reykjavik",
     "Reykjavík, Iceland",
     "Old Harbour cruise and city stay",
@@ -2294,7 +2310,8 @@ const tripIdeas=[
     "Ski village stays",
     "Choose your room around the first and last hours of your day. A skier with an early lesson needs a short route to the rental desk. A family arriving late needs a check-in time that works with the last bus.",
     "trip-com-nozawa-grand-hotel",
-    "trip-com-hotel-5152314"
+    "trip-com-hotel-5152314",
+    "viator-nozawa-onsen-snowboard-companion"
   ],
   [
     "japan-shinchitose2-stv-view",
