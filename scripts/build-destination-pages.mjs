@@ -2228,6 +2228,29 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "swiss-bettmeralp-village",
+    "Bettmeralp, Switzerland",
+    "Stay in the mountain village",
+    "Compare the hotel’s route from the cable car station and ask how to handle luggage for a late arrival.",
+    "trip-com-hotel-4375608",
+    "trip-com-hotel-9477070"
+  ],
+  [
+    "swiss-riederalp-village",
+    "Riederalp, Switzerland",
+    "Stay near Riederfurka",
+    "Compare the walk from your cable car arrival station and check the hotel’s luggage arrangements.",
+    "trip-com-hotel-9851404",
+    "trip-com-hotel-9851402"
+  ],
+  [
+    "switzerland-glacier3000",
+    "Glacier 3000, Switzerland",
+    "Stay in Les Diablerets",
+    "Plan the separate trip to the cable car at Col du Pillon. Check operating hours and transport before booking your stay.",
+    "trip-com-hotel-22825513"
+  ],
+  [
     "nz-whakapapa",
     "Whakapapa, New Zealand",
     "Stay below Mount Ruapehu",
