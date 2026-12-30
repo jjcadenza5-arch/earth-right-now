@@ -251,11 +251,11 @@
     "Preserve one-best-provider-per-user-need presentation and commission-neutral Earth ranking."
   ],
   "currentPublicRevenueActive": {
-    "offerCount": 903,
+    "offerCount": 906,
     "uniquePlaceCount": 310,
     "byProgram": {
       "economybookings": 11,
-      "viator": 625,
+      "viator": 628,
       "klook": 22,
       "tiqets": 5,
       "welcome-pickups": 5,
@@ -272,7 +272,7 @@
     },
     "uniqueTrackedUrlsByProgram": {
       "economybookings": 11,
-      "viator": 428,
+      "viator": 431,
       "klook": 9,
       "tiqets": 4,
       "welcome-pickups": 3,
