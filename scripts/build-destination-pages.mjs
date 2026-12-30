@@ -965,6 +965,20 @@ const decisionGuides=[
         "viator-wanaka-lake-dunstan-bike-shuttle"
       ],
       [
+        "Take a guided walk toward Rob Roy Glacier",
+        "If you want a guided walking day beyond the lakefront, check the Rob Roy Glacier option. Confirm pickup from your Wānaka accommodation, the walking requirements, and whether current track conditions affect the itinerary.",
+        "",
+        "",
+        "viator-wanaka-rob-roy-guided-walk"
+      ],
+      [
+        "Paddle the Matukituki River",
+        "The packrafting trip takes you into the Matukituki Valley. Check what experience the guide expects, what equipment is included, and how river conditions could change the outing.",
+        "",
+        "",
+        "viator-wanaka-matukituki-packraft"
+      ],
+      [
         "Arriving through Queenstown Airport?",
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
