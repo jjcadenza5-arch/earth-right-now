@@ -1,3 +1,7 @@
+## Trip.com stays at Whakapapa, Napier and Omaka
+
+Published f3f1ed3c2e76b071bf3636da0b27c552d7c345cb. Rechecked provider stills at Whakapapa, Napier and Omaka. Added Whakapapa's first two tracked hotel placements with the existing owner-generated Trip.com URLs for Skotel Alpine Resort and The Park Hotel Ruapehu, with separate village and transport guidance. Discover now also surfaces Scenic Hotel Te Pania for Napier and Scenic Hotel Marlborough for Omaka/Blenheim. Verified all four sponsored anchors, the original tracking parameters and affiliate disclosure on Discover and the corresponding camera pages. The existing January 3 link review deadlines still apply. Direct automated Trip.com requests encountered the verification screen. Booking and commission outcomes remain unverified.
+
 ## Mendoza, Mount Aso and Nozawa Onsen affiliate placements
 
 Published 79939b613ab2d9ed7621af171148198935401716. Rechecked four provider camera records covering three destinations. Two timestamped photos advanced at Mendoza and two successive JMA frames advanced at Aso. Both Nozawa provider maps linked recent Yamabiko D and Paradise stills. Added three exact Viator products using existing ERN tracking: a Mendoza city tour with a Plaza Independencia stop, a Fukuoka day trip to Kusasenri and Kumamoto, and a Nozawa Onsen snowboarding outing. Verified all three links and disclosure on Discover and the respective camera pages. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
