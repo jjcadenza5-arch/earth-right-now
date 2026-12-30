@@ -77,8 +77,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.wanaka.co.nz/wanaka-webcams/",
     "attribution": "Lake Wānaka Tourism",
-    "checkedAt": "2026-12-27T00:53:56Z",
-    "lastSuccessfulCheck": "2026-12-27T00:53:56Z",
+    "checkedAt": "2026-12-30T09:10:30Z",
+    "lastSuccessfulCheck": "2026-12-30T09:10:30Z",
     "quality": 94,
     "freshness": 95,
     "moment": 94,
@@ -86,7 +86,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "Official tourism webcam page; link-only.",
-    "freshnessEvidence": "Lake Wānaka Tourism linked the Snowgrass Roys Peak town camera. Its 1920×1080 JPEG showed 27 December 2026 at 13:51:39 NZDT on the image and in the camera metadata.",
+    "freshnessEvidence": "The Lake Wānaka Tourism website links the Snowgrass Roys Peak town camera. The December 30 review returned an attributed 1920×1080 JPEG with image overlay and EXIF at 18:33:24 NZDT and Last-Modified 05:33:25 UTC.",
     "searchSupplemental": true
   },
   {
