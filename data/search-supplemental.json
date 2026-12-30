@@ -8679,8 +8679,8 @@
     "officialUrl": "https://ski.yllas.fi/en/about-us/webcams/",
     "alternateOfSourceId": "yllas-south-gondola-live",
     "attribution": "Ylläs Ski Resort",
-    "checkedAt": "2026-12-27T10:20:21.961Z",
-    "lastSuccessfulCheck": "2026-12-27T10:20:21.961Z",
+    "checkedAt": "2026-12-30T12:07:24Z",
+    "lastSuccessfulCheck": "2026-12-30T12:07:24Z",
     "quality": 96,
     "freshness": 99,
     "moment": 96,
@@ -8688,7 +8688,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Ylläs webcam page; ERN links externally.",
-    "freshnessEvidence": "The official Ylläs webcam page lists this north resort camera. Two distinct 1920px images updated at 12:18 and 12:19 Finland time on 27 Dec 2026.",
+    "freshnessEvidence": "The official Ylläs north resort camera returned a 1920×1080 JPEG on 30 December 2026. EXIF showed 14:06:57 Finland time and Last-Modified was 12:07:01 UTC, 23 seconds before the observed response.",
     "searchSupplemental": true
   },
   {
