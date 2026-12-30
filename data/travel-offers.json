@@ -19325,5 +19325,27 @@
     "placementReviewedAt": "2026-12-30T06:48:42.848Z",
     "manualOpenVerified": false,
     "evidence": "The exact untracked Viator product page returned HTTP 200 and matched the selected activity. The tracked URL uses ERN's existing direct Viator affiliate parameters. Booking and attribution remain unverified."
+  },
+  {
+    "id": "viator-wanaka-stevensons-island-cruise",
+    "placeId": "wanaka-roys-peak-town-view",
+    "title": "Stevensons Island cruise and guided walk",
+    "destinationScope": "Lake Wānaka cruise with a guided island walk. Check the departure pier, walking requirements and weather policy.",
+    "url": "https://www.viator.com/en-HK/tours/Wanaka/Stevensons-Island-Cruise-and-Nature-Walk-from-Wanaka/d409-56970P2?pid=P00322254&mcid=42383&medium=link",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "activities",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-30T09:10:30Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "verificationEvidenceUrl": "https://www.viator.com/en-HK/tours/Wanaka/Stevensons-Island-Cruise-and-Nature-Walk-from-Wanaka/d409-56970P2",
+    "placementReviewedAt": "2026-12-30T09:10:30Z",
+    "manualOpenVerified": false,
+    "evidence": "The exact Viator product listing returned HTTP 200 and matched the named Wānaka cruise and walk. ERN’s existing direct Viator link parameters are used."
   }
 ]
