@@ -1381,8 +1381,8 @@
     "permission": "LINK_ONLY",
     "health": "HEALTHY",
     "playback": "EXTERNAL",
-    "checkedAt": "2026-12-20T20:09:31.128Z",
-    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
+    "checkedAt": "2026-12-30T12:32:12Z",
+    "lastSuccessfulCheck": "2026-12-30T12:32:12Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -1416,7 +1416,7 @@
     "story": "Look across Lake Tekapo and the surrounding ranges from the Mt John camera. This is a refreshed still image, not continuous video. Check local access, weather and operator arrangements before planning a lake or mountain visit. Multiple camera directions from this network count as one Lake Tekapo panorama destination.",
     "rightsBasis": "First-party camera page and parent webcam page reviewed; copyright Tekapo Tourism Ltd, all rights reserved. Parent identifies camera technology and Air Safaris sponsorship; about-us page identifies the independent publisher. Attributed LINK_ONLY handoff with original ERN description only, no media, logo, provider prose, iframe or thumbnail reuse. No link restriction observed; no embedding/reuse permission inferred.",
     "rightsSourceUrl": "https://tekapotourism.nz/about_us.html",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 20:06:49 UTC. Lake and mountains visible in the north-facing image."
+    "freshnessEvidence": "Decoded the Tekapo Tourism north-facing 1920×1080 JPEG on 30 December 2026. HTTP Last-Modified 30 December 2026 05:21:40 UTC."
   },
   {
     "country": "New Zealand",
