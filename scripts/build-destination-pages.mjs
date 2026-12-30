@@ -937,6 +937,13 @@ const decisionGuides=[
         "viator-wanaka-ruby-island-cruise"
       ],
       [
+        "Cruise and walk on Stevensons Island",
+        "Choose this outing if you want a guided walk as part of the cruise. Check the walking requirements and the scheduled return before making onward plans.",
+        "",
+        "",
+        "viator-wanaka-stevensons-island-cruise"
+      ],
+      [
         "Arriving through Queenstown Airport?",
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
