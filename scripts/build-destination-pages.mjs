@@ -1143,6 +1143,13 @@ const decisionGuides=[
         "viator-yllas-kesanki-snowshoe"
       ],
       [
+        "Plan a snowmobile and ice-fishing outing",
+        "Check where the operator meets near Ylläsjärvi before booking. Allow time to get there from Äkäslompolo, and verify the driver requirements and what winter gear is included.",
+        "",
+        "",
+        "viator-yllas-snowmobile-ice-fishing"
+      ],
+      [
         "Leave time for an aurora evening",
         "Compare the pickup area and return time before booking a photography outing. Ask about the policy for cloudy nights and whether the guide lends a tripod or warm clothing. A sighting depends on the sky and aurora activity.",
         "https://yllas.fi/en/activity/northern-lights/",
@@ -2180,7 +2187,9 @@ const tripIdeas=[
     "Stay near the waterfront",
     "Compare a room at The Sebel with your plans for the harbour. Check the exact boarding pier for any cruise and leave enough time to walk from the hotel.",
     "trip-com-hotel-2565038",
-    "economybookings-auckland-car-rental"
+    "economybookings-auckland-car-rental",
+    "viator-auckland-harbour-yacht-sailing",
+    "viator-auckland-half-day-shore-excursion"
   ],
   [
     "nz-okahu-bay",
@@ -2332,7 +2341,8 @@ const tripIdeas=[
     "trip-com-hotel-5931460",
     "trip-com-hotel-4424839",
     "trip-com-hotel-2150123",
-    "viator-yllas-kesanki-snowshoe"
+    "viator-yllas-kesanki-snowshoe",
+    "viator-yllas-snowmobile-ice-fishing"
   ],
   [
     "taiwan-yehliu",
