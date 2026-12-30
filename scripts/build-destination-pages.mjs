@@ -2228,6 +2228,28 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "nz-whakapapa",
+    "Whakapapa, New Zealand",
+    "Stay below Mount Ruapehu",
+    "Compare a stay in Whakapapa Village with a base in Waimarino. Check the resort report and onward transport before choosing where to stay.",
+    "trip-com-hotel-3445826--nz-whakapapa",
+    "trip-com-hotel-747071--nz-whakapapa"
+  ],
+  [
+    "nz-napier",
+    "Napier, New Zealand",
+    "Stay by Marine Parade",
+    "If you plan to walk the waterfront and the Art Deco centre, compare the hotel location with the route you want to take.",
+    "trip-com-hotel-743746"
+  ],
+  [
+    "nz-omaka",
+    "Omaka and Blenheim, New Zealand",
+    "A Blenheim base for Omaka",
+    "Use Blenheim as a base and plan the separate trip to Omaka. Check the aviation centre’s opening hours before setting out.",
+    "trip-com-hotel-743682"
+  ],
+  [
     "mendoza-plaza-independencia",
     "Mendoza, Argentina",
     "City sights and a winery outing",
