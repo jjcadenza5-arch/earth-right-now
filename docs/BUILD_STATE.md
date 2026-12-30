@@ -1,3 +1,7 @@
+## Trip.com stays at Bettmeralp, Riederalp and Glacier 3000
+
+Published cb6fad33df6d24833374ef9fcd4d14101949e34f. Rechecked provider stills for Bettmeralp village, Riederfurka and Glacier 3000 at Reusch. Added Discover cards with five existing owner-generated Trip.com hotel links. Hotel Slalom and Hotel Aletsch serve Bettmeralp, Hotel Restaurant Silbersand and Golfhotel Riederhof serve Riederalp, and The Glacier Hotel is a Les Diablerets base with separate onward travel to Col du Pillon. Verified all five tracked links and commission disclosure on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Original 3 January link-review deadlines remain. Booking and commission outcomes remain unverified.
+
 ## Trip.com stays at Whakapapa, Napier and Omaka
 
 Published f3f1ed3c2e76b071bf3636da0b27c552d7c345cb. Rechecked provider stills at Whakapapa, Napier and Omaka. Added Whakapapa's first two tracked hotel placements with the existing owner-generated Trip.com URLs for Skotel Alpine Resort and The Park Hotel Ruapehu, with separate village and transport guidance. Discover now also surfaces Scenic Hotel Te Pania for Napier and Scenic Hotel Marlborough for Omaka/Blenheim. Verified all four sponsored anchors, the original tracking parameters and affiliate disclosure on Discover and the corresponding camera pages. The existing January 3 link review deadlines still apply. Direct automated Trip.com requests encountered the verification screen. Booking and commission outcomes remain unverified.
