@@ -1,3 +1,7 @@
+## Dunedin and Himos camera renewals and offers
+
+Published 72d64efd5d2848fdcf3f9a84e0bdbcea860e5836. Reverified current still images for Dunedin and Himos. Added a verified Viator heritage walk to Dunedin and surfaced it with the existing Trip.com hotel and EconomyBookings rental on Discover. Verified the tracked Dunedin links and the restored Himos apartment link on Discover and the destination pages. Pages, Syntax and Operations passed. No booking or commission outcome has been verified.
+
 ## Wānaka guided walk and river outings
 
 Published 2523600d3493dd2b50dd2e8be71192a1d8014056. Added verified Viator placements for the Rob Roy Glacier guided walk and Matukituki River packrafting trip to the Wānaka camera page and outings guide. Checked both tracked links and the affiliate disclosure on both public pages. Pages, Syntax and Operations passed. No booking or revenue attributed to these placements has been verified.
