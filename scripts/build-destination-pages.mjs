@@ -958,6 +958,13 @@ const decisionGuides=[
         "viator-wanaka-milford-sound-flight-cruise"
       ],
       [
+        "Cycle the Lake Dunstan Trail from Wānaka",
+        "Choose this option for a cycling day outside Wānaka. Check the bike type, where the shuttle drops you off and collects you, and how much time you have to finish the ride.",
+        "",
+        "",
+        "viator-wanaka-lake-dunstan-bike-shuttle"
+      ],
+      [
         "Arriving through Queenstown Airport?",
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
@@ -1469,6 +1476,10 @@ const tripChoices={
     [
       "viator-yllas-kesanki-snowshoe",
       "Kesänki snowshoe dates"
+    ],
+    [
+      "viator-yllas-northern-lights",
+      "Ylläs northern lights tour dates"
     ]
   ],
   "wanaka-roys-peak-town-view": [
