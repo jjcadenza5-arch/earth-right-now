@@ -2228,6 +2228,15 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "nz-dunedin-city",
+    "Dunedin, New Zealand",
+    "Historic city on foot",
+    "Start with a city walk if your time is limited. If you're also heading out to the peninsula, compare pickup locations and leave time for the drive.",
+    "viator-dunedin-darkest-heritage-walk",
+    "trip-com-hotel-3803606",
+    "economybookings-dunedin-car-rental"
+  ],
+  [
     "finland-himos",
     "Himos, Finland",
     "Stay near the ski area",
