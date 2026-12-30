@@ -8017,8 +8017,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.whakapapa.com/report",
     "attribution": "Whakapapa",
-    "checkedAt": "2026-10-06T08:20:00Z",
-    "lastSuccessfulCheck": "2026-10-06T08:20:00Z",
+    "checkedAt": "2026-12-30T18:28:10Z",
+    "lastSuccessfulCheck": "2026-12-30T18:28:10Z",
     "quality": 95,
     "freshness": 99,
     "moment": 95,
@@ -8026,7 +8026,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Whakapapa current report; ERN links externally.",
-    "freshnessEvidence": "Official report on 2026-10-06 lists current operational status and webcams including Happy Valley, Snowland, Pinnacles, Far West, Te Heuheu Valley and Hut Flat.",
+    "freshnessEvidence": "Official Whakapapa report linked recent 1920×1080 webcams. Decoded Pinnacles, Hut Flat and Te Heuheu Valley frames with HTTP Last-Modified 18:27–18:28 UTC on 30 Dec 2026. Fog limited visibility.",
     "searchSupplemental": true
   },
   {
