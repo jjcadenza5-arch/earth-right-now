@@ -9017,8 +9017,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://himos.fi/en/skiing/webcams/",
     "attribution": "Himos Ski Resort",
-    "checkedAt": "2026-12-27T10:14:34.290Z",
-    "lastSuccessfulCheck": "2026-12-27T10:14:34.290Z",
+    "checkedAt": "2026-12-30T12:25:00Z",
+    "lastSuccessfulCheck": "2026-12-30T12:25:00Z",
     "quality": 94,
     "freshness": 99,
     "moment": 94,
@@ -9026,7 +9026,7 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "First-party Himos webcam page; ERN links externally.",
-    "freshnessEvidence": "Two official 1920px JPEGs decoded. Western lifts 14–15 and northern lifts 2–3 had capture paths dated 27 Dec 2026 at 12:12 Finland time.",
+    "freshnessEvidence": "The official Himos webcam page listed western lifts 11–12 with a 30 December 2026 14:24:30 Finland-time capture path. Retrieved and decoded the linked 1920×1080 JPEG.",
     "searchSupplemental": true
   },
   {
