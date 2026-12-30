@@ -1,3 +1,7 @@
+## Lake Dunstan cycling and Ylläs aurora shortcut
+
+Published e9e71b9b2c8731a3ab3bda7a568d8be3ab0ac649. Added the verified Viator Lake Dunstan Trail bike hire and shuttle from Wānaka. Verified the affiliate placement on the Wānaka camera page and outings guide. Rechecked the Ylläs north still with fresh EXIF and HTTP timestamps and verified the restored aurora offer and new trip shortcut on the Ylläs guide. Pages and Operations passed. Booking and commission outcomes remain unverified.
+
 ## Milford Sound flight and cruise from Wānaka
 
 Published edd58b9c1d04df561eb7bdbff02b962769cf2a21. Added the verified Viator flight-and-cruise product from Wānaka to the camera page and outings guide. The guide distinguishes the trip from local lake outings and tells visitors to check the airport meeting point and weather cancellation terms. Verified the tracked links and affiliate disclosure on both live pages. Pages, Syntax and Operations passed. Bookings and commission outcomes remain unverified.
