@@ -1,3 +1,7 @@
+## Himos hotel discovery and Wānaka kayak tour
+
+Published 54535241502f92b622d2c3c06f01f3eb53430744. Added a half-day Lake Wānaka kayak tour to the camera page and outings guide using the verified Viator listing, and added the existing Holiday Club Himos Apartments rate link to Discover. Checked sponsored tracked links and disclosure on all three live pages. Pages, Syntax and Operations passed. Conversion and revenue outcomes remain unverified.
+
 ## Holiday Club Himos Apartments affiliate placement
 
 Published 1cafdf27b5fcc8ebde904039b9e786b0eeab9888. Added the owner-supplied Trip.com URL for Holiday Club Himos Apartments as the first Himos hotel placement. Verified the original tracked URL and affiliate disclosure on the Himos camera page and the Places stays results. The primary Trip.com listing matched the property. A terminal request reached a verification interstitial, so independent click-through and attribution remain unverified. Pages passed.
