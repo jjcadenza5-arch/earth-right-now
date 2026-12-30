@@ -1,3 +1,7 @@
+## Mendoza, Mount Aso and Nozawa Onsen affiliate placements
+
+Published 79939b613ab2d9ed7621af171148198935401716. Rechecked four provider camera records covering three destinations. Two timestamped photos advanced at Mendoza and two successive JMA frames advanced at Aso. Both Nozawa provider maps linked recent Yamabiko D and Paradise stills. Added three exact Viator products using existing ERN tracking: a Mendoza city tour with a Plaza Independencia stop, a Fukuoka day trip to Kusasenri and Kumamoto, and a Nozawa Onsen snowboarding outing. Verified all three links and disclosure on Discover and the respective camera pages. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
+
 ## Reykjavík and Lake Tekapo camera renewals and offers
 
 Published 00f99951c44b0c65ba2ab13076c7da705151dbcb. Reverified provider still images for Reykjavík and Lake Tekapo. Added the Viator Old Harbour whale-watching cruise to the Reykjavík camera page and Discover. Discover also now links to the existing Reykjavík Trip.com hotel, Keflavík EconomyBookings rental, and Lake Tekapo–Aoraki Viator shuttle. Verified the four tracked links on Discover and the cruise and shuttle on the corresponding camera pages, with affiliate disclosure. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
