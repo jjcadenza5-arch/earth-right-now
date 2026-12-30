@@ -1,3 +1,7 @@
+## 2026-12-30 — Trip planning shortcut on the homepage
+
+Published fcd15217d68d8c01cc7fb97ab945328901ad3330. Moved the existing Compare hotels, tours & transfers shortcut to the homepage hero. Verified the live link to Discover and disclosed Auckland rental and Ylläs hotel offers. Wānaka offers are held pending fresh source evidence, and the image endpoint returned HTTP 429 during review. Pages passed. Commission outcomes are unverified.
+
 ## Wānaka outings rental shortcut
 
 Published ada15154400a7835b24ec532f3acf8df8d70f7b2. Added the existing EconomyBookings Queenstown Airport rental to the Wānaka outings guide with a shortcut and a section comparing self-drive costs with the shuttle and local rides. Verified both placements and the affiliate disclosure on the public guide. Booking and commission outcomes remain unverified.
