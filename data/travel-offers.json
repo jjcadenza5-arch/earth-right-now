@@ -19391,5 +19391,27 @@
     "placementReviewedAt": "2026-12-30T09:46:30.965Z",
     "manualOpenVerified": false,
     "evidence": "The exact untracked Viator product page returned HTTP 200 and matched the half-day kayak tour. The tracked URL uses ERN’s existing Viator parameters."
+  },
+  {
+    "id": "viator-wanaka-milford-sound-flight-cruise",
+    "placeId": "wanaka-roys-peak-town-view",
+    "title": "Milford Sound flight and cruise from Wānaka",
+    "destinationScope": "Flight and cruise sold as a combined trip departing Wānaka. Confirm the airport meeting point, trip duration and weather cancellation terms.",
+    "url": "https://www.viator.com/en-SG/tours/Wanaka/Milford-Sound-Glacier-Flight-and-Cruise-from-Wanaka/d409-66603P1?pid=P00322254&mcid=42383&medium=link",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "activities",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-30T11:56:35.298Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "verificationEvidenceUrl": "https://www.viator.com/en-SG/tours/Wanaka/Milford-Sound-Glacier-Flight-and-Cruise-from-Wanaka/d409-66603P1",
+    "placementReviewedAt": "2026-12-30T11:56:35.298Z",
+    "manualOpenVerified": false,
+    "evidence": "The exact untracked Viator product page returned HTTP 200 and matched the Milford Sound flight and cruise from Wānaka. ERN’s existing Viator tracking parameters are used."
   }
 ]
