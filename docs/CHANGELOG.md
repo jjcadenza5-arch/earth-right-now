@@ -1,3 +1,7 @@
+## Ylläs and Auckland trips on Discover
+
+Published 54795252e9ea03a6ea995ff1c4b5663a38136942. Surfaced the existing Ylläs snowmobile and ice-fishing offer on Discover and the Ylläs stays guide. Verified its tracked links and disclosure on both public pages. The two Auckland tour placements were prepared, but Auckland Viaduct Harbour is now a status page and requires fresh camera evidence before the offers render again. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
+
 ## 2026-12-30 — Three new Viator camera-page offers
 
 Published 8497a13d7844663fba0d9da94ad9e7e866221599. Added the Auckland Harbour yacht sail and half-day shore excursion to Viaduct Harbour, and the Ylläs snowmobile and ice-fishing trip to Ylläs. Verified all three original product pages and the tracked, disclosed links on the two production camera pages. Pages and Operations passed. Bookings and commission attribution remain unverified.
