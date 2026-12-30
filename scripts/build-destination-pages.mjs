@@ -944,6 +944,13 @@ const decisionGuides=[
         "viator-wanaka-stevensons-island-cruise"
       ],
       [
+        "See the lake from a kayak",
+        "Choose the half-day paddle if you want to spend the morning on the water. Check the meeting point, what to bring and the weather policy with the provider.",
+        "",
+        "",
+        "viator-lake-wanaka-half-day-kayak"
+      ],
+      [
         "Arriving through Queenstown Airport?",
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
@@ -2188,6 +2195,13 @@ const discoverIndexData={"@context":"https://schema.org","@graph":[
 const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+esc(x.title)+'</strong></a><span>'+x.count+' current/schedule-verified place'+(x.count===1?'':'s')+'</span><small>'+esc(x.description)+'</small></li>').join("");
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
+  [
+    "finland-himos",
+    "Himos, Finland",
+    "Stay near the ski area",
+    "Compare the apartment address with the lifts you plan to use. Check check-in instructions and how you will get there with your ski gear.",
+    "trip-com-hotel-5241031"
+  ],
   [
     "auckland-viaduct-harbour",
     "Auckland Viaduct Harbour, New Zealand",
