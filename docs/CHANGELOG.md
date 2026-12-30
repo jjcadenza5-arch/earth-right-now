@@ -1,3 +1,7 @@
+## 2026-12-30 — Three new Viator camera-page offers
+
+Published 8497a13d7844663fba0d9da94ad9e7e866221599. Added the Auckland Harbour yacht sail and half-day shore excursion to Viaduct Harbour, and the Ylläs snowmobile and ice-fishing trip to Ylläs. Verified all three original product pages and the tracked, disclosed links on the two production camera pages. Pages and Operations passed. Bookings and commission attribution remain unverified.
+
 ## 2026-12-30 — Trip planning shortcut on the homepage
 
 Published fcd15217d68d8c01cc7fb97ab945328901ad3330. Moved the existing Compare hotels, tours & transfers shortcut to the homepage hero. Verified the live link to Discover and disclosed Auckland rental and Ylläs hotel offers. Wānaka offers are held pending fresh source evidence, and the image endpoint returned HTTP 429 during review. Pages passed. Commission outcomes are unverified.
