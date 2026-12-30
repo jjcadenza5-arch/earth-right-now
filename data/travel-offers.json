@@ -19369,5 +19369,27 @@
     "placementReviewedAt": "2026-12-30T09:39:24.738Z",
     "manualOpenVerified": false,
     "evidence": "The owner supplied the exact tracked URL. Trip.com's retrieved primary listing matched Holiday Club Himos Apartments and property ID 5241031. A live terminal request showed a verification interstitial. Booking and attribution remain unverified."
+  },
+  {
+    "id": "viator-lake-wanaka-half-day-kayak",
+    "placeId": "wanaka-roys-peak-town-view",
+    "title": "Half-day guided kayak tour on Lake Wānaka",
+    "destinationScope": "Guided paddle on Lake Wānaka. Check the meeting point, equipment and weather policy before booking.",
+    "url": "https://www.viator.com/en-GB/tours/Wanaka/Tiki-Tour/d409-45943P2?pid=P00322254&mcid=42383&medium=link",
+    "provider": "Viator",
+    "partnerId": "viator",
+    "intent": "activities",
+    "affiliate": true,
+    "sponsored": false,
+    "disclosure": "Affiliate link",
+    "verified": true,
+    "verifiedAt": "2026-12-30T09:46:30.965Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "commissionClaimed": false,
+    "verificationMethod": "PRIMARY_PAGE_HTTP_REVIEW_PLUS_EXISTING_OWNER_TRACKING_ID",
+    "verificationEvidenceUrl": "https://www.viator.com/en-GB/tours/Wanaka/Tiki-Tour/d409-45943P2",
+    "placementReviewedAt": "2026-12-30T09:46:30.965Z",
+    "manualOpenVerified": false,
+    "evidence": "The exact untracked Viator product page returned HTTP 200 and matched the half-day kayak tour. The tracked URL uses ERN’s existing Viator parameters."
   }
 ]
