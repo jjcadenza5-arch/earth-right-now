@@ -4279,8 +4279,8 @@
     "moment": 78,
     "provider": "FotoWebCam.ch",
     "attribution": "FotoWebCam.ch",
-    "checkedAt": "2026-12-12T09:49:19Z",
-    "lastSuccessfulCheck": "2026-12-12T09:49:19Z",
+    "checkedAt": "2026-12-30T20:56:18Z",
+    "lastSuccessfulCheck": "2026-12-30T20:56:18Z",
     "rightsSourceUrl": "https://www.fotowebcam.ch/impressum/",
     "rightsBasis": "Publisher imprint explicitly permits ordinary links to its website and subpages; direct image linking or embedding requires written consent, with camera-specific exceptions not relied upon. ERN uses only attributed external camera-page links and original prose. No image, logo, thumbnail, hotlink, iframe, archive or timelapse reused; no image/video licence inferred.",
     "id": "switzerland-glacier3000-current",
@@ -4297,7 +4297,7 @@
     "sourceUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "officialUrl": "https://www.fotowebcam.ch/webcam/webcam7/",
     "story": "Glacier 3000 reports maintenance closure through 6 November 2026 and reopening planned for 7 November; check the resort’s current status before travelling. The external refreshed still shows snow-covered slopes and rocky ridges, with clouds obscuring some distant peaks. It does not show the Peak Walk bridge or establish lift, trail or ski access. Check the image date and separate resort notices; archive and timelapse images are not continuous live video.",
-    "freshnessEvidence": "2026-12-12 provider JPEG decoded and visually reviewed at 09:49 UTC. The expected scene was visible; provider Last-Modified was 09:40:14Z on 12 Dec. Provider-hosted refreshed still."
+    "freshnessEvidence": "Provider’s 816×459 Reusch still showed 30 December 2026 at 21:50 CET. Snow on the slopes and limited mountain visibility."
   },
   {
     "country": "Switzerland",
@@ -8693,8 +8693,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmeralp-village",
-    "checkedAt": "2026-12-21T08:45:47.939Z",
-    "lastSuccessfulCheck": "2026-12-21T08:45:47.939Z",
+    "checkedAt": "2026-12-30T20:56:18Z",
+    "lastSuccessfulCheck": "2026-12-30T20:56:18Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8704,7 +8704,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
-    "freshnessEvidence": "Visually reviewed 2026-12-21T08:45:47.939Z. Provider frame 21 December 2026 09:36 CET. Look for snow on the nearest rooftops. Dense fog limited the village view at review time."
+    "freshnessEvidence": "Official 1920×1080 village still showed 30 December 2026 at 21:46:50 CET. Snowy rooftops and village lights visible."
   },
   {
     "id": "swiss-bettmerhorn-current",
@@ -8759,8 +8759,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-riederfurka",
-    "checkedAt": "2026-12-21T08:45:47.939Z",
-    "lastSuccessfulCheck": "2026-12-21T08:45:47.939Z",
+    "checkedAt": "2026-12-30T20:56:18Z",
+    "lastSuccessfulCheck": "2026-12-30T20:56:18Z",
     "quality": 83,
     "freshness": 88,
     "moment": 76,
@@ -8770,7 +8770,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
-    "freshnessEvidence": "Visually reviewed 2026-12-21T08:45:47.939Z. Provider frame 21 December 2026 09:31 CET. Follow the chairlift past snow-covered trees at Riederfurka. Fog obscured the upper slope at review time. Check lift status separately."
+    "freshnessEvidence": "Official 1920×1080 Riederfurka still showed 30 December 2026 at 21:41:19 CET. Snow and village lights visible."
   },
   {
     "id": "swiss-moosfluh-aletsch-current",
