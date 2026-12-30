@@ -1,3 +1,7 @@
+## Wānaka camera renewal and Stevensons Island cruise
+
+Published 114099e3534637106f22befac3d453652a1dbe7d. Reverified the Roys Peak still image through Lake Wānaka Tourism. Added a direct Viator placement for the Stevensons Island cruise and guided walk. The cruise and restored Trip.com hotel and EconomyBookings rental links were verified on the Wānaka destination page and outings guide with their affiliate disclosures. Pages, Syntax and Operations passed. Booking and commission results remain unverified.
+
 ## Ylläs and Auckland trips on Discover
 
 Published 54795252e9ea03a6ea995ff1c4b5663a38136942. Surfaced the existing Ylläs snowmobile and ice-fishing offer on Discover and the Ylläs stays guide. Verified its tracked links and disclosure on both public pages. The two Auckland tour placements were prepared, but Auckland Viaduct Harbour is now a status page and requires fresh camera evidence before the offers render again. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
