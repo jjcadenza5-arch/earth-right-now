@@ -951,6 +951,13 @@ const decisionGuides=[
         "viator-lake-wanaka-half-day-kayak"
       ],
       [
+        "Fly from Wānaka to Milford Sound",
+        "Choose this flight and cruise if you want to include Milford Sound in your Wānaka trip. Confirm the airport meeting point, leave room in your itinerary for weather changes, and check what happens if the flight is cancelled.",
+        "",
+        "",
+        "viator-wanaka-milford-sound-flight-cruise"
+      ],
+      [
         "Arriving through Queenstown Airport?",
         "Compare terminal shuttles and private pickup before you reserve a lake outing. If both are on your arrival day, leave time to check in or store your bags first.",
         "/discover/queenstown-airport-to-wanaka/",
