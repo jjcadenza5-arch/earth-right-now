@@ -1,3 +1,7 @@
+## Reykjavík and Lake Tekapo camera renewals and offers
+
+Published 00f99951c44b0c65ba2ab13076c7da705151dbcb. Reverified provider still images for Reykjavík and Lake Tekapo. Added the Viator Old Harbour whale-watching cruise to the Reykjavík camera page and Discover. Discover also now links to the existing Reykjavík Trip.com hotel, Keflavík EconomyBookings rental, and Lake Tekapo–Aoraki Viator shuttle. Verified the four tracked links on Discover and the cruise and shuttle on the corresponding camera pages, with affiliate disclosure. Pages, Syntax and Operations passed. Booking and commission outcomes remain unverified.
+
 ## Dunedin and Himos camera renewals and offers
 
 Published 72d64efd5d2848fdcf3f9a84e0bdbcea860e5836. Reverified current still images for Dunedin and Himos. Added a verified Viator heritage walk to Dunedin and surfaced it with the existing Trip.com hotel and EconomyBookings rental on Discover. Verified the tracked Dunedin links and the restored Himos apartment link on Discover and the destination pages. Pages, Syntax and Operations passed. No booking or commission outcome has been verified.
