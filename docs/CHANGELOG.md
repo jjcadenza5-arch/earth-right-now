@@ -1,3 +1,7 @@
+## Milford Sound flight and cruise from Wānaka
+
+Published edd58b9c1d04df561eb7bdbff02b962769cf2a21. Added the verified Viator flight-and-cruise product from Wānaka to the camera page and outings guide. The guide distinguishes the trip from local lake outings and tells visitors to check the airport meeting point and weather cancellation terms. Verified the tracked links and affiliate disclosure on both live pages. Pages, Syntax and Operations passed. Bookings and commission outcomes remain unverified.
+
 ## Himos hotel discovery and Wānaka kayak tour
 
 Published 54535241502f92b622d2c3c06f01f3eb53430744. Added a half-day Lake Wānaka kayak tour to the camera page and outings guide using the verified Viator listing, and added the existing Holiday Club Himos Apartments rate link to Discover. Checked sponsored tracked links and disclosure on all three live pages. Pages, Syntax and Operations passed. Conversion and revenue outcomes remain unverified.
