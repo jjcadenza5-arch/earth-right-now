@@ -1,3 +1,7 @@
+## Three more camera pages answer trip-planning questions
+
+Published 5befd92bec6bd405e9517e3707e8186860a192dd. Added visible, server-rendered answers near the camera controls for Takayama’s Miyagawa Morning Market, Lake Tekapo stargazing and Sirmione ferries. Linked the camera providers and the relevant tourism, weather or transport sources. Verified all three public pages, canonical URLs, index directives and sitemap entries. Syntax, Pages and Operations passed. Sampled unbranded retrieval before the change: ERN was absent from the returned results for all three questions. Recrawling and search or AI citation gains remain unverified.
+
 ## Nozawa Onsen search visibility pilot
 
 Published fc49a7089a7be38afc304c4097ad15275302878d. Expanded the Nozawa Onsen camera page to answer how to check snow and visibility with the Yamabiko D, Paradise and Nagasaka stills. Linked the official webcams and slope and lift report, and renewed the resort source checks. Verified the revised title, readable server-rendered text, index directive, canonical URL and sitemap entry on the live release. Pages, Syntax and Operations passed. In the sampled unbranded web search for “Where can I check webcams and snow conditions before skiing in Nozawa Onsen?”, ERN did not appear among the returned results before or immediately after publishing. Later crawling, indexing of the revised copy and AI citations remain unverified.
