@@ -2228,6 +2228,30 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "japan-akaigawa-stv-view",
+    "Kiroro and Akaigawa, Japan",
+    "Stay at Kiroro",
+    "Compare the route from your accommodation to the lifts you want to use and confirm how you’ll get to the resort.",
+    "trip-com-hotel-107951613",
+    "trip-com-hotel-43251834"
+  ],
+  [
+    "japan-grandeco-resort",
+    "Grandeco and Urabandai, Japan",
+    "Compare resort and Urabandai stays",
+    "Check whether your hotel is at Grandeco or elsewhere in Urabandai. Allow time for onward travel to the ski area.",
+    "trip-com-hotel-107746793",
+    "trip-com-hotel-4494248",
+    "trip-com-hotel-1483374"
+  ],
+  [
+    "nz-fox-glacier",
+    "Fox Glacier, New Zealand",
+    "Stay in nearby Franz Josef",
+    "The hotel is in Franz Josef. Plan the separate drive to Fox Glacier and check the route before travelling.",
+    "trip-com-hotel-2197384--nz-fox-glacier"
+  ],
+  [
     "ch-faulensee-lake",
     "Faulensee, Switzerland",
     "Stay on Lake Thun",
