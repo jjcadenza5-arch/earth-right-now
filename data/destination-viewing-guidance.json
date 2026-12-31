@@ -630,6 +630,84 @@
     "nz-mount-nicholas": [
       "Open the lakeside view and look from the pasture across the water toward the slopes in the direction of Queenstown. Compare nearby and distant detail.",
       "Check the image time. If you want to visit a lakeside location, confirm access for that specific place."
+    ],
+    "au-lake-leake-tasmania": [
+      "Look past the near water toward the wooded shore, then check the image time. For a fishing visit, check access and local rules for your chosen spot."
+    ],
+    "au-tooms-lake-tasmania": [
+      "Use the tree line across the lake as a reference. If it blends into the sky, check the next available image before deciding when to go."
+    ],
+    "au-yingina-great-lake": [
+      "Start with the dam-side still and look across the open water toward the far shore. Check the image time and confirm access to the spot you plan to visit."
+    ],
+    "au-lake-burbury": [
+      "Look for the outlines of the islands and mountains. Nearby water can be clear while the hills disappear into cloud. Check access for your chosen arrival point."
+    ],
+    "ch-glarus-town-valley": [
+      "Open the south-facing panorama and compare nearby rooftops with the view up the valley. Check the capture time and use the scene to choose when to head out."
+    ],
+    "ch-schaffhausen-vordergasse": [
+      "Open the still facing Fronwagplatz and look at the light, pavement and activity along the visible stretch. If you’re meeting someone, agree on an exact spot separately."
+    ],
+    "ch-thun-seepark-lake": [
+      "Look beyond the foreground foliage for the opposite shore. Check the timestamp and use the view to pick a time for a lakeside walk."
+    ],
+    "ch-felsenegg-zurich-lake": [
+      "Follow the wooded slopes down toward the lake. If haze hides the far shore, check another frame before leaving and confirm your transport."
+    ],
+    "ch-grimmialp-lower-slopes": [
+      "Compare the foreground at Schwenden with the higher terrain. Use the local operating or trail report for the activity you plan."
+    ],
+    "de-memmingen-market-square": [
+      "Open the St. Martin camera and look down over the square and rooftops. Use it to check the light and visible activity, then check hours for your planned stops."
+    ],
+    "nz-grey-lynn-skyline": [
+      "Look beyond the tree canopy and roofs. Check the image time and look again later if the skyline blends into the background."
+    ],
+    "nz-lake-rotoiti-kerr-bay": [
+      "Look south across the lake, comparing the near shoreline with the distant mountains. Check the capture time and park notices for your planned stop."
+    ],
+    "nz-richmond-waimea": [
+      "Look for the line where distant ridges meet the sky. Check the frame time and compare the view with the forecast for when you’ll be out."
+    ],
+    "sweden-tarnaby-gautan": [
+      "Open the council still beside Tärna Church. Look from the nearby shore toward the hills to see how much of the far side is visible."
+    ],
+    "sweden-hemavan": [
+      "Use the Björk area view and look beyond the nearby buildings. Compare the valley with the upper slopes, then check your planned lift’s operating information."
+    ],
+    "germany-herzogstand-north": [
+      "Look north from Fahrenbergkopf past the forested slopes. Low cloud can hide the basin, so check the frame time and current lift information before setting out."
+    ],
+    "germany-husum-market": [
+      "Use the church and surrounding façades to orient yourself. Confirm the market or shop hours separately for your visit."
+    ],
+    "austria-lienz-zettersfeld": [
+      "Compare the visible town and valley with the ridge beyond. If the mountains are hidden, check another frame later and confirm the lift and return options."
+    ],
+    "au-albany-middleton-beach": [
+      "Look east from the surf club camera for the sand and how far you can see along the shore. Check the timestamp and follow local beach advice if you plan to enter the water."
+    ],
+    "au-mandurah-ocean-marina": [
+      "Open the Marine Operation Centre view and look from the entrance toward the sea. Use it to orient yourself and check official marine information for boating plans."
+    ],
+    "au-fremantle-fishing-harbour": [
+      "Use the southwest-facing still to look from the harbour entrance toward the sea. For a walk or meal, confirm the actual route and venue address."
+    ],
+    "au-peaceful-bay": [
+      "Look from the nearer sand toward the sides of the cove. Check the timestamp and use local advice for any swimming or boating plans."
+    ],
+    "switzerland-schwarzsee-lake": [
+      "Use the curve of the shoreline and the wooded slopes to gauge visibility. Check the capture time and use current local path information."
+    ],
+    "italy-cortina-corso-italia": [
+      "Select the town image in the tourism gallery and look at the light and visible activity on the street. Check opening hours for any specific stop."
+    ],
+    "italy-fiames-sports-ground": [
+      "Choose the Fiames view in the tourism gallery and look past the sports grounds toward the wooded slopes. Check the frame time and your intended route."
+    ],
+    "au-trigg-point": [
+      "Open the camera from the surf lifesaving tower and look past the breaking waves toward the horizon. Follow local flags and patrol advice for going into the water."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -789,7 +867,33 @@
     "nz-hawera": "How can I see the sky west of Hāwera before a trip across the plains?",
     "nz-waipukurau": "Can I see the hills beyond Waipukurau before touring Central Hawke’s Bay?",
     "nz-haast": "Where can I see the lowland weather around Haast before a West Coast drive?",
-    "nz-mount-nicholas": "What does Lake Wakatipu look like from Mount Nicholas Station?"
+    "nz-mount-nicholas": "What does Lake Wakatipu look like from Mount Nicholas Station?",
+    "au-lake-leake-tasmania": "How much of Lake Leake can I see before driving out?",
+    "au-tooms-lake-tasmania": "Is the far shore visible on the Tooms Lake camera?",
+    "au-yingina-great-lake": "What does yingina / Great Lake look like from the dam?",
+    "au-lake-burbury": "Can I see the wooded islands before heading to Lake Burbury?",
+    "ch-glarus-town-valley": "Can I see up the Glarus valley before choosing a town walk?",
+    "ch-schaffhausen-vordergasse": "How does Vordergasse look before a walk through Schaffhausen’s old town?",
+    "ch-thun-seepark-lake": "Can I see across Lake Thun before heading to the Seepark shoreline?",
+    "ch-felsenegg-zurich-lake": "Is Lake Zürich visible from Felsenegg before I go up?",
+    "ch-grimmialp-lower-slopes": "What do the lower slopes at Grimmialp look like before a visit?",
+    "de-memmingen-market-square": "What does Memmingen’s market square look like before a visit?",
+    "nz-grey-lynn-skyline": "Can I see Auckland’s skyline from Grey Lynn before going out with a camera?",
+    "nz-lake-rotoiti-kerr-bay": "Can I see the mountains from Kerr Bay before visiting Lake Rotoiti?",
+    "nz-richmond-waimea": "How far can I see across the Waimea Plains from Richmond?",
+    "sweden-tarnaby-gautan": "How clear is the view over Lake Gäutan before visiting Tärnaby?",
+    "sweden-hemavan": "Can I see into the valley from the Hemavan mountain camera?",
+    "germany-herzogstand-north": "Is the Kochelsee basin visible from Herzogstand before I go up?",
+    "germany-husum-market": "What can I see around St Mary’s before walking through Husum’s market square?",
+    "austria-lienz-zettersfeld": "Can I see the Lienz Dolomites from Zettersfeld before going up?",
+    "au-albany-middleton-beach": "What does Middleton Beach look like before a walk in Albany?",
+    "au-mandurah-ocean-marina": "Where can I see the breakwaters before visiting Mandurah Ocean Marina?",
+    "au-fremantle-fishing-harbour": "What does the water look like outside Fremantle Fishing Boat Harbour?",
+    "au-peaceful-bay": "How clear is the view across the cove at Peaceful Bay?",
+    "switzerland-schwarzsee-lake": "Can I see the far shore before choosing a lakeside walk at Schwarzsee?",
+    "italy-cortina-corso-italia": "What can I check before walking along Corso Italia in Cortina?",
+    "italy-fiames-sports-ground": "Can I see the valley around Fiames before heading out from Cortina?",
+    "au-trigg-point": "How far can I see along the coast before a walk at Trigg Point?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
