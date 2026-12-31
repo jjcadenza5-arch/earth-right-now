@@ -2228,6 +2228,23 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "takayama-miyagawa",
+    "Miyagawa and Kaji Bridge, Takayama, Japan",
+    "Stay in Takayama",
+    "Compare an old-town stay with hotels closer to your arrival point. The camera looks across the Miyagawa at Kaji Bridge.",
+    "trip-com-hotel-45765538",
+    "trip-com-hotel-99850696",
+    "trip-com-hotel-21850710"
+  ],
+  [
+    "us-ski-santa-fe",
+    "Ski Santa Fe, New Mexico",
+    "Use Santa Fe as your base",
+    "Both hotels are in Santa Fe. Plan the separate trip to the ski area and check transport and operating hours before setting out.",
+    "trip-com-hotel-2872060",
+    "trip-com-hotel-2872170"
+  ],
+  [
     "swiss-bettmerhorn",
     "Bettmerhorn, Switzerland",
     "Stay in Bettmeralp village",
