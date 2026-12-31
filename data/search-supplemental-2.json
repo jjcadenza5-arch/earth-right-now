@@ -3891,8 +3891,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-20T20:09:31.128Z",
-    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
+    "checkedAt": "2026-12-31T13:23:25Z",
+    "lastSuccessfulCheck": "2026-12-31T13:23:25Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3912,7 +3912,7 @@
     "sourceUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "officialUrl": "https://snowgrass.nz/cust/fox_glacier/",
     "story": "Open the current camera images for Fox Glacier ice, the valley floor and changing cloud. The reviewed Victoria Flats still shows textured ice and nearby vegetation, with distant terrain lost in mist. The provider also has a historical glacier-change slideshow; that is archival context, not today's image. Check the capture clock and official visitor notices before choosing a walk or guided trip; the image does not establish ice access or flight operation.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:55:05 UTC. River and steep valley walls visible in the provider’s first camera view."
+    "freshnessEvidence": "Decoded the first Snowgrass Fox Glacier 1920×1080 still. EXIF shows 31 Dec 2026 at 19:19:42 NZDT and HTTP Last-Modified was 06:19:43 UTC. River and valley walls visible in this earlier daylight frame."
   },
   {
     "country": "New Zealand",
@@ -8461,8 +8461,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://grandecoresort.co.jp/snow/en/",
     "officialUrl": "https://grandecoresort.co.jp/snow/en/",
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-31T13:23:25Z",
+    "lastSuccessfulCheck": "2026-12-31T13:23:25Z",
     "quality": 85,
     "freshness": 88,
     "moment": 78,
@@ -8473,7 +8473,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://grandecoresort.co.jp/snow/en/",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:56:26 GMT. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "Decoded the resort’s mountaintop 1280×720 JPEG dated 31 Dec 2026 at 22:50:04 JST on the image. Lit snow was visible overnight."
   },
   {
     "id": "japan-kiroro-asari-peak-current",
@@ -8494,8 +8494,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.kiroro.co.jp/livecamera/",
     "officialUrl": "https://www.kiroro.co.jp/livecamera/",
-    "checkedAt": "2026-12-02T04:39:32Z",
-    "lastSuccessfulCheck": "2026-12-02T04:39:32Z",
+    "checkedAt": "2026-12-31T13:23:25Z",
+    "lastSuccessfulCheck": "2026-12-31T13:23:25Z",
     "quality": 85,
     "freshness": 88,
     "moment": 78,
@@ -8506,7 +8506,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.kiroro.co.jp/livecamera/",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "The official webcam page labels getlivecameraimage1.php as Asari Peak. Snow was visible in the retrieved JPEG on December 2. Frames at 04:39:03 and 04:39:32 UTC had different digests. Capture clock unverified."
+    "freshnessEvidence": "Decoded two distinct official Asari Peak 704×480 JPEGs at 13:23:17 and 13:23:22 UTC on 31 Dec 2026. Nearby equipment was visible overnight. Capture clock not supplied."
   },
   {
     "id": "japan-nozawa-yamabiko-current",
