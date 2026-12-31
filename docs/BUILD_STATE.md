@@ -1,3 +1,7 @@
+## Nozawa Onsen search visibility pilot
+
+Published fc49a7089a7be38afc304c4097ad15275302878d. Expanded the Nozawa Onsen camera page to answer how to check snow and visibility with the Yamabiko D, Paradise and Nagasaka stills. Linked the official webcams and slope and lift report, and renewed the resort source checks. Verified the revised title, readable server-rendered text, index directive, canonical URL and sitemap entry on the live release. Pages, Syntax and Operations passed. In the sampled unbranded web search for “Where can I check webcams and snow conditions before skiing in Nozawa Onsen?”, ERN did not appear among the returned results before or immediately after publishing. Later crawling, indexing of the revised copy and AI citations remain unverified.
+
 ## Trip.com stays for Farchant, Ōrewa and Muriwai
 
 Published 0b2616c25ab175557e276952a93d1a85c0b88602. Reviewed recent provider images at Farchant, Ōrewa and Muriwai and added three Discover cards using two existing tracked Trip.com properties. The cards explain onward travel from Grainau or Auckland. Verified all three exact tracked placements and disclosures on Discover and their live camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission outcomes remain unverified.
