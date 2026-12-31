@@ -2228,6 +2228,30 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "swiss-bettmerhorn",
+    "Bettmerhorn, Switzerland",
+    "Stay in Bettmeralp village",
+    "Choose a village base and check the cable car schedule for the separate trip to Bettmerhorn.",
+    "trip-com-hotel-9837840",
+    "trip-com-hotel-1611607"
+  ],
+  [
+    "swiss-moosfluh-aletsch",
+    "Moosfluh and the Aletsch Glacier, Switzerland",
+    "Use Brig as a valley base",
+    "These hotels are in Brig. Plan the onward journey to Riederalp and check the Moosfluh lift schedule.",
+    "trip-com-hotel-9032724",
+    "trip-com-hotel-25660987"
+  ],
+  [
+    "nz-ruapehu",
+    "Mount Ruapehu, New Zealand",
+    "Compare Whakapapa Village and Waimarino",
+    "Check where each hotel is, then plan onward transport to the places you want to visit around Ruapehu.",
+    "trip-com-hotel-3445826",
+    "trip-com-hotel-747071"
+  ],
+  [
     "swiss-engstligenalp",
     "Engstligenalp, Switzerland",
     "Stay in Adelboden village",
