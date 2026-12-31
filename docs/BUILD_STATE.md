@@ -1,3 +1,7 @@
+## 100 trip-planning questions from camera to booking
+
+Published b1c838ae3e9a9d0af1bb7150f39cc1745788622b. Added 100 location-specific questions across 50 public camera pages covering stays, transport, tickets, tours and activities. Discover highlights eight questions. Answers are free to read. Selected existing affiliate links render only through the existing current-camera, partner and offer checks, with a visible commission disclosure. Verified all 100 answers, 133 tracked link placements on 42 of the pages, and the eight Discover links. Forty-two pages were index-eligible at verification. Pages, Syntax and Operations passed. Click and commission effects remain unverified.
+
 ## 160 practical camera questions and a Discover entry point
 
 Published ebe5744e0740a75cad6f0408b3989e2cc8787322. Added 60 place-specific questions and answers using the existing reviewed camera registry. Discover now features eight current destinations in the See before you go section, with the question as the link text. Verified all 60 new questions, answers and camera-provider links on the public release, and all eight Discover links. Of the 60 added pages, 24 were index-eligible and in the sitemap at verification, while 36 were public with noindex. Pages, Syntax and Operations passed. Recrawling, search placement and the effect on visitor clicks remain unverified.
