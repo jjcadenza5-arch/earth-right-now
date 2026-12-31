@@ -8561,8 +8561,8 @@
     "sourceUrl": "https://engstligenalp.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-05T13:51:49Z",
-    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
+    "checkedAt": "2026-12-31T13:34:00Z",
+    "lastSuccessfulCheck": "2026-12-31T13:34:00Z",
     "quality": 84,
     "freshness": 84,
     "moment": 75,
@@ -8572,7 +8572,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Adelboden-Lenk officially links this named panorama. ERN links to the Roundshot player only.",
-    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:42:00 GMT. External provider page only."
+    "freshnessEvidence": "Decoded the provider-linked 9959×2048 panorama. HTTP Last-Modified 31 Dec 2026 13:31:43 UTC. Snow-covered mountain terrain and buildings visible."
   },
   {
     "id": "swiss-tschentenalp-current",
@@ -8594,8 +8594,8 @@
     "sourceUrl": "https://tschentenalp.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-05T13:51:49Z",
-    "lastSuccessfulCheck": "2026-12-05T13:51:49Z",
+    "checkedAt": "2026-12-31T13:34:00Z",
+    "lastSuccessfulCheck": "2026-12-31T13:34:00Z",
     "quality": 84,
     "freshness": 84,
     "moment": 75,
@@ -8605,7 +8605,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Adelboden-Lenk officially links this named panorama. ERN links to the Roundshot player only.",
-    "freshnessEvidence": "Inspected the JPEG linked by the provider on 5 December 2026. Visible snow and mountain terrain. HTTP Last-Modified: Sat, 05 Dec 2026 13:41:16 GMT. External provider page only."
+    "freshnessEvidence": "Decoded the provider-linked 10017×2048 panorama. HTTP Last-Modified 31 Dec 2026 13:31:36 UTC. Snow, the lift and valley visible beneath clouds."
   },
   {
     "id": "swiss-sillerenbuehl-current",
@@ -8627,8 +8627,8 @@
     "sourceUrl": "https://adelbodenlenk.roundshot.com/",
     "officialUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
     "rightsSourceUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
-    "checkedAt": "2026-12-05T23:28:08Z",
-    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
+    "checkedAt": "2026-12-31T13:34:00Z",
+    "lastSuccessfulCheck": "2026-12-31T13:34:00Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8638,7 +8638,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "The official provider page links this named Roundshot panorama. ERN links to the provider player only.",
-    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:20:41 GMT. External provider only."
+    "freshnessEvidence": "Decoded the provider-linked 10929×2048 panorama. HTTP Last-Modified 31 Dec 2026 13:31:00 UTC. Snow-covered slopes and mountains visible through patchy clouds."
   },
   {
     "id": "swiss-titlis-summit-current",
