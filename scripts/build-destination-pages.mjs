@@ -2228,6 +2228,27 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "farchant-zugspitze",
+    "Farchant and Zugspitze, Germany",
+    "Use Grainau as a regional base",
+    "Das Badersee is in Grainau. Check the onward route to Farchant and allow time for a separate trip to the Zugspitze.",
+    "trip-com-hotel-3169089--farchant-zugspitze"
+  ],
+  [
+    "nz-orewa-beach",
+    "Ōrewa Beach, New Zealand",
+    "Visit Ōrewa from Auckland",
+    "The hotel is on Auckland’s Viaduct Harbour. Plan the separate trip north to Ōrewa Beach.",
+    "trip-com-hotel-2565038--nz-orewa-beach"
+  ],
+  [
+    "nz-muriwai-golf-links",
+    "Muriwai, New Zealand",
+    "Plan a coastal trip from Auckland",
+    "The hotel is in central Auckland. Check transport to Muriwai and confirm any golf arrangements with the club.",
+    "trip-com-hotel-2565038--nz-muriwai-golf-links"
+  ],
+  [
     "takayama-miyagawa",
     "Miyagawa and Kaji Bridge, Takayama, Japan",
     "Stay in Takayama",
