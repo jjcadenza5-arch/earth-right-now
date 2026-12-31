@@ -1,3 +1,7 @@
+## Trip.com stays for three Adelboden camera locations
+
+Published 743552aeb462597e0061e05bf7a9aa4d8d1f6cf2. Reviewed three recent provider panoramas at Engstligenalp, Tschentenalp and Sillerenbühl and added six existing owner-generated Trip.com hotel links to their Discover cards. All hotels are in Adelboden village and the cards explain onward travel. Verified the six exact affiliate links and commission disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Existing link reviews remain due 3 January. Bookings and commissions remain unverified.
+
 ## Trip.com stays at Kiroro, Grandeco and Fox Glacier
 
 Published 5f4cc8a169e3c491417ccc3e038c4aefd1b19941. Rechecked the Asari Peak and Grandeco resort camera images and the Fox Glacier provider’s earlier daylight still. Added six existing tracked Trip.com hotel links to Discover across three camera locations. The Fox Glacier card identifies Franz Josef as the hotel location and calls out the separate drive. Verified the six exact links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission attribution remain unverified.
