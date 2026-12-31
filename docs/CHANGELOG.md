@@ -1,3 +1,7 @@
+## 100 practical questions on camera pages
+
+Published ba4c09faab7865a5b6f545d95481942492f87c18. Added 96 individually written questions to existing reviewed viewing and visit guidance, alongside the four earlier examples. Placed the questions and answers near each camera and linked the provider. Rephrased dated operational notes where visitors need current operator information. Verified all 100 exact questions on the public release. At verification, 18 pages were index-eligible and in the sitemap and 82 were publicly accessible with noindex under the existing source-status rules. Pages, Syntax and Operations passed. Search indexing and AI citations remain unverified.
+
 ## Three more camera pages answer trip-planning questions
 
 Published 5befd92bec6bd405e9517e3707e8186860a192dd. Added visible, server-rendered answers near the camera controls for Takayama’s Miyagawa Morning Market, Lake Tekapo stargazing and Sirmione ferries. Linked the camera providers and the relevant tourism, weather or transport sources. Verified all three public pages, canonical URLs, index directives and sitemap entries. Syntax, Pages and Operations passed. Sampled unbranded retrieval before the change: ERN was absent from the returned results for all three questions. Recrawling and search or AI citation gains remain unverified.
