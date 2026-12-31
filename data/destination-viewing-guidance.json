@@ -858,6 +858,78 @@
     ],
     "swiss-ftan-village": [
       "Turn the official panorama from the village toward the horizon. If the far slopes are in cloud, use the village view to see what is visible closer by and check when it was captured."
+    ],
+    "swiss-wil-tower": [
+      "Turn the official panorama from the near rooftops toward the horizon. Check when the still was captured, and confirm tower access before setting out."
+    ],
+    "swiss-lutry-harbour": [
+      "Use the panorama to find the harbour and then turn out toward the water. For a boat trip, confirm the actual boarding pier and time with the operator."
+    ],
+    "swiss-winterthur-roter-turm": [
+      "Start with the Roter Turm panorama and turn from the nearby roofs toward the far side of town. Check the capture time and use a street map for your walk."
+    ],
+    "australia-kunanyi-mount-wellington": [
+      "Check whether the summit image shows beyond the rocks and path or ends in cloud. Use the council’s current road information before leaving Hobart."
+    ],
+    "nz-tauranga-harbour": [
+      "Choose the Mauao-facing still on the port’s camera page for the mountain. For the waterfront itself, use the harbour or wharf angle and compare their timestamps."
+    ],
+    "nz-tukituki-estuary": [
+      "Open the council’s full-size daylight image and locate where the river meets the sea. Check the capture time and consult local notices for access to your chosen spot."
+    ],
+    "au-penstock-lagoon": [
+      "Check how much of the shoreline you can make out beyond the near water. Use the provider’s image time for context and current local information for fishing and access."
+    ],
+    "au-arthurs-lake": [
+      "Compare the rocks nearby with the outline across the water. Check the still’s time and consult official boating or fishing information for your planned visit."
+    ],
+    "au-bronte-lagoon": [
+      "Use the far wooded shore as a reference in the camera image. Before leaving, check how recent the still is and confirm access to the part of the lagoon you want to visit."
+    ],
+    "au-lake-sorell": [
+      "Look beyond the near water toward the trees. Check the image date and use official information for access and fishing rules at the place you intend to visit."
+    ],
+    "au-lake-augusta": [
+      "Open the dam-side still and compare the near shore with the view across the lake. Check the image time and consult current road and track notices for the drive."
+    ],
+    "au-four-springs-lake": [
+      "Open the still and look toward the wooded shore. Check the timestamp and consult the reserve’s information for day access and fishing rules."
+    ],
+    "ch-weinfelden-stelzenhof": [
+      "Look over the fields beyond the trees and check whether you can still make out the horizon. If you plan to stop for a meal, check the restaurant’s hours separately."
+    ],
+    "ch-leukerbad-bodmen": [
+      "Turn the panorama past the nearby buildings toward the wooded slopes. Glare can wash out the middle of the view, so check what is visible on either side and note the capture time."
+    ],
+    "nz-matamata-aerodrome": [
+      "Look across the airfield toward the distant landscape. This gives you a view of the horizon north of town. Check capture time and confirm visitor access for your actual stop."
+    ],
+    "nz-kerikeri-airport": [
+      "Look over the grass airfield and low buildings to check how low the clouds appear in that frame. Check the timestamp and use the forecast for the part of the bay you’re visiting."
+    ],
+    "au-kalbarri-murchison-mouth": [
+      "Look for the jetty, the river water and the surf in the same image. Check the time and use local information for the walk or any activity on the water."
+    ],
+    "au-lancelin-coast": [
+      "Use the Marine Rescue still to look along the sand and offshore water. Seaweed may be visible in the frame. Check the timestamp and local conditions before choosing your walk."
+    ],
+    "switzerland-gurnigel-beizli": [
+      "Open the forest-edge camera for a look at the building and nearby tables. Use the picture for the setting, then check directly for opening hours and seating."
+    ],
+    "au-bunbury-surge-gate": [
+      "Look down past the metalwork and railings to see the waterway beside the gate. For a walk, check which parts of the waterfront are publicly accessible."
+    ],
+    "au-swanbourne-beach": [
+      "Use the still to compare the near sand, vegetation and offshore water. Check when it was captured and use local beach advice for decisions about swimming."
+    ],
+    "japan-hachijojima": [
+      "Open the JMA still and look above the foreground for the outline of the slopes and summit. Check the printed time and use official island access information for your plans."
+    ],
+    "nz-te-karaka": [
+      "Look across the farmland and gullies toward the last visible ridge. Use the timestamp and a route forecast to decide when to head through the valley."
+    ],
+    "nz-whakapunake": [
+      "Look beyond the near grassy ridge for the flatter country in the distance. Check the frame time and confirm the access route for the specific place you plan to visit."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1093,7 +1165,31 @@
     "japan-kirishima-mountains": "Can I see the Kirishima ridges before visiting the area?",
     "swiss-ardez-village": "What do the rooftops and mountains around Ardez look like before a village walk?",
     "swiss-sent-village": "Can I compare the village and mountain views before visiting Sent?",
-    "swiss-ftan-village": "How much of the mountain backdrop is visible from Ftan before I head there?"
+    "swiss-ftan-village": "How much of the mountain backdrop is visible from Ftan before I head there?",
+    "swiss-wil-tower": "How far can I see from Wil’s tower before making the climb?",
+    "swiss-lutry-harbour": "What does Lutry Harbour look like before I head down to the lake?",
+    "swiss-winterthur-roter-turm": "Can I see across Winterthur before heading into the centre?",
+    "australia-kunanyi-mount-wellington": "Can I see Hobart from kunanyi before driving up?",
+    "nz-tauranga-harbour": "Which Tauranga Harbour camera should I use for a view toward Mauao?",
+    "nz-tukituki-estuary": "Can I see the Tukituki River mouth before heading to Haumoana?",
+    "au-penstock-lagoon": "What can I see of the wooded shore at Penstock Lagoon before visiting?",
+    "au-arthurs-lake": "Can I see across Arthurs Lake from the rocky shore camera?",
+    "au-bronte-lagoon": "How clear is the view across Bronte Lagoon before I drive out?",
+    "au-lake-sorell": "What does the far shore of Lake Sorell look like from the camera?",
+    "au-lake-augusta": "What can I see around the Lake Augusta dam before travelling there?",
+    "au-four-springs-lake": "Where can I check the lake view before a day visit to Four Springs?",
+    "ch-weinfelden-stelzenhof": "Can I see across the Ottenberg fields before visiting Stelzenhof?",
+    "ch-leukerbad-bodmen": "Can I see the valley from Bodmen before going out from Leukerbad?",
+    "nz-matamata-aerodrome": "Can I see toward the Kaimai Range before exploring around Matamata?",
+    "nz-kerikeri-airport": "What does the sky northeast of Kerikeri look like before I head toward the Bay of Islands?",
+    "au-kalbarri-murchison-mouth": "Can I see both the river and the sea at Kalbarri before a foreshore walk?",
+    "au-lancelin-coast": "What does the shoreline look like before a walk at Lancelin?",
+    "switzerland-gurnigel-beizli": "Can I see the outdoor terrace before stopping at Gurnigel Beizli?",
+    "au-bunbury-surge-gate": "What part of Bunbury’s waterfront does the surge-gate camera show?",
+    "au-swanbourne-beach": "Can I see how much of Swanbourne Beach is visible before a coastal walk?",
+    "japan-hachijojima": "Can I see Hachijojima’s mountain outline from Youmegahara?",
+    "nz-te-karaka": "How far can I see into the Waipaoa Valley from above Te Karaka?",
+    "nz-whakapunake": "Can I see the Wairoa lowlands from Whakapunake before heading out?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
