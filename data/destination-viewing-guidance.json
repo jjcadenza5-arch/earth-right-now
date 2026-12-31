@@ -1005,6 +1005,81 @@
     ],
     "swiss-fiesch-hub": [
       "Use the official panorama to get oriented in the village and check when it was captured. Use the transport operators’ timetables to plan the actual transfer to Fiescheralp."
+    ],
+    "kaikoura-coast": [
+      "Check how far you can see along the shore in Environment Canterbury’s image, then check the frame time before choosing when to go."
+    ],
+    "glenelg-sa": [
+      "Open the beach camera and look along the visible sand and waterline. Check the image time if you are deciding whether to go now or later."
+    ],
+    "brighton-sa": [
+      "Look past the near sand toward the horizon. Check when the camera image was taken and use the local forecast for the time you’ll be out."
+    ],
+    "kijihiki-plateau": [
+      "Open the Hokuto City view and compare near detail with distant visibility. If cloud hides most of the horizon, check another image before leaving."
+    ],
+    "st-moritz": [
+      "Start with the camera nearest your destination and check how much of the skyline is visible. Confirm the operating information for the lift or transport you plan to use."
+    ],
+    "dolomiti-superski": [
+      "Choose a provider camera for the ski area you will actually visit. Check the image time and consult the local lift and run report for that area."
+    ],
+    "queenstown-airport-alps": [
+      "Look beyond the airport scene to see whether the mountain outlines are visible. For flight status or onward transport, check directly with the operator."
+    ],
+    "kitzbuhel": [
+      "Open the provider’s mountain pictures and check which area and elevation each view covers. Compare the image times and use the lift report for your planned route."
+    ],
+    "ski-arlberg": [
+      "Open the provider view closest to your starting point. Compare it with a higher camera if you plan to ski uphill, then check the lift connections you intend to use."
+    ],
+    "grand-canyon-national-park": [
+      "Choose the park camera closest to your planned stop and look for far canyon walls beyond the foreground. Check the timestamp and official access for that overlook."
+    ],
+    "yellowstone-national-park": [
+      "Choose a National Park Service camera near your intended stop. Check its image time and use park road notices for the entire route you’ll drive."
+    ],
+    "mount-rainier-national-park": [
+      "Look at the park camera nearest your planned stop and see whether the mountain outline is visible. Check the image time and consult the park for road and access conditions."
+    ],
+    "san-diego-zoo": [
+      "Open the zoo’s camera collection and choose the animal or habitat you’re interested in. For an in-person visit, check the zoo’s map and visitor information for that habitat."
+    ],
+    "chamonix-mont-blanc": [
+      "Open the tourism camera and compare the near scene with the distant skyline. Check the image time and confirm the operating status of your chosen lift before going up."
+    ],
+    "georgia-aquarium": [
+      "Choose the provider’s camera for the habitat you want to see and look at what is visible in the frame. Check the aquarium map and entry information separately for your visit."
+    ],
+    "roque-observatory": [
+      "Open the observatory view and compare the nearby terrain with the visible horizon. Check the frame time, then consult current visitor information and road conditions for your chosen stop."
+    ],
+    "cijin-beach-kaohsiung": [
+      "Use the beach camera to check the visible coast and horizon. Check the time of the view and confirm your onward transport before leaving."
+    ],
+    "cancun-live-aqua-beach": [
+      "Use the Cancún camera to look along the visible waterline and at the light over the sea. Check local conditions for the specific beach you intend to visit."
+    ],
+    "meads-bay-anguilla": [
+      "Open the EarthCam view and look along the sand and toward the far side of the bay. Check the image time and choose your start point using local access information."
+    ],
+    "lauderdale-by-the-sea": [
+      "Open the oceanfront camera and compare what you can see near the pier with the view down the beach. Check visitor information for the pier itself before going."
+    ],
+    "druif-beach-aruba": [
+      "Use the provider camera to see the visible sand and waterline. Compare the view with the time of day you plan to be outside."
+    ],
+    "marco-island-beach": [
+      "Look from the near sand out toward the horizon. Check the time of the camera view and find the public access point for the section you plan to visit."
+    ],
+    "dublin-temple-bar": [
+      "Open the EarthCam view and look at the visible part of the street. If you’re meeting someone, agree on a specific door or street corner beforehand."
+    ],
+    "chicago-lakefront": [
+      "Use the panorama to compare the skyline with visibility over Lake Michigan. Check the view time, then use a map to choose where to join the lakefront path."
+    ],
+    "little-bay-sint-maarten": [
+      "Open the coastal view and look from the beach out toward the ship traffic. Check the view time and confirm directions to the specific beach access you plan to use."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1289,7 +1364,32 @@
     "germany-wendelstein": "Can I see the distant ridges from Wendelstein before going up?",
     "austria-pendling": "Is there a view over Hinterthiersee before I head toward Pendling?",
     "nz-opotiki": "Can I see the coast across the Ōpōtiki plain before setting out?",
-    "swiss-fiesch-hub": "What can I see of Fiesch before changing from train to gondola?"
+    "swiss-fiesch-hub": "What can I see of Fiesch before changing from train to gondola?",
+    "kaikoura-coast": "How clear is the coastal view before I walk the Kaikōura waterfront?",
+    "glenelg-sa": "What does Glenelg Beach look like before I head down for a walk?",
+    "brighton-sa": "How far can I see along the shore at Brighton Beach?",
+    "kijihiki-plateau": "Is the Kijihiki Plateau view clear before I head up from Hokuto?",
+    "st-moritz": "Which Engadin view should I check before choosing a mountain outing?",
+    "dolomiti-superski": "Which webcam should I open before travelling to a Dolomiti Superski area?",
+    "queenstown-airport-alps": "Can I see the mountains around Queenstown Airport before I land or head into town?",
+    "kitzbuhel": "Can I check mountain visibility before choosing my first lift in Kitzbühel?",
+    "ski-arlberg": "How can I check visibility for the part of Ski Arlberg I’ll visit?",
+    "grand-canyon-national-park": "Is the far rim visible before I go to a Grand Canyon overlook?",
+    "yellowstone-national-park": "Which Yellowstone webcam should I check before driving into the park?",
+    "mount-rainier-national-park": "Can I see Mount Rainier before choosing when to visit?",
+    "san-diego-zoo": "Can I watch an animal camera before choosing what to see at San Diego Zoo?",
+    "chamonix-mont-blanc": "Is the mountain skyline clear before I head out from Chamonix?",
+    "georgia-aquarium": "Can I preview a habitat before visiting Georgia Aquarium?",
+    "roque-observatory": "Can I see the sky around Roque de los Muchachos before going up?",
+    "cijin-beach-kaohsiung": "What does the Cijin shoreline look like before I cross from Kaohsiung?",
+    "cancun-live-aqua-beach": "What does the Punta NIZUC shoreline look like before I head out?",
+    "meads-bay-anguilla": "Can I see across Meads Bay before choosing when to walk the beach?",
+    "lauderdale-by-the-sea": "Can I see the beach and pier before heading to Lauderdale-by-the-Sea?",
+    "druif-beach-aruba": "What does Druif Beach look like before I set out for a shoreline walk?",
+    "marco-island-beach": "How clear is the Marco Island beach view before I go down to the shore?",
+    "dublin-temple-bar": "Can I get a sense of street activity before walking through Temple Bar?",
+    "chicago-lakefront": "Can I see the Chicago skyline before walking around Museum Campus?",
+    "little-bay-sint-maarten": "What can I see beyond the beach at Little Bay before visiting?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
