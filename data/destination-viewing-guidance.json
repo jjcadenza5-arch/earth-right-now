@@ -790,5 +790,868 @@
     "nz-waipukurau": "Can I see the hills beyond Waipukurau before touring Central Hawke’s Bay?",
     "nz-haast": "Where can I see the lowland weather around Haast before a West Coast drive?",
     "nz-mount-nicholas": "What does Lake Wakatipu look like from Mount Nicholas Station?"
+  },
+  "tripQuestionsUpdatedOn": "2026-12-31",
+  "tripQuestions": {
+    "japan-nozawa-onsen": [
+      {
+        "question": "Hotel room or ryokan for a Nozawa ski trip?",
+        "answer": "Compare the exact room, bedding and bath setup at each property. If you arrive by bus from Iiyama, check the latest check-in time before booking dinner.",
+        "offerIds": [
+          "trip-com-nozawa-grand-hotel",
+          "trip-com-hotel-5152314"
+        ]
+      },
+      {
+        "question": "Can I fit a snow monkey day trip into a Nozawa ski stay?",
+        "answer": "Choose a day away from the slopes and confirm the departure and return points in Nozawa, the time at the park and the walk required to reach it.",
+        "offerIds": [
+          "viator-nozawa-onsen-winter-day-trip"
+        ]
+      }
+    ],
+    "farchant-zugspitze": [
+      {
+        "question": "Where can I stay for both Farchant and Zugspitze?",
+        "answer": "Grainau is one regional base. Compare the onward route to Farchant with the route to the Zugspitze lift you plan to use.",
+        "offerIds": [
+          "trip-com-hotel-3169089--farchant-zugspitze"
+        ]
+      },
+      {
+        "question": "Can I visit Zugspitze from Munich in a day?",
+        "answer": "Compare a Munich departure with an independent trip. Check the exact meeting point, ascent ticket and what happens if summit conditions change.",
+        "offerIds": [
+          "viator-zugspitze-garmisch-from-munich--farchant-zugspitze"
+        ]
+      }
+    ],
+    "nz-muriwai-golf-links": [
+      {
+        "question": "Can I stay in Auckland and play golf at Muriwai?",
+        "answer": "Use Auckland as a city base and budget the separate drive. Confirm your tee time with the club before choosing a hotel or setting an arrival time.",
+        "offerIds": [
+          "trip-com-hotel-2565038--nz-muriwai-golf-links"
+        ]
+      },
+      {
+        "question": "What could I plan in Auckland if I keep the Muriwai day open?",
+        "answer": "Keep the coast day flexible and look at separately bookable Auckland activities. Confirm their postcode and meeting point before pairing them with a round of golf.",
+        "offerIds": [
+          "klook-auckland-muriwai-activities"
+        ]
+      }
+    ],
+    "nz-orewa-beach": [
+      {
+        "question": "Where can I stay if I want Auckland city and a day at Ōrewa Beach?",
+        "answer": "A Viaduct Harbour hotel puts you in central Auckland. Compare your round-trip travel time to Ōrewa with how much of the day you want at the beach.",
+        "offerIds": [
+          "trip-com-hotel-2565038--nz-orewa-beach"
+        ]
+      },
+      {
+        "question": "What if I want a city activity on a separate day from Ōrewa?",
+        "answer": "Choose the city activity by its actual departure point and duration. Leave a separate block for travelling north to the beach.",
+        "offerIds": [
+          "klook-auckland-orewa-beach-activities"
+        ]
+      }
+    ],
+    "takayama-miyagawa": [
+      {
+        "question": "Old town or station area for a night in Takayama?",
+        "answer": "An old-town address suits a river and morning-market walk. For an early departure, compare the room location and walking route to your station.",
+        "offerIds": [
+          "trip-com-hotel-45765538",
+          "trip-com-hotel-99850696"
+        ]
+      },
+      {
+        "question": "Should I take an old-town walk or a Shirakawago day trip?",
+        "answer": "Use a local walk for a shorter Takayama visit. A guided day trip is a separate itinerary, so check how much time it leaves for each town.",
+        "offerIds": [
+          "viator-takayama-old-town-walk",
+          "viator-takayama-shirakawago-day"
+        ]
+      }
+    ],
+    "us-ski-santa-fe": [
+      {
+        "question": "Where can I stay in Santa Fe for skiing and an evening in town?",
+        "answer": "Compare the downtown locations and the route you’ll take in the morning. Arrange your separate trip to the ski area before reserving the room.",
+        "offerIds": [
+          "trip-com-hotel-2872060",
+          "trip-com-hotel-2872170"
+        ]
+      },
+      {
+        "question": "What can I do in Santa Fe on a day away from the slopes?",
+        "answer": "Choose the Plaza for a downtown walk or Canyon Road for an art-focused outing. Confirm the walk length and meeting point.",
+        "offerIds": [
+          "viator-santa-fe-downtown-history-walk",
+          "viator-santa-fe-canyon-road-art"
+        ]
+      }
+    ],
+    "nz-ruapehu": [
+      {
+        "question": "Whakapapa Village or Waimarino for a Ruapehu stay?",
+        "answer": "Compare the actual hotel addresses with the roads and transport you’ll use. Whakapapa Village and Waimarino are separate bases.",
+        "offerIds": [
+          "trip-com-hotel-3445826",
+          "trip-com-hotel-747071"
+        ]
+      },
+      {
+        "question": "Can I arrange a Tongariro Crossing shuttle if I have a car?",
+        "answer": "Check the car park, pickup direction and return arrangements before choosing a ticket. Confirm the operator’s requirements for your travel day.",
+        "offerIds": [
+          "viator-tongariro-vehicle-shuttle",
+          "viator-tongariro-self-guided-shuttle"
+        ]
+      }
+    ],
+    "swiss-bettmerhorn": [
+      {
+        "question": "Where can I stay in Bettmeralp for a Bettmerhorn outing?",
+        "answer": "Compare hotel addresses in the village with the lift you’ll take and the uphill walk from your arrival station.",
+        "offerIds": [
+          "trip-com-hotel-9837840",
+          "trip-com-hotel-1611607"
+        ]
+      },
+      {
+        "question": "Is there a Bettmerhorn day trip that starts in Zurich?",
+        "answer": "Check the Zurich meeting point, which transport is included, and whether the schedule leaves enough time for the mountain viewpoint you want.",
+        "offerIds": [
+          "viator-bettmerhorn-aletsch-zurich-day-trip"
+        ]
+      }
+    ],
+    "swiss-moosfluh-aletsch": [
+      {
+        "question": "Can I stay in Brig for a Moosfluh day trip?",
+        "answer": "Use Brig as a valley base and plan the onward trip to Riederalp and its lift before choosing your room dates.",
+        "offerIds": [
+          "trip-com-hotel-9032724",
+          "trip-com-hotel-25660987"
+        ]
+      },
+      {
+        "question": "Which stays put me in Riederalp itself?",
+        "answer": "Compare village hotels with a map of the route to the Moosfluh lift. Check luggage handling and your arrival connection.",
+        "offerIds": [
+          "trip-com-hotel-9851404--swiss-moosfluh-aletsch",
+          "trip-com-hotel-9851402--swiss-moosfluh-aletsch"
+        ]
+      }
+    ],
+    "swiss-engstligenalp": [
+      {
+        "question": "Where can I stay in Adelboden for a day at Engstligenalp?",
+        "answer": "Compare village hotels by the route to the Engstligenalp cable car. Confirm the transport for both the outward and return legs.",
+        "offerIds": [
+          "trip-com-hotel-2564588",
+          "trip-com-hotel-4233269"
+        ]
+      },
+      {
+        "question": "What should I compare in two Adelboden room quotes?",
+        "answer": "Match the room occupancy, breakfast, cancellation terms and any guest benefits for the same dates. Check the onward route to Engstligenalp separately.",
+        "offerIds": [
+          "trip-com-hotel-2564588",
+          "trip-com-hotel-3637593"
+        ]
+      }
+    ],
+    "swiss-tschentenalp": [
+      {
+        "question": "Where can I stay for easy access to the Tschentenalp gondola?",
+        "answer": "Start with village hotels and check the walking route to the gondola with luggage. Confirm your arrival time and the return lift schedule.",
+        "offerIds": [
+          "trip-com-hotel-4340218",
+          "trip-com-hotel-4224373"
+        ]
+      },
+      {
+        "question": "What if I’m arriving in Adelboden late?",
+        "answer": "Compare reception hours and late-arrival instructions. Check the next morning’s walk to the gondola before choosing a room.",
+        "offerIds": [
+          "trip-com-hotel-4340218",
+          "trip-com-hotel-68307214"
+        ]
+      }
+    ],
+    "swiss-sillerenbuehl": [
+      {
+        "question": "Where can I stay below Sillerenbühl?",
+        "answer": "Compare Adelboden village hotels by the walk or local transport to the Sillerenbahn station. Confirm your intended lift is operating.",
+        "offerIds": [
+          "trip-com-hotel-9704544",
+          "trip-com-hotel-9675506"
+        ]
+      },
+      {
+        "question": "Can I compare flexible rooms for a weather-dependent mountain trip?",
+        "answer": "Search the same dates and guest count, then compare the cancellation deadline and breakfast time for each actual room rate.",
+        "offerIds": [
+          "trip-com-hotel-3637587",
+          "trip-com-hotel-9704544"
+        ]
+      }
+    ],
+    "japan-akaigawa-stv-view": [
+      {
+        "question": "Stay at Kiroro or travel up from Sapporo?",
+        "answer": "Compare the route to the lifts from each resort stay. For a city base, factor in the cost and hours of the separate transfer.",
+        "offerIds": [
+          "trip-com-hotel-107951613",
+          "trip-com-hotel-43251834"
+        ]
+      },
+      {
+        "question": "How can I compare a Kiroro transfer with driving from New Chitose?",
+        "answer": "Check the transfer’s pickup city and luggage allowance. When comparing a rental, confirm airport pickup hours, winter equipment and driver requirements.",
+        "offerIds": [
+          "viator-kiroro-sapporo-private-transfer",
+          "trip-com-car-rental-new-chitose-airport--japan-akaigawa-stv-view"
+        ]
+      }
+    ],
+    "nz-fox-glacier": [
+      {
+        "question": "Can I stay in Franz Josef and visit Fox Glacier separately?",
+        "answer": "Check the hotel’s Franz Josef address and the actual meeting point of your Fox Glacier outing. Allow travel time between the two towns.",
+        "offerIds": [
+          "trip-com-hotel-2197384--nz-fox-glacier"
+        ]
+      },
+      {
+        "question": "Which glacier trip should I check if I want time on the ice?",
+        "answer": "Compare a guided heli-hike with a scenic helicopter itinerary. Check whether landing and a guided walk are included, along with the weather and rebooking policy.",
+        "offerIds": [
+          "viator-fox-glacier-guided-heli-hike",
+          "viator-fox-franz-twin-glacier-flight--nz-fox-glacier"
+        ]
+      }
+    ],
+    "japan-grandeco-resort": [
+      {
+        "question": "Stay at Grandeco or elsewhere in Urabandai?",
+        "answer": "Compare the resort hotel with a regional base near the lake. Check how you’ll get to the ski area for your first lift.",
+        "offerIds": [
+          "trip-com-hotel-107746793",
+          "trip-com-hotel-4494248"
+        ]
+      },
+      {
+        "question": "What else could I do in the Aizu area on a day away from the slopes?",
+        "answer": "Consider a village outing or a booked cultural lesson. Both require a separate journey from Grandeco, so check the departure town and time.",
+        "offerIds": [
+          "viator-aizu-ouchijuku-private-tour",
+          "viator-aizu-samurai-lesson"
+        ]
+      }
+    ],
+    "ch-faulensee-lake": [
+      {
+        "question": "Where can I stay on Lake Thun near the Faulensee view?",
+        "answer": "Check the village hotel’s address and your walking route to the shore. If arriving by public transport, check how you’ll handle your luggage.",
+        "offerIds": [
+          "trip-com-hotel-2547575"
+        ]
+      },
+      {
+        "question": "Will a Lake Thun boat day pass work for the trip I want?",
+        "answer": "Check whether your sailing calls at Faulensee or leaves from a different pier. Compare the sailing timetable with the pass coverage for your date.",
+        "offerIds": [
+          "viator-faulensee-thun-brienz-boat-day-pass"
+        ]
+      }
+    ],
+    "germany-untersberg-stoehrhaus": [
+      {
+        "question": "Where can I stay in the valley below Untersberg?",
+        "answer": "Use the central Berchtesgaden address as a valley base. Check transport to your specific trailhead or starting point separately.",
+        "offerIds": [
+          "trip-com-hotel-9917979"
+        ]
+      },
+      {
+        "question": "What can I do near Berchtesgaden if the mountain is clouded in?",
+        "answer": "Compare a valley itinerary with the time you have. Check whether the booking starts in Munich, Salzburg or Berchtesgaden itself.",
+        "offerIds": [
+          "viator-konigssee-berchtesgaden-salt-mine",
+          "viator-eagles-nest-from-salzburg"
+        ]
+      }
+    ],
+    "germany-kampenwand-chiemsee": [
+      {
+        "question": "Does a Rosenheim stay work as a base for Kampenwand?",
+        "answer": "Compare your hotel’s location with the journey to Aschau and the cable car. Set aside time for the onward connection and your evening return.",
+        "offerIds": [
+          "trip-com-hotel-9045347--germany-kampenwand-chiemsee",
+          "trip-com-hotel-75487263--germany-kampenwand-chiemsee"
+        ]
+      },
+      {
+        "question": "Can I visit the Chiemsee islands on a different day from Kampenwand?",
+        "answer": "Treat the lake outing as its own trip. Check whether the selected tour starts in Munich and which rail, boat and palace tickets it includes.",
+        "offerIds": [
+          "viator-chiemsee-islands-from-munich-selected",
+          "viator-herrenchiemsee-palace-isles--germany-kampenwand-chiemsee"
+        ]
+      }
+    ],
+    "austria-ramsau-lindenhof": [
+      {
+        "question": "Where can I stay in Ramsau for a Dachstein-area visit?",
+        "answer": "Compare the village hotel’s address with the trail or lift you intend to use. Ask about transport if you are arriving without a car.",
+        "offerIds": [
+          "trip-com-hotel-10950784"
+        ]
+      },
+      {
+        "question": "Can I book a winter sleigh outing from Salzburg?",
+        "answer": "Check the date, the actual Salzburg departure point and the conditions under which the operator runs the outing.",
+        "offerIds": [
+          "viator-ramsau-seasonal-salzburg",
+          "viator-salzburg-winter-sleigh"
+        ]
+      }
+    ],
+    "germany-zugspitze-summit": [
+      {
+        "question": "Where can I stay below Zugspitze near the Eibsee side?",
+        "answer": "Check the hotel address in Grainau and the route to the Eibsee cable-car station. Confirm the first ascent you can reach from the hotel.",
+        "offerIds": [
+          "trip-com-hotel-3169089"
+        ]
+      },
+      {
+        "question": "What’s included in a Zugspitze tour starting in Munich?",
+        "answer": "Check the meeting point and whether the price includes the ascent, return transport and any time in Garmisch-Partenkirchen.",
+        "offerIds": [
+          "viator-zugspitze-garmisch-from-munich--germany-zugspitze-summit"
+        ]
+      }
+    ],
+    "germany-tegelberg": [
+      {
+        "question": "Can I stay in Schwangau for both Tegelberg and the castles?",
+        "answer": "Check the hotel’s location against both starting points. Plan the cable car and any castle entry as separate decisions.",
+        "offerIds": [
+          "trip-com-hotel-9036835"
+        ]
+      },
+      {
+        "question": "Is a self-guided Hohenschwangau walk the same ticket as castle entry?",
+        "answer": "Check the audio walk’s start point and inclusions. For entry inside Neuschwanstein, compare the separate options with your planned visit time.",
+        "offerIds": [
+          "viator-tegelberg-hohenschwangau-audio-selected",
+          "viator-hohenschwangau-castle-tour"
+        ]
+      }
+    ],
+    "ca-sun-peaks-resort": [
+      {
+        "question": "Which village hotels should I compare for Sun Peaks?",
+        "answer": "Compare the walk to the lift you plan to use, along with luggage storage, parking and any ski equipment arrangements.",
+        "offerIds": [
+          "trip-com-hotel-2219838",
+          "trip-com-hotel-71957308"
+        ]
+      },
+      {
+        "question": "What do room rates leave out on a Sun Peaks ski trip?",
+        "answer": "Compare the exact room and cancellation terms first. Budget lift passes, rentals and transport separately unless your chosen rate explicitly includes them.",
+        "offerIds": [
+          "trip-com-hotel-2219818",
+          "trip-com-hotel-2219838"
+        ]
+      }
+    ],
+    "japan-tsurumi-garan": [
+      {
+        "question": "Where can I stay near Beppu Station before visiting the Tsurumi area?",
+        "answer": "A station-area stay can make arrival simpler. Check the separate route to the mountain or hot-spring district you plan to visit.",
+        "offerIds": [
+          "trip-com-hotel-112864248"
+        ]
+      },
+      {
+        "question": "Kannawa walk or a longer Beppu and Yufuin tour?",
+        "answer": "A Kannawa walk suits a smaller area and a shorter outing. Compare the route, meeting point and transport included on the longer itinerary.",
+        "offerIds": [
+          "viator-beppu-kannawa-selected",
+          "viator-beppu-yufuin-private-tour"
+        ]
+      }
+    ],
+    "japan-mount-tokachi": [
+      {
+        "question": "Where can I stay in Shirogane Onsen for the Tokachidake area?",
+        "answer": "Check the hotel’s address in Shirogane Onsen and the road to the specific viewpoint or trail you intend to visit.",
+        "offerIds": [
+          "trip-com-hotel-1483456"
+        ]
+      },
+      {
+        "question": "Can I visit Biei from Sapporo if I’m staying in the city?",
+        "answer": "Check the Sapporo departure point and the itinerary for your season. If you want a Shirogane or Tokachidake stop, confirm it with the operator.",
+        "offerIds": [
+          "viator-biei-seasonal-from-sapporo-selected",
+          "viator-biei-furano-private-day"
+        ]
+      }
+    ],
+    "japan-ito-ohara-coast": [
+      {
+        "question": "Where can I stay in central Itō for a coastal trip?",
+        "answer": "Use the town hotel as a base and compare onward transport to the section of the Ōhara coast you want to see.",
+        "offerIds": [
+          "trip-com-hotel-5529110"
+        ]
+      },
+      {
+        "question": "Can a private East Izu tour fit the coastal stops I want?",
+        "answer": "Confirm pickup, the areas covered and whether route changes or entrance tickets are included before booking.",
+        "offerIds": [
+          "viator-ito-east-izu-private-car-selected"
+        ]
+      }
+    ],
+    "italy-sirmione-lake": [
+      {
+        "question": "Where can I stay in Sirmione’s historic centre?",
+        "answer": "Check the hotel’s address and your arrival route. If you’re driving, check parking and old-town vehicle access in advance.",
+        "offerIds": [
+          "trip-com-hotel-3485468"
+        ]
+      },
+      {
+        "question": "Should I board a boat in Sirmione or join a tour from Verona?",
+        "answer": "Choose by the actual departure point. Check sailing time and weather terms for a local boat trip, or confirm the Verona pickup and return on an organized day trip.",
+        "offerIds": [
+          "viator-sirmione-sunset-boat",
+          "viator-sirmione-from-verona-options"
+        ]
+      }
+    ],
+    "nz-gisborne-wainui-beach": [
+      {
+        "question": "Can I stay in town and spend a day at Wainui Beach?",
+        "answer": "Use the central Gisborne address as a city base. Plan the separate trip to the beach and check how you’ll get back after your visit.",
+        "offerIds": [
+          "trip-com-hotel-744904--nz-gisborne-wainui-beach"
+        ]
+      },
+      {
+        "question": "Do I need to pick up a rental car at Gisborne Airport for Wainui?",
+        "answer": "Compare the rental’s desk hours and terms with your arrival and intended beach trip. Confirm who can drive and when the car must be returned.",
+        "offerIds": [
+          "trip-com-car-rental-gisborne-airport--nz-gisborne-wainui-beach"
+        ]
+      }
+    ],
+    "nz-gisborne-river-marina": [
+      {
+        "question": "Where can I stay for a walk around Gisborne’s river and marina?",
+        "answer": "Check the hotel’s address against the waterfront route and nearby places you want to visit. Ask about arrival arrangements if you land late.",
+        "offerIds": [
+          "trip-com-hotel-744904"
+        ]
+      },
+      {
+        "question": "Can I add Rere Falls and Eastwoodhill to a Gisborne stay?",
+        "answer": "Treat the excursion as a separate outing from the waterfront. Confirm pickup, itinerary, entrance fees and the time you’ll return to town.",
+        "offerIds": [
+          "viator-gisborne-rere-eastwoodhill-selected"
+        ]
+      }
+    ],
+    "switzerland-glacier3000": [
+      {
+        "question": "Where can I stay in Les Diablerets for Glacier 3000?",
+        "answer": "Check the hotel address and arrange the separate trip to Col du Pillon. Confirm the current cable-car hours for your travel date.",
+        "offerIds": [
+          "trip-com-hotel-22825513"
+        ]
+      },
+      {
+        "question": "Cable-car ticket or an organized trip to Glacier 3000?",
+        "answer": "Choose the standalone ticket if you can reach the lift yourself. Check the departure city, transport and included summit access for an organized trip.",
+        "offerIds": [
+          "viator-glacier3000-independent-ticket",
+          "viator-glacier3000-from-montreux"
+        ]
+      }
+    ],
+    "swiss-bettmeralp-village": [
+      {
+        "question": "Which hotels put me in Bettmeralp village itself?",
+        "answer": "Compare village addresses and your walkway from the cable-car station. Ask about baggage transfer if you are arriving with large bags.",
+        "offerIds": [
+          "trip-com-hotel-4375608",
+          "trip-com-hotel-9477070"
+        ]
+      },
+      {
+        "question": "How can I plan a short Aletsch Arena visit from Zurich?",
+        "answer": "Check the organized trip’s meeting point and which village, lift or viewpoint is included. Keep the Zurich return time in mind before adding anything else.",
+        "offerIds": [
+          "viator-bettmerhorn-aletsch-zurich-day-trip--swiss-bettmeralp-village"
+        ]
+      }
+    ],
+    "swiss-riederalp-village": [
+      {
+        "question": "Where can I stay in Riederalp for the Riederfurka area?",
+        "answer": "Compare village hotels by the walk from your arrival station and the route toward Riederfurka. Check luggage arrangements before you travel.",
+        "offerIds": [
+          "trip-com-hotel-9851404",
+          "trip-com-hotel-9851402"
+        ]
+      },
+      {
+        "question": "Hotel room or apartment for a Riederalp stay?",
+        "answer": "Match the group size and dates first. Then compare breakfasts, kitchens, check-in arrangements and the walk to the lift for the specific offer.",
+        "offerIds": [
+          "trip-com-hotel-9851404",
+          "trip-com-hotel-9903945"
+        ]
+      }
+    ],
+    "nz-whakapapa": [
+      {
+        "question": "Which Whakapapa-area stay keeps me closer to the mountain?",
+        "answer": "Compare the Whakapapa Village address with the Waimarino address. Factor in how you will reach the ski area or other stops.",
+        "offerIds": [
+          "trip-com-hotel-3445826--nz-whakapapa",
+          "trip-com-hotel-747071--nz-whakapapa"
+        ]
+      },
+      {
+        "question": "What should I check if I arrive after my first day on Ruapehu?",
+        "answer": "Confirm reception hours, room access and dinner options before choosing your arrival time. Check the drive from the place where you plan to finish the day.",
+        "offerIds": [
+          "trip-com-hotel-3445826--nz-whakapapa",
+          "trip-com-hotel-747071--nz-whakapapa"
+        ]
+      }
+    ],
+    "nz-omaka": [
+      {
+        "question": "Where can I stay in Blenheim for an Omaka visit?",
+        "answer": "Use a central Blenheim base and plan the separate trip to the Aviation Heritage Centre. Check museum hours against hotel check-in.",
+        "offerIds": [
+          "trip-com-hotel-743682"
+        ]
+      },
+      {
+        "question": "Exhibition ticket or guided Omaka and wine outing?",
+        "answer": "Choose the exhibition ticket if you are arranging your own transport. For the guided outing, check the meeting point and which exhibition and tastings are included.",
+        "offerIds": [
+          "viator-omaka-knights-of-the-sky-selected",
+          "viator-omaka-and-marlborough-wine"
+        ]
+      }
+    ],
+    "nz-napier": [
+      {
+        "question": "Where can I stay near Napier’s Marine Parade?",
+        "answer": "Compare the waterfront hotel’s address with the walk you want to do. If you have an early tour, check how long it takes to reach the meeting point.",
+        "offerIds": [
+          "trip-com-hotel-743746"
+        ]
+      },
+      {
+        "question": "Art Deco walk or a vintage car tour of Napier?",
+        "answer": "Compare how much walking each itinerary requires, which buildings or streets it visits, and where to check in.",
+        "offerIds": [
+          "viator-napier-art-deco-morning-selected",
+          "viator-napier-vintage-car"
+        ]
+      }
+    ],
+    "mendoza-plaza-independencia": [
+      {
+        "question": "Can a guided city tour fit around a walk through Plaza Independencia?",
+        "answer": "Choose a city tour by its itinerary and time spent at the square. Confirm your exact pickup point before leaving for central Mendoza.",
+        "offerIds": [
+          "viator-mendoza-plaza-independencia-city-tour"
+        ]
+      },
+      {
+        "question": "Can I plan a Luján de Cuyo winery trip from central Mendoza?",
+        "answer": "Check whether the provider picks up at your hotel and which wineries or tastings are included. Allow a separate block of time for the outing.",
+        "offerIds": [
+          "viator-mendoza-lujan-de-cuyo-winery-tour"
+        ]
+      }
+    ],
+    "japan-mount-aso": [
+      {
+        "question": "Should I start my Mount Aso day trip from Kumamoto or Fukuoka?",
+        "answer": "Choose the departure city that matches your itinerary. Compare how the Fukuoka and Kumamoto trips divide time between Aso, Kusasenri and any other stops.",
+        "offerIds": [
+          "viator-kumamoto-aso-takachiho-private-day-trip",
+          "viator-fukuoka-aso-kusasenri-day-trip"
+        ]
+      },
+      {
+        "question": "What can I book if I want both Aso and Takachiho?",
+        "answer": "Check the Kumamoto itinerary’s pickup, planned time at each location and policy when access changes. Confirm which walks and fees are included.",
+        "offerIds": [
+          "viator-kumamoto-aso-takachiho-private-day-trip"
+        ]
+      }
+    ],
+    "reykjavik": [
+      {
+        "question": "Where can I stay for a Reykjavík city visit and rent a car for trips outside town?",
+        "answer": "Compare a central hotel with the logistics of picking up a car at Keflavík. Check desk hours, parking and when you will actually need the car.",
+        "offerIds": [
+          "trip-com-hotel-2564571",
+          "economybookings-keflavik-airport-car-rental"
+        ]
+      },
+      {
+        "question": "Can I visit Sky Lagoon without arranging a rental car?",
+        "answer": "Check the option with Reykjavík transfer and confirm the pickup location, time and lagoon admission. Compare it with your other plans in the city.",
+        "offerIds": [
+          "viator-reykjavik-sky-lagoon-private-transfer"
+        ]
+      }
+    ],
+    "nz-lake-tekapo": [
+      {
+        "question": "Mount John stargazing or an indoor astronomy experience?",
+        "answer": "Compare the outdoor tour’s weather policy with an indoor option. Check the meeting point and return time before booking either one.",
+        "offerIds": [
+          "viator-tekapo-mount-john-observatory-selected",
+          "viator-tekapo-indoor-dark-sky"
+        ]
+      },
+      {
+        "question": "Can I stay in Tekapo and visit Aoraki / Mount Cook without driving?",
+        "answer": "Check the shuttle meeting point, arrival time and return arrangements. Allow enough time for your visit before choosing the room dates.",
+        "offerIds": [
+          "trip-com-hotel-747036",
+          "viator-tekapo-mt-cook-return-shuttle"
+        ]
+      }
+    ],
+    "finland-himos": [
+      {
+        "question": "Where can I stay for a ski trip to Himos?",
+        "answer": "Check the exact apartment address and the route to the slope you want to use. Confirm your arrival and parking arrangements.",
+        "offerIds": [
+          "trip-com-hotel-5241031"
+        ]
+      },
+      {
+        "question": "What should a group check before booking a Himos apartment?",
+        "answer": "Compare the bed layout, actual guest capacity, kitchen facilities and cleaning terms for your group and dates.",
+        "offerIds": [
+          "trip-com-hotel-5241031"
+        ]
+      }
+    ],
+    "nz-dunedin-city": [
+      {
+        "question": "Where can I stay for a city walk and a trip out to the Otago Peninsula?",
+        "answer": "Compare central Dunedin hotel addresses with the pickup point or route you’ll take to the peninsula. Allow time for the separate trip.",
+        "offerIds": [
+          "trip-com-hotel-3803606",
+          "trip-com-hotel-1565661"
+        ]
+      },
+      {
+        "question": "Historic house visit or Otago Peninsula wildlife tour?",
+        "answer": "Choose the house for a city visit, or set aside a separate outing for the peninsula. Compare check-in instructions, duration and pickup.",
+        "offerIds": [
+          "viator-dunedin-olveston-guided-selected",
+          "viator-taiaroa-head-otago-wildlife-selected--nz-dunedin-city"
+        ]
+      }
+    ],
+    "finland-yllas": [
+      {
+        "question": "Which Ylläs village should I stay in for my first ski day?",
+        "answer": "Check each property’s address against the side of the resort you want to start on. Confirm your onward bus or lift connection before choosing the room.",
+        "offerIds": [
+          "trip-com-hotel-5931460",
+          "trip-com-hotel-4424839"
+        ]
+      },
+      {
+        "question": "Snowshoe walk or northern lights outing from Ylläs?",
+        "answer": "Compare the route and equipment for a daytime walk with the departure time and weather terms for an evening aurora outing.",
+        "offerIds": [
+          "viator-yllas-kesanki-snowshoe",
+          "viator-yllas-northern-lights"
+        ]
+      }
+    ],
+    "wanaka-roys-peak-town-view": [
+      {
+        "question": "Lakeside stay or town-centre hotel for Wānaka?",
+        "answer": "Compare a lakeside address with your walk to restaurants or an early departure. Confirm parking and luggage arrangements for your plans.",
+        "offerIds": [
+          "trip-com-hotel-2198195",
+          "trip-com-hotel-742932"
+        ]
+      },
+      {
+        "question": "Should I rent a car or book a transfer from Queenstown Airport to Wānaka?",
+        "answer": "Compare the private transfer’s pickup window with rental-desk hours and any onward driving you need. Check late-arrival terms before booking.",
+        "offerIds": [
+          "viator-queenstown-airport-to-wanaka",
+          "economybookings-queenstown-airport-car-rental"
+        ]
+      }
+    ],
+    "kyoto-kiyomizuzaka": [
+      {
+        "question": "Where can I stay for an early Kiyomizu-zaka walk?",
+        "answer": "Compare each hotel’s actual walk to the uphill approach and where you’ll be coming from with luggage.",
+        "offerIds": [
+          "trip-com-hotel-104575734",
+          "trip-com-hotel-80954893"
+        ]
+      },
+      {
+        "question": "Can I fit a tea ceremony into an afternoon near Kiyomizu?",
+        "answer": "Check the ceremony’s meeting point and duration. Allow enough time to walk there after your other stops in Higashiyama.",
+        "offerIds": [
+          "viator-kiyomizu-garden-tea--kyoto-kiyomizuzaka"
+        ]
+      }
+    ],
+    "kyoto-fushimi-inari": [
+      {
+        "question": "Where can I stay if Fushimi Inari is my first stop next morning?",
+        "answer": "Compare the travel time from the hotel to the shrine rather than using straight-line distance. Check the first train you expect to take.",
+        "offerIds": [
+          "trip-com-hotel-14183577",
+          "trip-com-hotel-15790719--kyoto-fushimi-inari"
+        ]
+      },
+      {
+        "question": "Evening Fushimi Inari walk or an early tour that adds Nara?",
+        "answer": "Compare departure times and the rest of the itinerary. Check where each tour ends before planning dinner or onward travel.",
+        "offerIds": [
+          "viator-fushimi-inari-night-walk",
+          "viator-kyoto-fushimi-nara-early"
+        ]
+      }
+    ],
+    "kyoto-kifune-shrine": [
+      {
+        "question": "Stay near Kibune or use a central Kyoto hotel?",
+        "answer": "Check which property puts you near the northern hills and which needs an onward journey from the city. Confirm check-in and evening transport before choosing.",
+        "offerIds": [
+          "trip-com-hotel-23194485",
+          "trip-com-hotel-15790719--kyoto-kifune-shrine"
+        ]
+      },
+      {
+        "question": "Can I book a walk from Kurama into Kibune?",
+        "answer": "Check the route direction, meeting point, distance, fitness requirements and return transport before choosing a guided walk.",
+        "offerIds": [
+          "viator-kyoto-kurama-kibune-forest"
+        ]
+      }
+    ],
+    "levi-ski-resort": [
+      {
+        "question": "Which hotels are practical for an evening in Levi village?",
+        "answer": "Compare village addresses and how you’ll walk back from dinner or an evening activity. Confirm reception hours for a late return.",
+        "offerIds": [
+          "trip-com-hotel-2164910",
+          "trip-com-hotel-2145630"
+        ]
+      },
+      {
+        "question": "Reindeer outing or snowmobile safari from Levi?",
+        "answer": "Compare duration, pickup point and what equipment or clothing is included. Check any age or driving requirements for your group.",
+        "offerIds": [
+          "viator-levi-snowmobile-safari",
+          "viator-levi-reindeer-farm"
+        ]
+      }
+    ],
+    "new-york-harbor": [
+      {
+        "question": "Where can I stay on the Brooklyn side for a Manhattan skyline visit?",
+        "answer": "Use the Brooklyn hotel address to plan the actual waterfront route. Check how you’ll reach your next stop across the river.",
+        "offerIds": [
+          "trip-com-hotel-7618961"
+        ]
+      },
+      {
+        "question": "Brooklyn waterfront walk or Statue of Liberty ferry trip?",
+        "answer": "These start in different places. Compare the actual meeting point, ticket inclusions and return time before deciding how to spend the day.",
+        "offerIds": [
+          "viator-brooklyn-bridge-dumbo-walk",
+          "viator-liberty-ellis-guided"
+        ]
+      }
+    ],
+    "volcan-tajogaite": [
+      {
+        "question": "Where can I stay in Los Llanos de Aridane for a La Palma visit?",
+        "answer": "Compare the town addresses and the transport you’ll need to reach your planned outing. Confirm the meeting point with your guide if you book one.",
+        "offerIds": [
+          "trip-com-hotel-3149794",
+          "trip-com-hotel-3455909"
+        ]
+      },
+      {
+        "question": "What should I check before booking a guided Tajogaite hike?",
+        "answer": "Confirm the route, meeting point, footwear guidance and the provider’s policy if access conditions change.",
+        "offerIds": [
+          "viator-tajogaite-guided-hike"
+        ]
+      }
+    ],
+    "kyoto-hanamikoji": [
+      {
+        "question": "Where can I stay for a walk around Gion after dinner?",
+        "answer": "Check the hotel’s walking route to the public streets you want to see, and compare the return walk with your dinner plans.",
+        "offerIds": [
+          "trip-com-hotel-10548150",
+          "trip-com-hotel-104575734--kyoto-hanamikoji"
+        ]
+      },
+      {
+        "question": "Can I pair Gion with an evening guided walk?",
+        "answer": "Check the tour start point and time, then leave room to reach it from your last stop. Follow local signs on private lanes during the walk.",
+        "offerIds": [
+          "viator-kyoto-gion-night-walk--kyoto-hanamikoji"
+        ]
+      }
+    ],
+    "verbier": [
+      {
+        "question": "Where can I stay in Verbier for both village dining and skiing?",
+        "answer": "Check the actual walk to the lift and back from dinner, plus whether you need a shuttle on arrival with your bags.",
+        "offerIds": [
+          "trip-com-hotel-7145082",
+          "trip-com-hotel-5797552"
+        ]
+      },
+      {
+        "question": "Private transfer or rental car from Geneva Airport to Verbier?",
+        "answer": "Compare the transfer’s luggage allowance and pickup window with rental-desk hours, driving requirements and village parking.",
+        "offerIds": [
+          "viator-geneva-airport-to-verbier-private-transfer",
+          "economybookings-geneva-airport-car-rental"
+        ]
+      }
+    ]
   }
 }
