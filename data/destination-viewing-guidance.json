@@ -24,8 +24,8 @@
       "This distant view is not a surf, swimming or marine-safety assessment. Check official local notices and your transport or activity details separately; the camera cannot establish beach access or conditions outside its frame."
     ],
     "davos-jakobshorn": [
-      "The Jakobshorn panorama source is retained for mountain context, but its player failed the latest owner review. Use the source-status section below to distinguish that failed player from any current ERN alternatives.",
-      "The official provider link is a fallback, not a claim that playback has recovered. Check mountain access, transport and operating notices with the relevant operator before travelling; an older mountain photograph or previous successful check does not establish today's visibility."
+      "Start with the Earth views section, which shows whether ERN has a current Jakobshorn view or is waiting for a new check. If the panorama is available, use the ridgeline and sky to judge visibility in that view.",
+      "Check the mountain operator’s current lift, transport and access notices before travelling. Use earlier photos for orientation and the operator’s updates for trip decisions."
     ],
     "kyoto-nishiki-market": [
       "Nishiki Market's provider publishes a live-camera window of 11:00–18:00 in Japan time. That is a camera schedule, not a statement of the opening hours of every shop. ERN also requires current playback evidence before showing the source as live.",
@@ -40,8 +40,8 @@
       "The camera does not establish access to private land or predict mountain visibility later in the day. Regional activity links may depart elsewhere in Lofoten; check the meeting point and transfer arrangements before booking."
     ],
     "oeschinensee": [
-      "The official webcam collection includes a mountain-station panorama and a separate lake camera. The mountain-station view showed snowy ground, woodland and mountain slopes in its latest 20 November evening image at review.",
-      "The lake-side Berghotel camera explicitly reported offline and retained an 18 November image. Check each camera’s printed date rather than assuming all views are current. Confirm cable-car, trail and seasonal access separately with the operator before visiting."
+      "Open the official webcam collection for two viewpoints. Choose the mountain-station panorama to look at visibility around the upper station, or the Berghotel lake camera for a look along the water.",
+      "Check each image’s printed date and time. The two cameras can update independently. Confirm cable-car operation and seasonal trail access with the operator before leaving."
     ],
     "switzerland-kuessnacht": [
       "The refreshed still shows Küssnacht rooftops, church tower and lakefront; haze may hide the far shore. The reviewed camera clock appeared about 15 minutes ahead of the review clock. Treat the capture time cautiously and check it at the provider; ERN has not calibrated the camera clock.",
@@ -49,23 +49,23 @@
     ],
     "switzerland-niederhorn": [
       "This is a refreshed panoramic still, not continuous moving video. Low cloud can conceal Lake Thun and the valley even when distant mountain peaks are visible. Check the selected image date in the provider viewer.",
-      "The operator advertises the autumn season through 15 November 2026. Check the current timetable, lift, weather and trail notices before travel. Interlaken-region affiliate options are not Niederhorn admission, summit pickup or included transport to the cable car."
+      "Check the operator’s current lift timetable, weather and trail notices before leaving. If you're booking a regional excursion, confirm the actual itinerary and transport to the valley station."
     ],
     "switzerland-rigi-kulm": [
       "The Rigi Bistro camera shows terrace, tracks and an Alpine horizon; roof, parasols, wires and glare limit the view. A visible station does not confirm a train, restaurant or trail is open.",
-      "Operator notice reviewed 5 November 2026: Kräbel–Rigi Scheidegg cable car has weekday maintenance 2–13 November; Weggis–Rigi Kaltbad has weekday maintenance 16–27 November. The mineral baths list a 23–27 November break. Check the operator’s current operating information, exact route and travel to the valley station before booking."
+      "Use the Rigi operator’s current timetable and service notices for the route you plan to ride. If your visit also includes the mineral baths, check their opening hours separately."
     ],
     "germany-funtensee": [
       "This refreshed still from Kärlingerhaus shows Funtensee, a snow-covered basin and surrounding peaks. Compare the lake, snow and light in the frame, then check the provider’s image date. Sensor overlays are not verified forecasts, and the image cannot establish safe lake ice or a passable mountain trail.",
-      "The Berchtesgaden tourism hut page reviewed 5 November 2026 lists Kärlingerhaus as currently closed. Check directly with the hut operator and national park for seasonal staffing, winter-room arrangements, weather and route notices before planning travel. No booking, transfer or accommodation availability is established by this camera."
+      "Check directly with the hut operator and national park for seasonal staffing, winter-room arrangements, weather and route notices before planning travel."
     ],
     "germany-untersberg-stoehrhaus": [
       "Look south from Stöhrhaus across a wooded ridge, the Berchtesgaden valley and layered Alpine peaks. Haze can soften the distant view, and snow on a visible slope does not describe the full route. This is a refreshed still, not continuous moving video.",
-      "The hut operator’s notice reviewed 5 November 2026 says its staffed 2026 season ended 18 October, with overnight stays through 17 October. A tourism listing showed conflicting open labels; use the hut operator’s current advice before travelling. Berchtesgaden-region activity links are for separate valley trip planning, not Stöhrhaus accommodation, hut pickup, mountain-guide services or included transport."
+      "Consult the hut operator for current opening, overnight stays and route information. Check the starting point and inclusions if booking an activity in the Berchtesgaden valley."
     ],
     "germany-zugspitze-summit": [
       "The north-facing summit camera shows the Eibsee below, forested slopes and distant ridges. Check the image date at the provider; a clear panorama does not confirm cable-car, railway, skiing or hiking operations.",
-      "Operator notice reviewed 5 November 2026: complete Zugspitze closures are listed for 9–13 November, 16–20 November and 23–26 November 2026. The mountain railway has its own maintenance periods, including 16–26 November. Check the exact route and current timetable before booking. Excursion links include different departure towns and inclusions; do not assume summit pickup, an included cable-car ticket or availability on your date."
+      "Check the current operating notices for the cable car or mountain railway you plan to take. If you book an excursion, confirm its departure town, itinerary and whether the ascent ticket is included."
     ],
     "australia-ballina-entrance": [
       "Look across the Richmond River entrance toward the ocean, breakwaters and coastal path. Watch the changing water and shoreline on the official camera page before planning a waterfront visit.",
@@ -77,7 +77,7 @@
     ],
     "au-geraldton-marina": [
       "The westerly camera looks across the entrance to Batavia Coast Marina toward the ocean. Look for the channel between rock breakwaters and the changing colour and texture of the water.",
-      "Open Transport WA and check the image clock: the reviewed frame was about an hour old despite the stated one-minute capture schedule. A still view cannot establish safe boating conditions. Consult current tides, weather and notices separately. Regional activity links may involve travel beyond the marina; check departure points and inclusions."
+      "Open Transport WA and check the timestamp on the picture. Use official tides, weather and marine notices for boating decisions. For a regional activity, confirm the departure point and inclusions."
     ],
     "nz-pohangina-mais-reach": [
       "Look along the Pohangina River beside its broad gravel bank, green slopes and exposed cliff. The foreground cable and pole are part of this monitoring-camera view.",
@@ -269,7 +269,7 @@
     ],
     "japan-mount-tokachi": [
       "See Tokachidake’s snow-traced slopes from the Shirogane model-ranch camera. Sunlight reveals the broad ridges while cloud can hide the higher contours.",
-      "Open the official JMA page and check the printed image date. Cloud can hide the summit and this refreshed still may lag or be interrupted. Consult current JMA volcanic warnings and local access instructions before visiting; the picture cannot establish snow safety or whether trails and facilities are open. Biei Tourism Association lists the Shirogane Onsen–Bogakudai road section as closed from 11:00 on 1 December 2026 to 11:00 on 23 April 2027. Check current road notices and the route for your travel date before setting out."
+      "Open the official JMA page and check the image date. Consult current JMA warnings and local access instructions, including notices for the Shirogane Onsen–Bogakudai road, before leaving."
     ],
     "japan-kuchinoerabujima": [
       "Look toward Kuchinoerabujima’s serrated mountain ridge from JMA’s Honmura West camera. Brown, deeply cut slopes rise above green woodland; cloud and occasional lens spots can soften the view.",
@@ -328,8 +328,8 @@
       "Check current island transport, local access instructions and official volcanic and air-quality information before travelling. A clear picture does not establish safe access, ferry operation or mountain opening."
     ],
     "rovaniemi-santa-claus-village": [
-      "The Santa Claus Village camera did not play during the latest owner review. This view is awaiting a successful playback recheck.",
-      "Plan any visit using current official opening, transport and activity information. Camera playback failure does not establish that the village or its attractions are closed."
+      "Start with ERN’s Earth views status and follow the provider link to check the Santa Claus Village camera. If ERN is waiting for a new playback check, use the village’s visitor information to plan the trip.",
+      "Check opening hours for the activity you intend to visit and confirm your transport from Rovaniemi separately."
     ],
     "germany-tegelberg": [
       "The provider page refreshes this view from Tegelberg. Check its printed time and consult the operator for lift and trail conditions.",
@@ -391,5 +391,104 @@
       "Open the STV camera and check the timestamp for a recent look at visibility over the runway and airport grounds. The photo on this page is archival.",
       "For a flight, check your airline’s status. If you’re continuing to Sapporo, check the train schedule or confirm your rental car pickup location before leaving the terminal."
     ]
+  },
+  "questionsUpdatedOn": "2026-12-31",
+  "questions": {
+    "mpala-watering-hole": "What should I look for on the Mpala watering-hole camera?",
+    "new-york-harbor": "Where can I check the Manhattan skyline from Brooklyn before a waterfront walk?",
+    "kyoto-hanamikoji": "Can the Hanamikoji camera help me choose when to walk through Gion?",
+    "taiwan-yehliu": "How can I check coastal visibility before visiting Yehliu Geopark?",
+    "taitung-jinzun": "Where can I see the Pacific coast at Jinzun before heading out?",
+    "davos-jakobshorn": "Where should I check the Jakobshorn view and mountain access before a trip?",
+    "kyoto-nishiki-market": "When can I check the Nishiki Market live camera?",
+    "germany-dagebull-ferry": "How can I check the Dagebüll ferry terminal before heading to the islands?",
+    "norway-lillevik-gimsoy": "Which webcam shows the coast and mountain ridge at Gimsøy?",
+    "oeschinensee": "Which Oeschinensee camera shows the lake and which shows the mountain station?",
+    "switzerland-kuessnacht": "Where can I look across the Küssnacht lakefront before visiting?",
+    "switzerland-niederhorn": "How can I check whether Lake Thun is visible from Niederhorn?",
+    "switzerland-rigi-kulm": "What can I see on the Rigi Kulm webcam before taking the train?",
+    "germany-funtensee": "Where can I see the Funtensee basin before planning a visit to Kärlingerhaus?",
+    "germany-untersberg-stoehrhaus": "What can I see from Stöhrhaus before planning a trip to the Untersberg?",
+    "germany-zugspitze-summit": "Can I see Eibsee from the Zugspitze summit webcam?",
+    "australia-ballina-entrance": "Where can I see the Richmond River entrance at Ballina?",
+    "australia-forster-entrance": "Which camera shows the breakwater and harbour entrance at Forster?",
+    "au-geraldton-marina": "How can I check the view at the entrance to Geraldton’s Batavia Coast Marina?",
+    "nz-pohangina-mais-reach": "Which camera shows the gravel bank at Pohangina River’s Mais Reach?",
+    "nz-whangaehu-kauangaroa": "What can I see of the Whangaehu River at Kauangaroa?",
+    "nz-mangaroa-ohura": "Which camera shows the Mangaroa River bend at Ōhura?",
+    "nz-ohura-tokorima": "Where can I see the Ōhura River at Tokorima?",
+    "nz-manawatu-teachers-college": "Which Manawatū webcam looks across the river bend near Teachers College?",
+    "germany-tegernsee-sonnenbichl": "Can I see Lake Tegernsee from the Sonnenbichl ski-slope camera?",
+    "germany-jachenau-staffel": "Which webcam shows the Jachenau valley floor and villages?",
+    "germany-samerberg-toerwang": "Where can I see Törwang and the Hochries ridge before visiting Samerberg?",
+    "us-guadalupe-pine-springs": "What does the Pine Springs webcam show in Guadalupe Mountains National Park?",
+    "us-guadalupe-mckittrick-canyon": "Where can I see the cliff layers in McKittrick Canyon?",
+    "us-new-river-gorge-canyon-rim": "Can I see the New River Gorge Bridge on the Canyon Rim camera?",
+    "nz-manawatu-weber-road": "Where can I see the Manawatū River channel near Weber Road?",
+    "nz-moutoa-floodgates": "What part of the Moutoa Floodgates can I see on the council camera?",
+    "nz-arawhata-wetland": "What can I see of the Arawhata wetland restoration site?",
+    "japan-nasu": "Where can I check whether Nasu’s summit is visible from Yumoto?",
+    "japan-meakan": "Which webcam shows the ridges of Mount Meakan?",
+    "japan-mount-ontake": "How can I check Mount Ontake visibility from Mitake Kurosawa?",
+    "japan-mount-iwaki": "Which camera shows Mount Iwaki from Hyakuzawa?",
+    "japan-mount-zao": "Where can I see the Zao mountain ridge from Togatta Onsen?",
+    "japan-mount-adatara": "What can I see of Mount Adatara from the Wakamiya camera?",
+    "japan-mount-bandai": "How can I check if Mount Bandai’s peak and ridge are visible?",
+    "japan-mount-norikura": "Where can I see Mount Norikura’s summit from Norikura Kogen?",
+    "japan-mount-esan": "Which view shows Mount Esan’s ridge through the haze?",
+    "japan-hakkoda-mountains": "Where can I check visibility over the Hakkoda Mountains before visiting?",
+    "japan-mount-kurikoma": "Which webcam shows Mount Kurikoma’s summit and gullies?",
+    "japan-nikko-shirane": "What does the Utagahama camera show of Nikko-Shirane?",
+    "japan-kusatsu-shirane": "Where can I see the Kusatsu-Shirane ridges from Okuyamada?",
+    "japan-niigata-yakeyama": "How can I see the outline of Niigata-Yakeyama before heading out?",
+    "japan-yakedake": "Which camera gives a close view of Yakedake from Nakao Pass?",
+    "japan-mount-hakusan": "Can I see Mount Hakusan’s skyline from Shiramine?",
+    "japan-atosanupuri": "What can the Atosanupuri camera show about the view over the ridges?",
+    "japan-mount-chokai": "Where can I see Mount Chokai’s peak and long ridge?",
+    "japan-tsurumi-garan": "Which camera shows the Mount Tsurumi and Garandake slopes near Beppu?",
+    "japan-niijima": "What does the Niijima monitoring camera show from Shikine?",
+    "japan-kozushima": "Where can I see Kozushima’s ridge and rock faces from Maehama?",
+    "japan-satsuma-iojima": "Which webcam shows Satsuma Iojima’s mountain profile from Iwanoue?",
+    "nz-makino-floodgates": "What can I see of the Makino floodgate channel on the council camera?",
+    "nz-tangiwai-river-gauge": "Which view shows the Whangaehu River and gauge tower at Tangiwai?",
+    "nz-rangitikei-river-mouth": "Where can I see the Rangitīkei River mouth from the boat ramp?",
+    "nz-makino-duke-street": "What does the Duke Street camera show of Makino Stream?",
+    "nz-mangaone-floodgates": "Where can I see the channel and flood-control works at Mangaone?",
+    "germany-bad-reichenhall-hochstaufen": "Can I see Bad Reichenhall and the valley from Hochstaufen?",
+    "germany-kampenwand-chiemsee": "How can I check if Chiemsee and its islands are visible from Kampenwand?",
+    "austria-werfenweng-soeldenhuette": "Where can I see the Werfenweng valley from Söldenhütte?",
+    "japan-noboribetsu-jigokudani": "Which webcam shows the gullies and walkway in Noboribetsu’s Jigokudani?",
+    "japan-hokkaido-komagatake": "Where can I see Hokkaido Komagatake from Shikabe Park?",
+    "japan-mount-iwate": "Which camera shows Mount Iwate’s upper slopes from Kashiwadai?",
+    "japan-mount-tokachi": "How can I check Mount Tokachi visibility from Shirogane?",
+    "japan-kuchinoerabujima": "Which view shows Kuchinoerabujima’s ridge from Honmura West?",
+    "japan-tokara-nakanoshima": "Where can I see Nakanoshima’s mountain cone in the Tokara Islands?",
+    "nz-gisborne-wainui-beach": "How can I check what Wainui Beach looks like before visiting Gisborne?",
+    "nz-gisborne-river-marina": "Which camera shows Gisborne’s bridge and marina before a waterfront walk?",
+    "nz-tolaga-bay-uawa": "What can I see of the Ūawa Valley and coast near Tolaga Bay?",
+    "nz-ohiwa-harbour": "Where can I see Ōhiwa Harbour’s sandbars and channels?",
+    "austria-lofer-saalach": "Which webcam shows the Saalach footbridge at Lofer’s Teufelssteg?",
+    "austria-graz-schlossberg-view": "Where can I check if Schlossberg is visible from across Graz?",
+    "germany-murnau-southern-fields": "Can I see the Alps from the camera over Murnau’s southern fields?",
+    "austria-rauris-gamskopf": "Where can I see how much of the Rauris valley is visible from Gamskopf?",
+    "hong-kong-victoria-harbour": "How can I check skyline visibility before a Victoria Harbour cruise?",
+    "hong-kong-victoria-peak": "Is there a webcam for checking the harbour view before going up Victoria Peak?",
+    "japan-ito-ohara-coast": "Where can I see the Itō harbour and Ōhara coast before visiting?",
+    "japan-miyakejima": "Which camera shows Miyakejima’s ridge from Tsubota?",
+    "rovaniemi-santa-claus-village": "Where can I check the Santa Claus Village camera and plan a visit?",
+    "germany-tegelberg": "What should I check on the Tegelberg webcam before taking the lift?",
+    "austria-poertschach-woerthersee": "Where can I see the Wörthersee before visiting Pörtschach?",
+    "nz-akaroa-heads": "Which view looks toward the Akaroa harbour entrance before a cruise?",
+    "nz-greymouth": "Can I see the coast from the Greymouth aeroclub camera?",
+    "nz-omaka": "What does the Omaka camera show around the aviation heritage centre?",
+    "nz-taiaroa-head": "Can I see the Taiaroa Head lighthouse from the harbour entrance camera?",
+    "nz-dunedin-city": "Where can I check Dunedin skyline visibility before a city walk?",
+    "nz-napier": "Which camera shows the coast and rooftops before a walk in Napier?",
+    "nz-hastings": "Where can I see conditions around Hastings before a Hawke’s Bay outing?",
+    "reykjavik": "How can I check visibility over Reykjavík before heading out?",
+    "ch-faulensee-lake": "Can I see the far shore of Lake Thun from Faulensee?",
+    "nz-jacks-bay-ridge": "Which camera looks across the Bay of Islands from Jacks Bay Ridge?",
+    "lajes-pico-harbour": "Where can I check the Lajes do Pico harbour view before a whale-watching trip?",
+    "japan-shinchitose2-stv-view": "Can I check runway visibility before travelling through New Chitose Airport?"
   }
 }
