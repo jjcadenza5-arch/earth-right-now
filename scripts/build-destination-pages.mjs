@@ -2228,6 +2228,30 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "swiss-engstligenalp",
+    "Engstligenalp, Switzerland",
+    "Stay in Adelboden village",
+    "Check the onward route to the Engstligenalp cable car when choosing a hotel in Adelboden.",
+    "trip-com-hotel-2564588",
+    "trip-com-hotel-4233269"
+  ],
+  [
+    "swiss-tschentenalp",
+    "Tschentenalp, Switzerland",
+    "Stay below Tschentenalp",
+    "Choose a village hotel and check the walking route to the Tschentenalp gondola.",
+    "trip-com-hotel-4340218",
+    "trip-com-hotel-4224373"
+  ],
+  [
+    "swiss-sillerenbuehl",
+    "Sillerenbühl, Switzerland",
+    "Plan your trip from Adelboden",
+    "These hotels are in Adelboden village. Check how you’ll reach the Sillerenbahn and confirm operating hours.",
+    "trip-com-hotel-9704544",
+    "trip-com-hotel-9675506"
+  ],
+  [
     "japan-akaigawa-stv-view",
     "Kiroro and Akaigawa, Japan",
     "Stay at Kiroro",
