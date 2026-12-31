@@ -3785,8 +3785,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-21T11:00:53.728Z",
-    "lastSuccessfulCheck": "2026-12-21T11:00:53.728Z",
+    "checkedAt": "2026-12-31T10:21:00Z",
+    "lastSuccessfulCheck": "2026-12-31T10:21:00Z",
     "country": "Austria",
     "timeZone": "Europe/Vienna",
     "id": "austria-ramsau-lindenhof-current",
@@ -3807,7 +3807,7 @@
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/infos/",
     "rightsBasis": "Camera-owner information names Hotel Lindenhof and Ramsbergerhof and explicitly permits links to the exact camera page. Attributed external page only; no imagery/thumbnail/crop/embedding reuse.",
     "story": "Look across the snow-covered ground between Lindenhof and Ramsbergerhof. Low cloud can hide the Dachstein above the trees. Check the separate trail report before skiing.",
-    "freshnessEvidence": "Reviewed provider image dated 21 December 2026 11:50 CET. Snow-covered foreground and village buildings visible through lens droplets, with low cloud over the ridge."
+    "freshnessEvidence": "Reviewed the provider’s 1200×675 still marked 31 Dec 2026 11:10 CET. Snow, buildings and part of the Dachstein were visible."
   },
   {
     "country": "New Zealand",
@@ -4776,8 +4776,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-31T10:21:00Z",
+    "lastSuccessfulCheck": "2026-12-31T10:21:00Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4788,7 +4788,7 @@
     "story": "Look north from the Zugspitze summit toward the Eibsee and surrounding Alpine ridges in a refreshed still. The operator lists complete summit closures on 9–13, 16–20 and 23–26 November 2026. Check exact rail and cable-car timetables before travel; a clear image does not establish open transport, ski operations or safe mountain conditions.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 14:00:07 GMT. Daylight view of the destination. External provider only."
+    "freshnessEvidence": "Decoded the provider’s 1200×675 summit still marked 31 Dec 2026 11:10 CET. The view was largely obscured at review time."
   },
   {
     "id": "australia-ballina-entrance-live",
@@ -7318,8 +7318,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/tegelberg/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/tegelberg/",
-    "checkedAt": "2026-12-21T11:00:53.728Z",
-    "lastSuccessfulCheck": "2026-12-21T11:00:53.728Z",
+    "checkedAt": "2026-12-31T10:21:00Z",
+    "lastSuccessfulCheck": "2026-12-31T10:21:00Z",
     "quality": 76,
     "freshness": 90,
     "moment": 75,
@@ -7330,7 +7330,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/tegelberg/infos/",
     "rightsBasis": "The camera-specific information expressly permits links to the exact camera page. ERN links with attribution.",
-    "freshnessEvidence": "Reviewed provider image dated 21 December 2026 11:50 CET. Snowy trees, valley settlements and lake visible through broken cloud."
+    "freshnessEvidence": "Decoded the provider’s 1200×675 Tegelberg still marked 31 Dec 2026 11:10 CET. The view was obscured at review time."
   },
   {
     "id": "austria-poertschach-woerthersee-current",
@@ -8395,8 +8395,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
     "officialUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
-    "checkedAt": "2026-12-05T13:57:24Z",
-    "lastSuccessfulCheck": "2026-12-05T13:57:24Z",
+    "checkedAt": "2026-12-31T10:21:00Z",
+    "lastSuccessfulCheck": "2026-12-31T10:21:00Z",
     "quality": 77,
     "freshness": 90,
     "moment": 78,
@@ -8407,7 +8407,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
     "rightsBasis": "Official resort webcam page. ERN supplies an attributed external link to the provider.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:55:20 GMT. External page only. Capture clock and refresh interval unverified."
+    "freshnessEvidence": "Decoded the official Village Day Lodge Slopeside 3840×2160 JPEG. HTTP Last-Modified 31 Dec 2026 10:15:17 UTC. The snow and slope lights were visible overnight."
   },
   {
     "id": "japan-kiroro-mountain-center-current",
