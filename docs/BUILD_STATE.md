@@ -1,3 +1,7 @@
+## Trip.com stays at Faulensee, Untersberg and Kampenwand
+
+Published 128f001c8f8249ef4752c9c356556d24dbfb0101. Rechecked three timestamped provider stills. Fog and cloud limited visibility at Kampenwand and Untersberg. Added five existing owner-generated Trip.com hotel links to Discover for Faulensee, Untersberg and Kampenwand. Kampenwand’s hotels are in Rosenheim, with separate travel to Aschau. Verified all five exact tracked links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January and commission attribution remains unverified.
+
 ## Trip.com stays at Sun Peaks, Ramsau, Zugspitze and Tegelberg
 
 Published ef6851f507ecee7050a1e1b7a9ff7dae8523fdaf. Rechecked four provider camera images. Visibility was limited at Zugspitze and Tegelberg. Added Discover cards with six existing owner-generated Trip.com hotel links: three Sun Peaks village hotels, Hotel Lindenhof in Ramsau, Das Badersee in Grainau and Hotel Das Rübezahl in Schwangau. Verified all six exact links and commission disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Existing link reviews remain due 3 January. Bookings and commission remain unverified.
