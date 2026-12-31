@@ -1,3 +1,7 @@
+## Trip.com stays and rental options at Sirmione and Gisborne
+
+Published 857bd921e2a85a11cae76a907efae5b0c969e1a7. Rechecked three provider images and added Discover cards linking Hotel Sirmione Terme and the existing Portside Hotel Gisborne and Gisborne Airport rental links. The Wainui placement identifies central Gisborne as the hotel location and calls out onward travel. Verified all five exact tracked placements and disclosures on Discover and the three camera pages. The first release was blocked by five expired Viator placements. Reverified the two exact Dublin and Cape Town destination URLs and renewed all five placements against the existing partner approval expiry. The corrective release passed Pages and Operations. Trip.com review dates remain 3 January. Bookings and commission remain unverified.
+
 ## Trip.com stays at Bettmeralp, Riederalp and Glacier 3000
 
 Published cb6fad33df6d24833374ef9fcd4d14101949e34f. Rechecked provider stills for Bettmeralp village, Riederfurka and Glacier 3000 at Reusch. Added Discover cards with five existing owner-generated Trip.com hotel links. Hotel Slalom and Hotel Aletsch serve Bettmeralp, Hotel Restaurant Silbersand and Golfhotel Riederhof serve Riederalp, and The Glacier Hotel is a Les Diablerets base with separate onward travel to Col du Pillon. Verified all five tracked links and commission disclosure on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Original 3 January link-review deadlines remain. Booking and commission outcomes remain unverified.
