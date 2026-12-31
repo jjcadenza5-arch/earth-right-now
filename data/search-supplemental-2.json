@@ -3045,8 +3045,8 @@
     "playback": "EXTERNAL",
     "officialUrl": "https://prowebcam.ch/webcam/faulensee/",
     "attribution": "prowebcam.ch — Faulensee southeast-facing webcam",
-    "checkedAt": "2026-12-13T08:17:58Z",
-    "lastSuccessfulCheck": "2026-12-13T08:17:58Z",
+    "checkedAt": "2026-12-31T11:36:00Z",
+    "lastSuccessfulCheck": "2026-12-31T11:36:00Z",
     "quality": 77,
     "freshness": 90,
     "moment": 75,
@@ -3068,7 +3068,7 @@
     ],
     "sourceUrl": "https://prowebcam.ch/webcam/faulensee/",
     "story": "Look southeast over Faulensee rooftops and Lake Thun in a refreshed still. Low cloud can hide the distant mountain backdrop; check local dining, accommodation and shore access separately before visiting.",
-    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. The image showed Lake Thun, shoreline and snow-dusted mountains. HTTP Last-Modified Sun, 13 Dec 2026 08:11:04 GMT. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the 816×459 provider still marked 31 Dec 2026 12:30 CET. Lake Thun and the shoreline were visible under low cloud."
   },
   {
     "provider": "Grimmialpbergbahnen Diemtigtal AG / prowebcam.ch",
@@ -4741,8 +4741,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
-    "checkedAt": "2026-12-21T05:36:28.958Z",
-    "lastSuccessfulCheck": "2026-12-21T05:36:28.958Z",
+    "checkedAt": "2026-12-31T11:36:00Z",
+    "lastSuccessfulCheck": "2026-12-31T11:36:00Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -4753,7 +4753,7 @@
     "story": "Look south from Stöhrhaus toward the Berchtesgaden valley. Before sunrise, lights can show through low cloud while the ridges remain dark. Check current hut and mountain-route notices separately.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/infos/",
     "rightsBasis": "Exact camera-specific information explicitly permits links to this camera page. ERN uses an ordinary attributed external page handoff only. No image, thumbnail, logo, crop, iframe, timelapse or video is copied or reused; conditional image permissions are not exercised and no operator endorsement is implied.",
-    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:36:28.958Z. Image dated 21 December 2026 at 06:30 CET. Stöhrhaus south view, dark ridge and valley lights beneath cloud. Limited visibility before sunrise."
+    "freshnessEvidence": "Decoded the 1200×675 Stöhrhaus image marked 31 Dec 2026 12:30 CET. Cloud obscured most of the mountain view."
   },
   {
     "id": "germany-zugspitze-summit-current",
@@ -6538,8 +6538,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.foto-webcam.eu/webcam/kampenwand/",
     "officialUrl": "https://www.foto-webcam.eu/webcam/kampenwand/",
-    "checkedAt": "2026-12-05T14:06:28Z",
-    "lastSuccessfulCheck": "2026-12-05T14:06:28Z",
+    "checkedAt": "2026-12-31T11:36:00Z",
+    "lastSuccessfulCheck": "2026-12-31T11:36:00Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -6550,7 +6550,7 @@
     "story": "Look north from Kampenwand across wooded foothills to Lake Chiemsee and its islands. Foreground paths and rock faces frame the wider Chiemgau landscape, while changing light affects the distant lake view.",
     "rightsSourceUrl": "https://www.foto-webcam.eu/webcam/kampenwand/infos/",
     "rightsBasis": "Camera-specific information explicitly permits links to the exact webcam page. ERN uses an attributed external page handoff. Conditional image-use terms remain with the provider. ERN stores no camera image, thumbnail, crop, logo or video.",
-    "freshnessEvidence": "Reviewed the provider JPEG on 5 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 13:59:56 GMT. Daylight view of the destination. External provider only.",
+    "freshnessEvidence": "Reviewed the 1200×675 Andachtskreuz still marked 31 Dec 2026 12:30 CET. Nearby trees were visible, while fog obscured the view toward Chiemsee.",
     "aliases": [
       "Kampenwand",
       "Andachtskreuz",
