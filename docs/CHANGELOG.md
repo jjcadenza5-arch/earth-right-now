@@ -1,3 +1,7 @@
+## Next 100 practical questions, batch 1 of 26
+
+Published 710ff2544b15d45416e3e0e1fab4120c8a27fc07. Added 26 questions and answers about using reviewed ERN cameras before a visit. Verified all 26 answers and provider links on the public deployment. All 26 pages carry noindex under current source status. This batch brings the overall question count to 286 and leaves 74 in the new 100-question round.
+
 ## 100 trip-planning questions from camera to booking
 
 Published b1c838ae3e9a9d0af1bb7150f39cc1745788622b. Added 100 location-specific questions across 50 public camera pages covering stays, transport, tickets, tours and activities. Discover highlights eight questions. Answers are free to read. Selected existing affiliate links render only through the existing current-camera, partner and offer checks, with a visible commission disclosure. Verified all 100 answers, 133 tracked link placements on 42 of the pages, and the eight Discover links. Forty-two pages were index-eligible at verification. Pages, Syntax and Operations passed. Click and commission effects remain unverified.
