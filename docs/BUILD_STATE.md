@@ -1,3 +1,7 @@
+## Trip.com stays for Bettmerhorn, Moosfluh and Mount Ruapehu
+
+Published a39a208d2edc0e09dc8ea1d62de5b104e51c1bd2. Rechecked three recent provider images, including the GeoNet north frame before dawn. Surfaced six existing owner-generated Trip.com hotel links on Discover. The cards explain the onward travel from Bettmeralp, Brig, Whakapapa Village or Waimarino. Verified each exact tracked link and commission disclosure on Discover and the corresponding camera page. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission outcomes remain unverified.
+
 ## Trip.com stays for three Adelboden camera locations
 
 Published 743552aeb462597e0061e05bf7a9aa4d8d1f6cf2. Reviewed three recent provider panoramas at Engstligenalp, Tschentenalp and Sillerenbühl and added six existing owner-generated Trip.com hotel links to their Discover cards. All hotels are in Adelboden village and the cards explain onward travel. Verified the six exact affiliate links and commission disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Existing link reviews remain due 3 January. Bookings and commissions remain unverified.
