@@ -3163,8 +3163,8 @@
     "playback": "EXTERNAL",
     "officialUrl": "https://www.muriwaigolfclub.co.nz/",
     "attribution": "Muriwai Golf Links / windsurf.co.nz — course webcam",
-    "checkedAt": "2026-10-29T04:19:19Z",
-    "lastSuccessfulCheck": "2026-10-29T04:19:19Z",
+    "checkedAt": "2026-12-31T15:52:00Z",
+    "lastSuccessfulCheck": "2026-12-31T15:52:00Z",
     "quality": 82,
     "freshness": 90,
     "moment": 75,
@@ -3186,7 +3186,7 @@
     ],
     "sourceUrl": "https://www.muriwaigolfclub.co.nz/webcam",
     "story": "Look across Muriwai’s rolling golf-course fairways, bunkers and coastal hills in a refreshed still. Check tee-time availability, green fees, cancellation conditions and course access directly with the club before visiting.",
-    "freshnessEvidence": "Exact club-published1920x1080 UNetworkCameraImage.ashx?controlId=142765 visually inspected: fairways, bunkers, trees and coastal hills legible, small ocean glimpse at far right. No individuals identified or personal activities assessed. Printed29/10/2026 17:15:06 lacks timezone/offset; Pacific/Auckland NZDTUTC+13 inferred04:15:06Z. HTTP200 response Date04:17:02Z is retrieval/server-response context, not capture/upload proof; no Last-Modified supplied. Club HTML requests300000ms refresh; still image, not video. Camera clock precision unverified; no current playability, opening, booking availability or beach/water safety inferred. Review completed 2026-10-29T04:19:19Z."
+    "freshnessEvidence": "Reviewed the club-linked 1920×1080 still marked 31 Dec 2026. Fairways and coastal hills visible in the earlier daylight frame; no Last-Modified supplied."
   },
   {
     "country": "New Zealand",
@@ -3205,8 +3205,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-10-29T04:33:34Z",
-    "lastSuccessfulCheck": "2026-10-29T04:33:34Z",
+    "checkedAt": "2026-12-31T15:52:00Z",
+    "lastSuccessfulCheck": "2026-12-31T15:52:00Z",
     "id": "nz-orewa-beach-current",
     "placeId": "nz-orewa-beach",
     "title": "Ōrewa — Beach",
@@ -3225,7 +3225,7 @@
     "story": "Look over Ōrewa’s sandy beach and nearshore water in a refreshed still. The view is soft and the distant horizon can be indistinct; check official water-quality, patrol and access advice separately before visiting.",
     "rightsSourceUrl": "https://www.orewasurfclub.org.nz/webcam-cameras",
     "rightsBasis": "Club explicitly identifies windsurf.co.nz as camera supplier/operator and publishes the exact4winds.co.nz still. Reviewed club webcam/café pages contain no incoming-link restriction or media licence. Attributed ordinary external club-page link and original description only; no image, thumbnail, iframe, logo or provider prose copied/embedded. No provider-wide terms review or media-reuse permission inferred.",
-    "freshnessEvidence": "Exact club-published800x600 https://4winds.co.nz/webcam/orewa1.jpg visually inspected: sand, shore break and water legible, soft image and indistinct distant horizon. Printed29/10/2026 17:28:15 lacks offset; AucklandNZDTUTC+13 inferred04:28:15Z. Independent Last-Modified04:28:13Z is upload context, two seconds before printed capture clock; clock synchronisation/precision unverified. Retrieved04:29:23Z HTTP200. Cache max-age604800 can retain an old frame: visitors must inspect the provider timestamp, no continuous-video claim. No water safety, patrol, café opening or booking inferred. Review completed 2026-10-29T04:33:34Z."
+    "freshnessEvidence": "Reviewed the surf club’s second 800×600 webcam image, marked 31 Dec 2026 21:54:42 NZDT. HTTP Last-Modified 08:54:50 UTC. Darkness limited visibility."
   },
   {
     "country": "New Zealand",
