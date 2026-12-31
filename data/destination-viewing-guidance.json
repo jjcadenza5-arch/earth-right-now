@@ -1080,6 +1080,81 @@
     ],
     "little-bay-sint-maarten": [
       "Open the coastal view and look from the beach out toward the ship traffic. Check the view time and confirm directions to the specific beach access you plan to use."
+    ],
+    "tbilisi-center": [
+      "Open the EarthCam view and look from the Mtkvari toward Narikala. Compare nearby river detail with the distant ridge before choosing when to go."
+    ],
+    "flam-aurlandsfjord": [
+      "Open the Norway’s Best camera and check how much of the opposite shore is visible. If you’re catching a boat, confirm the pier and departure separately."
+    ],
+    "amden-walensee": [
+      "Look toward the lake in the tourism camera and check whether the far shore stands out through haze. Check the image time and pick a public viewpoint using local visitor information."
+    ],
+    "lake-lucerne": [
+      "Use the navigation company’s view to see how much of the shore and horizon is visible. Open the timetable separately for your actual boarding pier and return sailing."
+    ],
+    "blouberg-table-mountain": [
+      "Look across Table Bay and see whether the mountain outline stands out against the sky. Check the still’s timestamp and look again if cloud hides the top."
+    ],
+    "perdido-key-beach": [
+      "Open the beach view and look along the visible sand and toward the horizon. Use the image time to judge whether it reflects the light you expect on arrival."
+    ],
+    "sasagawa-nagare": [
+      "Open the city camera and check where the coastline fades into haze. If you’re planning a stop, use local visitor information for your specific access point."
+    ],
+    "chihshang-paradise-road": [
+      "Compare the fields in the foreground with the ridge behind them. Check when the image was made and use local route information to plan your ride."
+    ],
+    "ponte-di-legno-adamello": [
+      "Open the resort view nearest the area you plan to visit. Compare the visible terrain with the image time, then check current lift or trail information for your route."
+    ],
+    "pleasant-beach-lake-ontario": [
+      "Open the hotel’s view and look toward the horizon. Check the capture time and confirm public access to the stretch of shore you want to visit."
+    ],
+    "maui-hale-pau-hana": [
+      "Open the hotel camera and look along the visible coast to see where the light is falling. Check local information for access to the part of the beach you plan to walk."
+    ],
+    "bergen-ulriken": [
+      "Compare the nearby mountain terrain with the city below. Check the image time and confirm the route and return transport you plan to use."
+    ],
+    "cold-lake-marina": [
+      "Open the city camera and look beyond the marina to see how far you can make out the water and skyline. Check the frame time if visibility is changing."
+    ],
+    "st-johns-harbour": [
+      "Look from the near harbour toward the far side of the water in the CBC view. Check what is visible beyond the foreground before choosing a time for your walk."
+    ],
+    "metung-gippsland-lakes": [
+      "Open the Metung Hotel view and compare the near waterfront with the distance over the lake. Check the picture time and confirm the start point of any booked outing."
+    ],
+    "skeikampen-ski": [
+      "Use the resort view to see how much of the snowy terrain and skyline is visible. Check the timestamp and the lift report for your intended starting point."
+    ],
+    "coogee-randwick-beaches": [
+      "Choose the council view for the beach you plan to visit. Look at its timestamp and the visible stretch of sand, then use local beach information for access."
+    ],
+    "boston-harbor-islands": [
+      "Choose the Boston Light view for visibility around the lighthouse. For travel, check the ferry operator’s current departure pier, destination island and return times."
+    ],
+    "diano-marina": [
+      "Open the beach view and look from the near shore toward the horizon. Use the timestamp to see when that light and visibility were captured."
+    ],
+    "waikiki-beach": [
+      "Check the beach camera for the light, visible shoreline and activity in that part of Waikiki. Use a map to choose the access point for your planned walk."
+    ],
+    "sottomarina-chioggia": [
+      "Look along the visible coast and compare the foreground with the far shoreline. Check the time of the view and confirm the access point you intend to use."
+    ],
+    "rio-copacabana": [
+      "Open the camera and look at the visible stretch of beach and Rio shoreline. Check the time and choose a meeting point based on the section you want to visit."
+    ],
+    "torres-del-paine": [
+      "Check whether the mountains are visible beyond the nearer Río Serrano landscape. Use the view for orientation and current park notices to plan your route."
+    ],
+    "boulders-beach": [
+      "Start with the visible colony area, then watch the edges for movement. Check the current image or playback status before looking again."
+    ],
+    "orpen-kruger": [
+      "Scan the open part of the SANParks view, then look for movement along the edges. If nothing is visible, check the camera again later for a different moment."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1389,7 +1464,32 @@
     "marco-island-beach": "How clear is the Marco Island beach view before I go down to the shore?",
     "dublin-temple-bar": "Can I get a sense of street activity before walking through Temple Bar?",
     "chicago-lakefront": "Can I see the Chicago skyline before walking around Museum Campus?",
-    "little-bay-sint-maarten": "What can I see beyond the beach at Little Bay before visiting?"
+    "little-bay-sint-maarten": "What can I see beyond the beach at Little Bay before visiting?",
+    "tbilisi-center": "Can I see Narikala before heading out along Tbilisi’s river?",
+    "flam-aurlandsfjord": "Can I see across Aurlandsfjord before walking down to the waterfront in Flåm?",
+    "amden-walensee": "Is Lake Walensee visible from Amden before I go out?",
+    "lake-lucerne": "Can I check the view across Lake Lucerne before taking a boat?",
+    "blouberg-table-mountain": "Is Table Mountain visible from Bloubergstrand before I go for photos?",
+    "perdido-key-beach": "How much of the shoreline can I see before a walk at Perdido Key?",
+    "sasagawa-nagare": "Can I see the Sasagawa Nagare coast before heading out from Murakami?",
+    "chihshang-paradise-road": "Are the mountains visible behind the fields before I ride along Paradise Road?",
+    "ponte-di-legno-adamello": "What can I check before heading out from Ponte di Legno?",
+    "pleasant-beach-lake-ontario": "Can I check the view over Lake Ontario before going to Pleasant Beach?",
+    "maui-hale-pau-hana": "What does the Maui shoreline look like before a walk near Hale Pau Hana?",
+    "bergen-ulriken": "Can I see Bergen from the Ulriken area before going up?",
+    "cold-lake-marina": "How clear is the lake view before I walk down to Cold Lake Marina?",
+    "st-johns-harbour": "Can I see across St. John’s Harbour before heading to the waterfront?",
+    "metung-gippsland-lakes": "Can I see across the water from Metung before a lakeside visit?",
+    "skeikampen-ski": "What does the mountain look like before I choose a ski day at Skeikampen?",
+    "coogee-randwick-beaches": "Which Randwick camera should I check before going to Coogee?",
+    "boston-harbor-islands": "Can I see Boston Light before planning a trip to the harbour islands?",
+    "diano-marina": "Can I see the Mediterranean shoreline before going to Diano Marina?",
+    "waikiki-beach": "What does the Waikiki waterfront look like before I walk down?",
+    "sottomarina-chioggia": "Can I see how far the beach stretches from the Sottomarina camera?",
+    "rio-copacabana": "Can I check the light over Copacabana before a waterfront walk?",
+    "torres-del-paine": "Can I see the mountains from Río Serrano before heading into Torres del Paine?",
+    "boulders-beach": "Where should I look for penguins on the Boulders Beach camera?",
+    "orpen-kruger": "How can I watch for wildlife on the Orpen camera?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
