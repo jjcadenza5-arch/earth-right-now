@@ -2228,6 +2228,29 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "italy-sirmione-lake",
+    "Sirmione, Italy",
+    "Stay in the historic centre",
+    "Ask the hotel about arrival and parking if you plan to drive into Sirmione’s old town.",
+    "trip-com-hotel-3485468"
+  ],
+  [
+    "nz-gisborne-river-marina",
+    "Gisborne River & Marina, New Zealand",
+    "Stay near the river and port",
+    "Choose a central base for the waterfront and check the rental desk’s hours if you’re flying into Gisborne.",
+    "trip-com-hotel-744904",
+    "trip-com-car-rental-gisborne-airport--nz-gisborne-river-marina"
+  ],
+  [
+    "nz-gisborne-wainui-beach",
+    "Wainui Beach, New Zealand",
+    "Visit the beach from Gisborne",
+    "The hotel is in central Gisborne. Plan onward travel to the beach and check daylight conditions before setting out.",
+    "trip-com-hotel-744904--nz-gisborne-wainui-beach",
+    "trip-com-car-rental-gisborne-airport--nz-gisborne-wainui-beach"
+  ],
+  [
     "swiss-bettmeralp-village",
     "Bettmeralp, Switzerland",
     "Stay in the mountain village",
