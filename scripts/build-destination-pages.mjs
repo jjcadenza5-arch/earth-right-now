@@ -2228,6 +2228,27 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "japan-tsurumi-garan",
+    "Mount Tsurumi and Beppu, Japan",
+    "Stay near Beppu Station",
+    "Use Beppu as your base and plan the separate trip to the mountain area.",
+    "trip-com-hotel-112864248"
+  ],
+  [
+    "japan-mount-tokachi",
+    "Mount Tokachi, Hokkaido, Japan",
+    "Stay in Shirogane Onsen",
+    "Check the road and seasonal access to the mountain before planning an outing from Shirogane Onsen.",
+    "trip-com-hotel-1483456"
+  ],
+  [
+    "japan-ito-ohara-coast",
+    "Itō and the Ōhara coast, Japan",
+    "Stay in central Itō",
+    "Compare the hotel’s location with the shoreline you want to visit and allow time for the onward trip.",
+    "trip-com-hotel-5529110"
+  ],
+  [
     "italy-sirmione-lake",
     "Sirmione, Italy",
     "Stay in the historic centre",
