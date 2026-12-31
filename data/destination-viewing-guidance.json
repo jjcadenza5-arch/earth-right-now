@@ -390,6 +390,246 @@
     "japan-shinchitose2-stv-view": [
       "Open the STV camera and check the timestamp for a recent look at visibility over the runway and airport grounds. The photo on this page is archival.",
       "For a flight, check your airline’s status. If you’re continuing to Sapporo, check the train schedule or confirm your rental car pickup location before leaving the terminal."
+    ],
+    "nz-orewa-beach": [
+      "Open the surf club’s beach still and look at how far the water reaches toward the promenade and whether you can see the horizon.",
+      "Check the image time before choosing when to go. For swimming, use the surf club’s patrol information and local water-quality notices."
+    ],
+    "nz-muriwai-golf-links": [
+      "Look for the exposed sections of fairway, bunkers and coastal hills on the club’s camera. This gives you a feel for the course setting.",
+      "Check the forecast and ask the club about tee times and course conditions for the time you plan to play."
+    ],
+    "farchant-zugspitze": [
+      "Open the Farchant village panorama and look for the ridge above the rooftops. The tourism page also lists a separate Zugspitze view for comparison.",
+      "Check the summit operator’s current timetable if you decide to head uphill."
+    ],
+    "us-ski-santa-fe": [
+      "Open the Base Cam on the resort website. Look for activity around the lower slope and check how much of the run you can see from the lodge.",
+      "If you intend to ski higher up, compare the Quad Cam and check the resort’s lift and trail report."
+    ],
+    "swiss-moosfluh-aletsch": [
+      "Look for near snow and distant ridges in the Moosfluh image. Cloud can leave the foreground clear while hiding the longer view toward the glacier.",
+      "Check the image time and the Moosfluh lift’s operating information before leaving Riederalp."
+    ],
+    "swiss-bettmerhorn": [
+      "Open the Bettmerhorn panorama for an upper-mountain view above Bettmeralp. Look for gaps in the cloud over the snow-covered terrain and distant ridges.",
+      "Check the Bettmerhorn lift schedule for your visit and allow time to reach its village station."
+    ],
+    "nz-ruapehu": [
+      "Check the timestamp on GeoNet’s northern still and look for the mountain outline above the foreground trees. Before dawn, distant detail can be hard to see.",
+      "For a ski-area visit, use Whakapapa’s conditions report and check the road to your destination."
+    ],
+    "swiss-sillerenbuehl": [
+      "Open the panorama and compare the nearby snow with the line of peaks across the valley. Moving cloud can change the amount of mountain detail visible.",
+      "Use the current lift report to check the route and the return service you plan to take."
+    ],
+    "swiss-tschentenalp": [
+      "Start with the Tschentenalp panorama and look at how far you can see past the lift and the nearby snowy ridge.",
+      "Check the provider’s image time, then confirm the gondola schedule before walking to its village station."
+    ],
+    "swiss-engstligenalp": [
+      "Open the Engstligenalp panorama and look from the nearby buildings out toward the mountains around the plateau. Compare the visibility in the foreground with the skyline.",
+      "Check the operator’s cable-car times and the status of the activity you plan to do on the plateau."
+    ],
+    "japan-akaigawa-stv-view": [
+      "Compare the resort’s Asari Peak view with the Mountain Center view. Start at the base if you want to see the arrival area, and open Asari Peak for the upper slopes.",
+      "Read the resort’s lift report for the route you want to ski and check each image time separately."
+    ],
+    "japan-grandeco-resort": [
+      "Open the mountaintop camera on Grandeco’s resort page. Compare the visible run with the mountain outline and check the timestamp in Japan time.",
+      "After dark, floodlights may show nearby snow while the wider view stays dim. Use the resort report to plan your lift and run choices."
+    ],
+    "nz-fox-glacier": [
+      "Open the Snowgrass camera collection and start with the valley view. Compare it with a view aimed higher toward the ice to see where cloud is sitting.",
+      "Check the image times. If you are booking a walk or flight, confirm the meeting point and the operator’s decision for your departure."
+    ],
+    "ca-sun-peaks-resort": [
+      "Choose Village Day Lodge Slopeside on the resort camera page. Look at the snow near the lodge and how far you can see up the lower slope.",
+      "For an upper-mountain outing, compare the summit views and check the resort’s open-lift report."
+    ],
+    "austria-ramsau-lindenhof": [
+      "Open the Lindenhof image and look beyond the village buildings and trees for the mountain. Nearby snow can be easy to see even when the Dachstein is in cloud.",
+      "Check the image time and consult the local report for the route or cross-country trail you want to use."
+    ],
+    "swiss-riederalp-village": [
+      "Follow the chairlift line in the Riederfurka image and check where the hillside disappears into cloud. The nearest trees give you a reference point when visibility is poor.",
+      "Use the lift operator’s current status and confirm your connections for both directions."
+    ],
+    "swiss-bettmeralp-village": [
+      "Use the village camera to look at the nearest rooftops and compare them with the far side of the village. The close view stays useful when fog cuts off the mountains.",
+      "Check the image time and confirm the cable car serving your arrival station."
+    ],
+    "switzerland-glacier3000": [
+      "Open the Reusch camera to compare near snow with the rocky slopes farther back. Check the capture time, especially when the ridge fades into cloud.",
+      "Check the resort’s current operations for your chosen lift and the separate route to the departure station."
+    ],
+    "nz-whakapapa": [
+      "Use the resort report’s named camera views. Start with Happy Valley for that part of the ski area, then compare a higher view if your plans take you uphill.",
+      "Check when each camera updated and read the resort report for facility operations and road access."
+    ],
+    "japan-mount-aso": [
+      "Open the JMA Kusasenri still and look for the shape of the ridge and how much of it is in cloud. The image time tells you when that view was taken.",
+      "For a crater visit, use official access and volcanic notices to plan your route."
+    ],
+    "mendoza-plaza-independencia": [
+      "Choose Plaza Independencia on the city camera page. Use the frame to see the square’s light and activity around the paths you can see.",
+      "If the square is your meeting point, ask for an exact corner or map pin before you leave."
+    ],
+    "finland-himos": [
+      "Compare the western and northern views on the resort’s webcam page. Check whether you can see uphill from each camera and note the time of each image.",
+      "Use the resort’s operating report for the slope and lift you plan to start on."
+    ],
+    "finland-yllas": [
+      "Open the north resort still and look for nearby slope features and light. A distant ridge can disappear in cloud while the foreground stays visible.",
+      "Check when the still was captured and use the resort report to choose your starting side and lift."
+    ],
+    "wanaka-roys-peak-town-view": [
+      "Open the current image and look toward the township and the slopes around it. Check the printed time because the last daylight view can stay visible overnight.",
+      "For a climb, use the latest local forecast and check track notices for the route rather than judging the upper trail from the town view."
+    ],
+    "south-korea-muju-deogyusan": [
+      "Open the refreshed Seolcheon ski-area still and look at the visible snow and slope lighting. Check the image time if you are comparing it with your planned session.",
+      "Use Deogyusan Resort’s current lift and slope information for the run you want to ski."
+    ],
+    "kyoto-kiyomizuzaka": [
+      "Open the Kyoto camera and look at the part of the approach street visible in the frame. It can help you choose whether to walk up now or visit another part of Higashiyama first.",
+      "Check the temple’s visiting hours and allow extra time if you are joining a group at the top of the hill."
+    ],
+    "kyoto-fushimi-inari": [
+      "Open the official Kyoto camera from the Earth views section and look at the visitor activity in the part of the approach shown.",
+      "Treat it as a snapshot of that area. Give yourself extra time if you plan to continue farther up the trail."
+    ],
+    "kyoto-kifune-shrine": [
+      "Look at the light and visible activity around the shrine’s camera viewpoint. It can help you judge what you might see on arrival.",
+      "Check transport for the onward journey and leave enough time for the return trip."
+    ],
+    "levi-ski-resort": [
+      "Open the village view and look at the snow and street lighting in the scene. Compare the visible foreground with the edge of the village if visibility is low.",
+      "For skiing, check the resort’s lift and slope report separately, especially for a late outing."
+    ],
+    "volcan-tajogaite": [
+      "Open the Webcam La Palma view and look at the outline of the cone against the sky. Cloud and time of day can make a big difference to the visible terrain.",
+      "Use official visitor information and any booked guide’s instructions to decide where you can go."
+    ],
+    "verbier": [
+      "Open Verbier’s webcam collection and compare a mountain view with a lower view. Look for the cloud line to see which parts of the landscape are visible.",
+      "Check lift status for the route you plan to use and allow time for your last connection back."
+    ],
+    "auckland-viaduct-harbour": [
+      "Open the harbour camera and look for the light over the water and activity near the boats. The view helps you choose between heading down now and waiting for better light.",
+      "If you’re catching a ferry, use the ferry operator’s pier and departure information for that journey."
+    ],
+    "canada-panorama-mountain": [
+      "Open the resort camera network and compare the lower view with the summit view. Look for the height at which the slope disappears into cloud.",
+      "Check the current lift report for the route that connects the places you want to ski."
+    ],
+    "nossob-kgalagadi": [
+      "Open the SANParks still when the scene is well lit and look for movement near the water or along the edges of the frame. Recheck the time if the picture looks unchanged.",
+      "For an in-person visit, plan around park access and gate information. The camera gives a glimpse of one part of Nossob."
+    ],
+    "us-acadia-jordan-pond": [
+      "Open the National Park Service camera and check the capture time. Daylight makes it easier to look past the foreground toward the water and mountains.",
+      "Use the park’s current access information to plan your visit to Jordan Pond."
+    ],
+    "us-smokies-newfound-gap": [
+      "Open the National Park Service’s southeast view and look to see whether the ridges separate clearly or disappear into haze.",
+      "Check the park’s current road notices before setting out, especially if you are crossing the mountains."
+    ],
+    "thailand-phuket-karon": [
+      "Open the Karon Beach camera and look at the visible stretch of sand, shoreline and light. This gives you a sense of the beach before deciding when to go.",
+      "For swimming, follow the local beach flags and lifeguards’ advice when you arrive."
+    ],
+    "singapore-woodlands-causeway": [
+      "The linked LTA view faces toward Johor from Woodlands. Check its timestamp before using it as a snapshot of vehicles on that route.",
+      "Use the border and transport operators’ current information to plan travel time and any onward bus connections."
+    ],
+    "yellowstone-biscuit-basin": [
+      "Open the USGS view and look at visibility across the basin. Cloud, steam and light can each change what is visible in one frame.",
+      "Check Yellowstone National Park’s current site and road notices to find out where visitors can go."
+    ],
+    "swiss-titlis-summit": [
+      "Start with the summit panorama. If only nearby structures are visible, open a lower camera to see whether the cloud is at the summit or lower down.",
+      "Before leaving Engelberg, check the operator’s current lift status for the route to the view you want."
+    ],
+    "zermatt-matterhorn": [
+      "Open the Zermatterhof panorama and look beyond the church tower and rooftops. The village can be clear while the Matterhorn stays in cloud.",
+      "Check the image time before deciding whether to head out now or look again later."
+    ],
+    "japan-okurayama-stadium": [
+      "Open the STV still and compare the foreground ski-jump structures with the distant city skyline. That contrast helps you see how much haze is in the view.",
+      "Check the image time and the venue’s visitor information before choosing when to go up."
+    ],
+    "switzerland-bern-casino": [
+      "Look across the roofline for the cathedral tower and toward the Aare on the right. At low light the illuminated tower is easier to pick out than the rest of the city.",
+      "Check the frame time and compare the visible sky with the forecast for the time you’ll spend outside."
+    ],
+    "nz-okahu-bay": [
+      "Open the still and look toward the coastal hills beyond the harbour. If the hills are hard to make out, the wider view may be hazy even when the foreground is clear.",
+      "Check the capture time and use waterfront access information for the walk itself."
+    ],
+    "japan-sapporo-station": [
+      "Open the STV view to look at visibility across the tracks and covered platforms. Check when the still was captured, especially during snowfall.",
+      "For a train’s departure, platform or delay, use the railway operator’s current information."
+    ],
+    "japan-ohdori4-stv-view": [
+      "Open the STV image and look across the park for the tower and skyline. Check the timestamp and framing because the direction shown can change.",
+      "For an event visit, confirm its location and hours before choosing which part of the park to walk to."
+    ],
+    "nz-franz-josef-glacier": [
+      "Look at the steep valley walls and then check how high the clear view extends. Low cloud may hide the upper valley while the lower streams are visible.",
+      "Check the frame time. For a walk, use current track notices, and for a flight use the operator’s departure decision."
+    ],
+    "us-smokies-look-rock": [
+      "Open the park camera and look for how many layers of ridges you can make out. Haze can leave close slopes visible while hiding the far horizon.",
+      "Check the image time and use the park road information for your intended approach."
+    ],
+    "germany-rosenheim": [
+      "Open the south-facing image and look past the roofs and church towers for the farther horizon. The rooftops give you a reference point if the distance is hazy.",
+      "Use the timestamp to see whether the image reflects the time you plan to go out."
+    ],
+    "japan-rusutsu": [
+      "Open the West Mountain view for the lower slopes, and check the resort’s snow ruler only if you want the reading from its separate Mount Isola location.",
+      "Use the lift and run report to choose your first route and confirm connections between resort areas."
+    ],
+    "nz-castle-hill": [
+      "Look past the trees for the slopes of Mount Cloudesley and the ridgeline behind the village. Check when the camera image was taken.",
+      "If you are heading to a walk, check the route and access information for your specific starting point."
+    ],
+    "nz-waipara": [
+      "Open the camera looking toward State Highway 7 and look past the junction to the foothills. It gives a quick view of the landscape and visible weather near the junction.",
+      "For onward travel, check the official road status for the full route you plan to drive."
+    ],
+    "nz-feilding": [
+      "Use the north-facing airfield image and look beyond the hangars and fields for the cloud line. Check when the view was captured.",
+      "Use the local forecast for conditions along your intended route."
+    ],
+    "nz-mount-dobson": [
+      "Open the view from the top of the T-bar and look at the contrast between the near rocky slope and the distant ridges. Low cloud can hide the farther view.",
+      "For skiing, use the resort’s current road and lift information before leaving."
+    ],
+    "nz-te-anau-airport": [
+      "Look past the open grass foreground for the line of ridges west of the airport. Check the timestamp and whether low cloud is covering the mountains.",
+      "If you are travelling farther into Fiordland, check the forecast and road information for that route."
+    ],
+    "nz-stewart-island-oban": [
+      "Look across the bay to the wooded shoreline and check how much of it is visible. The image can help you picture what the waterfront will look like on arrival.",
+      "Use the ferry operator’s status for your sailing and confirm the departure point separately."
+    ],
+    "nz-hawera": [
+      "Open the west-facing aeroclub view to look beyond the grounds across the flat farmland. Check whether you can see the distant horizon and when the image was captured.",
+      "Compare it with the weather forecast for the places you’ll actually visit."
+    ],
+    "nz-waipukurau": [
+      "Use the airfield camera to look over the near fields toward the low hills. Haze or a low cloud line can hide the boundary between hills and sky.",
+      "Check the frame time and use the local forecast for the time of your outing."
+    ],
+    "nz-haast": [
+      "Open the camera and look beyond the foreground to the field and treeline. The height of the cloud over that scene gives a local indication of visibility.",
+      "Check official route and weather information for the separate stretches of road you will drive."
+    ],
+    "nz-mount-nicholas": [
+      "Open the lakeside view and look from the pasture across the water toward the slopes in the direction of Queenstown. Compare nearby and distant detail.",
+      "Check the image time. If you want to visit a lakeside location, confirm access for that specific place."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -489,6 +729,66 @@
     "ch-faulensee-lake": "Can I see the far shore of Lake Thun from Faulensee?",
     "nz-jacks-bay-ridge": "Which camera looks across the Bay of Islands from Jacks Bay Ridge?",
     "lajes-pico-harbour": "Where can I check the Lajes do Pico harbour view before a whale-watching trip?",
-    "japan-shinchitose2-stv-view": "Can I check runway visibility before travelling through New Chitose Airport?"
+    "japan-shinchitose2-stv-view": "Can I check runway visibility before travelling through New Chitose Airport?",
+    "nz-orewa-beach": "What does the beach at Ōrewa look like before I head north from Auckland?",
+    "nz-muriwai-golf-links": "What can I see of Muriwai Golf Links before booking a round?",
+    "farchant-zugspitze": "Can I see the mountains from Farchant before choosing a valley or summit outing?",
+    "us-ski-santa-fe": "What does the Ski Santa Fe base area look like before I drive up?",
+    "swiss-moosfluh-aletsch": "How can I check the view from Moosfluh before going up from Riederalp?",
+    "swiss-bettmerhorn": "Can I see the Aletsch mountains from Bettmerhorn before taking the lift?",
+    "nz-ruapehu": "What does Mount Ruapehu look like from the north before I head toward Whakapapa?",
+    "swiss-sillerenbuehl": "Can I see the peaks from Sillerenbühl before leaving Adelboden?",
+    "swiss-tschentenalp": "What does the lift and ridge above Adelboden look like today?",
+    "swiss-engstligenalp": "Can I see across the Engstligenalp plateau before taking the cable car?",
+    "japan-akaigawa-stv-view": "Which Kiroro camera should I open before a ski day?",
+    "japan-grandeco-resort": "How can I check upper-slope visibility at Grandeco before heading up?",
+    "nz-fox-glacier": "Which Fox Glacier webcam should I check before driving from Franz Josef?",
+    "ca-sun-peaks-resort": "Can I see the lower slopes at Sun Peaks before leaving the village?",
+    "austria-ramsau-lindenhof": "Can I see the Dachstein from Ramsau before choosing a winter walk?",
+    "swiss-riederalp-village": "Can I see the Riederfurka slope before heading up from Riederalp?",
+    "swiss-bettmeralp-village": "What does Bettmeralp village look like before I take the cable car up?",
+    "switzerland-glacier3000": "Can I see the snowy terrain from the Glacier 3000 camera before going up?",
+    "nz-whakapapa": "Which Whakapapa webcam should I check before choosing where to start?",
+    "japan-mount-aso": "Can I see the Kusasenri ridgeline before travelling to Mount Aso?",
+    "mendoza-plaza-independencia": "What does Plaza Independencia look like before I head into central Mendoza?",
+    "finland-himos": "Which Himos camera should I check before choosing a slope?",
+    "finland-yllas": "What does the north side of Ylläs look like before I head out?",
+    "wanaka-roys-peak-town-view": "Can I see Wānaka from the Roys Peak webcam before choosing a town or hill outing?",
+    "south-korea-muju-deogyusan": "What does the Seolcheon slope at Muju look like before I go skiing?",
+    "kyoto-kiyomizuzaka": "Can I check Kiyomizu-zaka before walking uphill to Kiyomizu-dera?",
+    "kyoto-fushimi-inari": "How busy does the approach to Fushimi Inari look before I leave for the shrine?",
+    "kyoto-kifune-shrine": "What can I check on the Kifune Shrine camera before going into Kyoto’s hills?",
+    "levi-ski-resort": "What does Levi village look like before I head out in the evening?",
+    "volcan-tajogaite": "Where can I see Volcán Tajogaite before visiting La Palma?",
+    "verbier": "Which view should I check before going up from Verbier village?",
+    "auckland-viaduct-harbour": "Can I see how the Viaduct Harbour waterfront looks before a walk?",
+    "canada-panorama-mountain": "How can I compare village and summit visibility at Panorama Mountain?",
+    "nossob-kgalagadi": "When is it worth opening the Nossob watering-hole camera?",
+    "us-acadia-jordan-pond": "Can I see Jordan Pond and the mountains before heading there in Acadia?",
+    "us-smokies-newfound-gap": "Is there a camera for checking the mountain view before driving to Newfound Gap?",
+    "thailand-phuket-karon": "What does Karon Beach look like before I walk down to the shore?",
+    "singapore-woodlands-causeway": "Which way does the Woodlands Causeway camera look before I cross to Johor?",
+    "yellowstone-biscuit-basin": "What can I see of Biscuit Basin before planning a Yellowstone visit?",
+    "swiss-titlis-summit": "Can I compare summit and lower views before taking the Titlis lifts?",
+    "zermatt-matterhorn": "Can I see the Matterhorn before deciding when to walk through Zermatt?",
+    "japan-okurayama-stadium": "Can I see the Sapporo skyline from Okurayama before visiting the ski jump?",
+    "switzerland-bern-casino": "Can I see Bern’s cathedral and Old Town before setting out on a walk?",
+    "nz-okahu-bay": "How clear is the Auckland harbour outlook before I walk around Ōkahu Bay?",
+    "japan-sapporo-station": "What can I check on the Sapporo Station camera before a train journey?",
+    "japan-ohdori4-stv-view": "Can I see Sapporo TV Tower before walking through Odori Park?",
+    "nz-franz-josef-glacier": "Is the Franz Josef valley visible before I head out for the day?",
+    "us-smokies-look-rock": "Can I see the western Smokies from Look Rock before choosing a scenic stop?",
+    "germany-rosenheim": "Can I check the view over Rosenheim before taking a town walk?",
+    "japan-rusutsu": "Which Rusutsu camera is useful before starting on West Mountain?",
+    "nz-castle-hill": "Can I see the Craigieburn Range before stopping at Castle Hill?",
+    "nz-waipara": "What can I see along the westward view at Waipara Junction?",
+    "nz-feilding": "What does the sky north of Feilding look like before a drive into the countryside?",
+    "nz-mount-dobson": "Can I see the upper slopes at Mount Dobson before heading to the ski area?",
+    "nz-te-anau-airport": "Can I see the western mountains from Te Anau before driving toward Fiordland?",
+    "nz-stewart-island-oban": "What does Halfmoon Bay look like before I head to Oban?",
+    "nz-hawera": "How can I see the sky west of Hāwera before a trip across the plains?",
+    "nz-waipukurau": "Can I see the hills beyond Waipukurau before touring Central Hawke’s Bay?",
+    "nz-haast": "Where can I see the lowland weather around Haast before a West Coast drive?",
+    "nz-mount-nicholas": "What does Lake Wakatipu look like from Mount Nicholas Station?"
   }
 }
