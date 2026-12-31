@@ -1,3 +1,7 @@
+## Completed the next 100 practical questions
+
+Published 50135a0da16e09e87d7e5db6656f6cfd02438ad6. Added the final 24 location-specific camera questions and verified every answer and camera-provider link on the public site. All 24 are publicly readable and noindex under existing camera-status rules. The four batches added 100 questions in total, bringing ERN to 360 practical camera and trip-planning questions.
+
 ## Next 100 practical questions, batch 3
 
 Published f146689c13603ffa9957805813cdd00edddb8aa7. Added and verified 25 practical questions, answers and camera-provider links. All 25 pages are publicly readable and noindex under existing camera-status rules. This round is at 76 of 100, with 24 remaining. ERN has 336 practical questions overall.
