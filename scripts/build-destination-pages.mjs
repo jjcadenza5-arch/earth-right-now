@@ -2228,6 +2228,29 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "ch-faulensee-lake",
+    "Faulensee, Switzerland",
+    "Stay on Lake Thun",
+    "Check how you’ll reach your hotel and the lakeshore if you arrive by public transport.",
+    "trip-com-hotel-2547575"
+  ],
+  [
+    "germany-untersberg-stoehrhaus",
+    "Untersberg and Berchtesgaden, Germany",
+    "Stay in central Berchtesgaden",
+    "Plan the separate journey to your chosen mountain access point. Check the forecast and trail conditions before setting out.",
+    "trip-com-hotel-9917979"
+  ],
+  [
+    "germany-kampenwand-chiemsee",
+    "Kampenwand and Chiemsee, Germany",
+    "Use Rosenheim as a base",
+    "These hotels are in Rosenheim. Allow time to reach Aschau and check the cable car’s operating hours before travelling.",
+    "trip-com-hotel-9045347--germany-kampenwand-chiemsee",
+    "trip-com-hotel-11068205--germany-kampenwand-chiemsee",
+    "trip-com-hotel-75487263--germany-kampenwand-chiemsee"
+  ],
+  [
     "ca-sun-peaks-resort",
     "Sun Peaks, Canada",
     "Stay in the resort village",
