@@ -435,9 +435,10 @@
     "url": "https://www.viator.com/Dublin/d503-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:15:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner opened the ERN Viator Dublin partner link on 2026-10-02 and confirmed it resolves to the Dublin Tours & Excursions destination/results page while retaining ERN partner tracking parameters."
+    "verifiedAt": "2026-12-31T09:13:58.777Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Owner opened the ERN Viator Dublin partner link on 2026-10-02 and confirmed it resolves to the Dublin Tours & Excursions destination/results page while retaining ERN partner tracking parameters.",
+    "verificationNote": "On 31 December 2026 the exact tracked Viator destination URL returned HTTP 200, matched the destination page title, and retained the existing tracking parameters."
   },
   {
     "id": "viator-cape-town-waterfront",
@@ -452,9 +453,10 @@
     "url": "https://www.viator.com/Cape-Town/d318-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:20:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner opened the ERN Viator Cape Town partner link on 2026-10-02 and confirmed it resolves to the Cape Town tours/activities destination page while retaining ERN partner tracking parameters. Applied to ERN place: Cape Town — Table Mountain & Waterfront."
+    "verifiedAt": "2026-12-31T09:13:58.777Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Owner opened the ERN Viator Cape Town partner link on 2026-10-02 and confirmed it resolves to the Cape Town tours/activities destination page while retaining ERN partner tracking parameters. Applied to ERN place: Cape Town — Table Mountain & Waterfront.",
+    "verificationNote": "On 31 December 2026 the exact tracked Viator destination URL returned HTTP 200, matched the destination page title, and retained the existing tracking parameters."
   },
   {
     "id": "welcome-pickups-bangkok-transfer",
@@ -541,9 +543,10 @@
     "url": "https://www.viator.com/Cape-Town/d318-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:20:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Owner opened the ERN Viator Cape Town partner link on 2026-10-02 and confirmed it resolves to the Cape Town tours/activities destination page while retaining ERN partner tracking parameters. Shared Cape Town destination link applied to ERN place: Bloubergstrand — Table Mountain."
+    "verifiedAt": "2026-12-31T09:13:58.777Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Owner opened the ERN Viator Cape Town partner link on 2026-10-02 and confirmed it resolves to the Cape Town tours/activities destination page while retaining ERN partner tracking parameters. Shared Cape Town destination link applied to ERN place: Bloubergstrand — Table Mountain.",
+    "verificationNote": "On 31 December 2026 the exact tracked Viator destination URL returned HTTP 200, matched the destination page title, and retained the existing tracking parameters."
   },
   {
     "id": "viator-petra-jordan",
@@ -956,9 +959,10 @@
     "url": "https://www.viator.com/Dublin/d503-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:15:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Reuses the owner-verified ERN Viator Dublin destination/results link for Dublin Port, another ERN place in Dublin; partner tracking parameters are unchanged."
+    "verifiedAt": "2026-12-31T09:13:58.777Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses the owner-verified ERN Viator Dublin destination/results link for Dublin Port, another ERN place in Dublin; partner tracking parameters are unchanged.",
+    "verificationNote": "On 31 December 2026 the exact tracked Viator destination URL returned HTTP 200, matched the destination page title, and retained the existing tracking parameters."
   },
   {
     "id": "viator-cape-town-camps-bay",
@@ -973,9 +977,10 @@
     "url": "https://www.viator.com/Cape-Town/d318-ttd?pid=P00322254&mcid=42383&medium=link",
     "disclosure": "Affiliate link",
     "verified": true,
-    "verifiedAt": "2026-10-02T16:20:00Z",
-    "expiresAt": "2026-12-31T00:00:00Z",
-    "evidence": "Reuses the owner-verified ERN Viator Cape Town destination/results link for Camps Bay, another ERN place in Cape Town; partner tracking parameters are unchanged."
+    "verifiedAt": "2026-12-31T09:13:58.777Z",
+    "expiresAt": "2027-03-19T16:08:11.000Z",
+    "evidence": "Reuses the owner-verified ERN Viator Cape Town destination/results link for Camps Bay, another ERN place in Cape Town; partner tracking parameters are unchanged.",
+    "verificationNote": "On 31 December 2026 the exact tracked Viator destination URL returned HTTP 200, matched the destination page title, and retained the existing tracking parameters."
   },
   {
     "id": "viator-zermatt-public--randa-valais",
