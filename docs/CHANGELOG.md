@@ -1,3 +1,7 @@
+## Trip.com stays for Takayama and Ski Santa Fe
+
+Published 4f38bc7e4baa8b4152ed7d9db707de981a51950a. Rechecked two timestamped Takayama bridge stills and a changed Ski Santa Fe base snapshot. Added Discover cards with five existing tracked Trip.com hotel links. Ski Santa Fe visitors get explicit guidance on onward travel from town. Verified all five exact tracked links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Bookings and commissions remain unverified.
+
 ## Trip.com stays for Bettmerhorn, Moosfluh and Mount Ruapehu
 
 Published a39a208d2edc0e09dc8ea1d62de5b104e51c1bd2. Rechecked three recent provider images, including the GeoNet north frame before dawn. Surfaced six existing owner-generated Trip.com hotel links on Discover. The cards explain the onward travel from Bettmeralp, Brig, Whakapapa Village or Waimarino. Verified each exact tracked link and commission disclosure on Discover and the corresponding camera page. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission outcomes remain unverified.
