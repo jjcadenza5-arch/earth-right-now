@@ -1,3 +1,7 @@
+## 160 practical camera questions and a Discover entry point
+
+Published ebe5744e0740a75cad6f0408b3989e2cc8787322. Added 60 place-specific questions and answers using the existing reviewed camera registry. Discover now features eight current destinations in the See before you go section, with the question as the link text. Verified all 60 new questions, answers and camera-provider links on the public release, and all eight Discover links. Of the 60 added pages, 24 were index-eligible and in the sitemap at verification, while 36 were public with noindex. Pages, Syntax and Operations passed. Recrawling, search placement and the effect on visitor clicks remain unverified.
+
 ## 100 practical questions on camera pages
 
 Published ba4c09faab7865a5b6f545d95481942492f87c18. Added 96 individually written questions to existing reviewed viewing and visit guidance, alongside the four earlier examples. Placed the questions and answers near each camera and linked the provider. Rephrased dated operational notes where visitors need current operator information. Verified all 100 exact questions on the public release. At verification, 18 pages were index-eligible and in the sitemap and 82 were publicly accessible with noindex under the existing source-status rules. Pages, Syntax and Operations passed. Search indexing and AI citations remain unverified.
