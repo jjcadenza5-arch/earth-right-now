@@ -708,6 +708,81 @@
     ],
     "au-trigg-point": [
       "Open the camera from the surf lifesaving tower and look past the breaking waves toward the horizon. Follow local flags and patrol advice for going into the water."
+    ],
+    "nz-waitangi-estuary": [
+      "Open the council’s Ngaruroro still and look at where the channel meets the coastal strip. Check the date on the daylight image and use the regional visitor guide for access."
+    ],
+    "nz-esk-river-mouth": [
+      "Compare the north and south pictures on the provider page. Use the shoreline in each frame to orient yourself, and read both timestamps before comparing them."
+    ],
+    "swiss-heiden-village": [
+      "Turn the municipal panorama from the houses toward the wooded slopes. Check the capture time first because rotating the image changes your direction within the same still."
+    ],
+    "swiss-wasserfallen-mountain": [
+      "Open the panorama and turn toward the pasture and wooded slopes around the mountain inn. Check the lift’s current hours and confirm your last ride down."
+    ],
+    "swiss-vevey-market": [
+      "Turn the panorama toward the square, then compare the visible pedestrian space with the lakeside view. Use the town’s current notices for any construction detours."
+    ],
+    "swiss-aigle-castle": [
+      "Turn the municipal panorama toward the castle and the rows around it. If mist hides the mountains, use the nearer castle and vineyards to judge what you can see. Check visitor hours separately."
+    ],
+    "swiss-solothurn-harbour": [
+      "Use the tourism panorama to find the harbour and wooded opposite bank. Then check where you want to join the waterfront path on a map."
+    ],
+    "swiss-romanshorn-harbour": [
+      "Turn the panorama from the harbour buildings toward the boats and open water. If you’re catching a boat, check the operator’s departure time and boarding point."
+    ],
+    "swiss-nyon-lakefront": [
+      "Start with the old-town roofs in the tourism panorama and turn toward the lake. Check the image time and look for the shoreline if haze hides the distance."
+    ],
+    "nz-akitio-beach": [
+      "Open the still and look from the picnic-area foreground toward the rocky and sandy shore. Glare can obscure water detail, so use local advice for any plans to enter the water."
+    ],
+    "nz-himatangi-beach": [
+      "Compare the two stills side by side to find the approach, stream mouth and surf. Read both timestamps and check local beach access information before driving out."
+    ],
+    "nz-herbertville-wainui": [
+      "Use the still for the Wainui River, its grassy banks and the hills beyond. If the beach is your destination, check the beach approach and access separately."
+    ],
+    "nz-pipiriki-river": [
+      "Look past the foreground trees to the visible landing and river. For a boat trip, confirm the meeting point, launch arrangements and departure time with your operator."
+    ],
+    "nz-horowhenua-hokio": [
+      "The camera overlooks the vegetated outlet and its low water-control structure. Use the foreground to identify the viewpoint and check official advice for lake access."
+    ],
+    "nz-mangaweka-river": [
+      "Open the river still and follow the gravel banks around the bend toward the pale cliffs. Check the timestamp and use local visitor guidance to find a suitable public stop."
+    ],
+    "germany-bad-urach": [
+      "Open the town-hall still and look at the café terraces, half-timbered façades and light over the square. Check the hours for any café or shop you intend to visit."
+    ],
+    "germany-tuebingen": [
+      "Look for light on the riverside façades and check how much of the church and hillside is visible. Check the frame time if you are planning to take photos."
+    ],
+    "us-redwood-kuchel-coast": [
+      "Open the west-facing still and look over the coastal vegetation to see whether the water and horizon are visible. Check park information for separate forest stops."
+    ],
+    "us-prairie-creek-elk-prairie": [
+      "Look across the open ground toward the forest edge and along the visible parkway. Check when the image was captured, since the still covers one place at one moment."
+    ],
+    "us-jedediah-smith-redwoods": [
+      "Choose the Jedediah Smith campground-side camera for tree trunks, ferns and the forest floor. Check official park information to choose a trail and access point for your visit."
+    ],
+    "us-colorado-national-monument-saddlehorn": [
+      "Open the still near the visitor center and look for the contrast between the near rock and far canyon walls. Check the park’s current road and visitor-center information."
+    ],
+    "us-black-canyon-gunnison-point": [
+      "Open the South Rim camera and compare the nearest rim with the slopes across the canyon. Check the image time and park notices for the route you plan to use."
+    ],
+    "nz-kepler-track-alpine": [
+      "Use the frame to look for visibility over the nearby tussock and rocky ground. For a walk, use the Department of Conservation’s current track and weather information for the full route."
+    ],
+    "nz-routeburn-harris-saddle": [
+      "Look beyond the rocky foreground toward the partly visible lake and the ridges above it. Check the frame time and consult current Department of Conservation track conditions before heading out."
+    ],
+    "au-jurien-bay-coast": [
+      "Choose the west-facing coastal view for the beach and offshore land, or open the harbour angle for the breakwaters. Use official marine information for boating decisions."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -893,7 +968,32 @@
     "switzerland-schwarzsee-lake": "Can I see the far shore before choosing a lakeside walk at Schwarzsee?",
     "italy-cortina-corso-italia": "What can I check before walking along Corso Italia in Cortina?",
     "italy-fiames-sports-ground": "Can I see the valley around Fiames before heading out from Cortina?",
-    "au-trigg-point": "How far can I see along the coast before a walk at Trigg Point?"
+    "au-trigg-point": "How far can I see along the coast before a walk at Trigg Point?",
+    "nz-waitangi-estuary": "Can I see the Waitangi river mouth before choosing a coastal stop?",
+    "nz-esk-river-mouth": "Which Esk River camera shows the coast toward Bay View?",
+    "swiss-heiden-village": "Can I see the hills around Heiden before choosing a village walk?",
+    "swiss-wasserfallen-mountain": "What does the countryside look like at Wasserfallen’s upper station?",
+    "swiss-vevey-market": "What does Place du Marché look like before I walk along the Vevey waterfront?",
+    "swiss-aigle-castle": "Can I see Aigle Castle and the vineyards before visiting?",
+    "swiss-solothurn-harbour": "What can I see across the Aare before a walk near Solothurn’s harbour?",
+    "swiss-romanshorn-harbour": "Can I see the marina before travelling to Romanshorn on Lake Constance?",
+    "swiss-nyon-lakefront": "Can I see the lake from Nyon’s old town before walking down?",
+    "nz-akitio-beach": "What can I check before choosing a picnic spot at Ākitio?",
+    "nz-himatangi-beach": "Which Hīmatangi camera shows the beach approach and which shows the stream mouth?",
+    "nz-herbertville-wainui": "Does the Herbertville camera show the river or the beach?",
+    "nz-pipiriki-river": "Can I see the Whanganui River landing before arriving at Pipiriki?",
+    "nz-horowhenua-hokio": "What part of Lake Horowhenua can I see from the Hōkio camera?",
+    "nz-mangaweka-river": "Can I see the Rangitīkei cliffs before a stop at Mangaweka?",
+    "germany-bad-urach": "What does Bad Urach’s market square look like before I go into town?",
+    "germany-tuebingen": "Can I see Tübingen’s Neckarfront before choosing when to walk by the river?",
+    "us-redwood-kuchel-coast": "Will the Kuchel Visitor Center camera show the Pacific before my Redwood visit?",
+    "us-prairie-creek-elk-prairie": "Where should I look for elk on the Elk Prairie camera?",
+    "us-jedediah-smith-redwoods": "Which Redwood webcam gives a view into the forest?",
+    "us-colorado-national-monument-saddlehorn": "Can I see the canyon layers before stopping at Saddlehorn?",
+    "us-black-canyon-gunnison-point": "Can I see across the Black Canyon before going to Gunnison Point?",
+    "nz-kepler-track-alpine": "What can I check on the Kepler Track alpine image before planning a walk?",
+    "nz-routeburn-harris-saddle": "Can I see the lake and ridgeline on the Harris Saddle camera?",
+    "au-jurien-bay-coast": "Which Jurien Bay camera should I check for the beach or harbour entrance?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
