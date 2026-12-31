@@ -8726,8 +8726,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-bettmerhorn",
-    "checkedAt": "2026-12-13T08:44:01Z",
-    "lastSuccessfulCheck": "2026-12-13T08:44:01Z",
+    "checkedAt": "2026-12-31T15:23:15Z",
+    "lastSuccessfulCheck": "2026-12-31T15:23:15Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8737,7 +8737,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam. ERN links externally to the provider page.",
-    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. Image showed snow-covered mountain terrain and the summit ridge. HTTP Last-Modified 13 December 2026 08:31:29 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the official 1920×1080 panorama marked 31 Dec 2026 16:14:10 CET. Snow and parts of the ridgeline visible."
   },
   {
     "id": "swiss-riederalp-riederfurka-current",
@@ -8792,8 +8792,8 @@
     "sourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
     "officialUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
     "rightsSourceUrl": "https://www.aletscharena.ch/en/webcam/webcam-moosfluh-aletschglacier",
-    "checkedAt": "2026-12-13T08:44:01Z",
-    "lastSuccessfulCheck": "2026-12-13T08:44:01Z",
+    "checkedAt": "2026-12-31T15:23:15Z",
+    "lastSuccessfulCheck": "2026-12-31T15:23:15Z",
     "quality": 85,
     "freshness": 90,
     "moment": 80,
@@ -8803,7 +8803,7 @@
     "searchSupplemental": true,
     "externalWindowRequired": true,
     "rightsBasis": "Official Aletsch Arena webcam page. ERN links externally to the provider.",
-    "freshnessEvidence": "Visually reviewed the provider JPEG on 13 December 2026. Image showed snow-covered slopes and ridges under cloud. HTTP Last-Modified 13 December 2026 08:39:06 UTC. Provider-hosted still."
+    "freshnessEvidence": "Reviewed the official 1920×1080 Moosfluh JPEG. HTTP Last-Modified 31 Dec 2026 15:19:05 UTC. Snowy terrain and mountain ridges visible through clouds."
   },
   {
     "id": "davos-jakobshorn-feratel-current",
