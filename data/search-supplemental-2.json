@@ -6148,8 +6148,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=51301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=51301",
     "attribution": "Japan Meteorological Agency (JMA) — Tsurumi–Garan — Tsukahara View",
-    "checkedAt": "2026-12-05T23:08:49Z",
-    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
+    "checkedAt": "2026-12-31T09:57:30Z",
+    "lastSuccessfulCheck": "2026-12-31T09:57:30Z",
     "quality": 70,
     "freshness": 90,
     "moment": 70,
@@ -6160,7 +6160,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:00:40 GMT. Cloud limits visibility at some viewpoints. External provider page only."
+    "freshnessEvidence": "Decoded the JMA 640×360 still with a visible timestamp of 31 December 2026 18:51:57 JST. Darkness obscured the mountain view."
   },
   {
     "id": "japan-niijima-jma-current",
@@ -6749,8 +6749,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=10801",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=10801",
     "attribution": "Japan Meteorological Agency (JMA) — Tokachidake — Shirogane Mountain View",
-    "checkedAt": "2026-12-05T23:08:49Z",
-    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
+    "checkedAt": "2026-12-31T09:57:30Z",
+    "lastSuccessfulCheck": "2026-12-31T09:57:30Z",
     "quality": 74,
     "freshness": 90,
     "moment": 70,
@@ -6761,7 +6761,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:00:24 GMT. Cloud limits visibility at some viewpoints. External provider page only."
+    "freshnessEvidence": "Decoded the JMA 640×360 still with a visible timestamp of 31 December 2026 18:45:56 JST. Visibility was limited after dark."
   },
   {
     "id": "japan-hachijojima-jma-current",
@@ -7236,8 +7236,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=31601",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=31601",
     "attribution": "Japan Meteorological Agency (JMA) — Itō — Harbour and Coast from Ohara",
-    "checkedAt": "2026-12-05T23:08:49Z",
-    "lastSuccessfulCheck": "2026-12-05T23:08:49Z",
+    "checkedAt": "2026-12-31T09:57:30Z",
+    "lastSuccessfulCheck": "2026-12-31T09:57:30Z",
     "quality": 77,
     "freshness": 90,
     "moment": 70,
@@ -7248,7 +7248,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Visually reviewed the latest JMA JPEG dated 6 December 2026. HTTP Last-Modified Sat, 05 Dec 2026 23:02:22 GMT. Cloud limits visibility at some viewpoints. External provider page only."
+    "freshnessEvidence": "Decoded the JMA 640×360 still with a visible timestamp of 31 December 2026 18:51:54 JST. Coastal lights and the outline of the headland were visible."
   },
   {
     "id": "japan-miyakejima-jma-current",
