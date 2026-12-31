@@ -1,3 +1,7 @@
+## Trip.com stays for Farchant, Ōrewa and Muriwai
+
+Published 0b2616c25ab175557e276952a93d1a85c0b88602. Reviewed recent provider images at Farchant, Ōrewa and Muriwai and added three Discover cards using two existing tracked Trip.com properties. The cards explain onward travel from Grainau or Auckland. Verified all three exact tracked placements and disclosures on Discover and their live camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission outcomes remain unverified.
+
 ## Trip.com stays for Takayama and Ski Santa Fe
 
 Published 4f38bc7e4baa8b4152ed7d9db707de981a51950a. Rechecked two timestamped Takayama bridge stills and a changed Ski Santa Fe base snapshot. Added Discover cards with five existing tracked Trip.com hotel links. Ski Santa Fe visitors get explicit guidance on onward travel from town. Verified all five exact tracked links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Bookings and commissions remain unverified.
