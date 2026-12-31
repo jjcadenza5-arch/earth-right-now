@@ -2228,6 +2228,36 @@ const discoverIndexItems=discoverRows.map(x=>'<li><a href="'+x.url+'"><strong>'+
 // Editorial choices remain visible independently of affiliate eligibility.
 const tripIdeas=[
   [
+    "ca-sun-peaks-resort",
+    "Sun Peaks, Canada",
+    "Stay in the resort village",
+    "Compare the walk to the lifts, luggage arrangements and your transport into the village.",
+    "trip-com-hotel-2219838",
+    "trip-com-hotel-71957308",
+    "trip-com-hotel-2219818"
+  ],
+  [
+    "austria-ramsau-lindenhof",
+    "Ramsau am Dachstein, Austria",
+    "A village base near the Dachstein",
+    "Check the hotel’s location against the trail or lift you plan to use.",
+    "trip-com-hotel-10950784"
+  ],
+  [
+    "germany-zugspitze-summit",
+    "Zugspitze, Germany",
+    "Stay below the summit in Grainau",
+    "Stay near Badersee and plan the separate trip to the Eibsee cable car. Check summit visibility and operating hours.",
+    "trip-com-hotel-3169089"
+  ],
+  [
+    "germany-tegelberg",
+    "Tegelberg and Schwangau, Germany",
+    "Stay in Schwangau",
+    "Check the route from the hotel to the cable car and confirm its operating hours before heading out.",
+    "trip-com-hotel-9036835"
+  ],
+  [
     "japan-tsurumi-garan",
     "Mount Tsurumi and Beppu, Japan",
     "Stay near Beppu Station",
