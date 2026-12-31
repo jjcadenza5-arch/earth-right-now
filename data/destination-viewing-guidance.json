@@ -930,6 +930,81 @@
     ],
     "nz-whakapunake": [
       "Look beyond the near grassy ridge for the flatter country in the distance. Check the frame time and confirm the access route for the specific place you plan to visit."
+    ],
+    "heidelberg-old-town": [
+      "Look from the waterfront toward the wooded ridges. Check the frame time and try another look if sun glare washes out the side of the river you want to see."
+    ],
+    "heidelberg-konigstuhl": [
+      "Open the panorama and compare the nearest ridge with the farther skyline. Check which way the camera is facing before judging how much of the valley is visible."
+    ],
+    "glacier-national-park": [
+      "Choose a camera near the part of the park you plan to visit. Compare its timestamp and visible landmarks with a second view if your route crosses into another valley."
+    ],
+    "nz-whanganui-coast": [
+      "Check when the council still was taken and look for how much shoreline is visible. Use the image to choose when to look again and local visitor information to choose your access point."
+    ],
+    "nz-foxton-beach": [
+      "Open the council still and look for the line where sky meets water. Check the image time, then compare the local forecast for when you expect to arrive."
+    ],
+    "engelberg-fuerenalp": [
+      "Open the panorama and compare how clearly you can see the near terrain and distant peaks. Check the timestamp and the operator’s lift timetable before leaving."
+    ],
+    "wengen-bellevue": [
+      "Open the provider’s panorama and look from the village toward the surrounding mountains. Compare what is visible close by and farther off to choose when to head out."
+    ],
+    "farm-tomita": [
+      "Open the farm’s camera and look at the visible rows to see which colours stand out. Check when the image was made and use the farm’s visitor information for the areas outside the frame."
+    ],
+    "longyearbyen-adventfjorden": [
+      "Open the UNIS rooftop view and compare the near townscape with the far side of the fjord. Look again during daylight if the shoreline disappears into darkness."
+    ],
+    "hua-hin-centara-live": [
+      "Open the beach view from Centara and look along the visible waterline. Use that stretch to judge light and visibility, then check where your planned walk starts."
+    ],
+    "karakol-ski-base": [
+      "Open the base camera and compare snow near the lower lift with the terrain visible farther up. Use the resort’s current operating information to choose your first lift."
+    ],
+    "yellowstone-lake": [
+      "Look beyond the nearby water toward the distant shore, and check the image time. Check the park’s current road and visitor notices for the section of the lake you plan to reach."
+    ],
+    "whistler-blackcomb": [
+      "Choose a camera near the area you want to ski, then compare it with a lower viewpoint. Check the time on each image and confirm your lifts on the operating report."
+    ],
+    "addo-elephant-national-park": [
+      "Start with the open areas of the frame, then check the edges for movement. Use the image time to tell if you are still looking at the same scene before checking again."
+    ],
+    "jordan-petra": [
+      "Look at the light and visible activity in the entry area shown by the official camera. Check visitor information separately for opening hours and conditions farther along your route."
+    ],
+    "oman-muscat-aida-beach": [
+      "Look for detail along the coast and compare it with the horizon over the water. Check the capture time and plan access to your intended stop separately."
+    ],
+    "fiji-malolo-lailai": [
+      "Compare the two island views and choose the angle that shows more of the shore or water you want to see. Check their times before comparing the scenes."
+    ],
+    "nz-alexandra": [
+      "Look beyond the grassy ridges to see how much of the wide valley is visible. Check when the picture was taken and compare it with the afternoon forecast."
+    ],
+    "nz-danseys-pass": [
+      "Use the panorama to compare nearby farmland and farther hills. Check road notices for travel decisions, and use the image time to tell when that landscape was visible."
+    ],
+    "nz-geraldine-downs": [
+      "Follow the shelterbelts across the green slopes to see how much of the far ridge is visible. Check the image time if you are deciding when to leave."
+    ],
+    "nz-mosgiel": [
+      "Look past the rooftops for the line of hills. The camera clock can differ from local daylight time, so compare the timestamp and the visible light before relying on the frame."
+    ],
+    "germany-wendelstein": [
+      "Use the southwest-facing summit still to look for ridge lines above or beyond the cloud. Check the image time and decide separately how you intend to reach the summit."
+    ],
+    "austria-pendling": [
+      "Look from the fields and woodland toward the layers of mountains in the still. Check when it was captured and use current local route information to choose your outing."
+    ],
+    "nz-opotiki": [
+      "Look beyond the forested slopes across the plain toward the water. If clouds hide the coast, check another frame before deciding when to go."
+    ],
+    "swiss-fiesch-hub": [
+      "Use the official panorama to get oriented in the village and check when it was captured. Use the transport operators’ timetables to plan the actual transfer to Fiescheralp."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1189,7 +1264,32 @@
     "au-swanbourne-beach": "Can I see how much of Swanbourne Beach is visible before a coastal walk?",
     "japan-hachijojima": "Can I see Hachijojima’s mountain outline from Youmegahara?",
     "nz-te-karaka": "How far can I see into the Waipaoa Valley from above Te Karaka?",
-    "nz-whakapunake": "Can I see the Wairoa lowlands from Whakapunake before heading out?"
+    "nz-whakapunake": "Can I see the Wairoa lowlands from Whakapunake before heading out?",
+    "heidelberg-old-town": "Can I see across the Neckar before a walk in Heidelberg’s old town?",
+    "heidelberg-konigstuhl": "Can I see past the wooded ridges from Königstuhl?",
+    "glacier-national-park": "Which Glacier National Park camera should I check before heading out?",
+    "nz-whanganui-coast": "What can I see of the Whanganui coast before a visit?",
+    "nz-foxton-beach": "How clear is the coastal view before I head to Foxton Beach?",
+    "engelberg-fuerenalp": "Can I see the mountains from Fürenalp before going up from Engelberg?",
+    "wengen-bellevue": "What can the Wengen panorama tell me before a village walk?",
+    "farm-tomita": "What colour are the fields at Farm Tomita before I make the trip?",
+    "longyearbyen-adventfjorden": "Can I see across Adventfjorden from Longyearbyen?",
+    "hua-hin-centara-live": "What does central Hua Hin’s beachfront look like before I go for a walk?",
+    "karakol-ski-base": "What does the lower lift area look like before a ski day at Karakol?",
+    "yellowstone-lake": "Can I see the far shore before heading to Yellowstone Lake?",
+    "whistler-blackcomb": "How can I compare mountain visibility before a ski day at Whistler Blackcomb?",
+    "addo-elephant-national-park": "Where should I look for wildlife on the Addo camera?",
+    "jordan-petra": "What can I check near Petra’s visitor entrance before setting out?",
+    "oman-muscat-aida-beach": "How clear is the coastal view from AIDA before I head out around Muscat?",
+    "fiji-malolo-lailai": "Which Malolo Lailai camera should I open to get a feel for the island?",
+    "nz-alexandra": "Can I see across the Alexandra valley before an afternoon outing?",
+    "nz-danseys-pass": "What does the hill country around Danseys Pass look like before a drive?",
+    "nz-geraldine-downs": "Can I see the distant hills from Geraldine Downs before going out?",
+    "nz-mosgiel": "Can I see the hills behind Mosgiel before choosing a walk?",
+    "germany-wendelstein": "Can I see the distant ridges from Wendelstein before going up?",
+    "austria-pendling": "Is there a view over Hinterthiersee before I head toward Pendling?",
+    "nz-opotiki": "Can I see the coast across the Ōpōtiki plain before setting out?",
+    "swiss-fiesch-hub": "What can I see of Fiesch before changing from train to gondola?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
