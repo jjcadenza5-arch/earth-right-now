@@ -1,3 +1,7 @@
+## Trip.com stays at Sun Peaks, Ramsau, Zugspitze and Tegelberg
+
+Published ef6851f507ecee7050a1e1b7a9ff7dae8523fdaf. Rechecked four provider camera images. Visibility was limited at Zugspitze and Tegelberg. Added Discover cards with six existing owner-generated Trip.com hotel links: three Sun Peaks village hotels, Hotel Lindenhof in Ramsau, Das Badersee in Grainau and Hotel Das Rübezahl in Schwangau. Verified all six exact links and commission disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Existing link reviews remain due 3 January. Bookings and commission remain unverified.
+
 ## Trip.com stays for Mount Tsurumi, Mount Tokachi and the Itō coast
 
 Published 56261a50a26f5393234906240eb4837e26351700. Rechecked timestamped Japan Meteorological Agency stills for Mount Tsurumi and Garandake, Mount Tokachi and the Ōhara coast. Overnight conditions limited visibility. Added Discover cards with the existing owner-generated Trip.com stays Onyado Nono Beppu, Biei Shirogane Onsen Hotel Park Hills and Laforet Ito Onsen Yunoniwa. The cards distinguish the hotel locations from onward mountain or coastal travel. Verified the three exact sponsored URLs and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January and booking and commission attribution remain unverified.
