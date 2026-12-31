@@ -1,3 +1,7 @@
+## New 100-question round, batch 1
+
+Published c2246841f646b311aaa214b725e591487fa7c93c. Verified 25 new public questions, answers and provider links. All 25 are noindex under current camera-status rules. ERN now has 385 questions overall and 75 remain in this round.
+
 ## Completed the next 100 practical questions
 
 Published 50135a0da16e09e87d7e5db6656f6cfd02438ad6. Added the final 24 location-specific camera questions and verified every answer and camera-provider link on the public site. All 24 are publicly readable and noindex under existing camera-status rules. The four batches added 100 questions in total, bringing ERN to 360 practical camera and trip-planning questions.
