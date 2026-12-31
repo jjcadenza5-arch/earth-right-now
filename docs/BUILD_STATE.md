@@ -1,3 +1,7 @@
+## Trip.com stays at Kiroro, Grandeco and Fox Glacier
+
+Published 5f4cc8a169e3c491417ccc3e038c4aefd1b19941. Rechecked the Asari Peak and Grandeco resort camera images and the Fox Glacier provider’s earlier daylight still. Added six existing tracked Trip.com hotel links to Discover across three camera locations. The Fox Glacier card identifies Franz Josef as the hotel location and calls out the separate drive. Verified the six exact links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January. Booking and commission attribution remain unverified.
+
 ## Trip.com stays at Faulensee, Untersberg and Kampenwand
 
 Published 128f001c8f8249ef4752c9c356556d24dbfb0101. Rechecked three timestamped provider stills. Fog and cloud limited visibility at Kampenwand and Untersberg. Added five existing owner-generated Trip.com hotel links to Discover for Faulensee, Untersberg and Kampenwand. Kampenwand’s hotels are in Rosenheim, with separate travel to Aschau. Verified all five exact tracked links and disclosures on Discover and the corresponding camera pages. Pages, Syntax and Operations passed. Link reviews remain due 3 January and commission attribution remains unverified.
