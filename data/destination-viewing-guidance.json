@@ -783,6 +783,81 @@
     ],
     "au-jurien-bay-coast": [
       "Choose the west-facing coastal view for the beach and offshore land, or open the harbour angle for the breakwaters. Use official marine information for boating decisions."
+    ],
+    "us-glacier-two-medicine": [
+      "Look beyond the campground area for the mountain outline. If the peak disappears into cloud, check the image again before leaving. Confirm the Two Medicine road and campground status with the park."
+    ],
+    "us-glacier-apgar-lookout": [
+      "Open the summit view and look for the long lake below before tracing the ridges toward the Continental Divide. Use park trail notices to plan the hike separately."
+    ],
+    "us-lassen-kohm-yah-mah-nee": [
+      "Compare the nearby terrace with Mt. Diller and Pilot Pinnacle farther back. Check park road and visitor-center status for the approach you plan to use."
+    ],
+    "us-sequoia-giant-forest": [
+      "Open the southwest view from the forest edge and look past the nearby trees toward the distant valleys. For a grove walk, use the park’s trail and access information."
+    ],
+    "nz-nelson-harbour": [
+      "Look from the nearby boats toward the island shoreline. Check the time on the still and use the route map for the section of waterfront you want to walk."
+    ],
+    "nz-wellington-harbour-entrance": [
+      "Compare the near headland with the one across the channel. Check the capture time, especially if low cloud is moving in. Use official service notices for ferry plans."
+    ],
+    "spain-vallter-les-marmotes": [
+      "Open the dated Les Marmotes panorama and compare the nearby terrain with the higher skyline. Check the resort’s operating information before choosing a lift or trail."
+    ],
+    "spain-boi-taull-pla-vaques": [
+      "Choose the dated Pla de Vaques Junior image on the resort’s webcam page. Look at how much of the immediate slope is visible, then check the resort’s open-run report."
+    ],
+    "us-big-bend-panther-junction": [
+      "Look north across the desert for the mountain skyline. Haze may flatten the distant outlines. Check the frame time and park road notices for your intended route."
+    ],
+    "us-bryce-yovimpa-point": [
+      "Open the east-facing image and count how many layers of plateaus you can distinguish. Check the park’s current road information before committing to the drive."
+    ],
+    "us-joshua-tree-belle-mountain": [
+      "Look southeast from Belle Mountain for the Eagle Mountains beyond the basin. Compare the far ridges with the foreground and check the image time before setting out."
+    ],
+    "us-theodore-roosevelt-painted-canyon": [
+      "Compare the nearest canyon folds with the far rim on the park camera. Check the frame time and park information for the overlook and visitor facilities."
+    ],
+    "us-point-reyes-beach": [
+      "Open the official view and follow the visible coastline north. If the distant beach fades into fog, revisit the image before choosing a time to go."
+    ],
+    "us-north-cascades-newhalem": [
+      "Use the visitor center camera and look beyond the foreground terrain toward the distant peaks. Check road and visitor-center information for the stop you intend to make."
+    ],
+    "us-mammoth-cave-green-river": [
+      "Open the north-facing camera for the forested landscape around the valley. Use the park’s separate booking information if you also want a cave tour."
+    ],
+    "us-dinosaur-west-entrance": [
+      "Use the southwest view to see the eroded ridges and the valley near the quarry area. Check the park’s current instructions for reaching the quarry exhibit before leaving."
+    ],
+    "japan-mount-fuji": [
+      "Open the JMA still and look for Fuji’s outline above the foreground. Check the print time and remember that visibility at the place you plan to visit can differ from Hagiwara."
+    ],
+    "japan-hakone-owakudani": [
+      "Open the official still and check how much of the slope and valley is visible. For ropeway operation and visitor access, check the relevant official notices for your actual travel time."
+    ],
+    "japan-mount-unzen": [
+      "Open the Nodake image for the mountain profile. Check where the outline disappears into cloud and use current local access information for your intended stop."
+    ],
+    "japan-mount-usu": [
+      "Open the official east-lakeshore still and compare the mountain outline with the nearby shoreline. Check the image time and confirm the route to your chosen public viewpoint."
+    ],
+    "japan-kuju-mountains": [
+      "Look across the terrain from the Hosshozan north-ridge camera and check which slopes and ridges are visible. Use official route and local conditions notices to plan the outing itself."
+    ],
+    "japan-kirishima-mountains": [
+      "Open the Karakunidake still and look across the visible ridges. Use its timestamp for context and check official volcanic and trail access information before choosing a route."
+    ],
+    "swiss-ardez-village": [
+      "Turn the official panorama from the village toward the mountains. Check the capture time and use a village map to choose streets you can reach from your arrival point."
+    ],
+    "swiss-sent-village": [
+      "Use the official panorama to look at the near village first, then turn toward the mountain backdrop. Use the same capture time for both directions."
+    ],
+    "swiss-ftan-village": [
+      "Turn the official panorama from the village toward the horizon. If the far slopes are in cloud, use the village view to see what is visible closer by and check when it was captured."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -993,7 +1068,32 @@
     "us-black-canyon-gunnison-point": "Can I see across the Black Canyon before going to Gunnison Point?",
     "nz-kepler-track-alpine": "What can I check on the Kepler Track alpine image before planning a walk?",
     "nz-routeburn-harris-saddle": "Can I see the lake and ridgeline on the Harris Saddle camera?",
-    "au-jurien-bay-coast": "Which Jurien Bay camera should I check for the beach or harbour entrance?"
+    "au-jurien-bay-coast": "Which Jurien Bay camera should I check for the beach or harbour entrance?",
+    "us-glacier-two-medicine": "Can I see Sinopah Mountain before heading to Two Medicine?",
+    "us-glacier-apgar-lookout": "Is Lake McDonald visible from Apgar Lookout?",
+    "us-lassen-kohm-yah-mah-nee": "Can I see Mt. Diller from the Lassen visitor center before I go?",
+    "us-sequoia-giant-forest": "Which Giant Forest camera shows the view beyond the sequoias?",
+    "nz-nelson-harbour": "How clear is the view across Nelson Harbour before a waterfront walk?",
+    "nz-wellington-harbour-entrance": "Can I see the Wellington Harbour headlands from Beacon Hill?",
+    "spain-vallter-les-marmotes": "Can I see the upper mountain before heading to Vallter?",
+    "spain-boi-taull-pla-vaques": "Which Boí Taüll camera should I check for Pla de Vaques?",
+    "us-big-bend-panther-junction": "Can I see the desert mountains from Panther Junction before exploring Big Bend?",
+    "us-bryce-yovimpa-point": "How far can I see from Yovimpa Point before driving to the end of the Bryce scenic road?",
+    "us-joshua-tree-belle-mountain": "Can I see across Pinto Basin before planning a Joshua Tree drive?",
+    "us-theodore-roosevelt-painted-canyon": "Is the Painted Canyon view clear before I stop in the North Dakota badlands?",
+    "us-point-reyes-beach": "How much of Point Reyes Beach can I see from the headlands?",
+    "us-north-cascades-newhalem": "Can I see the Picket Range before stopping near Newhalem?",
+    "us-mammoth-cave-green-river": "What does the Green River Valley look like before an above-ground visit to Mammoth Cave?",
+    "us-dinosaur-west-entrance": "What can I see around Dinosaur National Monument’s west entrance before visiting the quarry?",
+    "japan-mount-fuji": "Is Mount Fuji visible from the Hagiwara camera before I leave for a viewpoint?",
+    "japan-hakone-owakudani": "Can I see the Owakudani slope before travelling there from Hakone?",
+    "japan-mount-unzen": "Can I see the Unzen skyline from Nodake before choosing a viewpoint?",
+    "japan-mount-usu": "Where can I check the view of Mount Usu from the lakeshore?",
+    "japan-kuju-mountains": "What can I see of the Kuju landscape before choosing a mountain outing?",
+    "japan-kirishima-mountains": "Can I see the Kirishima ridges before visiting the area?",
+    "swiss-ardez-village": "What do the rooftops and mountains around Ardez look like before a village walk?",
+    "swiss-sent-village": "Can I compare the village and mountain views before visiting Sent?",
+    "swiss-ftan-village": "How much of the mountain backdrop is visible from Ftan before I head there?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
