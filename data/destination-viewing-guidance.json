@@ -2076,6 +2076,14 @@
           "trip-com-hotel-9851404--swiss-moosfluh-aletsch",
           "trip-com-hotel-9851402--swiss-moosfluh-aletsch"
         ]
+      },
+      {
+        "question": "Should I stay in Riederalp or in the valley to visit Moosfluh?",
+        "answer": "Chalet Grazia is in Riederalp. Hotel Restaurant Aletsch is in Mörel, where you’ll need to add the cable car up to Riederalp. Compare the first uphill and last downhill departures.",
+        "offerIds": [
+          "trip-com-hotel-9903945--swiss-moosfluh-aletsch",
+          "trip-com-hotel-22941980"
+        ]
       }
     ],
     "swiss-engstligenalp": [
@@ -2119,6 +2127,14 @@
         "offerIds": [
           "trip-com-hotel-4340218",
           "trip-com-hotel-68307214"
+        ]
+      },
+      {
+        "question": "Which Adelboden hotel should I choose for a morning trip to Tschentenalp?",
+        "answer": "Compare each hotel’s walking route to the village gondola station. Check the first departure and confirm where you can leave bags if you’re going up before check-in.",
+        "offerIds": [
+          "trip-com-hotel-9675506--swiss-tschentenalp",
+          "trip-com-hotel-4233269--swiss-tschentenalp"
         ]
       }
     ],
@@ -2191,6 +2207,13 @@
           "viator-aizu-ouchijuku-private-tour",
           "viator-aizu-samurai-lesson"
         ]
+      },
+      {
+        "question": "Should I stay at Grandeco or elsewhere in Urabandai for a ski day?",
+        "answer": "Compare a room at the resort with a hotel elsewhere in Urabandai. For the off-site option, confirm how you’ll get to the lifts and back with your ski gear.",
+        "offerIds": [
+          "trip-com-hotel-1483374"
+        ]
       }
     ],
     "ch-faulensee-lake": [
@@ -2241,6 +2264,13 @@
         "offerIds": [
           "viator-chiemsee-islands-from-munich-selected",
           "viator-herrenchiemsee-palace-isles--germany-kampenwand-chiemsee"
+        ]
+      },
+      {
+        "question": "Can I stay in Rosenheim and visit Kampenwand without a car?",
+        "answer": "Both hotels are in Rosenheim. Check the train connections to Aschau and the onward route to the cable car. Compare the last return connection with your planned time on the mountain.",
+        "offerIds": [
+          "trip-com-hotel-11068205--germany-kampenwand-chiemsee"
         ]
       }
     ],
@@ -2442,6 +2472,14 @@
         "answer": "Check the organized trip’s meeting point and which village, lift or viewpoint is included. Keep the Zurich return time in mind before adding anything else.",
         "offerIds": [
           "viator-bettmerhorn-aletsch-zurich-day-trip--swiss-bettmeralp-village"
+        ]
+      },
+      {
+        "question": "Where should I stay in Bettmeralp if I’m arriving with luggage?",
+        "answer": "Compare each hotel’s walking route from the cable car station. Check the gradient and ask the hotel about luggage pickup if you’re arriving with skis or heavy bags.",
+        "offerIds": [
+          "trip-com-hotel-1611607--swiss-bettmeralp-village",
+          "trip-com-hotel-9837840--swiss-bettmeralp-village"
         ]
       }
     ],
