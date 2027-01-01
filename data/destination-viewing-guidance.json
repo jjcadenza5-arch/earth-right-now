@@ -1545,6 +1545,15 @@
     ],
     "st-maarten-simpson-bay": [
       "Look for a distinct horizon and compare the outlines of vessels in the foreground and farther out. If a shower is crossing the bay, look again after it passes."
+    ],
+    "osh-sulaiman-too": [
+      "Check how clearly the mountain stands out behind the city. If the lower slopes are visible but the top is obscured, compare a later frame before choosing a viewpoint."
+    ],
+    "naryn-central-square": [
+      "Look for precipitation or glare in the open square and check whether the buildings behind it remain distinct. Compare another frame if the weather is passing through."
+    ],
+    "taiwan-yinghanling-guanyinshan": [
+      "Look for separate layers in the far landscape. If only the foreground has detail, check a later frame before planning an outing mainly for the panorama."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -2009,7 +2018,10 @@
     "innsbruck-swarovski-wattens": "Should I leave time for the outdoor grounds at Swarovski Crystal Worlds?",
     "nz-lyttelton-heads": "Can I see the harbour entrance clearly before taking photos around Lyttelton?",
     "aitutaki-tamanu-beach": "Is the light good for beach photos at Tamanu Beach?",
-    "st-maarten-simpson-bay": "Is Simpson Bay clear enough for photos across the water?"
+    "st-maarten-simpson-bay": "Is Simpson Bay clear enough for photos across the water?",
+    "osh-sulaiman-too": "Can I see the outline of Sulaiman-Too from Osh before going for photos?",
+    "naryn-central-square": "Does Naryn’s central square look clear enough for a short photo stop?",
+    "taiwan-yinghanling-guanyinshan": "Is the view from Yinghanling clear enough for a long-distance photo?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2044,6 +2056,13 @@
         "offerIds": [
           "viator-zugspitze-garmisch-from-munich--farchant-zugspitze"
         ]
+      },
+      {
+        "question": "Can I keep my Zugspitze day flexible if I stay in Grainau?",
+        "answer": "Das Badersee is in Grainau. Check the hotel’s change terms, then look up access and the last descent for your preferred mountain day. You can plan a separate Farchant outing if the mountain view is obscured.",
+        "offerIds": [
+          "trip-com-hotel-3169089--farchant-zugspitze"
+        ]
       }
     ],
     "nz-muriwai-golf-links": [
@@ -2060,6 +2079,13 @@
         "offerIds": [
           "klook-auckland-muriwai-activities"
         ]
+      },
+      {
+        "question": "What should I check before booking a Muriwai tee time from central Auckland?",
+        "answer": "Use The Sebel’s Viaduct Harbour address to plan the drive or arrange a ride that takes golf clubs. Check the course’s visitor booking rules and allow time to reach the clubhouse before your tee time.",
+        "offerIds": [
+          "trip-com-hotel-2565038--nz-muriwai-golf-links"
+        ]
       }
     ],
     "nz-orewa-beach": [
@@ -2075,6 +2101,13 @@
         "answer": "Choose the city activity by its actual departure point and duration. Leave a separate block for travelling north to the beach.",
         "offerIds": [
           "klook-auckland-orewa-beach-activities"
+        ]
+      },
+      {
+        "question": "Can I fit in Ōrewa Beach on the day I check out of my Auckland hotel?",
+        "answer": "The Sebel Auckland Viaduct Harbour is in central Auckland. Ask about luggage storage and work backward from your next departure to see how much time you can spend at Ōrewa.",
+        "offerIds": [
+          "trip-com-hotel-2565038--nz-orewa-beach"
         ]
       }
     ],
