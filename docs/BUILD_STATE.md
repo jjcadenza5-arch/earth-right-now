@@ -1,3 +1,7 @@
+## Trip.com hotel comparisons on five camera pages
+
+Published 6869161249633c406d0ad3093ec62722d7bbc93c. Verified five new questions and answers, eight exact tracked Trip.com link placements, commission disclosures, and index eligibility on Grandeco, Bettmeralp, Moosfluh, Tschentenalp, and Kampenwand. Existing property links were reused. Booking and attribution were not verified.
+
 ## Practical questions and Trip.com hotel placements
 
 Published 0d8176c9cc92ae31fdfaf8763d20f77c6462dd65 and b960f31dd1c37d0df52ec6f1344679f32e6c7916. Added 13 questions. Verified four placements of existing owner-generated Trip.com URLs and commission disclosures on index-eligible Ylläs, Takayama, and Engstligenalp camera pages. Six configured placements on the Kyoto and Pico pages were withheld by existing eligibility rules. No bookings or attribution verified.
