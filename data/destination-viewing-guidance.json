@@ -2174,6 +2174,14 @@
           "trip-com-hotel-99850696",
           "trip-com-hotel-21850710"
         ]
+      },
+      {
+        "question": "Can I fit in a Miyagawa riverside walk before an early departure from Takayama?",
+        "answer": "Compare the walk from Hotel Wood Takayama or Mercure Hida Takayama to the stretch of river you want to see. Work backward from your train or bus departure, allowing time to collect your bags and reach the station.",
+        "offerIds": [
+          "trip-com-hotel-45765538",
+          "trip-com-hotel-99850696"
+        ]
       }
     ],
     "us-ski-santa-fe": [
@@ -2441,6 +2449,14 @@
           "trip-com-hotel-107951613",
           "trip-com-hotel-43251834"
         ]
+      },
+      {
+        "question": "Can I ski at Kiroro on checkout day and still make my onward transfer?",
+        "answer": "Ask each property whether it can store bags after checkout and where you can change. Use the confirmed transfer pickup time to work backward from bag collection and your last run.",
+        "offerIds": [
+          "trip-com-hotel-107951613",
+          "trip-com-hotel-43251834"
+        ]
       }
     ],
     "nz-fox-glacier": [
@@ -2676,6 +2692,15 @@
           "trip-com-hotel-71957308",
           "trip-com-hotel-2219818"
         ]
+      },
+      {
+        "question": "Which Sun Peaks stay works if my group plans to cook some meals?",
+        "answer": "Compare kitchen or kitchenette facilities for the exact room at Sun Peaks Grand, Sundance Lodge, and Sun Peaks Lodge. Check grocery hours on arrival day and whether everyone can reach their lessons or lifts from the chosen room.",
+        "offerIds": [
+          "trip-com-hotel-2219838",
+          "trip-com-hotel-71957308",
+          "trip-com-hotel-2219818"
+        ]
       }
     ],
     "japan-tsurumi-garan": [
@@ -2768,6 +2793,13 @@
       {
         "question": "Can I take a boat trip from Sirmione before checking into my hotel?",
         "answer": "Compare the boat’s exact pier with Hotel Sirmione Terme and ask whether the hotel can store your bags. Leave time to walk to the pier before the operator’s check-in deadline.",
+        "offerIds": [
+          "trip-com-hotel-3485468"
+        ]
+      },
+      {
+        "question": "Can I combine a Sirmione overnight stay with an early ferry the next morning?",
+        "answer": "Find the exact departure pier and check the seasonal timetable before booking. Map the walk from Hotel Sirmione Terme with your bags and ask how to check out early if the sailing leaves before reception hours.",
         "offerIds": [
           "trip-com-hotel-3485468"
         ]
@@ -3124,6 +3156,13 @@
       {
         "question": "Can I stay in Tekapo village and get back easily after a late stargazing tour?",
         "answer": "Compare the tour’s drop-off point and return time with the walking route to Peppers Bluewater Resort. Confirm after-hours access with the resort if your tour returns late.",
+        "offerIds": [
+          "trip-com-hotel-747036"
+        ]
+      },
+      {
+        "question": "Does a Tekapo village stay work if I want a dawn lakeside photo walk?",
+        "answer": "Start with the section of shoreline you want to photograph and map it from Peppers Bluewater Resort. Check the local sunrise time and ask the resort about early access if you’re leaving before reception opens.",
         "offerIds": [
           "trip-com-hotel-747036"
         ]
