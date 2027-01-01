@@ -1305,6 +1305,81 @@
     ],
     "borovets-rila": [
       "Check whether you can make out the slopes through any low cloud. Use Borosport's lift and piste updates to decide which parts of the resort are available."
+    ],
+    "panama-canal-cocoli-locks": [
+      "Look for a hull in the chambers or waiting near the approach. Compare a later frame with the current one to see whether the vessel has changed position."
+    ],
+    "panama-canal-agua-clara-locks": [
+      "Watch the gap between the ship and the nearest gate. Comparing successive views gives you a better sense of its movement than a single wide shot."
+    ],
+    "innsbruck-mieminger-plateau": [
+      "Check whether the ridge has a distinct edge above the plateau. If you can see the foreground but the ridge is hidden, recheck before making a trip mainly for the panorama."
+    ],
+    "innsbruck-telfs": [
+      "Compare the timestamps and light on the valley buildings with a nearby higher view. If the valley stays brighter across several frames, it gives you another option for an outdoor stop."
+    ],
+    "innsbruck-lusens": [
+      "Look for detail beyond the valley foreground. If cloud covers the distant slopes, plan closer subjects and check the latest road and trail information before setting off."
+    ],
+    "innsbruck-stadtturm": [
+      "Look for roof detail and check whether the sun leaves the foreground in deep shadow. If the contrast makes the scene difficult to photograph, try another local time."
+    ],
+    "andorra-grandvalira": [
+      "Compare recent frames from different elevations when the resort offers them. Check whether you can see across each slope, then consult the lift report for the sectors you are considering."
+    ],
+    "andorra-pal-arinsal": [
+      "Look for consistently visible slope detail across recent frames. If the view disappears between updates, check again before departure and use the resort's report for open terrain."
+    ],
+    "andorra-naturland": [
+      "Look at how much of the visible terrain stays clear beyond the foreground. Check the operator's activity schedule and any weather-related updates for the specific activity you want."
+    ],
+    "reunion-boucan-canot": [
+      "Look at the strip of sand between the water and the back of the beach. Compare another frame if waves keep covering the part you want to photograph."
+    ],
+    "reunion-trou-deau": [
+      "Check whether you can distinguish bands of colour across the lagoon. If the surface is almost all glare, compare a frame from another time before packing photography gear."
+    ],
+    "reunion-roches-noires": [
+      "Check for visible spray and where waves break along the beach. Use local weather and posted beach information when deciding where to go or whether to enter the water."
+    ],
+    "azores-sao-miguel": [
+      "Compare recent camera views from different parts of the island. Look for clear headlands and horizons, then check the forecast for the coast you choose."
+    ],
+    "azores-terceira": [
+      "Look along the waterfront and check whether distant details stay visible under the clouds. If rain is passing through the frame, compare a later image before heading out."
+    ],
+    "azores-santa-maria": [
+      "Check which parts of the bay are in direct light and whether cloud shadows are moving across the beach. Try another frame if the shoreline you want is shaded."
+    ],
+    "madeira-ribeira-brava": [
+      "Compare the light on the seafront with the detail visible in the background. If glare dominates the water, plan photos of closer buildings or recheck the webcam later."
+    ],
+    "madeira-sao-vicente": [
+      "Check whether the slopes rise clearly above the town in the current frame. If low cloud hides them, compare another north-coast view before choosing a stop."
+    ],
+    "madeira-santana": [
+      "Look for hilltops disappearing while closer details stay visible. Pair the timestamped view with road conditions if the drive is part of a longer itinerary."
+    ],
+    "madeira-santa-cruz": [
+      "Compare the waterfront scene with a current inland view at about the same time. If the coast looks clearer, you can move the walk earlier and recheck the inland stop later."
+    ],
+    "madeira-porto-santo": [
+      "Check the coastline and horizon in the current frame. If the light hides distant detail, recheck before leaving and use the local forecast for wind and rain."
+    ],
+    "too-ashu-north": [
+      "Use the latest frame to see how far the visible stretch of road is clear. Check official road and weather updates for restrictions and conditions elsewhere on the pass."
+    ],
+    "suusamyr-valley": [
+      "Look for a defined ridge beyond the open valley. If visibility is poor, leave the stop flexible and use marked pullouts where available."
+    ],
+    "vagar-airport-faroe": [
+      "Check the image time and how far you can see beyond the foreground. Use the airline or airport's flight status for delays and arrivals."
+    ],
+    "faroe-mykines": [
+      "Look for slopes and coastline emerging from the cloud in recent images. Check transport availability and local access notices before choosing your travel day."
+    ],
+    "faroe-klaksvik": [
+      "Look past the harbour foreground for visible mountain outlines. If the distant hills are hidden, try a later time or frame the waterfront at close range."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1689,7 +1764,32 @@
     "taiwan-tamsui-fishermans-wharf": "Does Fisherman's Wharf in Tamsui look promising for evening photos?",
     "krakow-main-square": "Is Kraków's Main Market Square quiet enough for wide photos?",
     "krakow-wawel-vistula": "Is the light good for photographing Wawel from the Vistula riverbank?",
-    "borovets-rila": "Can I see the Borovets slopes clearly before choosing a ski day?"
+    "borovets-rila": "Can I see the Borovets slopes clearly before choosing a ski day?",
+    "panama-canal-cocoli-locks": "Is a ship passing through Cocolí Locks, or should I check again later?",
+    "panama-canal-agua-clara-locks": "What should I watch for when a ship enters Agua Clara Locks?",
+    "innsbruck-mieminger-plateau": "Can I see the mountain backdrop from the Mieminger Plateau today?",
+    "innsbruck-telfs": "Is it brighter in Telfs than on the higher mountain cameras?",
+    "innsbruck-lusens": "Is the upper Sellraintal visible before I head to Lüsens for photos?",
+    "innsbruck-stadtturm": "Is the light good for photographing Innsbruck's old town from above?",
+    "andorra-grandvalira": "Is visibility better at the base or higher up in Grandvalira?",
+    "andorra-pal-arinsal": "Should I recheck Pal Arinsal before choosing a morning ski session?",
+    "andorra-naturland": "Can I see Naturland's surroundings before choosing an outdoor activity?",
+    "reunion-boucan-canot": "Is there enough visible beach at Boucan Canot for shoreline photos?",
+    "reunion-trou-deau": "Can I see the colours of the Trou d’Eau lagoon from shore today?",
+    "reunion-roches-noires": "Does Roches Noires look sheltered enough for a shore-side stop?",
+    "azores-sao-miguel": "Which São Miguel coast has the clearest view for photos right now?",
+    "azores-terceira": "Does Praia da Vitória look clear enough for a waterfront stroll?",
+    "azores-santa-maria": "Is Praia Formosa sunny enough for a beach photo stop?",
+    "madeira-ribeira-brava": "Is Ribeira Brava a good coastal photo stop in today's light?",
+    "madeira-sao-vicente": "Can I see the slopes around São Vicente before heading to Madeira's north coast?",
+    "madeira-santana": "Are the clouds low around Santana before I make the drive?",
+    "madeira-santa-cruz": "Is Santa Cruz clearer than the inland stops on my Madeira itinerary?",
+    "madeira-porto-santo": "Can I see the coastline clearly before planning a beach walk on Porto Santo?",
+    "too-ashu-north": "What can the Too-Ashu camera tell me before driving the Bishkek–Osh road?",
+    "suusamyr-valley": "Is Suusamyr Valley visible enough to plan a roadside photo stop?",
+    "vagar-airport-faroe": "Does the Vágar Airport webcam give me a useful first look at arrival weather?",
+    "faroe-mykines": "Can I see the Mykines landscape before choosing a day to visit?",
+    "faroe-klaksvik": "Is Klaksvík's harbour backdrop clear enough for a photo walk?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
