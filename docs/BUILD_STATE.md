@@ -1,3 +1,7 @@
+## Trip.com stays and practical camera questions
+
+Published a98e4325e804e6b5cddabf8fafa192fd2cc45aa8. Verified 16 questions and answers, 10 exact tracked Trip.com hotel placements and disclosures on four index-eligible Swiss pages, and camera-provider links for the 12 new viewing questions. The 12 viewing pages are outside the index-eligible set under existing camera-status rules. Existing affiliate URLs were reused. Bookings and attribution remain unverified.
+
 ## Trip.com stay placements on four Swiss camera pages
 
 Published 498fe83a91fbe8ce3857a7aa6d4cab72955dff9f. Verified four new planning questions and answers, eleven exact tracked Trip.com URL placements, commission disclosures and index eligibility on Bettmeralp, Moosfluh, Tschentenalp and Engstligenalp. Reused existing tracked URLs. Booking attribution remains unverified.
