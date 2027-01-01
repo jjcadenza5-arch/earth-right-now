@@ -1380,6 +1380,81 @@
     ],
     "faroe-klaksvik": [
       "Look past the harbour foreground for visible mountain outlines. If the distant hills are hidden, try a later time or frame the waterfront at close range."
+    ],
+    "denmark-aalborg-zoo": [
+      "Scan the edges of the enclosure as well as the centre. If the area in frame is empty, revisit later because the bears may have moved out of view."
+    ],
+    "denmark-gribskov": [
+      "Watch for an adult arriving, shifting on the nest, or bringing material. Compare more than one visit to the live view before drawing conclusions from an empty frame."
+    ],
+    "denmark-klitmoller": [
+      "Look for lines of breaking surf across the visible beach. Compare a few frames to see where the breaks consistently form, then choose a shore-based angle."
+    ],
+    "denmark-lokken": [
+      "Look at the strip of sand on either side of the pier and where the waves reach it. Check current beach notices if access to the pier matters to your plans."
+    ],
+    "denmark-skjoldnaes": [
+      "Look at where the sea meets the sky in the current view. If the horizon disappears in haze, revisit the feed before leaving for a trip mainly focused on the coastal view."
+    ],
+    "lerwick-town-hall": [
+      "Check whether a shower is moving across the streets in view and whether the buildings stay clearly visible. Compare the next update if your plans are flexible."
+    ],
+    "shetland-cliff-cam": [
+      "Check whether the cliff profile separates from the sea and sky. If the upper edge fades into mist, recheck visibility before a photography outing."
+    ],
+    "tvoroyri-port": [
+      "Check whether you can make out detail on the visible vessels and buildings. If the foreground is shaded, compare a frame from a different local time."
+    ],
+    "brussels-brouckere": [
+      "Use the camera to spot any temporary fencing or event setup in the visible square. Check your actual walking route for signed detours if you see barriers."
+    ],
+    "istanbul-anadolu-hisari": [
+      "Compare the outline of the opposite bank with the detail on nearer shore features. If the distance fades, plan closer waterfront photos and recheck before leaving."
+    ],
+    "cannes": [
+      "Look at the direction of the shadows and whether the background is distinct. If the scene is backlit, decide whether to use silhouettes or return when the light changes."
+    ],
+    "swakopmund-namibia": [
+      "Check whether the scene loses contrast progressively toward the sea. Compare another recent frame before making a trip for a long-distance view."
+    ],
+    "windhoek-namibia": [
+      "Look beyond the foreground for a distinct horizon in the latest view. If the distance looks washed out, consider a closer city subject or check the image again later."
+    ],
+    "mauritius-saint-felix": [
+      "Use the current coastal view to check how much of the distant shoreline is visible. A passing shower can change the scene quickly, so compare a later frame if you have time."
+    ],
+    "taiwan-gaomei-wetland": [
+      "Look for exposed flats in the current image and compare the capture time with the local tide table. Check official visitor information for walkway access."
+    ],
+    "taiwan-laomei-green-reef": [
+      "Look for visible rock bands in the current coastal view and consult the tide table for your intended arrival. Plan to view the reef from designated public areas."
+    ],
+    "taiwan-taipingshan": [
+      "Look for layered ridgelines behind the nearest trees. If low cloud reduces the view to the foreground, pick a closer forest stop and check official opening updates before leaving."
+    ],
+    "taiwan-fenqihu": [
+      "Compare the visibility of nearby features and the mountain backdrop. If cloud is coming and going, keep the outdoor part of your visit flexible."
+    ],
+    "taiwan-daxi-old-street": [
+      "Compare the amount of open space along the visible street at different local times. A quieter view can give you more room to photograph individual buildings."
+    ],
+    "taiwan-taiping-suspension-bridge": [
+      "Look for detail on both sides of the valley in the provider's view. Check bridge hours and ticket availability separately before committing to the trip."
+    ],
+    "aitutaki-lagoon": [
+      "Look for changes in colour across the lagoon and compare another frame if clouds put the water in shadow. Use a current operator update for any boat plans."
+    ],
+    "barbados-paynes-bay": [
+      "Check how much of the shoreline is shaded and whether the water is losing detail in glare. Compare another local time before choosing when to take photos."
+    ],
+    "cape-verde-santa-maria-bay": [
+      "Check whether the far side of the bay and visible boats have sharp outlines. If haze softens the distance, consider a closer scene along the waterfront."
+    ],
+    "jasna-chopok": [
+      "Compare the latest lower and upper mountain views. Check the resort's operating report for lifts and pistes before choosing where to start."
+    ],
+    "bansko-pirin": [
+      "Compare the timestamped views at different elevations and look for a distinct slope or ridgeline. Use the official lift and piste report when deciding whether to go up."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1789,7 +1864,32 @@
     "suusamyr-valley": "Is Suusamyr Valley visible enough to plan a roadside photo stop?",
     "vagar-airport-faroe": "Does the Vágar Airport webcam give me a useful first look at arrival weather?",
     "faroe-mykines": "Can I see the Mykines landscape before choosing a day to visit?",
-    "faroe-klaksvik": "Is Klaksvík's harbour backdrop clear enough for a photo walk?"
+    "faroe-klaksvik": "Is Klaksvík's harbour backdrop clear enough for a photo walk?",
+    "denmark-aalborg-zoo": "Where should I look for polar bears on the Aalborg Zoo webcam?",
+    "denmark-gribskov": "How can I tell if the Gribskov osprey nest is active today?",
+    "denmark-klitmoller": "Is the sea at Klitmøller worth a stop for wave photography?",
+    "denmark-lokken": "Does the Løkken pier camera show enough beach for a photo walk?",
+    "denmark-skjoldnaes": "Should I wait for better coastal visibility before going to Skjoldnæs Lighthouse?",
+    "lerwick-town-hall": "Is now a good time for a short walk around Lerwick Town Hall?",
+    "shetland-cliff-cam": "Can I see the shape of Shetland's cliffs through the coastal cloud?",
+    "tvoroyri-port": "Does Tvøroyri harbour have good light for boats and waterfront photos?",
+    "brussels-brouckere": "Is Place de Brouckère easy to cross on foot right now?",
+    "istanbul-anadolu-hisari": "Can I see across the Bosphorus from Anadolu Hisarı today?",
+    "cannes": "Is there enough detail in the Cannes webcam for a waterfront photo plan?",
+    "swakopmund-namibia": "Is coastal fog hiding the Swakopmund waterfront?",
+    "windhoek-namibia": "Can I see the terrain around Windhoek clearly today?",
+    "mauritius-saint-felix": "Will I get a clear view along the coast at Saint-Félix?",
+    "taiwan-gaomei-wetland": "Is the Gaomei Wetland landscape likely to show mudflats or open water when I visit?",
+    "taiwan-laomei-green-reef": "Can I see the green reef at Laomei before making the trip?",
+    "taiwan-taipingshan": "Is there visibility beyond the forest at Taipingshan today?",
+    "taiwan-fenqihu": "Does Fenqihu look clear enough to spend time outdoors between stops?",
+    "taiwan-daxi-old-street": "Does Daxi Old Street look busy enough to come back later for photos?",
+    "taiwan-taiping-suspension-bridge": "Can I see the scenery around Taiping Suspension Bridge before booking a visit?",
+    "aitutaki-lagoon": "Is Aitutaki Lagoon clear enough from above to see its colour bands?",
+    "barbados-paynes-bay": "Does Paynes Bay have the light I want for a west-coast beach photo?",
+    "cape-verde-santa-maria-bay": "Is Santa Maria Bay clear enough for photos across the water?",
+    "jasna-chopok": "Is the Chopok summit visible from the lower slopes at Jasná?",
+    "bansko-pirin": "Which Bansko camera gives the best sense of upper-mountain visibility?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
