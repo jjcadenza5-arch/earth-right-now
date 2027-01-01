@@ -1455,6 +1455,24 @@
     ],
     "bansko-pirin": [
       "Compare the timestamped views at different elevations and look for a distinct slope or ridgeline. Use the official lift and piste report when deciding whether to go up."
+    ],
+    "taipei-dajia-riverside-park": [
+      "Check how much detail you can see across the river. If the opposite bank fades into haze, plan a closer riverside subject or compare a later frame."
+    ],
+    "taipei-bishanyan": [
+      "Look for separate building outlines beyond the foreground. If low cloud covers the skyline, check another frame before making the climb."
+    ],
+    "aruba-palm-beach": [
+      "Check the visible stretch for gaps between groups and compare two local times. Use the view to choose when to go if your plans are flexible."
+    ],
+    "aruba-eagle-beach": [
+      "Compare the brightness of the sand with the detail you can see in the surf. If glare washes out the water, look again at a different local time."
+    ],
+    "kopaonik-serbia": [
+      "Compare the most recent views from different elevations and look for visible slope markings or ridgelines. Check the official lift and piste report for operating terrain."
+    ],
+    "taiwan-dongyanshan": [
+      "Look for detail beyond the nearest trees in the latest frame. If mist obscures the distance, consider a closer forest walk and check park access before leaving."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1889,7 +1907,13 @@
     "barbados-paynes-bay": "Does Paynes Bay have the light I want for a west-coast beach photo?",
     "cape-verde-santa-maria-bay": "Is Santa Maria Bay clear enough for photos across the water?",
     "jasna-chopok": "Is the Chopok summit visible from the lower slopes at Jasná?",
-    "bansko-pirin": "Which Bansko camera gives the best sense of upper-mountain visibility?"
+    "bansko-pirin": "Which Bansko camera gives the best sense of upper-mountain visibility?",
+    "taipei-dajia-riverside-park": "Does Dajia Riverside Park look clear enough for a riverside photo walk?",
+    "taipei-bishanyan": "Can I see the Taipei skyline before heading to Bishanyan?",
+    "aruba-palm-beach": "Can I see how busy the beachfront looks before visiting Palm Beach?",
+    "aruba-eagle-beach": "Where is the light best along Eagle Beach for shoreline photos?",
+    "kopaonik-serbia": "Can I see the upper terrain in Kopaonik before choosing a ski day?",
+    "taiwan-dongyanshan": "Is there a clear forest view before I visit Dongyanshan?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2647,6 +2671,14 @@
           "viator-fushimi-inari-night-walk",
           "viator-kyoto-fushimi-nara-early"
         ]
+      },
+      {
+        "question": "Can I stay in Gion and visit Fushimi Inari before breakfast?",
+        "answer": "Compare the walk from each Gion hotel to the station you plan to use. Check your first train and the onward walk to the shrine before setting a departure time.",
+        "offerIds": [
+          "trip-com-hotel-10548150--kyoto-fushimi-inari",
+          "trip-com-hotel-104575734--kyoto-fushimi-inari"
+        ]
       }
     ],
     "kyoto-kifune-shrine": [
@@ -2663,6 +2695,14 @@
         "answer": "Check the route direction, meeting point, distance, fitness requirements and return transport before choosing a guided walk.",
         "offerIds": [
           "viator-kyoto-kurama-kibune-forest"
+        ]
+      },
+      {
+        "question": "Which central Kyoto hotel works for a day trip to Kifune Shrine?",
+        "answer": "These hotels are in Kyoto city. Compare the trip from each address to your rail departure point, then check the onward connection and the return schedule from Kibune.",
+        "offerIds": [
+          "trip-com-hotel-10548150--kyoto-kifune-shrine",
+          "trip-com-hotel-80954893--kyoto-kifune-shrine"
         ]
       }
     ],
@@ -2750,6 +2790,24 @@
         "offerIds": [
           "viator-geneva-airport-to-verbier-private-transfer",
           "economybookings-geneva-airport-car-rental"
+        ]
+      }
+    ],
+    "kyoto-nishiki-market": [
+      {
+        "question": "Can I stay in Gion if Nishiki Market is my lunch stop?",
+        "answer": "Compare the walking route from the hotel to the side of Nishiki Market you want to enter. Check opening hours for any stall you plan to visit.",
+        "offerIds": [
+          "trip-com-hotel-104575734--kyoto-nishiki-market"
+        ]
+      }
+    ],
+    "lajes-pico-harbour": [
+      {
+        "question": "Does a stay at Fonte Natura Resort work for a harbour departure in Lajes do Pico?",
+        "answer": "Compare the property address with the departure point on your harbour booking. Check transport and allow time for the operator’s check-in.",
+        "offerIds": [
+          "trip-com-hotel-7524975"
         ]
       }
     ]
