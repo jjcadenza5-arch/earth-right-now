@@ -2530,6 +2530,13 @@
           "viator-konigssee-berchtesgaden-salt-mine",
           "viator-eagles-nest-from-salzburg"
         ]
+      },
+      {
+        "question": "Is a night in Berchtesgaden useful before a Stöhrhaus hike?",
+        "answer": "Hotel Edelweiss is in central Berchtesgaden. Pick your actual trailhead before booking and check how you’ll reach it early. Confirm the current trail conditions and hut operation separately.",
+        "offerIds": [
+          "trip-com-hotel-9917979"
+        ]
       }
     ],
     "germany-kampenwand-chiemsee": [
@@ -2603,6 +2610,13 @@
         "offerIds": [
           "viator-zugspitze-garmisch-from-munich--germany-zugspitze-summit"
         ]
+      },
+      {
+        "question": "Can I take the cable car up Zugspitze and come down by train if I’m staying in Grainau?",
+        "answer": "Check whether your chosen ticket covers both routes and where the train will leave you on the return. Use Das Badersee’s address to plan the final leg back to the hotel before committing to the loop.",
+        "offerIds": [
+          "trip-com-hotel-3169089"
+        ]
       }
     ],
     "germany-tegelberg": [
@@ -2619,6 +2633,13 @@
         "offerIds": [
           "viator-tegelberg-hohenschwangau-audio-selected",
           "viator-hohenschwangau-castle-tour"
+        ]
+      },
+      {
+        "question": "Can I fit the Tegelberg cable car and a timed castle visit into one day from Schwangau?",
+        "answer": "Work backward from your castle admission time. Compare the trip from Hotel Das Rübezahl to the lower lift station and the onward trip to the castle. Leave room for queues or make the mountain a separate day.",
+        "offerIds": [
+          "trip-com-hotel-9036835"
         ]
       }
     ],
@@ -2688,6 +2709,13 @@
           "viator-biei-seasonal-from-sapporo-selected",
           "viator-biei-furano-private-day"
         ]
+      },
+      {
+        "question": "Can I visit the Tokachidake area and still make dinner at my Shirogane Onsen hotel?",
+        "answer": "Check when Biei Shirogane Onsen Hotel Park Hills serves the meal included in your room plan, if any. Work backward from that time using the return route from your chosen viewpoint and current seasonal access.",
+        "offerIds": [
+          "trip-com-hotel-1483456"
+        ]
       }
     ],
     "japan-ito-ohara-coast": [
@@ -2749,6 +2777,14 @@
         "question": "Do I need to pick up a rental car at Gisborne Airport for Wainui?",
         "answer": "Compare the rental’s desk hours and terms with your arrival and intended beach trip. Confirm who can drive and when the car must be returned.",
         "offerIds": [
+          "trip-com-car-rental-gisborne-airport--nz-gisborne-wainui-beach"
+        ]
+      },
+      {
+        "question": "Can I switch between Wainui Beach and central Gisborne if the weather changes?",
+        "answer": "Portside Hotel is in central Gisborne. Compare the travel time to Wainui and pick a town stop you can do first if a shower is passing. If you rent a car, check pickup hours and plan where to park at each stop.",
+        "offerIds": [
+          "trip-com-hotel-744904--nz-gisborne-wainui-beach",
           "trip-com-car-rental-gisborne-airport--nz-gisborne-wainui-beach"
         ]
       }
@@ -2919,6 +2955,14 @@
       {
         "question": "What should I check if I arrive after my first day on Ruapehu?",
         "answer": "Confirm reception hours, room access and dinner options before choosing your arrival time. Check the drive from the place where you plan to finish the day.",
+        "offerIds": [
+          "trip-com-hotel-3445826--nz-whakapapa",
+          "trip-com-hotel-747071--nz-whakapapa"
+        ]
+      },
+      {
+        "question": "Which Whakapapa-area hotel works if I need to collect ski rentals before heading up?",
+        "answer": "Confirm your rental collection point before choosing a room. Skotel is in Whakapapa Village and The Park Hotel is in Waimarino. Compare each route from hotel to rental desk to ski area, including how you’ll carry the gear.",
         "offerIds": [
           "trip-com-hotel-3445826--nz-whakapapa",
           "trip-com-hotel-747071--nz-whakapapa"
