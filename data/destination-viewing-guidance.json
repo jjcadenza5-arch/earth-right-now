@@ -1563,6 +1563,15 @@
     ],
     "radebeul-wackerbarth": [
       "Compare shadows on the foreground with the detail visible farther away. If the light is flat, try another local time and check visitor access for your planned stop."
+    ],
+    "taiwan-maolin": [
+      "Check whether the far slopes have a distinct outline. If cloud obscures the valley, compare a newer frame before making a trip mainly for the view."
+    ],
+    "nz-wairoa-river": [
+      "Compare the timestamp and the waterline against the same fixed feature in each image. Use official river information for decisions about access or river conditions."
+    ],
+    "us-mount-st-helens": [
+      "Look for a distinct crater rim in the latest USGS frame. If cloud covers the upper mountain, compare a later image and check official access information before planning a visit."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -2033,7 +2042,10 @@
     "taiwan-yinghanling-guanyinshan": "Is the view from Yinghanling clear enough for a long-distance photo?",
     "balykchy-north-entry": "Can I see what the approach to Balykchy looks like before I leave?",
     "faroe-gjaarskard": "Is the terrain around Gjáarskarð visible today?",
-    "radebeul-wackerbarth": "Does the light around Wackerbarth look good for outdoor photos?"
+    "radebeul-wackerbarth": "Does the light around Wackerbarth look good for outdoor photos?",
+    "taiwan-maolin": "Can I see the valley clearly before setting out for Maolin?",
+    "nz-wairoa-river": "How can I tell whether the Wairoa River image has changed since my last check?",
+    "us-mount-st-helens": "Can I see the Mount St. Helens crater from Johnston Ridge today?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2438,6 +2450,13 @@
           "viator-fox-glacier-guided-heli-hike",
           "viator-fox-franz-twin-glacier-flight--nz-fox-glacier"
         ]
+      },
+      {
+        "question": "Can I reach a morning Fox Glacier tour from a hotel in Franz Josef?",
+        "answer": "Scenic Hotel Franz Josef Glacier is in Franz Josef township. Use your operator’s exact Fox Glacier meeting point, confirm how early you need to check in, and allow time for the drive.",
+        "offerIds": [
+          "trip-com-hotel-2197384--nz-fox-glacier"
+        ]
       }
     ],
     "japan-grandeco-resort": [
@@ -2597,6 +2616,15 @@
           "trip-com-hotel-2219818",
           "trip-com-hotel-2219838"
         ]
+      },
+      {
+        "question": "Can I ski at Sun Peaks on arrival day before my room is ready?",
+        "answer": "Ask your chosen hotel whether it can hold your luggage and where you can change and store boots. Compare your expected arrival time with lift operations and the time you’ll need to collect rentals or passes.",
+        "offerIds": [
+          "trip-com-hotel-2219838",
+          "trip-com-hotel-71957308",
+          "trip-com-hotel-2219818"
+        ]
       }
     ],
     "japan-tsurumi-garan": [
@@ -2646,6 +2674,13 @@
         "answer": "Confirm pickup, the areas covered and whether route changes or entrance tickets are included before booking.",
         "offerIds": [
           "viator-ito-east-izu-private-car-selected"
+        ]
+      },
+      {
+        "question": "Can I visit Itō’s Ōhara coast before checking into my onsen hotel?",
+        "answer": "Laforet Ito Onsen Yunoniwa is in central Itō. Ask about bag storage, then map the exact stretch of coast you want to see and leave time to return for any scheduled meal or check-in.",
+        "offerIds": [
+          "trip-com-hotel-5529110"
         ]
       }
     ],
@@ -2869,6 +2904,13 @@
           "viator-omaka-knights-of-the-sky-selected",
           "viator-omaka-and-marlborough-wine"
         ]
+      },
+      {
+        "question": "Can I fit in the Omaka Aviation Heritage Centre before checking in at my Blenheim hotel?",
+        "answer": "Scenic Hotel Marlborough is in Blenheim. Check how you’ll get to Omaka and back, ask about luggage storage, and use the centre’s current hours to decide which exhibition you have time to see.",
+        "offerIds": [
+          "trip-com-hotel-743682"
+        ]
       }
     ],
     "nz-napier": [
@@ -2885,6 +2927,13 @@
         "offerIds": [
           "viator-napier-art-deco-morning-selected",
           "viator-napier-vintage-car"
+        ]
+      },
+      {
+        "question": "Where can I leave my bags before a Marine Parade walk in Napier?",
+        "answer": "Ask Scenic Hotel Te Pania about luggage storage before check-in. If you’ve reserved an Art Deco walk as well, check its meeting point so you can judge how much of Marine Parade fits before it starts.",
+        "offerIds": [
+          "trip-com-hotel-743746"
         ]
       }
     ],
@@ -3067,6 +3116,14 @@
         "offerIds": [
           "viator-queenstown-airport-to-wanaka",
           "economybookings-queenstown-airport-car-rental"
+        ]
+      },
+      {
+        "question": "Where should I stay if I want an early Roys Peak start and dinner in Wānaka?",
+        "answer": "Edgewater is on the lakeshore and Wanaka Hotel is in town. Compare the morning ride to the trailhead and how you’ll get back from dinner. Check current track access before committing to the hike.",
+        "offerIds": [
+          "trip-com-hotel-2198195",
+          "trip-com-hotel-742932"
         ]
       }
     ],
