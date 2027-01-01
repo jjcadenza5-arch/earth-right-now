@@ -2072,6 +2072,14 @@
           "trip-com-nozawa-grand-hotel",
           "trip-com-hotel-5152314"
         ]
+      },
+      {
+        "question": "What should I ask about baths before booking a Nozawa Onsen stay?",
+        "answer": "Check whether your exact room at Nozawa Grand Hotel or Kiriya Ryokan has a private bath or access to shared facilities. Ask about hours, access rules and reservations if your group needs a private option.",
+        "offerIds": [
+          "trip-com-nozawa-grand-hotel",
+          "trip-com-hotel-5152314"
+        ]
       }
     ],
     "farchant-zugspitze": [
@@ -2478,6 +2486,13 @@
       {
         "question": "Can I reach a morning Fox Glacier tour from a hotel in Franz Josef?",
         "answer": "Scenic Hotel Franz Josef Glacier is in Franz Josef township. Use your operator’s exact Fox Glacier meeting point, confirm how early you need to check in, and allow time for the drive.",
+        "offerIds": [
+          "trip-com-hotel-2197384--nz-fox-glacier"
+        ]
+      },
+      {
+        "question": "Should I book one night or two in Franz Josef if my Fox Glacier tour depends on weather?",
+        "answer": "Ask the tour operator about rescheduling and whether a backup slot is available. Compare that with Scenic Hotel Franz Josef Glacier’s change terms, and allow for the drive to Fox Glacier on either day.",
         "offerIds": [
           "trip-com-hotel-2197384--nz-fox-glacier"
         ]
@@ -3189,6 +3204,13 @@
         "offerIds": [
           "trip-com-hotel-5241031"
         ]
+      },
+      {
+        "question": "Will I need a car for groceries if I book a Himos apartment?",
+        "answer": "Ask for the exact apartment address and map the trip to the shop you plan to use. If you’re arriving without a car, check whether you can buy groceries en route and when you’ll be able to put them away.",
+        "offerIds": [
+          "trip-com-hotel-5241031"
+        ]
       }
     ],
     "nz-dunedin-city": [
@@ -3219,6 +3241,15 @@
         "question": "Where can I stay in Dunedin if I’m leaving early for the Otago Peninsula?",
         "answer": "Compare parking and early checkout at the two city hotels. If you’ve booked a guided trip, check whether the operator collects guests from the hotel or uses a separate meeting point.",
         "offerIds": [
+          "trip-com-hotel-3803606",
+          "trip-com-hotel-1565661"
+        ]
+      },
+      {
+        "question": "Can I return my rental car after visiting the Otago Peninsula and spend my last night in Dunedin?",
+        "answer": "Compare the airport rental return deadline with your last peninsula stop. Confirm where you would drop off the car and how you’d get back to your Dunedin hotel with your luggage.",
+        "offerIds": [
+          "trip-com-car-rental-dunedin-airport",
           "trip-com-hotel-3803606",
           "trip-com-hotel-1565661"
         ]
@@ -3286,6 +3317,14 @@
       {
         "question": "Where should I stay if I want an early Roys Peak start and dinner in Wānaka?",
         "answer": "Edgewater is on the lakeshore and Wanaka Hotel is in town. Compare the morning ride to the trailhead and how you’ll get back from dinner. Check current track access before committing to the hike.",
+        "offerIds": [
+          "trip-com-hotel-2198195",
+          "trip-com-hotel-742932"
+        ]
+      },
+      {
+        "question": "Can I plan a Wānaka weekend around the lake if I skip Roys Peak?",
+        "answer": "Use the town webcam to see how much of the lake and hills are visible. Compare a stay at Edgewater with Wanaka Hotel based on where you’d start a shoreline walk and how you’d get to dinner if the weather turns.",
         "offerIds": [
           "trip-com-hotel-2198195",
           "trip-com-hotel-742932"
