@@ -2218,6 +2218,14 @@
           "viator-tongariro-vehicle-shuttle",
           "viator-tongariro-self-guided-shuttle"
         ]
+      },
+      {
+        "question": "Which Ruapehu hotel works if only part of my group is going up the mountain?",
+        "answer": "Skotel Alpine Resort is in Whakapapa Village and The Park Hotel Ruapehu is in Waimarino. Compare what each traveler can reach from the hotel and whether you’ll need separate transport. Agree on a pickup point before the group splits.",
+        "offerIds": [
+          "trip-com-hotel-3445826",
+          "trip-com-hotel-747071"
+        ]
       }
     ],
     "swiss-bettmerhorn": [
@@ -2498,6 +2506,13 @@
         "offerIds": [
           "viator-faulensee-thun-brienz-boat-day-pass"
         ]
+      },
+      {
+        "question": "Can I stay in Faulensee and take a boat trip before checking in?",
+        "answer": "Ask Strandhotel Seeblick whether it can hold bags, then compare the hotel address with your intended landing stage. Check the seasonal timetable for both legs before choosing how long to spend across the lake.",
+        "offerIds": [
+          "trip-com-hotel-2547575"
+        ]
       }
     ],
     "germany-untersberg-stoehrhaus": [
@@ -2564,6 +2579,13 @@
         "offerIds": [
           "viator-ramsau-seasonal-salzburg",
           "viator-salzburg-winter-sleigh"
+        ]
+      },
+      {
+        "question": "Can I use one Ramsau hotel for a village walk and a separate Dachstein outing?",
+        "answer": "Hotel Lindenhof is in Ramsau. Check which walk you can start from the hotel and how you’ll reach your mountain departure point on the other day. Keep the two days flexible if your priority is a clear mountain view.",
+        "offerIds": [
+          "trip-com-hotel-10950784"
         ]
       }
     ],
@@ -2641,6 +2663,13 @@
         "offerIds": [
           "viator-beppu-kannawa-selected",
           "viator-beppu-yufuin-private-tour"
+        ]
+      },
+      {
+        "question": "Can I reach the Mount Tsurumi ropeway from Beppu Station without a car?",
+        "answer": "Beppu Hatto Onyado Nono Beppu is near the station. Check the current bus route and timings to the lower ropeway station, then compare the last return bus with your planned descent.",
+        "offerIds": [
+          "trip-com-hotel-112864248"
         ]
       }
     ],
@@ -2776,6 +2805,13 @@
         "offerIds": [
           "viator-glacier3000-independent-ticket",
           "viator-glacier3000-from-montreux"
+        ]
+      },
+      {
+        "question": "Can I stay in Les Diablerets and get to Glacier 3000 for the first cable car?",
+        "answer": "The Glacier Hotel is in Les Diablerets. Check the first connection to Col du Pillon against the cable-car timetable, and allow time to get from the stop or car park to the lift entrance.",
+        "offerIds": [
+          "trip-com-hotel-22825513"
         ]
       }
     ],
@@ -2984,6 +3020,13 @@
         "answer": "Check the option with Reykjavík transfer and confirm the pickup location, time and lagoon admission. Compare it with your other plans in the city.",
         "offerIds": [
           "viator-reykjavik-sky-lagoon-private-transfer"
+        ]
+      },
+      {
+        "question": "Can I stay near Reykjavík’s Old Harbour and catch an early boat tour?",
+        "answer": "Use Center Hotels Plaza’s address to map the walk to the departure pier listed on your ticket. Check the operator’s check-in time and ask the hotel about early breakfast if you plan to eat before leaving.",
+        "offerIds": [
+          "trip-com-hotel-2564571"
         ]
       }
     ],
