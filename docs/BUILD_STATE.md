@@ -1,3 +1,7 @@
+## 2027-01-01 — Trip planning for coastal visits and ski stays
+
+Added 11 practical questions and 16 placements of existing tracked Trip.com URLs across ten camera pages. Verified refreshed provider imagery at Taiaroa Head, Hastings and Levi and observed the Lajes do Pico harbour player in motion. The Taiaroa Head image clock showed 2026 on 2 January 2027. Advancing capture times, visibly different scenes and current provider headers confirmed refreshes. The Graz and Rosenheim providers reported outages on their camera pages. ERN now has 669 practical questions. The Trip.com partner review is due on 3 January. Bookings and attribution remain unverified.
+
 ## 2027-01-01 — Trip planning on nine rechecked camera pages
 
 Rechecked provider stills for Sapporo Station, Odori Park, Okurayama, New Chitose Airport, Hakkoda, Noboribetsu, Greymouth, Franz Josef and the Brooklyn Navy Yard. Added 11 practical answers with 14 placements of 11 existing tracked Trip.com URLs. The release build includes all nine pages in the sitemap and renders every answer, link and commission disclosure. ERN now has 658 practical questions. The Trip.com partner review remains due on 3 January. Bookings and commission attribution remain unverified.

@@ -7802,8 +7802,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/portotago-taiaroa3.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-20T19:58:55.742Z",
-    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
+    "checkedAt": "2027-01-01T17:21:30Z",
+    "lastSuccessfulCheck": "2027-01-01T17:21:30Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7814,7 +7814,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:35:07 UTC. Grassy headland, lighthouse and harbour entrance visible."
+    "freshnessEvidence": "Visually compared distinct AOPA NZ 2560×1440 frames. The lighthouse and harbour were visible. The vessel and light changed as the image clock advanced from 05:33 to 06:12 NZDT. HTTP Last-Modified advanced from 16:35:06 to 17:15:08 UTC on 1 January 2027. The on-image year read 2026."
   },
   {
     "id": "nz-geraldine-downs-aopa-current",
@@ -8099,8 +8099,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/hastings_2.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nni/",
-    "checkedAt": "2026-12-05T23:28:08Z",
-    "lastSuccessfulCheck": "2026-12-05T23:28:08Z",
+    "checkedAt": "2027-01-01T17:21:33Z",
+    "lastSuccessfulCheck": "2027-01-01T17:21:33Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -8111,7 +8111,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nni/",
     "rightsBasis": "Exact public image linked by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Visually verified the provider JPEG on 6 December 2026 Bangkok time. HTTP Last-Modified Sat, 05 Dec 2026 23:23:01 GMT. External provider only."
+    "freshnessEvidence": "Reviewed AOPA NZ’s 1920×1080 northwest still stamped 1 January 2027 20:36:29 NZDT. The airfield and horizon were visible. HTTP Last-Modified 1 January 2027 07:37:01 UTC."
   },
   {
     "id": "nz-hawera-current",

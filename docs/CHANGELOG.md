@@ -1,3 +1,7 @@
+## 2027-01-01 — Coastal trip and ski stay questions
+
+Added trip-planning answers and tracked Trip.com links for albatross tours, whale watching, local transport and ski stays. Rechecked the provider cameras at Taiaroa Head, Hastings, Levi and Lajes do Pico.
+
 ## 2027-01-01 — Trip planning in Japan, New Zealand and Brooklyn
 
 Added practical answers for airport arrivals, station access, mountain stays, a Greymouth bike ride, Franz Josef tour check-in and Brooklyn room views. Renewed nine provider still checks and placed 14 tracked Trip.com links next to the relevant answers.

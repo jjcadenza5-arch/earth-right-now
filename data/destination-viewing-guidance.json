@@ -357,7 +357,8 @@
     ],
     "nz-taiaroa-head": [
       "The Taiaroa Head camera looks out toward Warrington across the harbour entrance. The view includes the headland and lighthouse in clear conditions.",
-      "The listed wildlife tour visits the Royal Albatross Centre and The OPERA. Confirm your pickup point with the operator. Wildlife sightings vary."
+      "The listed wildlife tour visits the Royal Albatross Centre and The OPERA. Confirm your pickup point with the operator. Wildlife sightings vary.",
+      "The on-image clock showed the previous year on 2 January 2027. ERN confirmed updates by comparing successive frames and the provider’s update times."
     ],
     "nz-dunedin-city": [
       "The Dunedin camera shows the city skyline and distant harbour. Check the image time to see when the view was captured.",
@@ -2216,6 +2217,14 @@
           "trip-com-hotel-2872060",
           "trip-com-hotel-2872170"
         ]
+      },
+      {
+        "question": "Can we stay in Santa Fe and still make a morning ski lesson at Ski Santa Fe?",
+        "answer": "Ask the ski school when you need to arrive and where to collect rental gear. La Fonda on the Plaza and The Hacienda & Spa are in town. Work backwards from your lesson check-in to plan the trip up to the base lodge, and confirm how you’ll get back after the session.",
+        "offerIds": [
+          "trip-com-hotel-2872060",
+          "trip-com-hotel-2872170"
+        ]
       }
     ],
     "nz-ruapehu": [
@@ -2552,6 +2561,13 @@
         "offerIds": [
           "trip-com-hotel-2547575"
         ]
+      },
+      {
+        "question": "Can I walk from a Faulensee hotel to Spiez along Lake Thun?",
+        "answer": "The Strandweg follows the lakeshore between Faulensee and Spiez. From Strandhotel Seeblick, map the route to the part of Spiez you want to visit. For a one-way walk, check the return bus or boat before leaving and allow time to reach the stop or pier.",
+        "offerIds": [
+          "trip-com-hotel-2547575"
+        ]
       }
     ],
     "germany-untersberg-stoehrhaus": [
@@ -2633,6 +2649,13 @@
         "offerIds": [
           "trip-com-hotel-10950784"
         ]
+      },
+      {
+        "question": "What should I check before booking a Ramsau hotel for cross-country skiing?",
+        "answer": "Choose a loop for classic or skate skiing and check which trailhead it uses. Ask Hotel Lindenhof how to reach that trailhead, then look up the trail pass and rental pickup. Check the resort’s grooming report before deciding which loop to start with.",
+        "offerIds": [
+          "trip-com-hotel-10950784"
+        ]
       }
     ],
     "germany-zugspitze-summit": [
@@ -2680,6 +2703,13 @@
         "offerIds": [
           "trip-com-hotel-9036835"
         ]
+      },
+      {
+        "question": "Can I reach Tegelberg from a Schwangau hotel after arriving by train in Füssen?",
+        "answer": "Check the bus from Füssen station for your arrival date. If you book Hotel Das Rübezahl, map the walk from your hotel stop and check the separate trip to the Tegelberg cable car. Look up both the last downhill ride and the last bus you can use to get back.",
+        "offerIds": [
+          "trip-com-hotel-9036835"
+        ]
       }
     ],
     "ca-sun-peaks-resort": [
@@ -2711,6 +2741,15 @@
       {
         "question": "Which Sun Peaks stay works if my group plans to cook some meals?",
         "answer": "Compare kitchen or kitchenette facilities for the exact room at Sun Peaks Grand, Sundance Lodge, and Sun Peaks Lodge. Check grocery hours on arrival day and whether everyone can reach their lessons or lifts from the chosen room.",
+        "offerIds": [
+          "trip-com-hotel-2219838",
+          "trip-com-hotel-71957308",
+          "trip-com-hotel-2219818"
+        ]
+      },
+      {
+        "question": "Which Sun Peaks hotel is practical if my children’s lesson check-in is at the Village Day Lodge?",
+        "answer": "Compare the walk from Sun Peaks Grand, Sundance Lodge and Sun Peaks Lodge to the Village Day Lodge, where the sports school handles check-in. Confirm the group’s actual meeting point and leave time to collect rental gear before the lesson.",
         "offerIds": [
           "trip-com-hotel-2219838",
           "trip-com-hotel-71957308",
@@ -2901,6 +2940,13 @@
       {
         "question": "Can I stay in Les Diablerets and get to Glacier 3000 for the first cable car?",
         "answer": "The Glacier Hotel is in Les Diablerets. Check the first connection to Col du Pillon against the cable-car timetable, and allow time to get from the stop or car park to the lift entrance.",
+        "offerIds": [
+          "trip-com-hotel-22825513"
+        ]
+      },
+      {
+        "question": "Can skiers and sightseers share a Les Diablerets hotel for a day at Glacier 3000?",
+        "answer": "From The Glacier Hotel, plan the group’s trip to the cable-car base at Col du Pillon. Skiers can check open runs and lifts, and sightseers can check the operating hours for the attraction they want to visit. Agree on a meeting point and downhill departure before splitting up.",
         "offerIds": [
           "trip-com-hotel-22825513"
         ]
@@ -3415,6 +3461,14 @@
           "viator-levi-snowmobile-safari",
           "viator-levi-reindeer-farm"
         ]
+      },
+      {
+        "question": "Can I stay in Levi village and take the ski bus to a lesson at South Point?",
+        "answer": "Check the lesson’s meeting point before choosing a bus. The resort’s ski buses connect at Zero Point by the Front Slopes and serve South Point. Compare the walk to the right stop from Break Sokos Hotel Levi or Levi Hotel Spa, then check whether your pass includes the bus.",
+        "offerIds": [
+          "trip-com-hotel-2156632",
+          "trip-com-hotel-2164910"
+        ]
       }
     ],
     "new-york-harbor": [
@@ -3509,6 +3563,13 @@
         "offerIds": [
           "trip-com-hotel-7524975"
         ]
+      },
+      {
+        "question": "Should I choose a flexible room rate for a whale-watching trip from Lajes do Pico?",
+        "answer": "Ask the boat operator how it handles weather cancellations and when it can offer another departure. If you’re comparing Fonte Natura Resort rates, check how much notice you need to change your dates. A spare morning gives you another chance if your first sailing is cancelled.",
+        "offerIds": [
+          "trip-com-hotel-7524975"
+        ]
       }
     ],
     "japan-sapporo-station": [
@@ -3597,6 +3658,32 @@
         "answer": "Franz Josef Glacier Guides lists its Glacier Base on Cron Street. Check the meeting address on your tour confirmation, then map the walk from Scenic Hotel Franz Josef Glacier. Allow time for check-in and fitting equipment before your departure.",
         "offerIds": [
           "trip-com-hotel-2197384"
+        ]
+      }
+    ],
+    "nz-taiaroa-head": [
+      {
+        "question": "Can I stay in central Dunedin for a Royal Albatross Centre tour at Taiaroa Head?",
+        "answer": "Distinction Dunedin and Fable Dunedin are both in central Dunedin. Choose your tour time first, then work backwards from check-in and allow for the trip along the Otago Peninsula. For a guided transfer, check the pickup point against your hotel address.",
+        "offerIds": [
+          "trip-com-hotel-3803606--nz-taiaroa-head",
+          "trip-com-hotel-1565661--nz-taiaroa-head"
+        ]
+      },
+      {
+        "question": "Can I drive to Taiaroa Head after picking up a rental car at Dunedin Airport?",
+        "answer": "Allow time for baggage and rental collection before choosing a tour slot. Set the Royal Albatross Centre as your destination and follow the route via Portobello. Compare your expected arrival with the tour’s check-in time before booking both on the same day.",
+        "offerIds": [
+          "trip-com-car-rental-dunedin-airport--nz-taiaroa-head"
+        ]
+      }
+    ],
+    "nz-hastings": [
+      {
+        "question": "Can I stay in Havelock North for both Te Mata Peak and a visit to Hastings?",
+        "answer": "Porters Boutique Hotel is in Havelock North village. Decide where you’ll enter Te Mata Park for your chosen walk. The park has entrances from Te Mata Peak Road and Tauroa Road. Plan your trip into central Hastings separately and check where you’ll park or catch a ride back.",
+        "offerIds": [
+          "trip-com-hotel-6126444"
         ]
       }
     ]
