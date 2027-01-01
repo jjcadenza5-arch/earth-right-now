@@ -1,3 +1,7 @@
+## Practical camera questions batch
+
+Published a67d8c684612750a691cb70bc27ad44333ee897a. Verified 25 public camera pages for the new question, answer, provider link, and robots directive. All 25 are noindex under current camera-status rules. ERN has 485 practical questions overall.
+
 ## New 100-question round complete
 
 Published a550cc144f0d0b794156920ed57811f081ac5444. Verified all 25 new questions, answers and provider links on public camera pages. All 25 carry noindex under ERN camera-status rules. This round added 100 practical questions, bringing ERN to 460 overall.
