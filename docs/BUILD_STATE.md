@@ -1,3 +1,7 @@
+## Trip.com stays for Bettmerhorn, Riederalp, Sillerenbühl and Akaigawa
+
+Published 73e4e7ad2704ac3d236a091fb5187550d34cf14c. Verified four new planning questions and answers, all ten exact tracked Trip.com URL placements, commission disclosures and index eligibility on the corresponding public camera pages. Reused the existing tracked hotel URLs. Booking attribution remains unverified.
+
 ## Trip.com hotel comparisons on five camera pages
 
 Published 6869161249633c406d0ad3093ec62722d7bbc93c. Verified five new questions and answers, eight exact tracked Trip.com link placements, commission disclosures, and index eligibility on Grandeco, Bettmeralp, Moosfluh, Tschentenalp, and Kampenwand. Existing property links were reused. Booking and attribution were not verified.
