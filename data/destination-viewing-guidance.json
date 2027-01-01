@@ -1577,9 +1577,17 @@
     "us-yellowstone-west-entrance": [
       "Compare the view into Yellowstone with the camera facing back toward West Yellowstone. Check the time on each frame and look for snow cover, visibility and activity around the entrance.",
       "Use the National Park Service’s Yellowstone road status page to check which roads and vehicle types are permitted on your travel date."
+    ],
+    "us-yellowstone-north-entrance": [
+      "Use the camera facing Roosevelt Arch for the exit road and the Electric Peak view for visibility across the hills. Read the timestamp on each still before comparing the two scenes.",
+      "For a winter visit by car, check the National Park Service’s North Entrance route toward Mammoth and Cooke City. The park road status page lists restrictions and closures for the roads beyond the camera."
+    ],
+    "us-yellowstone-mammoth-terraces": [
+      "The camera overlooks the terraces from the Fort Yellowstone side. Look for steam against the hillside and check whether snow or cloud hides the individual formations.",
+      "Use the park’s Lower Terraces trailhead information to choose a boardwalk entrance. Check current trail and road conditions and follow signs at the site."
     ]
   },
-  "questionsUpdatedOn": "2026-12-31",
+  "questionsUpdatedOn": "2027-01-01",
   "questions": {
     "mpala-watering-hole": "What should I look for on the Mpala watering-hole camera?",
     "new-york-harbor": "Where can I check the Manhattan skyline from Brooklyn before a waterfront walk?",
@@ -2051,7 +2059,9 @@
     "taiwan-maolin": "Can I see the valley clearly before setting out for Maolin?",
     "nz-wairoa-river": "How can I tell whether the Wairoa River image has changed since my last check?",
     "us-mount-st-helens": "Can I see the Mount St. Helens crater from Johnston Ridge today?",
-    "us-yellowstone-west-entrance": "What can I see on Yellowstone’s West Entrance cameras before heading to the park?"
+    "us-yellowstone-west-entrance": "What can I see on Yellowstone’s West Entrance cameras before heading to the park?",
+    "us-yellowstone-north-entrance": "Which Yellowstone North Entrance camera should I check before driving from Gardiner?",
+    "us-yellowstone-mammoth-terraces": "What can I see at Mammoth Hot Springs before choosing a terrace walk?"
   },
   "tripQuestionsUpdatedOn": "2027-01-01",
   "tripQuestions": {
@@ -2252,6 +2262,14 @@
       {
         "question": "Which Ruapehu hotel works if only part of my group is going up the mountain?",
         "answer": "Skotel Alpine Resort is in Whakapapa Village and The Park Hotel Ruapehu is in Waimarino. Compare what each traveler can reach from the hotel and whether you’ll need separate transport. Agree on a pickup point before the group splits.",
+        "offerIds": [
+          "trip-com-hotel-3445826",
+          "trip-com-hotel-747071"
+        ]
+      },
+      {
+        "question": "Can I go up Whakapapa after checking out and pick up my bags on the way home?",
+        "answer": "Ask Skotel Alpine Resort or The Park Hotel Ruapehu whether you can leave bags and collect them after checkout. Skotel is in Whakapapa Village and The Park Hotel is in Waimarino. Compare the detour from the ski area on your actual onward route and confirm the morning lift and road report.",
         "offerIds": [
           "trip-com-hotel-3445826",
           "trip-com-hotel-747071"
@@ -2543,6 +2561,14 @@
           "trip-com-hotel-107746793",
           "trip-com-hotel-4494248"
         ]
+      },
+      {
+        "question": "Where should my group stay if some of us will ski at Grandeco and others want a lake outing?",
+        "answer": "EN Resort Grandeco Hotel is at the ski resort. Urabandai Lake Resort Goshiki No Mori is a base near Lake Hibara, with separate transport to the slopes. Compare how each group will get around at the same time. Confirm winter access to the lake activity and the ski group’s return ride before booking.",
+        "offerIds": [
+          "trip-com-hotel-107746793",
+          "trip-com-hotel-4494248"
+        ]
       }
     ],
     "ch-faulensee-lake": [
@@ -2570,6 +2596,13 @@
       {
         "question": "Can I walk from a Faulensee hotel to Spiez along Lake Thun?",
         "answer": "The Strandweg follows the lakeshore between Faulensee and Spiez. From Strandhotel Seeblick, map the route to the part of Spiez you want to visit. For a one-way walk, check the return bus or boat before leaving and allow time to reach the stop or pier.",
+        "offerIds": [
+          "trip-com-hotel-2547575"
+        ]
+      },
+      {
+        "question": "Can I spend the evening by Lake Thun in Faulensee and catch a train the next morning?",
+        "answer": "Strandhotel Seeblick is a lakeside base in Faulensee. Check the connection from the hotel to Spiez station for the morning train you want. Route the trip with your luggage, confirm the first departure from the stop you’ll use and ask the hotel about early checkout.",
         "offerIds": [
           "trip-com-hotel-2547575"
         ]
@@ -2784,6 +2817,13 @@
         "offerIds": [
           "trip-com-hotel-112864248"
         ]
+      },
+      {
+        "question": "Can I visit the Beppu Ropeway and still catch an afternoon train from Beppu?",
+        "answer": "Ask Beppu Hatto Onyado Nono Beppu about storing bags after checkout. Plan the trip from the station area to the ropeway, including the return bus or taxi. Leave a buffer to collect bags, and check the ropeway’s operating notice before committing to the train.",
+        "offerIds": [
+          "trip-com-hotel-112864248"
+        ]
       }
     ],
     "japan-mount-tokachi": [
@@ -2866,6 +2906,13 @@
       {
         "question": "Can I combine a Sirmione overnight stay with an early ferry the next morning?",
         "answer": "Find the exact departure pier and check the seasonal timetable before booking. Map the walk from Hotel Sirmione Terme with your bags and ask how to check out early if the sailing leaves before reception hours.",
+        "offerIds": [
+          "trip-com-hotel-3485468"
+        ]
+      },
+      {
+        "question": "How do I get my luggage to a hotel inside Sirmione’s old town?",
+        "answer": "Vehicle access to Sirmione’s historic centre is limited. Hotel Sirmione Terme lists a parking and luggage transport service. Ask the hotel where to leave your car, whether you should reserve a space and what to do if you arrive after the luggage shuttle finishes.",
         "offerIds": [
           "trip-com-hotel-3485468"
         ]
@@ -3360,6 +3407,14 @@
           "trip-com-hotel-4424839",
           "trip-com-hotel-2150123"
         ]
+      },
+      {
+        "question": "Which Ylläs hotel should I compare after choosing a children’s ski lesson?",
+        "answer": "Confirm the lesson base and meeting point first. For the south-side ski school in Ylläsjärvi, compare Lapland Hotels Saaga. For the north-side ski school in Äkäslompolo, compare Lapland Hotels Äkäshotelli and check the route to the lesson. Ask the school how early to arrive for fitting boots and collecting skis.",
+        "offerIds": [
+          "trip-com-hotel-5931460",
+          "trip-com-hotel-4424839"
+        ]
       }
     ],
     "wanaka-roys-peak-town-view": [
@@ -3762,12 +3817,28 @@
           "trip-com-hotel-2542954--us-yellowstone-west-entrance",
           "trip-com-hotel-2551445--us-yellowstone-west-entrance"
         ]
+      },
+      {
+        "question": "Does staying in West Yellowstone help if I want an early summer drive into the park?",
+        "answer": "Gray Wolf Inn & Suites and Explorer Cabins at Yellowstone are both in West Yellowstone. Compare the morning route to the entrance and check the National Park Service road map to your first planned stop. Look at the inbound camera before leaving and allow time for a queue. For the return trip, check the route back to town before choosing your evening plans.",
+        "offerIds": [
+          "trip-com-hotel-2542954--us-yellowstone-west-entrance",
+          "trip-com-hotel-2551445--us-yellowstone-west-entrance"
+        ]
       }
     ],
     "swiss-titlis-summit": [
       {
         "question": "Can I reach the Titlis cable car without a car if I stay overnight in Engelberg?",
         "answer": "Compare the trip from Hotel Sonnwendhof Engelberg or Hotel Terrace to the Titlis valley station. Engelberg’s village buses serve the mountain lifts. Check the stop nearest your hotel and the first bus on your travel date, especially if you’re carrying skis or plan to arrive before the lifts open.",
+        "offerIds": [
+          "trip-com-hotel-2488690",
+          "trip-com-hotel-3122134"
+        ]
+      },
+      {
+        "question": "Can I stay in Engelberg and visit Trübsee without buying a Titlis summit ticket?",
+        "answer": "TITLIS Cableways lists a separate Engelberg–Trübsee pedestrian ticket. Compare the Trübsee view with the summit panorama and confirm which lifts run on your date. Hotel Sonnwendhof Engelberg and Hotel Terrace are village bases. Check each hotel’s route to the valley station and leave time for the last ride down.",
         "offerIds": [
           "trip-com-hotel-2488690",
           "trip-com-hotel-3122134"
@@ -3781,6 +3852,45 @@
         "offerIds": [
           "trip-com-hotel-2214725"
         ]
+      },
+      {
+        "question": "Can skiers and pedestrians meet on Jakobshorn before heading back to Davos?",
+        "answer": "Choose a meeting point at a lift-served venue and confirm which lifts carry pedestrians on your date. Members of the group can check their own return ticket and the last downhill departure. If you’re staying at Hilton Garden Inn Davos, plan the final leg from the valley station to the hotel.",
+        "offerIds": [
+          "trip-com-hotel-2214725"
+        ]
+      }
+    ],
+    "auckland-viaduct-harbour": [
+      {
+        "question": "Can I stay by Viaduct Harbour and walk to the Waiheke or Devonport ferry?",
+        "answer": "The Sebel Auckland Viaduct Harbour is within the waterfront precinct. Walk to the Downtown Ferry Terminal on Quay Street and confirm the pier for your service. Check the outbound boarding time and last return sailing before choosing a hotel night or booking an early departure.",
+        "offerIds": [
+          "trip-com-hotel-2565038"
+        ]
+      }
+    ],
+    "taitung-jinzun": [
+      {
+        "question": "Where can I stay for a sunrise visit to the Jinzun coast?",
+        "answer": "Moonlit Seaview Homestay is in Jinzun, Donghe Township. Before booking, check the route from the property to the recreation area lookout and ask which stop serves the accommodation. If you’re arriving by train in Taitung, check the onward bus and whether you’ll need a taxi for the early start.",
+        "offerIds": [
+          "trip-com-hotel-19832601"
+        ]
+      }
+    ],
+    "us-acadia-jordan-pond": [
+      {
+        "question": "What should I check before planning a winter stop at Jordan Pond?",
+        "answer": "Use the camera to see the view from Jordan Pond House. Then look up the National Park Service’s winter access and the route to your intended starting point. Check trail conditions separately if you plan to walk by the pond.",
+        "offerIds": []
+      }
+    ],
+    "us-smokies-newfound-gap": [
+      {
+        "question": "Which road should I check before setting out for the Newfound Gap overlook?",
+        "answer": "Check the National Park Service’s current conditions for Newfound Gap Road, also called US 441. Review closures for your approach and return route. At the camera, compare the most recent image timestamp and the view of the southeast ridges before deciding whether the overlook is worth a stop.",
+        "offerIds": []
       }
     ]
   }

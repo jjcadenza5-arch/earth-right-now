@@ -5421,8 +5421,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://grsmnfgap.air-resource.net/",
     "attribution": "U.S. National Park Service",
-    "checkedAt": "2026-12-22T11:10:34Z",
-    "lastSuccessfulCheck": "2026-12-22T11:10:34Z",
+    "checkedAt": "2027-01-01T22:06:59Z",
+    "lastSuccessfulCheck": "2027-01-01T22:06:59Z",
     "quality": 97,
     "freshness": 99,
     "moment": 97,
@@ -5431,7 +5431,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "rightsBasis": "Official NPS webcam page; link-only.",
-    "freshnessEvidence": "NPS-linked Newfound Gap camera decoded 2560px image labelled 12/22/2026 06:00 AM EST."
+    "freshnessEvidence": "The NPS-linked camera published a 2560×1440 still labelled 1 January 2027 at 17:00 EST. The southeast ridges, patchy snow and vehicles in the overlook parking area were visible. The JPEG Last-Modified header was 22:00:08 UTC.",
+    "timeZone": "America/New_York"
   },
   {
     "id": "us-smokies-purchase-knob-current",
@@ -13100,8 +13101,8 @@
     "sourceUrl": "https://www.nps.gov/media/webcam/view.htm?id=A483238F-BAE9-C9E2-BE362FE8240C5E7F&r=/acad/learn/photosmultimedia/webcams.htm",
     "officialUrl": "https://www.nps.gov/media/webcam/view.htm?id=A483238F-BAE9-C9E2-BE362FE8240C5E7F&r=/acad/learn/photosmultimedia/webcams.htm",
     "attribution": "U.S. National Park Service / Dawnland LLC — Jordan Pond House camera",
-    "checkedAt": "2026-12-22T11:10:34Z",
-    "lastSuccessfulCheck": "2026-12-22T11:10:34Z",
+    "checkedAt": "2027-01-01T22:02:02Z",
+    "lastSuccessfulCheck": "2027-01-01T22:02:02Z",
     "quality": 65,
     "freshness": 95,
     "moment": 60,
@@ -13111,7 +13112,7 @@
     "searchSupplemental": true,
     "rightsBasis": "NPS publishes this public camera context page and identifies its Dawnland LLC partnership. ERN provides an attributed external link only; third-party image copyright is not assumed public domain, and no embedding, hotlinking or footage reuse permission is inferred.",
     "rightsSourceUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
-    "freshnessEvidence": "NPS Jordan Pond House 1920px still advanced from 06:08:10 to 06:09:22 Eastern, 22 Dec 2026."
+    "freshnessEvidence": "The National Park Service camera page linked the Jordan Pond House still. The decoded 1920×1080 image showed the pond and the Bubbles at dusk and was stamped 1 January 2027 at 17:01:30 EST."
   },
   {
     "id": "japan-asama-oiwake-current",

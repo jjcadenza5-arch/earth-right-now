@@ -13889,5 +13889,85 @@
     "affiliate": false,
     "reviewBasis": "FIRST_PARTY_OPERATOR_PAGE_REVIEW",
     "reviewSourceUrl": "https://www.orewasurfclub.org.nz/cafe-general-info"
+  },
+  {
+    "id": "local-us-yellowstone-north-entrance-park-roads",
+    "placeId": "us-yellowstone-north-entrance",
+    "place": "Yellowstone North Entrance",
+    "country": "United States",
+    "name": "Yellowstone National Park — current conditions",
+    "type": "visitor information",
+    "url": "https://www.nps.gov/yell/planyourvisit/conditions.htm",
+    "summary": "Check current park alerts and follow the road status link for the North Entrance at Gardiner and the full route you intend to drive.",
+    "verifiedAt": "2027-01-01T21:57:26Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "park access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.nps.gov/yell/planyourvisit/conditions.htm"
+  },
+  {
+    "id": "local-us-yellowstone-mammoth-terraces-lower-terraces",
+    "placeId": "us-yellowstone-mammoth-terraces",
+    "place": "Yellowstone Mammoth Hot Springs",
+    "country": "United States",
+    "name": "Mammoth Hot Springs — Lower Terraces trailhead",
+    "type": "visitor information",
+    "url": "https://www.nps.gov/places/000/lower-terraces-south-trailhead.htm",
+    "summary": "Find a Lower Terraces boardwalk starting point and nearby formations, including Cleopatra Terrace. Check park alerts before setting out.",
+    "verifiedAt": "2027-01-01T21:57:26Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "park access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.nps.gov/places/000/lower-terraces-south-trailhead.htm"
+  },
+  {
+    "id": "local-us-yellowstone-west-entrance-park-roads",
+    "placeId": "us-yellowstone-west-entrance",
+    "place": "Yellowstone West Entrance",
+    "country": "United States",
+    "name": "Yellowstone National Park — directions and entrance map",
+    "type": "visitor information",
+    "url": "https://www.nps.gov/yell/planyourvisit/directions.htm",
+    "summary": "Use the park map to plan the drive from the West Entrance. Check the linked road status page for current closures and restrictions before travelling.",
+    "verifiedAt": "2027-01-01T21:57:26Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "park access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.nps.gov/yell/planyourvisit/directions.htm"
+  },
+  {
+    "id": "local-us-smokies-newfound-gap-park-roads",
+    "placeId": "us-smokies-newfound-gap",
+    "place": "Newfound Gap, Great Smoky Mountains National Park",
+    "country": "United States",
+    "name": "Great Smoky Mountains National Park — road status and closures",
+    "type": "visitor information",
+    "url": "https://www.nps.gov/grsm/planyourvisit/conditions.htm",
+    "summary": "Check US 441 and Newfound Gap Road before setting out. The park’s alerts cover temporary and seasonal road closures.",
+    "verifiedAt": "2027-01-01T21:57:26Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "park access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.nps.gov/grsm/planyourvisit/conditions.htm"
   }
 ]

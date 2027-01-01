@@ -2922,7 +2922,11 @@ const beforeYouGoLinks=[
   "nz-fox-glacier",
   "wanaka-roys-peak-town-view",
   "japan-mount-aso",
-  "farchant-zugspitze"
+  "farchant-zugspitze",
+  "us-yellowstone-north-entrance",
+  "us-yellowstone-mammoth-terraces",
+  "us-acadia-jordan-pond",
+  "us-smokies-newfound-gap"
 ]
   .filter(id=>placeRows.some(row=>row.id===id&&row.current&&row.indexable)&&viewingGuidanceData.questions?.[id])
   .map(id=>'<li><a href="'+base+'places/'+encodeURIComponent(id)+'/">'+esc(viewingGuidanceData.questions[id])+'</a></li>')
@@ -2938,7 +2942,10 @@ const discoverTripQuestions=[
   "wanaka-roys-peak-town-view",
   "japan-akaigawa-stv-view",
   "reykjavik",
-  "us-ski-santa-fe"
+  "us-ski-santa-fe",
+  "auckland-viaduct-harbour",
+  "taitung-jinzun",
+  "us-yellowstone-west-entrance"
 ]
   .filter(id=>placeRows.some(row=>row.id===id&&row.current&&row.indexable&&row.hasPlanning))
   .map(id=>{

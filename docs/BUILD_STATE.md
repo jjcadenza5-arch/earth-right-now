@@ -1,3 +1,7 @@
+## 2027-01-01 — Yellowstone North Entrance, Trübsee and trip planning
+
+Added two National Park Service views at Yellowstone’s North Entrance, one at Mammoth Hot Springs and the Trübsee panorama on the existing Titlis page. Rechecked refreshed stills at Jordan Pond and Newfound Gap and the official external live listings for Auckland Viaduct Harbour and Jinzun. Added distinct credited archival photos for Yellowstone’s West Entrance, North Entrance and Mammoth Hot Springs. Added 15 practical questions and 16 placements of existing tracked Trip.com hotel links. ERN has 696 practical questions. Discover links to the new and rechecked park pages and to trip planning for Auckland, Jinzun and West Yellowstone. Trip.com partner review is due on 3 January. Booking attribution remains unverified.
+
 ## 2027-01-01 — Yellowstone West Entrance and trip planning
 
 Added two National Park Service camera views at Yellowstone’s West Entrance and the Le Carrefour panorama on ERN’s Verbier page. Rechecked the existing Grey Lynn, Mount Washburn, Titlis and Jakobshorn views. The Titlis and Jakobshorn links now open the official destination camera galleries. Added 12 practical questions across 11 pages and 15 placements of existing tracked Trip.com URLs. Two West Yellowstone hotels now have placements on the new West Entrance page with winter-access guidance. ERN now has 681 practical questions. The Trip.com review is due on 3 January. Booking attribution remains unverified.

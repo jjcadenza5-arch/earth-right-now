@@ -1,3 +1,7 @@
+## 2027-01-01 — Park cameras, Yellowstone photos and hotel planning
+
+Added four provider camera views and rechecked four existing sources. Added credited photos of three Yellowstone locations, 15 practical questions and 16 placements of existing tracked Trip.com links. Discover now links to more park cameras and hotel planning questions.
+
 ## 2027-01-01 — Yellowstone West Entrance cameras and practical trip questions
 
 Published inbound and outbound Yellowstone West Entrance views and added the Le Carrefour panorama to the Verbier page. Renewed four camera checks and added 12 practical questions with 15 Trip.com link placements across 11 destinations.
