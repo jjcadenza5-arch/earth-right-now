@@ -1155,6 +1155,81 @@
     ],
     "orpen-kruger": [
       "Scan the open part of the SANParks view, then look for movement along the edges. If nothing is visible, check the camera again later for a different moment."
+    ],
+    "kilauea-summit": [
+      "Open the USGS image and check its timestamp. If you can make out the crater rim and floor, the camera can help you judge visibility for a summit visit. Check park alerts separately for access and closures."
+    ],
+    "florida-now": [
+      "Compare two nearby beach views at roughly the same local time. Look for a visible horizon and whether rain is reaching the shoreline. Check local beach and weather advisories before making the drive."
+    ],
+    "planet-earth-orbit": [
+      "The station can be over Earth's night side, or the feed may be between signals. Recheck the provider's live status later and look for the edge of the Earth coming back into view."
+    ],
+    "cape-town-waterfront": [
+      "Look for the outline of Table Mountain behind the waterfront when the camera shows it. A clear foreground can coincide with cloud covering the summit. Check the cableway's operating status separately if you plan to go up."
+    ],
+    "london-savoy-place": [
+      "Use the Savoy Place view to compare brightness on the buildings and detail in the sky. If the skyline is washed out, check again when the light changes before setting off with a camera."
+    ],
+    "london-abbey-road-crossing": [
+      "Watch the crossing through several waves of pedestrians and vehicles. Look for space on the pavement to wait and frame a photo. Follow traffic signals and crossing rules on arrival."
+    ],
+    "tonami-tulip-park": [
+      "Zoom in on the beds visible from the Panorama Terrace if the provider allows it. Check the park's flower updates before booking a visit because the view covers only part of the grounds."
+    ],
+    "seoul-plaza": [
+      "Scan the visible lawn and edges for fencing or event setups. If an event seems to be taking over the space, check the city calendar and allow time to walk around the square."
+    ],
+    "bangkok-sukhumvit-road": [
+      "Watch the stretch of road in view for a few signal cycles. Repeated queues are a reason to compare a rail route with current door-to-door travel times before choosing a ride."
+    ],
+    "singapore-port-area": [
+      "Check whether far-off buildings and ships have distinct outlines. If nearby objects look sharp and the distance fades, consider a closer waterfront subject or check the view again later."
+    ],
+    "rome-spanish-steps": [
+      "Observe both the staircase and the piazza for a few minutes. If groups keep arriving, compare it with another local time and leave room in your itinerary to come back later."
+    ],
+    "yellowstone-old-faithful": [
+      "Use the park camera to get a feel for visibility around the geyser basin. Check the National Park Service's posted eruption prediction when available before choosing which stop to make first."
+    ],
+    "vienna-city-hall-ringstrasse": [
+      "Look for temporary tents, fencing or staging in the view. If they dominate the foreground, check the event schedule and plan a different angle or time for your photo."
+    ],
+    "helsinki-market-square-south-harbour": [
+      "Look for activity around visible stalls and along the quay. Check vendor hours or the relevant ferry timetable separately if your visit depends on a particular stall or sailing."
+    ],
+    "koli-lake-pielinen": [
+      "Check whether the far shoreline separates clearly from the sky. If it blends into cloud or haze, consider a shorter outing and recheck visibility before committing to the viewpoint."
+    ],
+    "turku-port-archipelago": [
+      "Compare detail on the near waterfront with the outlines of distant islands or vessels. If the distance looks soft, plan closer shots and use the ferry operator for departure information."
+    ],
+    "antarctica-casey-station": [
+      "Look for the capture time on the image or provider page, then compare it with station local time. Use shadows and visibility to describe the scene, with the timestamp as your guide to freshness."
+    ],
+    "antarctica-davis-station": [
+      "Compare timestamped frames at the same local hour on different dates. Keeping the hour consistent makes it easier to compare daylight and shadow changes."
+    ],
+    "antarctica-mawson-station": [
+      "Look past the nearest station buildings for visible ridges and horizon detail. If the distance fades to white or grey, try the next timestamped image to see if the contrast improves."
+    ],
+    "antarctica-macquarie-island": [
+      "Check whether the background disappears into cloud while foreground features stay visible. Compare a later timestamped frame if you want a clearer look at the landscape."
+    ],
+    "costa-rica-poas-crater": [
+      "Look for the crater rim in the observatory's latest timestamped image. If cloud hides the view, check again before booking and confirm current visitor access with the park."
+    ],
+    "costa-rica-irazu": [
+      "Use the observatory's latest image to see whether the rim has a distinct outline. Check the park's current access information before leaving and use the view as a snapshot of visibility."
+    ],
+    "ecuador-cotopaxi-monitoring": [
+      "Compare the newest frames from the provider's different angles. Look for the upper slope and summit outline, and use official alerts for any decision about visiting the area."
+    ],
+    "nz-ngauruhoe": [
+      "Check the timestamp and look for the upper cone above any low cloud. If it is obscured, recheck before a photography stop and consult official track conditions for any hike."
+    ],
+    "nz-taranaki-maunga": [
+      "Compare the mountain outline with the cloud level in the latest GeoNet frame. If the upper slopes are hidden, consider a lower viewpoint and check current access before setting out."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1489,7 +1564,32 @@
     "rio-copacabana": "Can I check the light over Copacabana before a waterfront walk?",
     "torres-del-paine": "Can I see the mountains from Río Serrano before heading into Torres del Paine?",
     "boulders-beach": "Where should I look for penguins on the Boulders Beach camera?",
-    "orpen-kruger": "How can I watch for wildlife on the Orpen camera?"
+    "orpen-kruger": "How can I watch for wildlife on the Orpen camera?",
+    "kilauea-summit": "Can I see into Halemaʻumaʻu from the Kīlauea summit camera?",
+    "florida-now": "Which Florida beach looks clearer for an afternoon walk?",
+    "planet-earth-orbit": "Why is the live Earth view from the ISS dark right now?",
+    "cape-town-waterfront": "Is Table Mountain visible from Cape Town's waterfront today?",
+    "london-savoy-place": "Is the light good for skyline photos from London's riverside?",
+    "london-abbey-road-crossing": "Is there room to take an Abbey Road photo from the pavement?",
+    "tonami-tulip-park": "Can I see whether tulips are in bloom at Tonami Tulip Park?",
+    "seoul-plaza": "Does Seoul Plaza look open enough for a short outdoor stop?",
+    "bangkok-sukhumvit-road": "Does Sukhumvit look slow enough that I should take the train?",
+    "singapore-port-area": "Is Singapore's port skyline clear enough for a distant photo?",
+    "rome-spanish-steps": "When should I recheck the Spanish Steps for a quieter visit?",
+    "yellowstone-old-faithful": "Should I wait at Old Faithful now or visit another stop first?",
+    "vienna-city-hall-ringstrasse": "Does the area outside Vienna City Hall look clear for photos?",
+    "helsinki-market-square-south-harbour": "Does Helsinki Market Square look lively enough to visit now?",
+    "koli-lake-pielinen": "Can I see across Lake Pielinen from Koli today?",
+    "turku-port-archipelago": "Is it worth bringing a zoom lens to Turku's waterfront today?",
+    "antarctica-casey-station": "How can I tell if the Casey Station webcam still is recent?",
+    "antarctica-davis-station": "Can the Davis Station webcam show how daylight changes through the season?",
+    "antarctica-mawson-station": "Can I see the terrain beyond Mawson Station in today's image?",
+    "antarctica-macquarie-island": "Is the Macquarie Island station landscape visible through low cloud?",
+    "costa-rica-poas-crater": "Is the Poás crater visible before I book a park visit?",
+    "costa-rica-irazu": "Is the Irazú summit view clear enough for a crater photo?",
+    "ecuador-cotopaxi-monitoring": "Which Cotopaxi camera gives the clearest mountain view right now?",
+    "nz-ngauruhoe": "Is Ngauruhoe's cone visible for a photo from the Tongariro area?",
+    "nz-taranaki-maunga": "Can I see Taranaki Maunga's summit before heading to a viewpoint?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
