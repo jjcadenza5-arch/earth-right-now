@@ -1,3 +1,7 @@
+## Practical questions and Trip.com hotel placements
+
+Published 0d8176c9cc92ae31fdfaf8763d20f77c6462dd65 and b960f31dd1c37d0df52ec6f1344679f32e6c7916. Added 13 questions. Verified four placements of existing owner-generated Trip.com URLs and commission disclosures on index-eligible Ylläs, Takayama, and Engstligenalp camera pages. Six configured placements on the Kyoto and Pico pages were withheld by existing eligibility rules. No bookings or attribution verified.
+
 ## Practical camera questions batch
 
 Published f58a2f5e42de46fd4b240c9d075c3985639589a0. Verified all 25 new questions, answers, and provider links on public camera pages. All 25 carry noindex under current camera-status rules. ERN has 535 practical questions overall.
