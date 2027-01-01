@@ -1533,6 +1533,18 @@
     ],
     "kekesteto-matra": [
       "Check the latest frame for detail beyond the foreground. If the background is obscured, recheck before making a trip chiefly for the panorama."
+    ],
+    "innsbruck-swarovski-wattens": [
+      "Use the Wattens camera to check whether rain is passing through the scene. If your schedule is flexible, check another frame before deciding how much time to spend outside. Confirm garden access with the venue."
+    ],
+    "nz-lyttelton-heads": [
+      "Check whether the headlands stand out from the sky. If mist hides the entrance, choose a closer waterfront subject or compare another timestamped frame."
+    ],
+    "aitutaki-tamanu-beach": [
+      "Look for detail in both the sand and the water. If the glare is strongest where you want to photograph the lagoon, compare the view at another local time."
+    ],
+    "st-maarten-simpson-bay": [
+      "Look for a distinct horizon and compare the outlines of vessels in the foreground and farther out. If a shower is crossing the bay, look again after it passes."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1993,7 +2005,11 @@
     "rarotonga-avaavaroa-beach": "Can I use the Avaavaroa Beach camera to plan photos of the passage?",
     "rarotonga-international-airport": "What can I see on the Rarotonga Airport camera before my flight?",
     "kuredu-island-maldives": "Is the light good for lagoon photos on Kuredu right now?",
-    "kekesteto-matra": "Is there a view from Kékestető or are the upper slopes in cloud?"
+    "kekesteto-matra": "Is there a view from Kékestető or are the upper slopes in cloud?",
+    "innsbruck-swarovski-wattens": "Should I leave time for the outdoor grounds at Swarovski Crystal Worlds?",
+    "nz-lyttelton-heads": "Can I see the harbour entrance clearly before taking photos around Lyttelton?",
+    "aitutaki-tamanu-beach": "Is the light good for beach photos at Tamanu Beach?",
+    "st-maarten-simpson-bay": "Is Simpson Bay clear enough for photos across the water?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2336,6 +2352,14 @@
         "offerIds": [
           "trip-com-train-new-chitose-airport-to-sapporo-hokkaido--japan-akaigawa-stv-view"
         ]
+      },
+      {
+        "question": "What should I compare when booking a Kiroro stay for skiers and non-skiers?",
+        "answer": "Compare what each rate includes, how guests reach the lifts and which facilities are open to people who aren’t skiing. Check airport transfers separately for everyone in your group.",
+        "offerIds": [
+          "trip-com-hotel-107951613",
+          "trip-com-hotel-43251834"
+        ]
       }
     ],
     "nz-fox-glacier": [
@@ -2625,6 +2649,14 @@
         "offerIds": [
           "trip-com-hotel-744904"
         ]
+      },
+      {
+        "question": "Can I spend my first day at the Gisborne waterfront and rent a car for the second day?",
+        "answer": "Compare the walk from Portside Hotel to your first-day stops. If you collect a car at the airport the next day, budget time for the trip back to the rental desk and confirm its hours.",
+        "offerIds": [
+          "trip-com-hotel-744904",
+          "trip-com-car-rental-gisborne-airport--nz-gisborne-river-marina"
+        ]
       }
     ],
     "switzerland-glacier3000": [
@@ -2725,6 +2757,14 @@
         "offerIds": [
           "trip-com-hotel-4375608--swiss-riederalp-village",
           "trip-com-hotel-9837840--swiss-riederalp-village"
+        ]
+      },
+      {
+        "question": "Where can I stay in Riederalp if I’m bringing groceries and ski gear?",
+        "answer": "Check the route from your arrival lift to Golfhotel Riederhof or Chalet Grazia. Ask about luggage pickup and check when you can get into your room or apartment before bringing perishables.",
+        "offerIds": [
+          "trip-com-hotel-9851402",
+          "trip-com-hotel-9903945"
         ]
       }
     ],
