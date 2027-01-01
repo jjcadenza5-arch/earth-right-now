@@ -1473,6 +1473,42 @@
     ],
     "taiwan-dongyanshan": [
       "Look for detail beyond the nearest trees in the latest frame. If mist obscures the distance, consider a closer forest walk and check park access before leaving."
+    ],
+    "panama-canal-miraflores-locks": [
+      "Watch for the hull moving relative to fixed features beside the chamber. If the same vessel stays in frame, compare the next update to see whether it has advanced."
+    ],
+    "panama-canal-gatun-locks": [
+      "Scan the visible approach as well as the chamber. If the camera updates in stills, compare the vessel’s position against the gate in successive images."
+    ],
+    "panama-canal-pedro-miguel-locks": [
+      "Pick a fixed marker adjacent to the vessel and compare its position in two recent frames. A wide view can make slow movement difficult to see at first."
+    ],
+    "denpasar-city-live": [
+      "Check the cameras on the roads you expect to use and watch whether queues clear between lights. Compare a current routing estimate for the full trip, since the cameras only cover specific stretches."
+    ],
+    "prague-lesser-town-bridge-tower": [
+      "Compare recent views at different local times for shadows on the bridge and detail in the buildings. If the scene is backlit, plan a silhouette or recheck later."
+    ],
+    "zandvoort-circuit": [
+      "Look for vehicles and people moving in the part of the pit lane shown. Check the circuit’s event calendar and spectator access before travelling."
+    ],
+    "taiwan-baisha-bay": [
+      "Look at the horizon and the detail around the waterline. If glare hides the surf, compare a later image or plan a photo looking along the shore."
+    ],
+    "krakow-zakrzowek": [
+      "Check the activity on the visible decks and approaches. Check the city’s opening and access information separately if you plan to swim."
+    ],
+    "nz-te-awanga-coast": [
+      "Look for a distinct shoreline beyond the foreground. If visibility fades near the water, check a later frame and use the latest local access information before leaving."
+    ],
+    "montenegro-kolasin-1600": [
+      "Check whether the visible slopes and ridgeline remain distinct across recent frames. Use the resort’s operating report for lift and trail availability."
+    ],
+    "bosnia-jahorina-olympic-center": [
+      "Look for slope detail and compare another camera angle if cloud moves across the view. Check the resort report for the runs and lifts you need."
+    ],
+    "latvia-valmiera-old-town": [
+      "Check the latest frame for rain and for detail in the buildings you want to photograph. If a shower is passing, compare the next frame before leaving."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1913,7 +1949,19 @@
     "aruba-palm-beach": "Can I see how busy the beachfront looks before visiting Palm Beach?",
     "aruba-eagle-beach": "Where is the light best along Eagle Beach for shoreline photos?",
     "kopaonik-serbia": "Can I see the upper terrain in Kopaonik before choosing a ski day?",
-    "taiwan-dongyanshan": "Is there a clear forest view before I visit Dongyanshan?"
+    "taiwan-dongyanshan": "Is there a clear forest view before I visit Dongyanshan?",
+    "panama-canal-miraflores-locks": "Can I see a ship moving through Miraflores Locks right now?",
+    "panama-canal-gatun-locks": "Where should I look for a ship entering Gatún Locks?",
+    "panama-canal-pedro-miguel-locks": "How can I tell if a ship at Pedro Miguel Locks is waiting or moving?",
+    "denpasar-city-live": "Can I use Denpasar traffic cameras to choose when to leave?",
+    "prague-lesser-town-bridge-tower": "When is the light best for a photo from the Lesser Town end of Charles Bridge?",
+    "zandvoort-circuit": "Can I see whether the pit lane at Circuit Zandvoort is active today?",
+    "taiwan-baisha-bay": "Is Baisha Bay clear enough for shoreline photos today?",
+    "krakow-zakrzowek": "Can I see how busy the Zakrzówek bathing area looks before I leave?",
+    "nz-te-awanga-coast": "Can I see along the Te Awanga coast before going for a walk?",
+    "montenegro-kolasin-1600": "Is there enough visibility at Kolašin 1600 to plan a mountain day?",
+    "bosnia-jahorina-olympic-center": "Can I see the run well enough to decide whether to head to Jahorina now?",
+    "latvia-valmiera-old-town": "Does Valmiera’s old town look clear enough for an outdoor photo stop?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2067,6 +2115,15 @@
           "trip-com-hotel-9477070--swiss-bettmerhorn",
           "trip-com-hotel-25660987--swiss-bettmerhorn"
         ]
+      },
+      {
+        "question": "Can I start a Bettmerhorn trip from a hotel in Riederalp?",
+        "answer": "Golfhotel Riederhof and Chalet Grazia are in Riederalp. Check your connection to the Bettmerhorn lift in Bettmeralp. Hotel le Postillion is a Bettmeralp option if you want to start there.",
+        "offerIds": [
+          "trip-com-hotel-9851402--swiss-bettmerhorn",
+          "trip-com-hotel-9903945--swiss-bettmerhorn",
+          "trip-com-hotel-9837839--swiss-bettmerhorn"
+        ]
       }
     ],
     "swiss-moosfluh-aletsch": [
@@ -2198,6 +2255,14 @@
           "trip-com-hotel-2564588--swiss-sillerenbuehl",
           "trip-com-hotel-4340218--swiss-sillerenbuehl",
           "trip-com-hotel-3637593--swiss-sillerenbuehl"
+        ]
+      },
+      {
+        "question": "Where can I stay in Adelboden for a flexible Sillerenbühl trip?",
+        "answer": "Both hotels are in Adelboden village. Compare your route to the lift and check the booking’s change terms if you want to keep the mountain day flexible around visibility.",
+        "offerIds": [
+          "trip-com-hotel-4224373--swiss-sillerenbuehl",
+          "trip-com-hotel-4233269--swiss-sillerenbuehl"
         ]
       }
     ],
@@ -2541,6 +2606,15 @@
           "trip-com-hotel-9032724--swiss-bettmeralp-village",
           "trip-com-hotel-25660987--swiss-bettmeralp-village"
         ]
+      },
+      {
+        "question": "Which hotel works for visiting both Bettmeralp and Riederalp?",
+        "answer": "Hotel le Postillion is in Bettmeralp. Golfhotel Riederhof and Chalet Grazia are in Riederalp. Pick your base around where you want to spend the evening and check how you’ll get between villages on your dates.",
+        "offerIds": [
+          "trip-com-hotel-9837839",
+          "trip-com-hotel-9851402--swiss-bettmeralp-village",
+          "trip-com-hotel-9903945--swiss-bettmeralp-village"
+        ]
       }
     ],
     "swiss-riederalp-village": [
@@ -2567,6 +2641,14 @@
           "trip-com-hotel-22941980--swiss-riederalp-village",
           "trip-com-hotel-9032724--swiss-riederalp-village",
           "trip-com-hotel-25660987--swiss-riederalp-village"
+        ]
+      },
+      {
+        "question": "Can I visit Riederalp while staying in Bettmeralp?",
+        "answer": "Hotel Slalom and Ferienhotel Waldhaus are in Bettmeralp. Check the route between the villages for your dates and whether you’ll need to return before local transport stops.",
+        "offerIds": [
+          "trip-com-hotel-4375608--swiss-riederalp-village",
+          "trip-com-hotel-9837840--swiss-riederalp-village"
         ]
       }
     ],
