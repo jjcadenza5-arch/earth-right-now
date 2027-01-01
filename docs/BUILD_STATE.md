@@ -1,3 +1,7 @@
+## New 100-question round complete
+
+Published a550cc144f0d0b794156920ed57811f081ac5444. Verified all 25 new questions, answers and provider links on public camera pages. All 25 carry noindex under ERN camera-status rules. This round added 100 practical questions, bringing ERN to 460 overall.
+
 ## New 100-question round, batch 3
 
 Published a8cb25b7680bfcfba6dd6592d5c6468389b6235c. Verified all 25 new questions, answers and provider links on public camera pages. All 25 carry noindex under ERN camera-status rules. This round is at 75 of 100, with 435 questions overall.
