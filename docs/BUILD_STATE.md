@@ -1,3 +1,7 @@
+## Trip.com stay placements on four Swiss camera pages
+
+Published 498fe83a91fbe8ce3857a7aa6d4cab72955dff9f. Verified four new planning questions and answers, eleven exact tracked Trip.com URL placements, commission disclosures and index eligibility on Bettmeralp, Moosfluh, Tschentenalp and Engstligenalp. Reused existing tracked URLs. Booking attribution remains unverified.
+
 ## Trip.com stays for Bettmerhorn, Riederalp, Sillerenbühl and Akaigawa
 
 Published 73e4e7ad2704ac3d236a091fb5187550d34cf14c. Verified four new planning questions and answers, all ten exact tracked Trip.com URL placements, commission disclosures and index eligibility on the corresponding public camera pages. Reused the existing tracked hotel URLs. Booking attribution remains unverified.
