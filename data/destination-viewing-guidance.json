@@ -2490,6 +2490,14 @@
         "offerIds": [
           "trip-com-hotel-1483374"
         ]
+      },
+      {
+        "question": "Can I get to Grandeco from my Urabandai hotel for a morning lesson?",
+        "answer": "Start with the ski school’s meeting point and arrival deadline. Compare staying at EN Resort Grandeco Hotel with an off-site stay at Urabandai Lake Resort, where you’ll need to confirm an early ride to Grandeco.",
+        "offerIds": [
+          "trip-com-hotel-107746793",
+          "trip-com-hotel-4494248"
+        ]
       }
     ],
     "ch-faulensee-lake": [
@@ -2898,6 +2906,14 @@
         "offerIds": [
           "trip-com-hotel-9851404--swiss-bettmeralp-village"
         ]
+      },
+      {
+        "question": "Which Bettmeralp stay works if my group wants to eat in the village most nights?",
+        "answer": "Compare the actual evening walk from Hotel Slalom and Hotel le Postillion to the restaurants you want. Check which restaurants need reservations and whether dinner is included in either room rate.",
+        "offerIds": [
+          "trip-com-hotel-4375608",
+          "trip-com-hotel-9837839"
+        ]
       }
     ],
     "swiss-riederalp-village": [
@@ -2991,6 +3007,13 @@
         "offerIds": [
           "trip-com-hotel-743682"
         ]
+      },
+      {
+        "question": "Can I pair the Omaka exhibitions with dinner in Blenheim without keeping a rental car overnight?",
+        "answer": "Check how you’ll get from the exhibition centre back to Scenic Hotel Marlborough and where you would return the car. Compare that timing with pre-booking a ride for the museum visit.",
+        "offerIds": [
+          "trip-com-hotel-743682"
+        ]
       }
     ],
     "nz-napier": [
@@ -3069,6 +3092,13 @@
       {
         "question": "Can I stay near Reykjavík’s Old Harbour and catch an early boat tour?",
         "answer": "Use Center Hotels Plaza’s address to map the walk to the departure pier listed on your ticket. Check the operator’s check-in time and ask the hotel about early breakfast if you plan to eat before leaving.",
+        "offerIds": [
+          "trip-com-hotel-2564571"
+        ]
+      },
+      {
+        "question": "Is an Old Harbour hotel practical if I have an early airport departure?",
+        "answer": "Check whether your airport transfer can pick you up at Center Hotels Plaza or requires walking to a designated stop. Confirm pickup time, luggage allowance, and checkout arrangements before choosing your last night.",
         "offerIds": [
           "trip-com-hotel-2564571"
         ]
@@ -3185,6 +3215,15 @@
         "offerIds": [
           "trip-com-hotel-5931460",
           "trip-com-hotel-4424839"
+        ]
+      },
+      {
+        "question": "Can I book a Ylläs hotel without a car if I’m arriving after dark?",
+        "answer": "Compare the transfer drop-off for Lapland Hotels Saaga and the two Äkäslompolo hotels. Confirm how far you’ll have to walk with your bags, when reception closes, and where you can get dinner after arrival.",
+        "offerIds": [
+          "trip-com-hotel-5931460",
+          "trip-com-hotel-4424839",
+          "trip-com-hotel-2150123"
         ]
       }
     ],
