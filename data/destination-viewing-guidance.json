@@ -1998,6 +1998,13 @@
           "viator-takayama-old-town-walk",
           "viator-takayama-shirakawago-day"
         ]
+      },
+      {
+        "question": "Can I walk from Wat Hotel to the Miyagawa Morning Market?",
+        "answer": "Use the hotel address to plan a walk to the market along the Miyagawa River. Check market hours before deciding how early to leave.",
+        "offerIds": [
+          "trip-com-hotel-21850710"
+        ]
       }
     ],
     "us-ski-santa-fe": [
@@ -2086,6 +2093,14 @@
         "offerIds": [
           "trip-com-hotel-2564588",
           "trip-com-hotel-3637593"
+        ]
+      },
+      {
+        "question": "Which Adelboden hotel works as a base for an Engstligenalp outing?",
+        "answer": "Compare the village hotel addresses with the bus or drive to the lower cable car station. Check the cable car schedule and your return connection before booking.",
+        "offerIds": [
+          "trip-com-hotel-4340218--swiss-engstligenalp",
+          "trip-com-hotel-4224373--swiss-engstligenalp"
         ]
       }
     ],
@@ -2617,6 +2632,13 @@
         "offerIds": [
           "viator-yllas-kesanki-snowshoe",
           "viator-yllas-northern-lights"
+        ]
+      },
+      {
+        "question": "Can I stay in Äkäslompolo and ski from the Ylläs South Gondola?",
+        "answer": "Lapland Hotels Ylläskaltio is in Äkäslompolo. Check the route to the South Gondola on the other side of the fell and confirm the return trip before booking.",
+        "offerIds": [
+          "trip-com-hotel-2150123"
         ]
       }
     ],
