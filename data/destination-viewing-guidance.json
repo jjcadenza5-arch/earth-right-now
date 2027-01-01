@@ -1554,6 +1554,15 @@
     ],
     "taiwan-yinghanling-guanyinshan": [
       "Look for separate layers in the far landscape. If only the foreground has detail, check a later frame before planning an outing mainly for the panorama."
+    ],
+    "balykchy-north-entry": [
+      "Check the timestamp and visibility on the stretch shown. Use official road updates for delays or restrictions beyond the camera’s view."
+    ],
+    "faroe-gjaarskard": [
+      "Look for a distinct outline beyond the nearest ground. If passing cloud hides the background, compare the next timestamped frame before choosing a photo stop."
+    ],
+    "radebeul-wackerbarth": [
+      "Compare shadows on the foreground with the detail visible farther away. If the light is flat, try another local time and check visitor access for your planned stop."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -2021,7 +2030,10 @@
     "st-maarten-simpson-bay": "Is Simpson Bay clear enough for photos across the water?",
     "osh-sulaiman-too": "Can I see the outline of Sulaiman-Too from Osh before going for photos?",
     "naryn-central-square": "Does Naryn’s central square look clear enough for a short photo stop?",
-    "taiwan-yinghanling-guanyinshan": "Is the view from Yinghanling clear enough for a long-distance photo?"
+    "taiwan-yinghanling-guanyinshan": "Is the view from Yinghanling clear enough for a long-distance photo?",
+    "balykchy-north-entry": "Can I see what the approach to Balykchy looks like before I leave?",
+    "faroe-gjaarskard": "Is the terrain around Gjáarskarð visible today?",
+    "radebeul-wackerbarth": "Does the light around Wackerbarth look good for outdoor photos?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2039,6 +2051,14 @@
         "answer": "Choose a day away from the slopes and confirm the departure and return points in Nozawa, the time at the park and the walk required to reach it.",
         "offerIds": [
           "viator-nozawa-onsen-winter-day-trip"
+        ]
+      },
+      {
+        "question": "Where can I leave my bags if I ski on checkout day in Nozawa Onsen?",
+        "answer": "Ask the hotel or ryokan about luggage storage after checkout, changing facilities and pickup hours. Allow time to collect your bags before the bus to Iiyama.",
+        "offerIds": [
+          "trip-com-nozawa-grand-hotel",
+          "trip-com-hotel-5152314"
         ]
       }
     ],
@@ -2159,6 +2179,14 @@
         "offerIds": [
           "viator-santa-fe-downtown-history-walk",
           "viator-santa-fe-canyon-road-art"
+        ]
+      },
+      {
+        "question": "What should I compare in town hotels for a Santa Fe ski trip with my own gear?",
+        "answer": "Ask each hotel about ski storage and parking. Check where you’ll load the car in the morning and how you’ll get back into town after the ski area closes.",
+        "offerIds": [
+          "trip-com-hotel-2872060",
+          "trip-com-hotel-2872170"
         ]
       }
     ],
@@ -2636,6 +2664,13 @@
           "viator-sirmione-sunset-boat",
           "viator-sirmione-from-verona-options"
         ]
+      },
+      {
+        "question": "Can I take a boat trip from Sirmione before checking into my hotel?",
+        "answer": "Compare the boat’s exact pier with Hotel Sirmione Terme and ask whether the hotel can store your bags. Leave time to walk to the pier before the operator’s check-in deadline.",
+        "offerIds": [
+          "trip-com-hotel-3485468"
+        ]
       }
     ],
     "nz-gisborne-wainui-beach": [
@@ -2919,6 +2954,13 @@
           "trip-com-hotel-747036",
           "viator-tekapo-mt-cook-return-shuttle"
         ]
+      },
+      {
+        "question": "Can I stay in Tekapo village and get back easily after a late stargazing tour?",
+        "answer": "Compare the tour’s drop-off point and return time with the walking route to Peppers Bluewater Resort. Confirm after-hours access with the resort if your tour returns late.",
+        "offerIds": [
+          "trip-com-hotel-747036"
+        ]
       }
     ],
     "finland-himos": [
@@ -2932,6 +2974,13 @@
       {
         "question": "What should a group check before booking a Himos apartment?",
         "answer": "Compare the bed layout, actual guest capacity, kitchen facilities and cleaning terms for your group and dates.",
+        "offerIds": [
+          "trip-com-hotel-5241031"
+        ]
+      },
+      {
+        "question": "What should I confirm if I’ll arrive at my Himos apartment after skiing?",
+        "answer": "Ask where to collect the key, how late you can arrive and where to leave wet gear overnight. Confirm which building you’re assigned before planning the drive from the slopes.",
         "offerIds": [
           "trip-com-hotel-5241031"
         ]
