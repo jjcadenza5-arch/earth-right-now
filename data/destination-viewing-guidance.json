@@ -1230,6 +1230,81 @@
     ],
     "nz-taranaki-maunga": [
       "Compare the mountain outline with the cloud level in the latest GeoNet frame. If the upper slopes are hidden, consider a lower viewpoint and check current access before setting out."
+    ],
+    "prague-petrin-tower": [
+      "Check whether the far side of the city still has distinct rooflines. If the view fades beyond the nearest hill, recheck visibility before paying for the tower."
+    ],
+    "prague-old-town-hall": [
+      "Look at how much open space is visible between groups. Compare frames from two local times if you want an uncluttered foreground."
+    ],
+    "prague-old-town-bridge-tower": [
+      "Compare the brightness of the sky with the detail you can see on the buildings. If the scene is backlit, try another time or plan a silhouette."
+    ],
+    "prague-powder-tower": [
+      "Look at how much detail the view retains beyond the nearest roofs. Recheck after a passing shower or a change in light before planning the climb."
+    ],
+    "crans-montana-la-nationale": [
+      "Use the panorama to see where the cloud meets the visible slopes. Check the resort's lift and piste report separately for the terrain you want to use."
+    ],
+    "schynige-platte": [
+      "Look for identifiable ridgelines in the panorama. If the mountain tops are hidden, compare a later frame and check the railway's operating calendar before travelling."
+    ],
+    "celerina-engadin": [
+      "Use the panorama to compare visibility on the valley floor and across to the slopes. If mist hides the distance, plan a closer village subject or recheck later."
+    ],
+    "murren-edelweiss": [
+      "Look beyond the village for the opposite ridgeline. If only part of it is visible, compare a later image before choosing when to head to the viewpoint."
+    ],
+    "seoul-gwanghwamun-plaza": [
+      "Look for temporary barriers, staging and gaps in the visible plaza. Check city event notices if you need to cross the square at a particular time."
+    ],
+    "seoul-cheonggye-plaza": [
+      "Compare the visible plaza activity at two local times. If rain is visible or forecast, check city access notices for the stream route before setting out."
+    ],
+    "wanaka-lake-hawea-view": [
+      "Look for a clear separation between the far shore and the mountains. If the distant view is obscured, recheck before driving or plan a closer lakeside composition."
+    ],
+    "istanbul-taksim-square": [
+      "Look for clusters of people and temporary obstructions in the square. Pick a named landmark or exit with your group so everyone knows exactly where to meet."
+    ],
+    "istanbul-maidens-tower": [
+      "Check whether the tower stands out against the far shore and sky. If haze flattens the scene, recheck before heading out for a long-distance shot."
+    ],
+    "brussels-grand-place": [
+      "Look for stages, market structures or groups in the part of the square the City Hall camera shows. Use the scene to decide whether to shoot wide or focus on the façades."
+    ],
+    "zandvoort-beach": [
+      "Check whether the camera separates the surf line from the horizon. If the distance looks hazy, plan a shorter shore visit and check the local forecast."
+    ],
+    "darmstadt-mathildenhoehe": [
+      "Check for detail in the architecture and the foreground shadows. Use another time of day if strong glare washes out the part you want to photograph."
+    ],
+    "nuremberg": [
+      "Look past the nearest rooftops for distinction in the distant skyline. If the view is muted, plan a street-level stop and check the panorama again later."
+    ],
+    "plitvice-lakes": [
+      "Check the latest visible shoreline and background detail. Use the park's official information for entry and route availability before setting out."
+    ],
+    "denmark-ribe": [
+      "Use the embankment view to compare light on the water with shadows on the cobbles. If flat light hides the detail you want, try another local time."
+    ],
+    "dresden-old-town": [
+      "Look for separation between the rooflines and sky. If glare or fog flattens the skyline, consider closer architectural photos or check the camera again later."
+    ],
+    "taiwan-elephant-mountain": [
+      "Look for a clear skyline outline beyond the foreground. If the distance is fading into haze, compare a later frame before starting the climb."
+    ],
+    "taiwan-tamsui-fishermans-wharf": [
+      "Check the balance between the sky and the waterfront. If cloud covers the horizon, you can still plan closer shots around the wharf."
+    ],
+    "krakow-main-square": [
+      "Look for gaps in foot traffic and any temporary structures in the foreground. Compare another local time if you want a wider view with fewer people."
+    ],
+    "krakow-wawel-vistula": [
+      "Check whether the castle stands out from the sky and whether the river bend is visible. If the buildings are in deep shadow, plan a different time or angle."
+    ],
+    "borovets-rila": [
+      "Check whether you can make out the slopes through any low cloud. Use Borosport's lift and piste updates to decide which parts of the resort are available."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1589,7 +1664,32 @@
     "costa-rica-irazu": "Is the Irazú summit view clear enough for a crater photo?",
     "ecuador-cotopaxi-monitoring": "Which Cotopaxi camera gives the clearest mountain view right now?",
     "nz-ngauruhoe": "Is Ngauruhoe's cone visible for a photo from the Tongariro area?",
-    "nz-taranaki-maunga": "Can I see Taranaki Maunga's summit before heading to a viewpoint?"
+    "nz-taranaki-maunga": "Can I see Taranaki Maunga's summit before heading to a viewpoint?",
+    "prague-petrin-tower": "Is Prague clear enough for a panorama from Petřín Tower?",
+    "prague-old-town-hall": "Does Prague's Old Town Square look quiet enough for photos?",
+    "prague-old-town-bridge-tower": "Is the light good for a photo from the Old Town end of Charles Bridge?",
+    "prague-powder-tower": "Would I get a clearer rooftop photo from Prague's Powder Tower later?",
+    "crans-montana-la-nationale": "Can I see the upper slopes at Crans-Montana before buying a lift ticket?",
+    "schynige-platte": "Are the mountains visible before I plan a Schynige Platte railway trip?",
+    "celerina-engadin": "Does the Engadin valley look clear enough for a photo stop in Celerina?",
+    "murren-edelweiss": "Is it worth waiting for a clearer mountain view from Mürren?",
+    "seoul-gwanghwamun-plaza": "Does Gwanghwamun Plaza look open for a walk through central Seoul?",
+    "seoul-cheonggye-plaza": "Does the Cheonggye Plaza camera help me choose when to start a stream walk?",
+    "wanaka-lake-hawea-view": "Can I see across Lake Hāwea before driving out for photos?",
+    "istanbul-taksim-square": "Does Taksim Square look busy enough that I should pick a specific meeting point?",
+    "istanbul-maidens-tower": "Is Maiden's Tower visible enough for a photo from the Bosphorus shore?",
+    "brussels-grand-place": "Is there clear space for architecture photos in Brussels' Grand-Place?",
+    "zandvoort-beach": "Is the Zandvoort shoreline visible enough for a beach walk or photos?",
+    "darmstadt-mathildenhoehe": "Is the light good for photographing Mathildenhöhe in Darmstadt?",
+    "nuremberg": "Can I see across Nuremberg before choosing a skyline viewpoint?",
+    "plitvice-lakes": "Can I see whether the Plitvice Lakes view is clear before arriving?",
+    "denmark-ribe": "Does Ribe's riverfront look good for a short photo walk?",
+    "dresden-old-town": "Is the Dresden Old Town skyline visible enough for a panorama?",
+    "taiwan-elephant-mountain": "Is Taipei's skyline clear enough to make the Elephant Mountain walk worthwhile?",
+    "taiwan-tamsui-fishermans-wharf": "Does Fisherman's Wharf in Tamsui look promising for evening photos?",
+    "krakow-main-square": "Is Kraków's Main Market Square quiet enough for wide photos?",
+    "krakow-wawel-vistula": "Is the light good for photographing Wawel from the Vistula riverbank?",
+    "borovets-rila": "Can I see the Borovets slopes clearly before choosing a ski day?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
