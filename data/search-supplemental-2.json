@@ -3926,8 +3926,8 @@
     "watchHold": true,
     "searchSupplemental": true,
     "externalWindowRequired": true,
-    "checkedAt": "2026-12-20T20:09:31.128Z",
-    "lastSuccessfulCheck": "2026-12-20T20:09:31.128Z",
+    "checkedAt": "2027-01-01T16:46:47Z",
+    "lastSuccessfulCheck": "2027-01-01T16:46:47Z",
     "freshness": 90,
     "moment": 70,
     "categories": [
@@ -3947,7 +3947,7 @@
     "sourceUrl": "https://snowgrass.nz/franz/index.html",
     "officialUrl": "https://snowgrass.nz/franz/index.html",
     "story": "Check refreshed stills of the Franz Josef Glacier valley at the camera provider. The reviewed frame shows steep valley walls and streams, while cloud hides the upper valley and glacier detail. The page header is a destination photograph, not the dated current frame. Camera uploads may pause in this remote setting; inspect the clock and official access notices before planning a visit. The camera does not confirm a route is open or that a helicopter excursion will operate.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:59:48 UTC. Glacier ice and steep valley walls visible beneath cloud in the provider’s first camera view."
+    "freshnessEvidence": "Visually reviewed the provider’s View 1 still, stamped 1 January 2027 at 19:28:16 NZDT, on the next local morning. The lower valley and stream were visible under cloud. This was the latest frame supplied at review."
   },
   {
     "country": "Australia",
@@ -5784,8 +5784,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=20301",
     "attribution": "Japan Meteorological Agency (JMA) — Hakkoda Mountains — Okawara View",
-    "checkedAt": "2026-12-21T05:46:04.372Z",
-    "lastSuccessfulCheck": "2026-12-21T05:46:04.372Z",
+    "checkedAt": "2027-01-01T16:47:11Z",
+    "lastSuccessfulCheck": "2027-01-01T16:47:11Z",
     "quality": 75,
     "freshness": 90,
     "moment": 70,
@@ -5796,7 +5796,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:46:04.372Z. Image dated 21 December 2026 at 14:40 JST. Foreground woods and lower ridge visible beneath low cloud."
+    "freshnessEvidence": "Visually reviewed the official JMA Okawara 640×360 still stamped 2 January 2027 01:39:59 JST. Overnight visibility was limited to the foreground treeline and scattered lights."
   },
   {
     "id": "japan-mount-kurikoma-jma-current",
@@ -6627,8 +6627,8 @@
     "sourceUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "officialUrl": "https://www.data.jma.go.jp/vois/data/obs/volcam/volcam.php?VC=11102",
     "attribution": "Japan Meteorological Agency (JMA) — Noboribetsu — Jigokudani Valley",
-    "checkedAt": "2026-12-21T05:46:04.372Z",
-    "lastSuccessfulCheck": "2026-12-21T05:46:04.372Z",
+    "checkedAt": "2027-01-01T16:47:11Z",
+    "lastSuccessfulCheck": "2027-01-01T16:47:11Z",
     "quality": 78,
     "freshness": 90,
     "moment": 70,
@@ -6639,7 +6639,7 @@
     "externalWindowRequired": true,
     "rightsBasis": "JMA permits clearly attributed links to individual pages except specifically restricted pages. Exact official camera context reviewed. LINK_ONLY: no image reuse, hotlink, framing, embedding, JMA endorsement or eruption-state assessment inferred.",
     "rightsSourceUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html",
-    "freshnessEvidence": "Provider still visually reviewed 2026-12-21T05:46:04.372Z. Image dated 21 December 2026 at 14:36 JST. Valley slopes and walkway visible."
+    "freshnessEvidence": "Visually reviewed the official JMA Jigokudani 640×480 still stamped 2 January 2027 01:40:00 JST. Snow and the branching valley gullies were visible."
   },
   {
     "id": "japan-hokkaido-komagatake-jma-current",
@@ -7505,8 +7505,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/greymouthaeroclub.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-nsi/",
-    "checkedAt": "2026-12-20T19:58:55.742Z",
-    "lastSuccessfulCheck": "2026-12-20T19:58:55.742Z",
+    "checkedAt": "2027-01-01T16:46:07Z",
+    "lastSuccessfulCheck": "2027-01-01T16:46:07Z",
     "quality": 85,
     "freshness": 90,
     "moment": 78,
@@ -7517,7 +7517,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-nsi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "Reviewed the provider-hosted JPEG on 20 December 2026. HTTP Last-Modified 20 December 2026 19:40:03 UTC. Airfield buildings and wet ground under low cloud."
+    "freshnessEvidence": "Visually reviewed AOPA NZ’s 1280×720 airfield still stamped 2 January 2027 05:39:59 NZDT. Lights and reflections in the airfield foreground were visible before dawn."
   },
   {
     "id": "nz-awatere-valley-aopa-current",

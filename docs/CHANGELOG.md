@@ -1,3 +1,7 @@
+## 2027-01-01 — Trip planning in Japan, New Zealand and Brooklyn
+
+Added practical answers for airport arrivals, station access, mountain stays, a Greymouth bike ride, Franz Josef tour check-in and Brooklyn room views. Renewed nine provider still checks and placed 14 tracked Trip.com links next to the relevant answers.
+
 ## Practical camera questions batch
 
 Published f58a2f5e42de46fd4b240c9d075c3985639589a0. Verified all 25 new questions, answers, and provider links on public camera pages. All 25 carry noindex under current camera-status rules. ERN has 535 practical questions overall.

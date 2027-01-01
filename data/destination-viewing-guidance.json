@@ -2047,7 +2047,7 @@
     "nz-wairoa-river": "How can I tell whether the Wairoa River image has changed since my last check?",
     "us-mount-st-helens": "Can I see the Mount St. Helens crater from Johnston Ridge today?"
   },
-  "tripQuestionsUpdatedOn": "2026-12-31",
+  "tripQuestionsUpdatedOn": "2027-01-01",
   "tripQuestions": {
     "japan-nozawa-onsen": [
       {
@@ -3432,6 +3432,13 @@
           "viator-brooklyn-bridge-dumbo-walk",
           "viator-liberty-ellis-guided"
         ]
+      },
+      {
+        "question": "How can I check whether my room at 1 Hotel Brooklyn Bridge faces the Manhattan skyline?",
+        "answer": "Use the Brooklyn Navy Yard camera to see across the East River. For the view from 1 Hotel Brooklyn Bridge, read the exact room description and ask the hotel which direction the windows face before booking a view category.",
+        "offerIds": [
+          "trip-com-hotel-7618961"
+        ]
       }
     ],
     "volcan-tajogaite": [
@@ -3501,6 +3508,95 @@
         "answer": "Compare the property address with the departure point on your harbour booking. Check transport and allow time for the operator’s check-in.",
         "offerIds": [
           "trip-com-hotel-7524975"
+        ]
+      }
+    ],
+    "japan-sapporo-station": [
+      {
+        "question": "Which exit should I use for JR Tower Hotel Nikko Sapporo when I arrive with luggage?",
+        "answer": "Follow the signs toward JR Sapporo Station’s East Ticket Gate. The hotel connects to the station on that side. Save the hotel’s station map and check the lift route if you’re carrying skis or large suitcases.",
+        "offerIds": [
+          "trip-com-hotel-705159"
+        ]
+      }
+    ],
+    "japan-shinchitose2-stv-view": [
+      {
+        "question": "Should I pick up a car at New Chitose Airport if my first night is near Sapporo Station?",
+        "answer": "For a first night near Sapporo Station, compare the airport train with picking up a car the next morning. If you book the car from the airport, add overnight parking and the extra rental time to the cost of that option.",
+        "offerIds": [
+          "trip-com-train-new-chitose-airport-to-sapporo-hokkaido",
+          "trip-com-car-rental-new-chitose-airport"
+        ]
+      },
+      {
+        "question": "Which Kiroro stay should I check for a kitchen or meals on arrival night?",
+        "answer": "Check the kitchen equipment in the exact Yu Kiroro residence you’re considering and the meals included in your Club Med Kiroro Grand rate. If you’re arriving late from New Chitose, ask when dinner service ends and where your transfer drops you off.",
+        "offerIds": [
+          "trip-com-hotel-43251834--japan-shinchitose2-stv-view",
+          "trip-com-hotel-107951613--japan-shinchitose2-stv-view"
+        ]
+      }
+    ],
+    "japan-ohdori4-stv-view": [
+      {
+        "question": "Can I walk underground from Sapporo Station to Odori Park?",
+        "answer": "From JR Tower Hotel Nikko Sapporo, follow the Chi-Ka-Ho underground walkway toward Odori Station. Choose the exit nearest the part of the park you want to visit. Check the walkway hours if you’re going early or returning late.",
+        "offerIds": [
+          "trip-com-hotel-705159--japan-ohdori4-stv-view"
+        ]
+      }
+    ],
+    "japan-okurayama-stadium": [
+      {
+        "question": "How do I get from a Sapporo Station hotel to the Okurayama ski jump by public transport?",
+        "answer": "From JR Tower Hotel Nikko Sapporo, plan the subway connection to Maruyama Koen and check the stadium bus from Maruyama Bus Terminal. Check the last return bus and the venue’s opening days before setting out.",
+        "offerIds": [
+          "trip-com-hotel-705159--japan-okurayama-stadium"
+        ]
+      }
+    ],
+    "japan-hakkoda-mountains": [
+      {
+        "question": "Can I stop at the Hakkoda Ropeway between nights in Aomori and Sukayu?",
+        "answer": "Map the trip from Hotel JAL City Aomori to the ropeway and then to Sukayu Onsen Ryokan. Ask where you can leave luggage at the ropeway stop. Allow time after your last ride to make the onward connection and reach the inn by its dinner cutoff.",
+        "offerIds": [
+          "trip-com-hotel-1678795",
+          "trip-com-hotel-1652546"
+        ]
+      }
+    ],
+    "japan-noboribetsu-jigokudani": [
+      {
+        "question": "What should I ask about a private bath before booking in Noboribetsu Onsen?",
+        "answer": "Ask Dai-ichi Takimotokan which room categories have their own bath and whether it uses hot-spring water. Check the room details on the rate you’re considering, and confirm access hours if you also want to use the shared baths.",
+        "offerIds": [
+          "trip-com-hotel-842622"
+        ]
+      },
+      {
+        "question": "Should I rent a car if I’m staying in Noboribetsu and going to Lake Toya the next day?",
+        "answer": "Compare the whole journey, from New Chitose Airport to your Noboribetsu accommodation and onward to Lake Toya. For a rental, check hotel parking and where you’ll return the car. For public transport, look up each connection for your exact dates.",
+        "offerIds": [
+          "trip-com-car-rental-new-chitose-airport--japan-noboribetsu-jigokudani"
+        ]
+      }
+    ],
+    "nz-greymouth": [
+      {
+        "question": "Can I ride part of the West Coast Wilderness Trail from a Greymouth hotel without a car?",
+        "answer": "The trail starts by the floodwall across from Greymouth Railway Station. From Copthorne Hotel Greymouth, plan a short out-and-back ride or arrange a pickup farther along. Ask where to collect and return a hire bike and whether the hotel can store it overnight.",
+        "offerIds": [
+          "trip-com-hotel-1372665"
+        ]
+      }
+    ],
+    "nz-franz-josef-glacier": [
+      {
+        "question": "Can I walk from my Franz Josef hotel to the glacier tour check-in?",
+        "answer": "Franz Josef Glacier Guides lists its Glacier Base on Cron Street. Check the meeting address on your tour confirmation, then map the walk from Scenic Hotel Franz Josef Glacier. Allow time for check-in and fitting equipment before your departure.",
+        "offerIds": [
+          "trip-com-hotel-2197384"
         ]
       }
     ]

@@ -1,3 +1,7 @@
+## 2027-01-01 — Trip planning on nine rechecked camera pages
+
+Rechecked provider stills for Sapporo Station, Odori Park, Okurayama, New Chitose Airport, Hakkoda, Noboribetsu, Greymouth, Franz Josef and the Brooklyn Navy Yard. Added 11 practical answers with 14 placements of 11 existing tracked Trip.com URLs. The release build includes all nine pages in the sitemap and renders every answer, link and commission disclosure. ERN now has 658 practical questions. The Trip.com partner review remains due on 3 January. Bookings and commission attribution remain unverified.
+
 ## Trip.com transport, stays and practical camera questions
 
 Published c73fe249f93f685eaced870dae9eeb1cf1b50b54. Verified twelve new questions and answers, four exact tracked Trip.com links and disclosures on index-eligible pages, and provider links for the eight new viewing questions. The viewing pages remain noindex under current camera-status rules. No bookings or attribution were verified.
