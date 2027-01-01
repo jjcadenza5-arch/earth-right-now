@@ -1,3 +1,7 @@
+## 2027-01-01 — Yellowstone West Entrance and trip planning
+
+Added two National Park Service camera views at Yellowstone’s West Entrance and the Le Carrefour panorama on ERN’s Verbier page. Rechecked the existing Grey Lynn, Mount Washburn, Titlis and Jakobshorn views. The Titlis and Jakobshorn links now open the official destination camera galleries. Added 12 practical questions across 11 pages and 15 placements of existing tracked Trip.com URLs. Two West Yellowstone hotels now have placements on the new West Entrance page with winter-access guidance. ERN now has 681 practical questions. The Trip.com review is due on 3 January. Booking attribution remains unverified.
+
 ## 2027-01-01 — Trip planning for coastal visits and ski stays
 
 Added 11 practical questions and 16 placements of existing tracked Trip.com URLs across ten camera pages. Verified refreshed provider imagery at Taiaroa Head, Hastings and Levi and observed the Lajes do Pico harbour player in motion. The Taiaroa Head image clock showed 2026 on 2 January 2027. Advancing capture times, visibly different scenes and current provider headers confirmed refreshes. The Graz and Rosenheim providers reported outages on their camera pages. ERN now has 669 practical questions. The Trip.com partner review is due on 3 January. Bookings and attribution remain unverified.

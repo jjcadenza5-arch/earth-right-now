@@ -1,3 +1,7 @@
+## 2027-01-01 — Yellowstone West Entrance cameras and practical trip questions
+
+Published inbound and outbound Yellowstone West Entrance views and added the Le Carrefour panorama to the Verbier page. Renewed four camera checks and added 12 practical questions with 15 Trip.com link placements across 11 destinations.
+
 ## 2027-01-01 — Coastal trip and ski stay questions
 
 Added trip-planning answers and tracked Trip.com links for albatross tours, whale watching, local transport and ski stays. Rechecked the provider cameras at Taiaroa Head, Hastings, Levi and Lajes do Pico.

@@ -3432,8 +3432,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.nps.gov/media/webcam/view.htm?id=81B46891-1DD8-B71B-0B6575944D4DECD5",
     "attribution": "U.S. National Park Service",
-    "checkedAt": "2026-10-05T19:55:00Z",
-    "lastSuccessfulCheck": "2026-10-05T19:55:00Z",
+    "checkedAt": "2027-01-01T17:38:49Z",
+    "lastSuccessfulCheck": "2027-01-01T17:38:49Z",
     "quality": 99,
     "freshness": 99,
     "moment": 99,
@@ -3442,7 +3442,7 @@
     "watchHold": true,
     "searchSupplemental": true,
     "rightsBasis": "Official NPS active webcam; link-only.",
-    "freshnessEvidence": "NPS marks the Mount Washburn northeastern webcam Active and it refreshes approximately every 60 seconds."
+    "freshnessEvidence": "Reviewed the National Park Service’s northeastern still stamped 1 January 2027 at 10:36:54 MST. Snow was visible near the camera and cloud obscured the distance."
   },
   {
     "id": "us-glacier-many-glacier-current",
