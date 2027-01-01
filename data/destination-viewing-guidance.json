@@ -2085,6 +2085,14 @@
         "offerIds": [
           "trip-com-hotel-21850710"
         ]
+      },
+      {
+        "question": "Where should I stay if I arrive by train and want to visit the river market next morning?",
+        "answer": "Compare the walk from Takayama Station with luggage and the next morning’s walk to the Miyagawa market. Check whether the hotel can hold your bags if you arrive before check-in.",
+        "offerIds": [
+          "trip-com-hotel-99850696",
+          "trip-com-hotel-21850710"
+        ]
       }
     ],
     "us-ski-santa-fe": [
@@ -2428,6 +2436,14 @@
         "offerIds": [
           "trip-com-hotel-11068205--germany-kampenwand-chiemsee"
         ]
+      },
+      {
+        "question": "Can I use the same Rosenheim hotel for Kampenwand and a Chiemsee day trip?",
+        "answer": "Compare each hotel’s walk to the station if you’re travelling by rail. Check the connections for Aschau and your chosen Chiemsee stop separately so you can switch days if the mountain view is obscured.",
+        "offerIds": [
+          "trip-com-hotel-75487263--germany-kampenwand-chiemsee",
+          "trip-com-hotel-11068205--germany-kampenwand-chiemsee"
+        ]
       }
     ],
     "austria-ramsau-lindenhof": [
@@ -2601,6 +2617,13 @@
         "answer": "Confirm where you collect the car, then check the route and parking near the river marina. If you’re meeting a tour, use the operator’s exact meeting point.",
         "offerIds": [
           "trip-com-car-rental-gisborne-airport--nz-gisborne-river-marina"
+        ]
+      },
+      {
+        "question": "Where can I stay if I want a marina walk before checking in?",
+        "answer": "Check whether Portside Hotel Gisborne can hold your bags and compare its address with the stretch of waterfront you want to walk. If you’re meeting someone at the marina, agree on a specific landmark.",
+        "offerIds": [
+          "trip-com-hotel-744904"
         ]
       }
     ],
@@ -2864,6 +2887,14 @@
         "offerIds": [
           "trip-com-car-rental-dunedin-airport"
         ]
+      },
+      {
+        "question": "Where can I stay in Dunedin if I’m leaving early for the Otago Peninsula?",
+        "answer": "Compare parking and early checkout at the two city hotels. If you’ve booked a guided trip, check whether the operator collects guests from the hotel or uses a separate meeting point.",
+        "offerIds": [
+          "trip-com-hotel-3803606",
+          "trip-com-hotel-1565661"
+        ]
       }
     ],
     "finland-yllas": [
@@ -2888,6 +2919,14 @@
         "answer": "Lapland Hotels Ylläskaltio is in Äkäslompolo. Check the route to the South Gondola on the other side of the fell and confirm the return trip before booking.",
         "offerIds": [
           "trip-com-hotel-2150123"
+        ]
+      },
+      {
+        "question": "Which Ylläs hotel makes sense if my group will split between skiing and village outings?",
+        "answer": "Compare where each hotel puts the skiers for their chosen lifts and what the rest of the group can reach on foot. Agree on a meeting point and check the return transport before booking.",
+        "offerIds": [
+          "trip-com-hotel-5931460",
+          "trip-com-hotel-4424839"
         ]
       }
     ],
