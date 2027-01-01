@@ -1509,6 +1509,30 @@
     ],
     "latvia-valmiera-old-town": [
       "Check the latest frame for rain and for detail in the buildings you want to photograph. If a shower is passing, compare the next frame before leaving."
+    ],
+    "nuuk-greenland": [
+      "Look beyond the nearest buildings for a clear mountain outline. Compare the newest timestamp with a later image if cloud is moving through the view."
+    ],
+    "faroe-hvalba": [
+      "Check whether the far slopes remain distinct from the sky. If mist softens the background, plan a closer subject or recheck the image before setting off."
+    ],
+    "prague-st-nicholas-bell-tower": [
+      "Look for detail on both the shaded and sunlit roofs. If you mainly want colour in the tiles, compare another time when glare is lower."
+    ],
+    "bishkek-ala-too-square": [
+      "Scan the visible square for temporary fencing, stages and large groups. If an event appears to fill the space, check local listings before setting out."
+    ],
+    "rarotonga-avaavaroa-beach": [
+      "Check the latest frame for glare and where the surf is breaking. Use it to choose a shore-based angle, and consult local guidance for any water activity."
+    ],
+    "rarotonga-international-airport": [
+      "Check the timestamp to see how recent the view is and whether rain is visible around the airfield. Use the airline’s flight status for your departure or arrival."
+    ],
+    "kuredu-island-maldives": [
+      "Look for visible colour changes on the water and whether clouds shade the beach. Try the view again at a different local time if glare covers the lagoon."
+    ],
+    "kekesteto-matra": [
+      "Check the latest frame for detail beyond the foreground. If the background is obscured, recheck before making a trip chiefly for the panorama."
     ]
   },
   "questionsUpdatedOn": "2026-12-31",
@@ -1961,7 +1985,15 @@
     "nz-te-awanga-coast": "Can I see along the Te Awanga coast before going for a walk?",
     "montenegro-kolasin-1600": "Is there enough visibility at Kolašin 1600 to plan a mountain day?",
     "bosnia-jahorina-olympic-center": "Can I see the run well enough to decide whether to head to Jahorina now?",
-    "latvia-valmiera-old-town": "Does Valmiera’s old town look clear enough for an outdoor photo stop?"
+    "latvia-valmiera-old-town": "Does Valmiera’s old town look clear enough for an outdoor photo stop?",
+    "nuuk-greenland": "Is the mountain backdrop visible from Nuuk’s Qinngorput camera?",
+    "faroe-hvalba": "Can I see far enough across Hvalba for landscape photos?",
+    "prague-st-nicholas-bell-tower": "Is the light good for photographing Prague’s rooftops from the St Nicholas Bell Tower?",
+    "bishkek-ala-too-square": "Is Ala-Too Square clear enough for a walk and wide photos?",
+    "rarotonga-avaavaroa-beach": "Can I use the Avaavaroa Beach camera to plan photos of the passage?",
+    "rarotonga-international-airport": "What can I see on the Rarotonga Airport camera before my flight?",
+    "kuredu-island-maldives": "Is the light good for lagoon photos on Kuredu right now?",
+    "kekesteto-matra": "Is there a view from Kékestető or are the upper slopes in cloud?"
   },
   "tripQuestionsUpdatedOn": "2026-12-31",
   "tripQuestions": {
@@ -2289,6 +2321,13 @@
         "offerIds": [
           "trip-com-hotel-705159--japan-akaigawa-stv-view"
         ]
+      },
+      {
+        "question": "Can I get from New Chitose Airport to Akaigawa via Sapporo?",
+        "answer": "The airport train gets you to Sapporo. Check the onward connection to your accommodation in Akaigawa or Kiroro before booking, especially if you’re arriving late or carrying skis.",
+        "offerIds": [
+          "trip-com-train-new-chitose-airport-to-sapporo-hokkaido--japan-akaigawa-stv-view"
+        ]
       }
     ],
     "nz-fox-glacier": [
@@ -2556,6 +2595,13 @@
         "offerIds": [
           "viator-gisborne-rere-eastwoodhill-selected"
         ]
+      },
+      {
+        "question": "Can I collect a car at Gisborne Airport and go straight to the marina?",
+        "answer": "Confirm where you collect the car, then check the route and parking near the river marina. If you’re meeting a tour, use the operator’s exact meeting point.",
+        "offerIds": [
+          "trip-com-car-rental-gisborne-airport--nz-gisborne-river-marina"
+        ]
       }
     ],
     "switzerland-glacier3000": [
@@ -2614,6 +2660,13 @@
           "trip-com-hotel-9837839",
           "trip-com-hotel-9851402--swiss-bettmeralp-village",
           "trip-com-hotel-9903945--swiss-bettmeralp-village"
+        ]
+      },
+      {
+        "question": "Can I stay in Riederalp and have dinner in Bettmeralp?",
+        "answer": "Hotel Restaurant Silbersand is in Riederalp. Before booking dinner in Bettmeralp, check what transport or walking route is available for the return at that hour.",
+        "offerIds": [
+          "trip-com-hotel-9851404--swiss-bettmeralp-village"
         ]
       }
     ],
@@ -2803,6 +2856,13 @@
         "offerIds": [
           "viator-dunedin-olveston-guided-selected",
           "viator-taiaroa-head-otago-wildlife-selected--nz-dunedin-city"
+        ]
+      },
+      {
+        "question": "Should I collect a rental car on arrival if my first day is in Dunedin city?",
+        "answer": "Compare airport pickup and city parking with taking a ride into town and renting later. Check the rental desk’s hours if you arrive after dinner.",
+        "offerIds": [
+          "trip-com-car-rental-dunedin-airport"
         ]
       }
     ],
