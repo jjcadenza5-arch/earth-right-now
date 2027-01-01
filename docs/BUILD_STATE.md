@@ -1,3 +1,7 @@
+## Trip.com transport, stays and practical camera questions
+
+Published c73fe249f93f685eaced870dae9eeb1cf1b50b54. Verified twelve new questions and answers, four exact tracked Trip.com links and disclosures on index-eligible pages, and provider links for the eight new viewing questions. The viewing pages remain noindex under current camera-status rules. No bookings or attribution were verified.
+
 ## Trip.com stays and practical camera questions
 
 Published a98e4325e804e6b5cddabf8fafa192fd2cc45aa8. Verified 16 questions and answers, 10 exact tracked Trip.com hotel placements and disclosures on four index-eligible Swiss pages, and camera-provider links for the 12 new viewing questions. The 12 viewing pages are outside the index-eligible set under existing camera-status rules. Existing affiliate URLs were reused. Bookings and attribution remain unverified.
