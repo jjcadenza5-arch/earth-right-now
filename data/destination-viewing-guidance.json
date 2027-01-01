@@ -2093,6 +2093,15 @@
           "trip-com-hotel-9903945--swiss-moosfluh-aletsch",
           "trip-com-hotel-22941980"
         ]
+      },
+      {
+        "question": "Can I visit Moosfluh from a hotel in neighbouring Bettmeralp?",
+        "answer": "These hotels are in Bettmeralp. Check which route to Moosfluh is available on your dates and how you’ll get back if you spend the afternoon in Riederalp.",
+        "offerIds": [
+          "trip-com-hotel-4375608--swiss-moosfluh-aletsch",
+          "trip-com-hotel-9477070--swiss-moosfluh-aletsch",
+          "trip-com-hotel-9837839--swiss-moosfluh-aletsch"
+        ]
       }
     ],
     "swiss-engstligenalp": [
@@ -2119,6 +2128,15 @@
           "trip-com-hotel-4340218--swiss-engstligenalp",
           "trip-com-hotel-4224373--swiss-engstligenalp"
         ]
+      },
+      {
+        "question": "Can I leave my bags in Adelboden before heading up to Engstligenalp?",
+        "answer": "Ask these Adelboden village hotels whether luggage storage is available before check-in. Then check the bus or drive to the lower cable car station and allow time to return for check-in.",
+        "offerIds": [
+          "trip-com-hotel-68307214--swiss-engstligenalp",
+          "trip-com-hotel-9675506--swiss-engstligenalp",
+          "trip-com-hotel-3637587--swiss-engstligenalp"
+        ]
       }
     ],
     "swiss-tschentenalp": [
@@ -2144,6 +2162,15 @@
         "offerIds": [
           "trip-com-hotel-9675506--swiss-tschentenalp",
           "trip-com-hotel-4233269--swiss-tschentenalp"
+        ]
+      },
+      {
+        "question": "Where can I stay for a sunset outing to Tschentenalp?",
+        "answer": "These hotels are in Adelboden village. Check when the gondola stops running and compare the walk from the station to your hotel before choosing a late visit.",
+        "offerIds": [
+          "trip-com-hotel-2564588--swiss-tschentenalp",
+          "trip-com-hotel-3637593--swiss-tschentenalp",
+          "trip-com-hotel-3637587--swiss-tschentenalp"
         ]
       }
     ],
@@ -2505,6 +2532,14 @@
         "offerIds": [
           "trip-com-hotel-1611607--swiss-bettmeralp-village",
           "trip-com-hotel-9837840--swiss-bettmeralp-village"
+        ]
+      },
+      {
+        "question": "Can I base myself in Brig for a day in Bettmeralp?",
+        "answer": "Hotel de Londres and Hotel Stockalperhof are in Brig. Compare the morning rail connection to the Bettmeralp valley station with the last cable car down, especially if you plan to have dinner in the village.",
+        "offerIds": [
+          "trip-com-hotel-9032724--swiss-bettmeralp-village",
+          "trip-com-hotel-25660987--swiss-bettmeralp-village"
         ]
       }
     ],
