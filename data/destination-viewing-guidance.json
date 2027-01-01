@@ -2058,6 +2058,15 @@
         "offerIds": [
           "viator-bettmerhorn-aletsch-zurich-day-trip"
         ]
+      },
+      {
+        "question": "Should I stay in Bettmeralp or Brig for a morning trip to Bettmerhorn?",
+        "answer": "Hotel Slalom and Hotel Aletsch are in Bettmeralp. Hotel Stockalperhof is in Brig, so allow time for the valley connection and the cable car up to Bettmeralp before continuing to Bettmerhorn.",
+        "offerIds": [
+          "trip-com-hotel-4375608--swiss-bettmerhorn",
+          "trip-com-hotel-9477070--swiss-bettmerhorn",
+          "trip-com-hotel-25660987--swiss-bettmerhorn"
+        ]
       }
     ],
     "swiss-moosfluh-aletsch": [
@@ -2154,6 +2163,15 @@
           "trip-com-hotel-3637587",
           "trip-com-hotel-9704544"
         ]
+      },
+      {
+        "question": "Which Adelboden hotels work for an early trip up to Sillerenbühl?",
+        "answer": "These hotels are in Adelboden village. Compare the walk from each hotel to your chosen lift station, then check the first departure and whether you can store bags before check-in.",
+        "offerIds": [
+          "trip-com-hotel-2564588--swiss-sillerenbuehl",
+          "trip-com-hotel-4340218--swiss-sillerenbuehl",
+          "trip-com-hotel-3637593--swiss-sillerenbuehl"
+        ]
       }
     ],
     "japan-akaigawa-stv-view": [
@@ -2171,6 +2189,13 @@
         "offerIds": [
           "viator-kiroro-sapporo-private-transfer",
           "trip-com-car-rental-new-chitose-airport--japan-akaigawa-stv-view"
+        ]
+      },
+      {
+        "question": "Can I use Sapporo Station as a base for a day in Akaigawa?",
+        "answer": "JR Tower Hotel Nikko Sapporo is at Sapporo Station. Plan the entire round trip to Akaigawa, including any transfer, and check return options before booking a day out.",
+        "offerIds": [
+          "trip-com-hotel-705159--japan-akaigawa-stv-view"
         ]
       }
     ],
@@ -2498,6 +2523,15 @@
         "offerIds": [
           "trip-com-hotel-9851404",
           "trip-com-hotel-9903945"
+        ]
+      },
+      {
+        "question": "Where can I stay in the valley if I arrive after the Riederalp lifts close?",
+        "answer": "Hotel Restaurant Aletsch is in Mörel. Hotel de Londres and Hotel Stockalperhof are in Brig. Check the following morning’s connection to the Riederalp cable car and confirm late check-in with the hotel.",
+        "offerIds": [
+          "trip-com-hotel-22941980--swiss-riederalp-village",
+          "trip-com-hotel-9032724--swiss-riederalp-village",
+          "trip-com-hotel-25660987--swiss-riederalp-village"
         ]
       }
     ],
