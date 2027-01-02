@@ -1868,7 +1868,7 @@ for(const [id,items] of map){
   const coverPath="assets/card-photos/"+slug(id)+".jpg";
   const coverUrl=photo?.localCover===true&&fs.existsSync(coverPath)?base+coverPath:"";
   const photoLabel=photo?.photoKind==="satellite"?"Archival satellite image":photo?.photoKind==="aerial"?"Archival aerial photo":"Archival photo";
-  const providerListing=leadSource?.truth==="EXTERNAL_LIVE"&&leadSource.playback==="EXTERNAL"&&leadSource.permission==="LINK_ONLY"&&leadSource.sourceLinkHold!==true&&["auckland-viaduct-provider","taitung-jinzun-provider"].includes(leadSource.id)?safe(leadSource.sourceUrl):null;
+  const providerListing=leadSource?.truth==="EXTERNAL_LIVE"&&leadSource.playback==="EXTERNAL"&&leadSource.permission==="LINK_ONLY"&&leadSource.sourceLinkHold!==true&&["auckland-viaduct-provider","taitung-jinzun-provider","taiwan-yehliu-official-listing"].includes(leadSource.id)?safe(leadSource.sourceUrl):null;
   const leadAction=providerListing?"Open broadcast on YouTube":leadSource?.truth==="LIVE_IMAGE"?"See current image":leadSource?"Watch live":scheduledClosedItems.length?"Check live hours":"Explore current ERN windows";
   const externalImageUrl=leadSource?.truth==="LIVE_IMAGE"&&leadSource.playback==="EXTERNAL"&&leadSource.sourceLinkHold!==true
     ?safe(leadSource.sourceUrl||leadSource.officialUrl)
@@ -2045,8 +2045,17 @@ const skiAreas=[
     "www.gstaad.ch/en/quick-links/live-info"
   ]
 ];
+const skiAreaViews={
+  Grindelwald:[
+    ["swiss-grindelwald-first","Grindelwald-First"],
+    ["swiss-maennlichen","Männlichen"],
+    ["swiss-kleine-scheidegg","Kleine Scheidegg"],
+    ["swiss-eigergletscher","Eigergletscher"]
+  ],
+  "Aletsch Arena":[["swiss-bettmeralp-village","Bettmeralp"],["swiss-riederalp-village","Riederalp"],["swiss-bettmerhorn","Bettmerhorn"]]
+};
 const skiCards=skiAreas.map(([name,fit,tip,stay,id,cam,report],i)=>{
-  const options=name==="Aletsch Arena"?[["swiss-bettmeralp-village","Bettmeralp"],["swiss-riederalp-village","Riederalp"],[id,"Bettmerhorn"]]:[[id,name==="Gstaad"?"Glacier 3000":name]];
+  const options=skiAreaViews[name]||[[id,name==="Gstaad"?"Glacier 3000":name]];
   const links=options.map(([key,label])=>{
     const place=key&&placeRows.find(p=>p.id===key);
     if(!place?.current)return "";
@@ -2945,7 +2954,10 @@ const discoverTripQuestions=[
   "us-ski-santa-fe",
   "auckland-viaduct-harbour",
   "taitung-jinzun",
-  "us-yellowstone-west-entrance"
+  "us-yellowstone-west-entrance",
+  "chamonix-mont-blanc",
+  "oeschinensee",
+  "taiwan-yehliu"
 ]
   .filter(id=>placeRows.some(row=>row.id===id&&row.current&&row.indexable&&row.hasPlanning))
   .map(id=>{

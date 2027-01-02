@@ -10132,8 +10132,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://freecam.ai/camera/fc-1793882187",
     "attribution": "Muju Deogyusan Resort via FreeCam / Windy",
-    "checkedAt": "2026-12-27T10:18:25.848Z",
-    "lastSuccessfulCheck": "2026-12-27T10:18:25.848Z",
+    "checkedAt": "2027-01-02T08:34:31Z",
+    "lastSuccessfulCheck": "2027-01-02T08:34:31Z",
     "quality": 93,
     "freshness": 98,
     "moment": 93,
@@ -10141,8 +10141,9 @@
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "External link only to the FreeCam page crediting mdysresort.com. No image reuse.",
-    "freshnessEvidence": "FreeCam's 1280px Seolcheon still changed between 19:07 and 19:17 Korean time on 27 Dec 2026. Both checks showed the floodlit ski area.",
-    "searchSupplemental": true
+    "freshnessEvidence": "The FreeCam-linked Seolcheon images differed in the skiers and lighting. Provider JPEG Last-Modified headers advanced from 08:22:16 to 08:32:17 UTC on 2 January 2027.",
+    "searchSupplemental": true,
+    "timeZone": "Asia/Seoul"
   },
   {
     "id": "south-korea-jeju-hallasan-live",
@@ -10612,17 +10613,18 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.cervinia.it/en/webcam",
     "attribution": "Cervino Ski Paradise",
-    "checkedAt": "2026-10-06T12:30:00Z",
-    "lastSuccessfulCheck": "2026-10-06T12:30:00Z",
+    "checkedAt": "2027-01-02T08:26:23Z",
+    "lastSuccessfulCheck": "2027-01-02T08:26:23Z",
     "quality": 98,
     "freshness": 99,
     "moment": 98,
-    "story": "Official Cervinia webcam family across Plan Maison, Cretaz, Plateau Rosa and Matterhorn-facing sectors.",
+    "story": "Compare the view at Plan Maison with Cretaz near the village on the resort’s webcam page.",
     "featuredHold": true,
     "watchHold": true,
     "rightsBasis": "Official resort webcam page; ERN links externally.",
-    "freshnessEvidence": "Cervinia's official page publishes multiple current webcams across Breuil-Cervinia, Valtournenche, Chamois, Torgnon and Plateau Rosa.",
-    "searchSupplemental": true
+    "freshnessEvidence": "The official Plan Maison 1920×1080 still showed snow and lifts at 09:10 CET on 2 January 2027. The Cretaz image updated at the same time, with visibility obscured.",
+    "searchSupplemental": true,
+    "timeZone": "Europe/Rome"
   },
   {
     "id": "france-tignes-live",

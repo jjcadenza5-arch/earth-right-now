@@ -1,3 +1,7 @@
+## 2027-01-02 — Jungfrau winter cameras, card photos and trip questions
+
+Added five Jungfrau camera views, brought seven existing destination camera listings back into current review, and added eight distinct credited photographs. Published 17 practical questions and 16 placements using existing Viator, KKday and EconomyBookings links.
+
 ## 2027-01-01 — Park cameras, Yellowstone photos and hotel planning
 
 Added four provider camera views and rechecked four existing sources. Added credited photos of three Yellowstone locations, 15 practical questions and 16 placements of existing tracked Trip.com links. Discover now links to more park cameras and hotel planning questions.

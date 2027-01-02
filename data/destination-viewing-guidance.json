@@ -40,8 +40,8 @@
       "The camera does not establish access to private land or predict mountain visibility later in the day. Regional activity links may depart elsewhere in Lofoten; check the meeting point and transfer arrangements before booking."
     ],
     "oeschinensee": [
-      "Open the official webcam collection for two viewpoints. Choose the mountain-station panorama to look at visibility around the upper station, or the Berghotel lake camera for a look along the water.",
-      "Check each image’s printed date and time. The two cameras can update independently. Confirm cable-car operation and seasonal trail access with the operator before leaving."
+      "Open the mountain-station view to look across the snowy slope above Kandersteg. Check its capture time. The separately labelled Berghotel camera shows the lakeshore when it is updating.",
+      "In winter, review the gondola operating notice and the official access information for your planned route."
     ],
     "switzerland-kuessnacht": [
       "The refreshed still shows Küssnacht rooftops, church tower and lakefront; haze may hide the far shore. The reviewed camera clock appeared about 15 minutes ahead of the review clock. Treat the capture time cautiously and check it at the provider; ERN has not calibrated the camera clock.",
@@ -1585,9 +1585,29 @@
     "us-yellowstone-mammoth-terraces": [
       "The camera overlooks the terraces from the Fort Yellowstone side. Look for steam against the hillside and check whether snow or cloud hides the individual formations.",
       "Use the park’s Lower Terraces trailhead information to choose a boardwalk entrance. Check current trail and road conditions and follow signs at the site."
+    ],
+    "swiss-grindelwald-first": [
+      "Check First at the top of the gondola and then compare the lower Schreckfeld camera. Look for the outline of roofs and lift stations in each frame and read the two capture times separately.",
+      "Use the official lift and route reports before choosing an outing. The First gondola starts in Grindelwald village. The Eiger Express leaves from Grindelwald Terminal on the other side of the village."
+    ],
+    "swiss-maennlichen": [
+      "Open the mountain panorama to see how far you can see across the plateau. Pick the Wengen aerial cableway or the Grindelwald gondola based on where you are starting and the day’s operating timetable.",
+      "If you plan to walk toward Kleine Scheidegg, check the published winter trail status and your return connection before setting out."
+    ],
+    "swiss-kleine-scheidegg": [
+      "The camera looks across the Lauberhorn area above Kleine Scheidegg. Compare visibility across the slopes with the nearer lift structures. This view covers part of the ski area.",
+      "Choose your train approach from Wengen or Grindelwald and check the rail timetable. If you plan to ski from Kleine Scheidegg, verify the specific lifts and pistes you intend to use."
+    ],
+    "swiss-eigergletscher": [
+      "Open the Eigergletscher still and check its capture time. Look at the near rocks and station area first, then see how much of the Eiger’s flank is visible.",
+      "The Eiger Express starts at Grindelwald Terminal. If you are continuing to Jungfraujoch, check the connecting train, ticket and any seat reservation for your travel date."
+    ],
+    "italy-cervinia": [
+      "Open Plan Maison on the resort webcam page for the view higher up the mountain. Compare it with Cretaz near the base if its lens is clear. Check the timestamp on each image.",
+      "Read the resort’s lift and weather report before choosing a ski route. Check both sides’ lift status if you plan a return journey across the Swiss border."
     ]
   },
-  "questionsUpdatedOn": "2027-01-01",
+  "questionsUpdatedOn": "2027-01-02",
   "questions": {
     "mpala-watering-hole": "What should I look for on the Mpala watering-hole camera?",
     "new-york-harbor": "Where can I check the Manhattan skyline from Brooklyn before a waterfront walk?",
@@ -2061,9 +2081,14 @@
     "us-mount-st-helens": "Can I see the Mount St. Helens crater from Johnston Ridge today?",
     "us-yellowstone-west-entrance": "What can I see on Yellowstone’s West Entrance cameras before heading to the park?",
     "us-yellowstone-north-entrance": "Which Yellowstone North Entrance camera should I check before driving from Gardiner?",
-    "us-yellowstone-mammoth-terraces": "What can I see at Mammoth Hot Springs before choosing a terrace walk?"
+    "us-yellowstone-mammoth-terraces": "What can I see at Mammoth Hot Springs before choosing a terrace walk?",
+    "swiss-grindelwald-first": "Which Grindelwald-First webcam shows whether cloud is lower on the mountain?",
+    "swiss-maennlichen": "Can I check the Männlichen view before choosing a lift from Wengen or Grindelwald?",
+    "swiss-kleine-scheidegg": "What can the Lauberhorn camera show before a trip to Kleine Scheidegg?",
+    "swiss-eigergletscher": "How can I check visibility at Eigergletscher before taking the Eiger Express?",
+    "italy-cervinia": "Which Cervinia view should I open to compare the village and higher slopes?"
   },
-  "tripQuestionsUpdatedOn": "2027-01-01",
+  "tripQuestionsUpdatedOn": "2027-01-02",
   "tripQuestions": {
     "japan-nozawa-onsen": [
       {
@@ -2095,6 +2120,13 @@
         "offerIds": [
           "trip-com-nozawa-grand-hotel",
           "trip-com-hotel-5152314"
+        ]
+      },
+      {
+        "question": "What should I arrange before meeting a local snowboard guide in Nozawa Onsen?",
+        "answer": "Tell the guide your riding level and ask where to meet on the mountain or in the village. Confirm whether you need a lift pass and reserve any missing rental gear separately. Leave time to fit your boots and board before heading to the meeting point.",
+        "offerIds": [
+          "viator-nozawa-onsen-snowboard-companion"
         ]
       }
     ],
@@ -3009,6 +3041,14 @@
         "offerIds": [
           "trip-com-hotel-22825513"
         ]
+      },
+      {
+        "question": "Which Glacier 3000 day trip fits my stay on Lake Geneva?",
+        "answer": "Start with the tour that departs from the town where you’re staying or can reach in time. Compare the Montreux and Lausanne departures, the exact pickup point and the time each gives you at Glacier 3000. Check whether the option includes the lift ticket and what the operator offers if the lift closes.",
+        "offerIds": [
+          "viator-glacier3000-from-montreux",
+          "viator-glacier3000-from-lausanne"
+        ]
       }
     ],
     "swiss-bettmeralp-village": [
@@ -3694,6 +3734,13 @@
           "trip-com-hotel-43251834--japan-shinchitose2-stv-view",
           "trip-com-hotel-107951613--japan-shinchitose2-stv-view"
         ]
+      },
+      {
+        "question": "What should I check if my New Chitose flight lands late and I’ve reserved a rental car?",
+        "answer": "Confirm the rental counter’s last pickup and whether it requires a shuttle from your terminal. Ask what happens if your flight is delayed. Check the rental’s winter equipment for your intended trip and plan a pickup the following morning if the counter closes before you can reach it.",
+        "offerIds": [
+          "economybookings-new-chitose-airport-car-rental"
+        ]
       }
     ],
     "japan-ohdori4-stv-view": [
@@ -3746,6 +3793,14 @@
         "answer": "The trail starts by the floodwall across from Greymouth Railway Station. From Copthorne Hotel Greymouth, plan a short out-and-back ride or arrange a pickup farther along. Ask where to collect and return a hire bike and whether the hotel can store it overnight.",
         "offerIds": [
           "trip-com-hotel-1372665"
+        ]
+      },
+      {
+        "question": "Can I visit Punakaiki and take the TranzAlpine out of Greymouth on the same day?",
+        "answer": "Check the return time of the Punakaiki tour against your train’s check-in time in Greymouth. Ask where the tour drops you off and allow time to collect luggage. If the connection is tight, put the Pancake Rocks on a separate day so you can visit without rushing back.",
+        "offerIds": [
+          "viator-greymouth-punakaiki",
+          "viator-greymouth-tranzalpine"
         ]
       }
     ],
@@ -3843,6 +3898,14 @@
           "trip-com-hotel-2488690",
           "trip-com-hotel-3122134"
         ]
+      },
+      {
+        "question": "Which Titlis ticket should I check if I already have a train ticket to Engelberg?",
+        "answer": "Start with the return cable-car option from the Engelberg valley station. Compare its lift coverage with the route you want to take. The combined Lucerne train and lift option is useful when you still need both legs. Check the inclusions before paying for a journey you already have.",
+        "offerIds": [
+          "viator-engelberg-titlis-cable-car",
+          "viator-titlis-lucerne-train-and-lift"
+        ]
       }
     ],
     "davos-jakobshorn": [
@@ -3868,6 +3931,22 @@
         "offerIds": [
           "trip-com-hotel-2565038"
         ]
+      },
+      {
+        "question": "Should I arrange my own Waiheke ferry or book an island tour from Auckland?",
+        "answer": "For a self-guided trip, compare the Auckland-to-Waiheke ferry ticket and book the return leg separately if the ticket is one way. Plan your transport on the island and check the last sailing back. If you choose a food and wine tour from Auckland, verify where it meets and which crossings and transfers are included.",
+        "offerIds": [
+          "viator-auckland-waiheke-return-ferry--auckland-viaduct-harbour",
+          "viator-waiheke-food-wine-from-auckland--auckland-viaduct-harbour"
+        ]
+      },
+      {
+        "question": "How can I choose between a harbour cruise and sailing from Auckland?",
+        "answer": "For a harbour overview, check the sightseeing cruise’s route and return time. If you want time aboard an America’s Cup yacht, check the sailing’s boarding requirements, how much participation is optional and whether your group is comfortable on deck. Confirm the departure wharf and allow time to walk there from the Viaduct.",
+        "offerIds": [
+          "viator-auckland-harbour-cruise--auckland-viaduct-harbour",
+          "viator-auckland-americas-cup-sailing"
+        ]
       }
     ],
     "taitung-jinzun": [
@@ -3891,6 +3970,48 @@
         "question": "Which road should I check before setting out for the Newfound Gap overlook?",
         "answer": "Check the National Park Service’s current conditions for Newfound Gap Road, also called US 441. Review closures for your approach and return route. At the camera, compare the most recent image timestamp and the view of the southeast ridges before deciding whether the overlook is worth a stop.",
         "offerIds": []
+      }
+    ],
+    "chamonix-mont-blanc": [
+      {
+        "question": "How can I compare an Aiguille du Midi visit on my own with a guided Chamonix trip?",
+        "answer": "Check the summit camera and the cable-car operating notice first. For an independent visit, look up the lift ticket and any boarding reservation for your date. If you compare guided Chamonix trips, check the itinerary for the Aiguille du Midi and confirm whether the cable-car ticket is included.",
+        "offerIds": [
+          "viator-chamonix-public"
+        ]
+      }
+    ],
+    "taiwan-yehliu": [
+      {
+        "question": "Should I buy Yehliu Geopark admission separately or join a tour from Taipei?",
+        "answer": "Choose park admission if you already know how you’ll get to Yehliu and back. Check the selected ticket’s redemption instructions. If you also want Jiufen and Shifen in the same day, compare a tour from Taipei and verify its Yehliu stop, admission, pickup point and return time before booking.",
+        "offerIds": [
+          "kkday-yehliu-geopark-admission",
+          "viator-yehliu-jiufen-shifen"
+        ]
+      }
+    ],
+    "wengen-bellevue": [
+      {
+        "question": "What should I check if I’m arriving in Wengen by train with luggage?",
+        "answer": "Plan the train connection through Lauterbrunnen and compare Wengen station with the location of your accommodation. Ask the property which walking route they recommend and whether they offer a luggage pickup. The camera at Bellevue shows one part of the village and valley, so check your specific route on a map.",
+        "offerIds": []
+      }
+    ],
+    "south-korea-muju-deogyusan": [
+      {
+        "question": "Can I choose a Muju night-ski ticket by looking at the Seolcheon camera?",
+        "answer": "Use the camera to check visibility around the part of Seolcheon in view. Look up the resort’s evening session, open runs and last lift before choosing your ticket. If you need rentals, check the collection and return hours for that session as well.",
+        "offerIds": []
+      }
+    ],
+    "oeschinensee": [
+      {
+        "question": "Does a Lake Thun and Blausee tour include the ride up to Oeschinensee?",
+        "answer": "Check whether the selected tour includes the optional Kandersteg stop, time for the Oeschinensee gondola and the lift ticket. If you are going independently, compare the train to Kandersteg with the gondola timetable and check the resort’s winter access information.",
+        "offerIds": [
+          "viator-oeschinensee-kandersteg-public"
+        ]
       }
     ]
   }

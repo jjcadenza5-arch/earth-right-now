@@ -13969,5 +13969,105 @@
     "affiliate": false,
     "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
     "reviewSourceUrl": "https://www.nps.gov/grsm/planyourvisit/conditions.htm"
+  },
+  {
+    "id": "local-swiss-grindelwald-first-official-planning",
+    "placeId": "swiss-grindelwald-first",
+    "place": "Grindelwald-First",
+    "country": "Switzerland",
+    "name": "Grindelwald-First — gondola and outings",
+    "type": "visitor information",
+    "url": "https://www.jungfrau.ch/en-gb/grindelwaldfirst/",
+    "summary": "Use Jungfrau Railways’ official guide to find the First gondola and current activity information.",
+    "verifiedAt": "2027-01-02T08:22:55Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "mountain access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.jungfrau.ch/en-gb/grindelwaldfirst/"
+  },
+  {
+    "id": "local-swiss-maennlichen-official-planning",
+    "placeId": "swiss-maennlichen",
+    "place": "Männlichen",
+    "country": "Switzerland",
+    "name": "Männlichen — winter lift timetable",
+    "type": "visitor information",
+    "url": "https://www.maennlichen.ch/en/winter/information/timetable.html",
+    "summary": "Compare the Grindelwald gondola with the aerial cableway from Wengen and check first and last lifts.",
+    "verifiedAt": "2027-01-02T08:22:55Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "mountain access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.maennlichen.ch/en/winter/information/timetable.html"
+  },
+  {
+    "id": "local-swiss-kleine-scheidegg-official-planning",
+    "placeId": "swiss-kleine-scheidegg",
+    "place": "Kleine Scheidegg",
+    "country": "Switzerland",
+    "name": "Kleine Scheidegg — railway station and arrival",
+    "type": "visitor information",
+    "url": "https://www.jungfrau.ch/en-gb/arrival-at-station-car-parks/kleine-scheidegg-railway-station/",
+    "summary": "Use the operator’s station guide and train planner to check your chosen route and return.",
+    "verifiedAt": "2027-01-02T08:22:55Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "mountain access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.jungfrau.ch/en-gb/arrival-at-station-car-parks/kleine-scheidegg-railway-station/"
+  },
+  {
+    "id": "local-swiss-eigergletscher-official-planning",
+    "placeId": "swiss-eigergletscher",
+    "place": "Eigergletscher",
+    "country": "Switzerland",
+    "name": "Eiger Express — Grindelwald Terminal to Eigergletscher",
+    "type": "visitor information",
+    "url": "https://www.jungfrau.ch/en-gb/eiger-express/",
+    "summary": "Check the official Eiger Express route, operating information and onward travel to Jungfraujoch.",
+    "verifiedAt": "2027-01-02T08:22:55Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "mountain access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.jungfrau.ch/en-gb/eiger-express/"
+  },
+  {
+    "id": "local-italy-cervinia-official-planning",
+    "placeId": "italy-cervinia",
+    "place": "Breuil-Cervinia",
+    "country": "Italy",
+    "name": "Cervinia — weather and snow report",
+    "type": "visitor information",
+    "url": "https://cervinia.it/en/meteo/",
+    "summary": "Review the resort’s weather and snow report before using the Plan Maison and Cretaz camera views to compare visibility.",
+    "verifiedAt": "2027-01-02T08:22:55Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information",
+      "mountain access"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://cervinia.it/en/meteo/"
   }
 ]
