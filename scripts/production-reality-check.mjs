@@ -90,16 +90,12 @@ const mahoSource=all.find(s=>s?.id==="maho-beach-current-page"),mahoCurrent=maho
 const mahoPage=await waitText(base+"/places/st-maarten-maho-beach/",t=>t.includes("Maho"),"Maho destination page");
 if(mahoCurrent&&!mahoPage.includes('data-offer-id="viator-maho-beach-public"'))throw new Error("production current Maho page is missing its planning action");
 if(!mahoCurrent&&mahoPage.includes('data-offer-id="viator-maho-beach-public"'))throw new Error("production stale Maho source must suppress its planning action");
-const yehliuSource=all.find(s=>s?.id==="taiwan-yehliu-live"),yehliuPlaybackAge=yehliuSource?(now-Date.parse(yehliuSource.playbackVerifiedAt||""))/36e5:Infinity,yehliuPageCurrent=yehliuSource&&yehliuSource.health==="HEALTHY"&&ageHours(yehliuSource)<=windowHours(yehliuSource)&&yehliuPlaybackAge>=0&&yehliuPlaybackAge<=24;
 const yehliuPage=await waitText(base+"/places/taiwan-yehliu/",t=>t.includes("Yehliu"),"Yehliu destination page");
-if(yehliuPageCurrent&&!yehliuPage.includes('data-offer-id="viator-yehliu-geopark-public"'))throw new Error("production current Yehliu page is missing its planning action");
-if(!yehliuPageCurrent&&yehliuPage.includes('data-offer-id="viator-yehliu-geopark-public"'))throw new Error("production playback-stale Yehliu page must suppress its planning action");
+assertSourceGatedPlanning(yehliuPage,"taiwan-yehliu","viator-yehliu-geopark-public");
 const karakolPage=await waitText(base+"/places/karakol-ski-base/",t=>t.includes("Karakol"),"Karakol destination page");
 assertSourceGatedPlanning(karakolPage,"karakol-ski-base","viator-karakol-issyk-kul-public");
 const oeschPage=await waitText(base+"/places/oeschinensee/",t=>t.includes("Oeschinensee"),"Oeschinensee destination page");
-const oeschSource=all.find(s=>s?.id==="oeschinensee-official"),oeschPageCurrent=oeschSource&&currentSource(oeschSource,{now})&&embedPlaybackProofCurrent(oeschSource,{now});
-if(oeschPageCurrent&&!oeschPage.includes('data-offer-id="viator-oeschinensee-kandersteg-public"'))throw new Error("production current Oeschinensee page is missing its planning action");
-if(!oeschPageCurrent&&oeschPage.includes('data-offer-id="viator-oeschinensee-kandersteg-public"'))throw new Error("production stale Oeschinensee source must suppress its planning action");
+assertSourceGatedPlanning(oeschPage,"oeschinensee","viator-oeschinensee-kandersteg-public");
 const huaHinPage=await waitText(base+"/places/hua-hin-centara-live/",t=>t.includes("Hua Hin"),"Hua Hin destination page");
 assertSourceGatedPlanning(huaHinPage,"hua-hin-centara-live","viator-hua-hin-public");
 const phuketPage=await waitText(base+"/places/thailand-phuket-karon/",t=>t.includes("Phuket")&&t.includes("Karon"),"Phuket destination page");
