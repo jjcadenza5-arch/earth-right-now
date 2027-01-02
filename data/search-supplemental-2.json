@@ -3004,9 +3004,9 @@
     "health": "HEALTHY",
     "playback": "EXTERNAL",
     "officialUrl": "https://www.felsenegg.com/restaurant",
-    "attribution": "Felsenegg Gastro AG — east panorama webcam",
-    "checkedAt": "2026-10-28T08:51:09Z",
-    "lastSuccessfulCheck": "2026-10-28T08:51:09Z",
+    "attribution": "Felsenegg Gastro AG — panorama and slope webcams",
+    "checkedAt": "2027-01-02T09:04:58Z",
+    "lastSuccessfulCheck": "2027-01-02T09:04:58Z",
     "quality": 82,
     "freshness": 90,
     "moment": 75,
@@ -3027,8 +3027,8 @@
       "Adliswil Felsenegg"
     ],
     "sourceUrl": "https://www.felsenegg.com/restaurant",
-    "story": "Look across wooded slopes and the settlement below Felsenegg toward Lake Zürich in a refreshed panoramic still. Check restaurant opening, cable-car operation and current rail connections separately before visiting.",
-    "freshnessEvidence": "Exact provider-linked east panorama1920x540 visually inspected: autumn trees, foreground roof, settlement and Lake Zürich legible under cloud. Printed28-10-2026 09:48:45 has no timezone/offset; Europe/Zurich CETUTC+1 inferred08:48:45Z. Latest-image redirect filename encodes084846 separately, one second later; filename timezone not asserted. Retrieved08:50:09Z HTTP200; Last-Modified08:48:58Z independently corroborates upload, not capture. Initial multi-redirect request exhausted timeout; one bounded request to the publicly returned exact final asset succeeded, no authentication or challenge bypass. Camera clock precision unverified. No transport operation, trail safety, restaurant opening or video playback inferred. Review completed 2026-10-28T08:51:09Z."
+    "story": "Compare the Lake Zürich panorama with the nearby slope view. Check the cable-car timetable, rail connections and restaurant opening before travelling.",
+    "freshnessEvidence": "Both latest images linked by Felsenegg Gastro AG resolved to 2 January 2027 captures near 09:04 UTC. The east panorama showed the settlement and lake under cloud. The other view showed the nearby slope and trees."
   },
   {
     "provider": "prowebcam.ch / Ivo Stragiotti",
@@ -5384,8 +5384,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.horizons.govt.nz/media/webcam/Arawhata_wetland_latest_photo.jpg",
     "officialUrl": "https://www.horizons.govt.nz/webcams",
-    "checkedAt": "2026-11-13T00:12:23.757705Z",
-    "lastSuccessfulCheck": "2026-11-13T00:12:23.757705Z",
+    "checkedAt": "2027-01-02T09:02:26Z",
+    "lastSuccessfulCheck": "2027-01-02T09:02:26Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -5396,7 +5396,7 @@
     "story": "Explore the water basins, planted margins and earthworks of Arawhata Wetland in a refreshed council still. This is a managed landscape, not a promise of wildlife sightings or public access.",
     "rightsSourceUrl": "https://www.horizons.govt.nz/terms-and-conditions",
     "rightsBasis": "Horizons describes personal/business use of its public website but prohibits substantial copying without consent. Ordinary attributed exact-image external handoff only; no image copied into ERN, hotlinked, embedded or reused as a cover. No endorsement or media licence inferred.",
-    "freshnessEvidence": "13Nov2026 actual downloaded3840x2160 frame individually decoded and visually inspected. Printed13Nov2026 12:06:13. Look across the wetland basins, planted rows, earthworks and service track toward the rural horizon. The managed landscape is distinct from the nearby Lake Horowhenua camera; no wildlife presence or restoration outcome is inferred. HTTP200 retrieved2026-11-13T00:11:18.615768+00:00; Last-ModifiedFri, 13 Nov 2026 00:10:20 GMT. FixedNZST versus seasonalNZDT camera-clock handling unverified: Moutoa12:57 is approximately one hour ahead of12:05/12:06 clocks on other cameras. No exactUTC capture inferred, no future-dated proof fabricated. Date and scene assessed independently of HTTP transport. Refreshed still only, cadence unmeasured; no live video, water-level, flood-risk or safe-access assessment."
+    "freshnessEvidence": "Horizons’ 3840×2160 still showed the wetland basins and tracks. The frame was dated 2 January 2027 and the provider reported Last-Modified 09:00:14 UTC that day."
   },
   {
     "id": "japan-nasu-jma-current",
@@ -6458,8 +6458,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://www.horizons.govt.nz/media/webcam/MangaoneFloodgates_latest_photo.jpg",
     "officialUrl": "https://www.horizons.govt.nz/webcams",
-    "checkedAt": "2026-11-18T01:47:06.750684+00:00",
-    "lastSuccessfulCheck": "2026-11-18T01:47:06.750684+00:00",
+    "checkedAt": "2027-01-02T09:02:26Z",
+    "lastSuccessfulCheck": "2027-01-02T09:02:26Z",
     "featuredHold": true,
     "watchHold": true,
     "searchSupplemental": true,
@@ -6470,7 +6470,7 @@
     "story": "Look along a winding channel beside pasture, tall trees and flood-control structures from the Mangaone monitoring camera.",
     "rightsSourceUrl": "https://www.horizons.govt.nz/terms-and-conditions",
     "rightsBasis": "Horizons describes personal/business use of its public website but prohibits substantial copying without consent. Ordinary attributed exact-image external handoff only; no image copied into ERN, hotlinked, embedded or reused as a cover. No endorsement or media licence inferred.",
-    "freshnessEvidence": "18 Nov 2026 dated council JPEG decoded and visually inspected at 2026-11-18T01:47:06.750684+00:00. Overlay 13:30:32, zone unprinted. HTTP Last-Modified Wed, 18 Nov 2026 01:45:31 GMT. Dimensions [3840, 2160]. Look along a winding channel beside pasture, tall trees and flood-control structures from the Mangaone monitoring camera. Camera clock basis and update cadence unverified. External refreshed still. No flood-risk or access inference.",
+    "freshnessEvidence": "Horizons’ 3840×2160 still showed the channel and floodgate area. The frame was dated 2 January 2027 and the provider reported Last-Modified 09:00:23 UTC that day.",
     "aliases": [
       "Mangaone",
       "Mangaone — Floodgates"
@@ -7967,8 +7967,8 @@
     "playback": "EXTERNAL",
     "sourceUrl": "https://public.aopa.nz/dh1.jpg",
     "officialUrl": "https://aopa.nz/webcams/webcams-ssi/",
-    "checkedAt": "2026-12-30T12:24:21Z",
-    "lastSuccessfulCheck": "2026-12-30T12:24:21Z",
+    "checkedAt": "2027-01-02T09:02:25Z",
+    "lastSuccessfulCheck": "2027-01-02T09:02:25Z",
     "quality": 84,
     "freshness": 90,
     "moment": 78,
@@ -7979,7 +7979,7 @@
     "externalWindowRequired": true,
     "rightsSourceUrl": "https://aopa.nz/webcams/webcams-ssi/",
     "rightsBasis": "Exact public JPEG published by AOPA NZ. Attributed external link only.",
-    "freshnessEvidence": "The AOPA NZ camera returned a 1920×1080 JPEG with an illuminated city view. HTTP Last-Modified was 30 December 2026 12:20:04 UTC and the visible camera clock read 31 December 2026 00:19:22."
+    "freshnessEvidence": "The 1920×1080 AOPA still showed city buildings, cranes and the harbour. Its overlay displayed 02-01-2027 08:49:40 PM and the latest response was modified 09:00:04 UTC on 2 January."
   },
   {
     "id": "nz-haast-aopa-current",
@@ -9563,5 +9563,128 @@
     "checkedAt": "2027-01-02T08:24:01Z",
     "lastSuccessfulCheck": "2027-01-02T08:24:01Z",
     "freshnessEvidence": "2 January 2027. The official Yehliu tourism page identifies ZjuY4qKaj40. The matching YouTube page listed the authority’s broadcast as live and playable. Verification covered the public watch listing."
+  },
+  {
+    "id": "swiss-gornergrat-upper-station",
+    "placeId": "swiss-gornergrat",
+    "title": "Gornergrat — Upper Station",
+    "seoName": "Gornergrat",
+    "provider": "Gornergrat Railway / Roundshot",
+    "attribution": "Gornergrat Railway / Roundshot",
+    "country": "Switzerland",
+    "region": "Valais",
+    "city": "Zermatt",
+    "timeZone": "Europe/Zurich",
+    "categories": [
+      "Mountains & Snow",
+      "Beautiful Earth",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://zermatt.roundshot.com/gornergrat/",
+    "officialUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsSourceUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsBasis": "Attributed external link to the named webcam from Matterhorn Paradise’s public directory.",
+    "quality": 88,
+    "freshness": 92,
+    "moment": 75,
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "story": "Look across the snow around Gornergrat’s upper railway station and Kulmhotel. On a clear day, use the panorama to check how far you can see from the ridge.",
+    "aliases": [
+      "Gornergratbahn",
+      "Kulmhotel Gornergrat",
+      "Gornergrat Railway"
+    ],
+    "checkedAt": "2027-01-02T09:05:01Z",
+    "lastSuccessfulCheck": "2027-01-02T09:05:01Z",
+    "freshnessEvidence": "The official Matterhorn Paradise directory linked this named Roundshot. The 09:50 CET frame on 2 January 2027 showed snow around the upper station and Kulmhotel."
+  },
+  {
+    "id": "swiss-sunnegga-funicular-view",
+    "placeId": "swiss-sunnegga",
+    "title": "Sunnegga — Above Zermatt",
+    "seoName": "Sunnegga",
+    "provider": "Zermatt Bergbahnen / Roundshot",
+    "attribution": "Zermatt Bergbahnen / Roundshot",
+    "country": "Switzerland",
+    "region": "Valais",
+    "city": "Zermatt",
+    "timeZone": "Europe/Zurich",
+    "categories": [
+      "Mountains & Snow",
+      "Beautiful Earth",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://zbag.roundshot.com/sunnegga/",
+    "officialUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsSourceUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsBasis": "Attributed external link to the named webcam from Matterhorn Paradise’s public directory.",
+    "quality": 85,
+    "freshness": 92,
+    "moment": 75,
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "story": "See the snow and nearby terrain above the Sunnegga funicular. In clear weather, the camera can help you decide whether to go up for a view toward the Matterhorn.",
+    "aliases": [
+      "Sunnegga funicular",
+      "Sunnegga Zermatt",
+      "Sunnegga viewpoint"
+    ],
+    "checkedAt": "2027-01-02T09:05:01Z",
+    "lastSuccessfulCheck": "2027-01-02T09:05:01Z",
+    "freshnessEvidence": "The official Matterhorn Paradise directory linked this named Roundshot. The 10:00 CET preview on 2 January 2027 showed a snow-covered ski area and low cloud."
+  },
+  {
+    "id": "zermatt-rothorn-current",
+    "placeId": "zermatt-matterhorn",
+    "title": "Zermatt — Rothorn",
+    "seoName": "Zermatt",
+    "provider": "Zermatt Bergbahnen / Roundshot",
+    "attribution": "Zermatt Bergbahnen / Roundshot",
+    "country": "Switzerland",
+    "region": "Valais",
+    "city": "Zermatt",
+    "timeZone": "Europe/Zurich",
+    "categories": [
+      "Mountains & Snow",
+      "Beautiful Earth",
+      "Useful Earth"
+    ],
+    "truth": "LIVE_IMAGE",
+    "permission": "LINK_ONLY",
+    "health": "HEALTHY",
+    "playback": "EXTERNAL",
+    "sourceUrl": "https://zbag.roundshot.com/rothorn/",
+    "officialUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsSourceUrl": "https://www.matterhornparadise.ch/en/information/webcams",
+    "rightsBasis": "Attributed external link to the named webcam from Matterhorn Paradise’s public directory.",
+    "quality": 84,
+    "freshness": 92,
+    "moment": 75,
+    "featuredHold": true,
+    "watchHold": true,
+    "searchSupplemental": true,
+    "externalWindowRequired": true,
+    "story": "Compare the higher Rothorn view with the village panorama. Check the current lift report if you plan to head up from Sunnegga.",
+    "aliases": [
+      "Rothorn Zermatt",
+      "Unterrothorn"
+    ],
+    "alternateOfSourceId": "zermatt-matterhorn",
+    "checkedAt": "2027-01-02T09:05:01Z",
+    "lastSuccessfulCheck": "2027-01-02T09:05:01Z",
+    "freshnessEvidence": "The official Matterhorn Paradise directory linked the named Roundshot. The 10:00 CET frame on 2 January 2027 showed snow and nearby buildings, with limited visibility farther away."
   }
 ]

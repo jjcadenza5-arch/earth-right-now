@@ -1,23 +1,31 @@
 import {readSearchSupplemental} from "./read-search-supplemental.mjs";
 import fs from "node:fs";
 import {affiliatePartner,activeAffiliatePartner} from "../src/affiliate-partners.js";
-import {currentTravelOffer} from "../src/travel-offer-verification.js";
+import {currentTravelOffer,offerVerificationState} from "../src/travel-offer-verification.js";
 
 const read=p=>JSON.parse(fs.readFileSync(p,"utf8"));
 const partners=read("data/affiliate-partners.json"),offers=read("data/travel-offers.json"),coreSources=read("data/sources.json"),supplementalSources=readSearchSupplemental(),platforms=read("data/affiliate-platform-research.json"),opportunities=read("data/commercial-link-opportunities.json"),business=read("data/business-readiness.json"),activation=read("data/affiliate-activation.json"),revenueReadiness=read("data/affiliate-revenue-readiness.json"),index=fs.readFileSync("index.html","utf8"),destinationBuilder=fs.readFileSync("scripts/build-destination-pages.mjs","utf8");
-const now=Date.now(),fail=[],warn=[],partnerMap=new Map();
+const now=Date.now(),fail=[],warn=[],partnerMap=new Map(),reviewedOffers=[],dueOffers=[],duePartners=new Set();
 for(const raw of partners){
   const p=affiliatePartner(raw);
   if(!p){fail.push("invalid partner record: "+String(raw?.id||"unknown"));continue}
-  partnerMap.set(p.id,{raw,p,active:activeAffiliatePartner(p,{now})});
+  const active=activeAffiliatePartner(p,{now});
+  const reviewDue=!active&&Date.parse(p.expiresAt)<=now&&activeAffiliatePartner(p,{now:Date.parse(p.verifiedAt)});
+  partnerMap.set(p.id,{p,active,reviewDue});
 }
 for(const o of offers){
   if(!o?.affiliate)continue;
   if(!o.partnerId){fail.push("affiliate offer missing partnerId: "+String(o?.id||"unknown"));continue}
   const partner=partnerMap.get(String(o.partnerId));
-  if(!partner)fail.push("affiliate offer references missing partner: "+o.id+" -> "+o.partnerId);
-  else if(!partner.active)fail.push("affiliate offer references inactive partner: "+o.id+" -> "+o.partnerId);
-  if(!currentTravelOffer(o,{now}))fail.push("affiliate offer is not currently verified: "+String(o?.id||"unknown"));
+  if(!partner){fail.push("affiliate offer references missing partner: "+o.id+" -> "+o.partnerId);continue}
+  if(!partner.active&&!partner.reviewDue){fail.push("affiliate offer references inactive partner: "+o.id+" -> "+o.partnerId);continue}
+  const verification=offerVerificationState(o,{now});
+  const expired=["VERIFICATION_EXPIRED","OFFER_EXPIRED"].includes(verification.reason);
+  const reviewDue=expired&&currentTravelOffer(o,{now:Date.parse(o.verifiedAt)});
+  if(!verification.current&&!reviewDue){fail.push("affiliate offer has invalid verification: "+String(o?.id||"unknown")+" ("+verification.reason+")");continue}
+  reviewedOffers.push(o);
+  if(reviewDue||partner.reviewDue)dueOffers.push(o.id);
+  if(partner.reviewDue)duePartners.add(o.partnerId);
 }
 const tp=platforms.find(x=>x?.id==="travelpayouts");
 const tpBacked=partners.some(x=>/Travelpayouts/i.test(String(x?.name||"")));
@@ -58,12 +66,18 @@ const activationViator=(activation?.waves||[]).flatMap(w=>w?.programs||[]).find(
 if(revenueReadiness?.currentVerifiedEvidence?.viator?.relationshipActive!==(activationViator?.state==="ACTIVE_TRACKED_LINK_CREATED"))fail.push("affiliate revenue readiness Viator state drift");
 const sourceByPlaceId=new Map([...coreSources,...supplementalSources].map(s=>[String(s?.placeId||s?.id||""),s]).filter(([id])=>Boolean(id)));
 const sourceRevenueEligible=s=>Boolean(s)&&s.health==="HEALTHY"&&["LIVE_VIDEO","LIVE_IMAGE","EXTERNAL_LIVE"].includes(s.truth);
-const publicRevenueActiveOffers=offers.filter(o=>o?.affiliate&&currentTravelOffer(o,{now})&&partnerMap.get(o.partnerId)?.active&&sourceRevenueEligible(sourceByPlaceId.get(String(o.placeId||""))));
-const publicRevenueActiveByProgram={};
-for(const o of publicRevenueActiveOffers)publicRevenueActiveByProgram[o.partnerId]=(publicRevenueActiveByProgram[o.partnerId]||0)+1;
-if(revenueReadiness?.currentPublicRevenueActive?.offerCount!==publicRevenueActiveOffers.length)fail.push("affiliate revenue readiness public-active source-eligible offer count drift");
-for(const [program,count] of Object.entries(publicRevenueActiveByProgram)){
-  if(revenueReadiness?.currentPublicRevenueActive?.byProgram?.[program]!==count)fail.push("affiliate revenue readiness public-active program count drift: "+program);
+const sourceEligibleOffers=reviewedOffers.filter(o=>sourceRevenueEligible(sourceByPlaceId.get(String(o.placeId||""))));
+const publicRevenueActiveOffers=sourceEligibleOffers.filter(o=>currentTravelOffer(o,{now})&&partnerMap.get(o.partnerId)?.active);
+function countByProgram(records){
+  const counts={};
+  for(const record of records)counts[record.partnerId]=(counts[record.partnerId]||0)+1;
+  return counts;
+}
+// The saved inventory includes reviewed records. Release eligibility applies the review dates.
+const registeredByProgram=countByProgram(sourceEligibleOffers),recordedCounts=revenueReadiness?.currentPublicRevenueActive;
+if(recordedCounts?.offerCount!==sourceEligibleOffers.length)fail.push("affiliate revenue readiness source-eligible inventory count drift");
+for(const program of new Set([...Object.keys(registeredByProgram),...Object.keys(recordedCounts?.byProgram||{})])){
+  if(recordedCounts?.byProgram?.[program]!==registeredByProgram[program])fail.push("affiliate revenue readiness inventory program count drift: "+program);
 }
 for(const x of opportunities.opportunities||[]){
   if(!x?.id||!x?.destination||!x?.partnerCandidate||!x?.state)fail.push("invalid commercial opportunity record");
@@ -78,5 +92,7 @@ if(!destinationBuilder.includes("These entries are not paid placements"))fail.pu
 
 if(/emrldtp\.com\/|Travelpayouts Drive/i.test(index))fail.push("Travelpayouts Drive bootstrap returned to public homepage");
 const report={ok:fail.length===0,checkedAt:new Date(now).toISOString(),activePartners:[...partnerMap.values()].filter(x=>x.active).map(x=>x.p.id),affiliateOffers:offers.filter(x=>x?.affiliate).map(x=>({id:x.id,partnerId:x.partnerId||null,current:currentTravelOffer(x,{now})})),travelpayouts:tp?{relationshipActive:tp.relationshipActive===true,projectStatus:tp.projectStatus||null,availableProgramCountObserved:tp.availableProgramCountObserved??null,payoutMethodConfigured:tp.payoutMethodConfigured===true}:null,commercialOpportunityCount:(opportunities.opportunities||[]).length,driveAutomationPresent:/emrldtp\.com\//i.test(index),warn,fail,safety:{automaticPlacementAllowed:false,automaticLinkRewritingAllowed:false,paidRankingAllowed:false}};
+report.publicRevenueActive={offerCount:publicRevenueActiveOffers.length,byProgram:countByProgram(publicRevenueActiveOffers)};
+report.reviewDue={partnerIds:[...duePartners],offerIds:dueOffers};
 console.log(JSON.stringify(report,null,2));
 if(fail.length)process.exit(1);

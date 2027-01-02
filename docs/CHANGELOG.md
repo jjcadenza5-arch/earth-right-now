@@ -1,3 +1,7 @@
+## 2027-01-02 — Zermatt winter cameras, location photos and booking guidance
+
+Added Gornergrat, Sunnegga and Rothorn camera views, renewed seven existing camera checks, and published four licensed location photos. Added twelve practical questions and ten placements of existing Viator and EconomyBookings links. Expired offer and partner reviews now appear in the commercial preflight report while eligible offers can still ship.
+
 ## 2027-01-02 — Jungfrau winter cameras, card photos and trip questions
 
 Added five Jungfrau camera views, brought seven existing destination camera listings back into current review, and added eight distinct credited photographs. Published 17 practical questions and 16 placements using existing Viator, KKday and EconomyBookings links. Aligned the production visitor check with source eligibility for the Yehliu and Oeschinensee alternatives.

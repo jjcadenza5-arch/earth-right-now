@@ -14069,5 +14069,43 @@
     "affiliate": false,
     "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
     "reviewSourceUrl": "https://cervinia.it/en/meteo/"
+  },
+  {
+    "id": "local-finland-himos-official-planning",
+    "placeId": "finland-himos",
+    "place": "Himos",
+    "country": "Finland",
+    "name": "Himos lift and slope opening information",
+    "type": "visitor information",
+    "url": "https://himos.fi/en/openings/",
+    "summary": "Check opening information directly with Himos before deciding which part of the ski area to visit.",
+    "verifiedAt": "2027-01-02T09:22:59Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://himos.fi/en/openings/"
+  },
+  {
+    "id": "local-nz-arawhata-wetland-official-planning",
+    "placeId": "nz-arawhata-wetland",
+    "place": "Arawhata Wetland",
+    "country": "New Zealand",
+    "name": "Arawhata Constructed Wetland project",
+    "type": "visitor information",
+    "url": "https://www.horizons.govt.nz/your-council/projects/arawhata-constructed-wetland-complex/",
+    "summary": "Read the regional council’s project updates for works and access information near the wetland.",
+    "verifiedAt": "2027-01-02T09:11:25Z",
+    "status": "APPROVED",
+    "tags": [
+      "official visitor information"
+    ],
+    "paidPlacement": false,
+    "affiliate": false,
+    "reviewBasis": "FIRST_PARTY_OR_OFFICIAL_TOURISM_PAGE_REVIEW",
+    "reviewSourceUrl": "https://www.horizons.govt.nz/your-council/projects/arawhata-constructed-wetland-complex/"
   }
 ]

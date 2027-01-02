@@ -2046,6 +2046,11 @@ const skiAreas=[
   ]
 ];
 const skiAreaViews={
+  Zermatt:[
+    ["zermatt-matterhorn","Zermatt village"],
+    ["swiss-gornergrat","Gornergrat"],
+    ["swiss-sunnegga","Sunnegga"]
+  ],
   Grindelwald:[
     ["swiss-grindelwald-first","Grindelwald-First"],
     ["swiss-maennlichen","Männlichen"],
@@ -2957,7 +2962,9 @@ const discoverTripQuestions=[
   "us-yellowstone-west-entrance",
   "chamonix-mont-blanc",
   "oeschinensee",
-  "taiwan-yehliu"
+  "taiwan-yehliu",
+  "zermatt-matterhorn",
+  "ch-felsenegg-zurich-lake"
 ]
   .filter(id=>placeRows.some(row=>row.id===id&&row.current&&row.indexable&&row.hasPlanning))
   .map(id=>{

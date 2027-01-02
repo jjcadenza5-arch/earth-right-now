@@ -1605,6 +1605,18 @@
     "italy-cervinia": [
       "Open Plan Maison on the resort webcam page for the view higher up the mountain. Compare it with Cretaz near the base if its lens is clear. Check the timestamp on each image.",
       "Read the resort’s lift and weather report before choosing a ski route. Check both sides’ lift status if you plan a return journey across the Swiss border."
+    ],
+    "swiss-gornergrat": [
+      "Check the time on the panorama and look first at the station area and Kulmhotel. When cloud clears, compare how far you can see along the ridge.",
+      "Check the Gornergrat railway timetable and the return you want before leaving Zermatt."
+    ],
+    "swiss-sunnegga": [
+      "Look at the foreground snow and how much of the distant ridgeline is visible. Low cloud can cover the mountains while the terrain near the station is still visible.",
+      "Check the Sunnegga funicular service and any onward lifts or paths you want. Use the operator’s live report for opening information."
+    ],
+    "costa-rica-rincon-sensoria": [
+      "Start with OVSICORI’s volcano monitoring information and check park notices for the sector you intend to visit.",
+      "The credited photograph records the crater landscape at the time it was taken. Use current notices for access and conditions."
     ]
   },
   "questionsUpdatedOn": "2027-01-02",
@@ -2086,7 +2098,10 @@
     "swiss-maennlichen": "Can I check the Männlichen view before choosing a lift from Wengen or Grindelwald?",
     "swiss-kleine-scheidegg": "What can the Lauberhorn camera show before a trip to Kleine Scheidegg?",
     "swiss-eigergletscher": "How can I check visibility at Eigergletscher before taking the Eiger Express?",
-    "italy-cervinia": "Which Cervinia view should I open to compare the village and higher slopes?"
+    "italy-cervinia": "Which Cervinia view should I open to compare the village and higher slopes?",
+    "swiss-gornergrat": "What can I see on the Gornergrat camera before taking the railway?",
+    "swiss-sunnegga": "Can I check the slope and Matterhorn visibility before taking the Sunnegga funicular?",
+    "costa-rica-rincon-sensoria": "Where can I check official updates for Rincón de la Vieja before visiting?"
   },
   "tripQuestionsUpdatedOn": "2027-01-02",
   "tripQuestions": {
@@ -3333,6 +3348,14 @@
         "offerIds": [
           "trip-com-hotel-747036"
         ]
+      },
+      {
+        "question": "How can I choose a Tekapo stargazing tour before an early departure the next morning?",
+        "answer": "Compare the Chameleon and Silver River tours by their actual start time, length and return arrangements for your date. Check where you need to meet and how you’ll get back to your accommodation. Look at the evening forecast and read the operator’s cloud and cancellation policy.",
+        "offerIds": [
+          "viator-tekapo-chameleon-stargazing",
+          "viator-tekapo-silver-river-stargazing"
+        ]
       }
     ],
     "finland-himos": [
@@ -3363,6 +3386,11 @@
         "offerIds": [
           "trip-com-hotel-5241031"
         ]
+      },
+      {
+        "question": "Which Himos cameras should I compare before choosing a lift area?",
+        "answer": "Open the western slopes and northern slopes cameras and check the time on each still. Look at visibility around the lower lifts. Then use the resort’s lift and slope report to check the specific routes you want before buying a pass.",
+        "offerIds": []
       }
     ],
     "nz-dunedin-city": [
@@ -3404,6 +3432,14 @@
           "trip-com-car-rental-dunedin-airport",
           "trip-com-hotel-3803606",
           "trip-com-hotel-1565661"
+        ]
+      },
+      {
+        "question": "Which Otago Harbour wildlife cruise fits a short stay in Dunedin?",
+        "answer": "Compare the departure wharf and total time for the Otago Peninsula wildlife cruise and the small-group harbour cruise. Check how you’ll get to the wharf and back to the city. Look at the harbour camera for visibility and confirm sailing conditions with the operator. Wildlife sightings vary.",
+        "offerIds": [
+          "viator-otago-monarch-cruise--nz-dunedin-city",
+          "viator-otago-small-group-cruise--nz-dunedin-city"
         ]
       }
     ],
@@ -3454,6 +3490,14 @@
         "offerIds": [
           "trip-com-hotel-5931460",
           "trip-com-hotel-4424839"
+        ]
+      },
+      {
+        "question": "How do I compare a short Ylläs snowmobile outing with one that includes ice fishing?",
+        "answer": "Compare the total time outdoors, meeting village and transport from your accommodation. Check driver, passenger and clothing requirements for both outings. If you want to fish, confirm how much time the itinerary gives you at the fishing stop and what equipment is included.",
+        "offerIds": [
+          "viator-yllas-snowmobile-intro",
+          "viator-yllas-snowmobile-ice-fishing"
         ]
       }
     ],
@@ -3835,6 +3879,14 @@
         "offerIds": [
           "trip-com-car-rental-dunedin-airport--nz-taiaroa-head"
         ]
+      },
+      {
+        "question": "Can I visit Taiaroa Head during a cruise stop at Port Chalmers?",
+        "answer": "Compare the penguin and albatross itinerary with the option that focuses on penguins and peninsula sights. Confirm that your chosen itinerary stops at Taiaroa Head if that is where you want to go. Ask where the tour meets Port Chalmers cruise passengers and check the return against your ship’s all-aboard time.",
+        "offerIds": [
+          "viator-taiaroa-head-otago-wildlife-selected",
+          "viator-otago-port-penguin--nz-taiaroa-head"
+        ]
       }
     ],
     "nz-hastings": [
@@ -4012,6 +4064,38 @@
         "offerIds": [
           "viator-oeschinensee-kandersteg-public"
         ]
+      }
+    ],
+    "zermatt-matterhorn": [
+      {
+        "question": "How do I choose between Gornergrat and Sunnegga for a Matterhorn view?",
+        "answer": "Compare the Gornergrat and Sunnegga cameras at similar times. Gornergrat is reached by mountain railway and Sunnegga by funicular from Zermatt. Check the return timetable for the route you choose. When comparing guided options, confirm which viewpoint is included and whether the train or lift fare is part of the price.",
+        "offerIds": [
+          "viator-zermatt-public"
+        ]
+      }
+    ],
+    "ch-felsenegg-zurich-lake": [
+      {
+        "question": "Should I keep a Zürich Airport rental car for a visit to Felsenegg?",
+        "answer": "For a Felsenegg outing, compare the train to Adliswil and the cable car with the time and cost of keeping a car. If you’re renting for other stops, check the airport pickup and return terms and how to reach the Adliswil valley station for your Felsenegg visit.",
+        "offerIds": [
+          "economybookings-zurich-airport-car-rental"
+        ]
+      }
+    ],
+    "nz-arawhata-wetland": [
+      {
+        "question": "Where can I check whether the Arawhata Wetland site can be visited?",
+        "answer": "Use Horizons Regional Council’s Arawhata Wetland project page to check current works and any published visitor access. The camera looks across the project area. Follow posted access rules if you’re travelling near the site.",
+        "offerIds": []
+      }
+    ],
+    "nz-mangaone-floodgates": [
+      {
+        "question": "Where can I check water levels after looking at the Mangaone Floodgates camera?",
+        "answer": "Check the image time first. The camera shows one stretch of water near the floodgates. For water levels or warnings, use Horizons Regional Council’s monitoring information and follow current official travel advice.",
+        "offerIds": []
       }
     ]
   }
